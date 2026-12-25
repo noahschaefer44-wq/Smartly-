@@ -17,7 +17,7 @@ Neue Inhalte: `INHALTE.md`. Was an Bildern und Modellen fehlt: `MEDIEN.md`.
 
 ## Bauen
 
-Auf `main` pushen. GitHub testet den Kern, prüft die Inhalte, baut die App und legt eine unsignierte IPA als Release ab. Bildschirmfotos aus dem Simulator macht der Ablauf „Bildschirmfotos“ von Hand.
+Die IPA entsteht nur auf Wunsch: in GitHub unter Actions den Ablauf „IPA bauen“ von Hand starten. Er testet den Kern, prüft die Inhalte und legt eine unsignierte IPA als Release ab. Bildschirmfotos aus dem Simulator macht der Ablauf „Bildschirmfotos“ von Hand.
 
 ## Rechte
 

@@ -1,9 +1,6 @@
 name: IPA bauen
 
 on:
-  push:
-    branches: [main]
-    paths-ignore: ["**.md"]
   workflow_dispatch:
     inputs:
       runner:
