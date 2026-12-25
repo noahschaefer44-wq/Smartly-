@@ -1,0 +1,186 @@
+{
+ "id": "religionen",
+ "bereich": "kultur",
+ "titel": "Weitere Religionen und Sekten",
+ "slimely": "menschen",
+ "gruppen": [
+  {
+   "titel": "Weniger bekannte Religionen",
+   "eintraege": [
+    {
+     "id": "sikhismus",
+     "titel": "Sikhismus",
+     "unten": "Punjab, 15. Jh.",
+     "text": "Ein Gott, Gleichheit aller Menschen und ehrliche Arbeit. Viele Männer tragen Turban.",
+     "wiki": "Sikhismus",
+     "profi": "Im Goldenen Tempel in Amritsar bekommt jeder täglich kostenlos Essen."
+    },
+    {
+     "id": "jainismus",
+     "titel": "Jainismus",
+     "unten": "Indien",
+     "text": "Oberstes Gebot ist Gewaltlosigkeit, sogar gegen Insekten.",
+     "wiki": "Jainismus",
+     "profi": "Strenge Mönche fegen den Weg vor sich, um kein Tier zu zertreten."
+    },
+    {
+     "id": "zoroastrismus",
+     "titel": "Zoroastrismus",
+     "unten": "Altes Persien",
+     "text": "Eine der ältesten Religionen der Welt mit Gut gegen Böse, Himmel und Gericht.",
+     "wiki": "Zoroastrismus",
+     "profi": "Freddie Mercurys Familie gehörte zu den Parsen, also dieser Religion."
+    },
+    {
+     "id": "bahaitum",
+     "titel": "Bahaitum",
+     "unten": "Persien, 19. Jh.",
+     "text": "Alle Religionen stammen aus einer Quelle, Ziel ist die Einheit der Menschheit.",
+     "wiki": "Bahaitum",
+     "profi": "Im Iran werden die Anhänger bis heute verfolgt."
+    },
+    {
+     "id": "shinto",
+     "titel": "Shinto",
+     "unten": "Japan",
+     "text": "Überall wohnen Kami, also Geister oder Götter, in Bergen, Bäumen und Ahnen.",
+     "wiki": "Shintō",
+     "profi": "Viele Japaner feiern Geburt nach Shinto und Beerdigung nach Buddhismus."
+    },
+    {
+     "id": "daoismus",
+     "titel": "Daoismus",
+     "unten": "China",
+     "text": "Leben im Einklang mit dem Dao, dem Weg. Handeln ohne Zwang heißt Wu wei.",
+     "wiki": "Daoismus",
+     "profi": "Yin und Yang gehören in diese Gedankenwelt."
+    },
+    {
+     "id": "jesiden",
+     "titel": "Jesiden",
+     "unten": "Nordirak",
+     "text": "Eine eigene Religion mit dem Engel Pfau. Man wird nur durch Geburt Jeside.",
+     "wiki": "Jesiden",
+     "profi": "2014 verübte der IS einen Völkermord an ihnen. Viele leben heute in Deutschland."
+    },
+    {
+     "id": "drusen",
+     "titel": "Drusen",
+     "unten": "Libanon, Syrien, Israel",
+     "text": "Eine geheime Lehre, die nur Eingeweihte ganz kennen.",
+     "wiki": "Drusen",
+     "profi": "Eintreten kann man seit rund 1.000 Jahren nicht mehr."
+    },
+    {
+     "id": "voodoo",
+     "titel": "Voodoo",
+     "unten": "Westafrika und Haiti",
+     "text": "Geister, Tänze und Heilung. Mit Puppen und Nadeln hat das fast nichts zu tun.",
+     "wiki": "Voodoo",
+     "profi": "In Benin gibt es dafür einen gesetzlichen Feiertag."
+    },
+    {
+     "id": "rastafari",
+     "titel": "Rastafari",
+     "unten": "Jamaika, 1930er",
+     "text": "Verehrt Haile Selassie von Äthiopien und die Rückkehr nach Afrika.",
+     "wiki": "Rastafari",
+     "profi": "Bob Marley machte die Religion weltweit bekannt. Haile Selassie selbst war Christ."
+    },
+    {
+     "id": "mormonen",
+     "titel": "Mormonen",
+     "unten": "USA, 1830",
+     "text": "Kirche Jesu Christi der Heiligen der Letzten Tage, gegründet von Joseph Smith.",
+     "wiki": "Kirche Jesu Christi der Heiligen der Letzten Tage",
+     "profi": "Neben der Bibel gilt das Buch Mormon. Die Mehrehe gab die Kirche 1890 auf."
+    },
+    {
+     "id": "zeugen-jehovas",
+     "titel": "Zeugen Jehovas",
+     "unten": "USA, 1870er",
+     "text": "Bekannt durch Haustürbesuche. Sie feiern keine Geburtstage und lehnen Bluttransfusionen ab.",
+     "wiki": "Zeugen Jehovas",
+     "profi": "In der NS-Zeit kamen viele ins KZ, weil sie den Kriegsdienst verweigerten."
+    },
+    {
+     "id": "amische",
+     "titel": "Amische",
+     "unten": "USA, aus der Schweiz",
+     "text": "Leben bewusst einfach, meist ohne Auto und Stromnetz.",
+     "wiki": "Amische",
+     "profi": "Jugendliche entscheiden selbst, ob sie sich taufen lassen."
+    },
+    {
+     "id": "pastafarianismus",
+     "titel": "Pastafarianismus",
+     "unten": "USA, 2005",
+     "text": "Die Kirche des Fliegenden Spaghettimonsters ist Satire auf religiöse Sonderrechte.",
+     "wiki": "Fliegendes Spaghettimonster",
+     "profi": "In Österreich erstritt jemand ein Führerscheinfoto mit Nudelsieb."
+    }
+   ]
+  },
+  {
+   "titel": "Sekten und umstrittene Gruppen",
+   "eintraege": [
+    {
+     "id": "scientology",
+     "titel": "Scientology",
+     "unten": "USA, 1954",
+     "text": "Gegründet vom Science-Fiction-Autor L. Ron Hubbard, Kurse kosten viel Geld.",
+     "wiki": "Scientology",
+     "profi": "In Deutschland beobachtet der Verfassungsschutz die Organisation. Sie selbst sieht sich als Kirche."
+    },
+    {
+     "id": "peoples-temple",
+     "titel": "Peoples Temple",
+     "unten": "Jonestown, 1978",
+     "text": "Über 900 Tote in Guyana auf Befehl von Jim Jones.",
+     "wiki": "Peoples Temple",
+     "profi": "Ein Drittel der Opfer waren Kinder."
+    },
+    {
+     "id": "aum-shinrikyo",
+     "titel": "Aum Shinrikyo",
+     "unten": "Japan, 1995",
+     "text": "Verübte einen Giftgasanschlag in der Tokioter U-Bahn.",
+     "wiki": "Ōmu Shinrikyō",
+     "profi": "Mitglieder waren auch gut ausgebildete Wissenschaftler."
+    },
+    {
+     "id": "heavens-gate",
+     "titel": "Heaven’s Gate",
+     "unten": "USA, 1997",
+     "text": "Eine UFO-Gruppe, deren Mitglieder gemeinsam starben, weil sie auf ein Raumschiff hofften.",
+     "wiki": "Heaven’s Gate (Neue religiöse Bewegung)",
+     "profi": "Die Webseite wird bis heute von früheren Mitgliedern gepflegt."
+    },
+    {
+     "id": "colonia-dignidad",
+     "titel": "Colonia Dignidad",
+     "unten": "Chile, 1961",
+     "text": "Eine deutsche Sektensiedlung mit Zwang, Missbrauch und einem Folterlager der Diktatur.",
+     "wiki": "Colonia Dignidad",
+     "profi": "Gründer Paul Schäfer wurde erst 2005 gefasst."
+    },
+    {
+     "id": "manson-family",
+     "titel": "Manson Family",
+     "unten": "USA, 1969",
+     "text": "Charles Manson brachte Anhänger zu Morden, unter anderem an Sharon Tate.",
+     "wiki": "Manson Family",
+     "profi": "Er selbst war bei den meisten Taten nicht dabei und wurde trotzdem verurteilt."
+    },
+    {
+     "id": "nxivm",
+     "titel": "NXIVM",
+     "unten": "USA, 1998",
+     "text": "Getarnt als Coaching-Firma, dahinter Ausbeutung.",
+     "wiki": "NXIVM",
+     "profi": "Der Gründer bekam 2020 eine Strafe von 120 Jahren."
+    }
+   ]
+  }
+ ]
+}

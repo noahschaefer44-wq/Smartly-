@@ -7,6 +7,7 @@ struct IchAnsicht: View {
     @Environment(AppModell.self) private var modell
     @AppStorage(Mitteilungen.an) private var mitteilungen = false
     @AppStorage(Mitteilungen.stunde) private var stunde = 19
+    @AppStorage(Poster.schluessel) private var tmdb = ""
     @State private var abgelehnt = false
 
     var body: some View {
@@ -29,8 +30,16 @@ struct IchAnsicht: View {
                     }
                     if !stand.faeden.isEmpty { faeden }
                     Block(titel: "Abzeichen") { AbzeichenListe(alle: Abzeichen.alle(stand, inhalte)) }
+                    Block(titel: "Tiefe der Texte") { StufenWahl() }
+                    Block(titel: "Filmposter") {
+                        Text("Poster kommen von The Movie Database. Dafür brauchst du dort ein kostenloses Konto und einen API-Schlüssel (v3).")
+                        SecureField("API-Schlüssel", text: $tmdb).textInputAutocapitalization(.never).autocorrectionDisabled()
+                            .padding(12).frame(minHeight: 48).background(Farbe.flaeche, in: .rect(cornerRadius: 12))
+                        Link("Schlüssel holen", destination: URL(string: "https://www.themoviedb.org/settings/api")!).frame(minHeight: 44)
+                        Text("Diese App nutzt die TMDB-API, ist aber nicht von TMDB unterstützt oder geprüft.").font(.saira(.footnote)).foregroundStyle(Farbe.leise)
+                    }
                     Block(titel: "Mitteilungen") {
-                        Toggle("Frage des Tages", isOn: $mitteilungen).tint(Farbe.slimely)
+                        Toggle("Thema des Tages", isOn: $mitteilungen).tint(Farbe.slimely)
                         if mitteilungen {
                             Picker("Uhrzeit", selection: $stunde) { ForEach(6..<24, id: \.self) { Text("\($0) Uhr").tag($0) } }
                         }
@@ -121,8 +130,9 @@ enum Mitteilungen {
             guard let d = Calendar.current.date(byAdding: .day, value: tag, to: .now),
                   let zeit = Calendar.current.date(bySettingHour: uhr, minute: 0, second: 0, of: d), zeit > .now else { continue }
             let n = UNMutableNotificationContent()
-            n.title = "Frage des Tages"
-            n.body = inhalte.themaDesTages(d).frage
+            let thema = inhalte.themaDesTages(d)
+            n.title = thema.titel
+            n.body = thema.unbekannt ?? thema.kurz
             n.sound = .default
             let wann = Calendar.current.dateComponents([.year, .month, .day, .hour, .minute], from: zeit)
             try? await zentrale.add(.init(identifier: "tag\(tag)", content: n, trigger: UNCalendarNotificationTrigger(dateMatching: wann, repeats: false)))

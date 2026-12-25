@@ -1,0 +1,159 @@
+{
+ "id": "hausbau",
+ "bereich": "deutschland",
+ "titel": "Ein Haus bauen",
+ "slimely": "geschichte",
+ "gruppen": [
+  {
+   "titel": "Vor dem Bau",
+   "eintraege": [
+    {
+     "id": "grundstueck-pruefen",
+     "titel": "Grundstück prüfen",
+     "unten": "Schritt 1",
+     "text": "Lage, Boden, Altlasten, Leitungen und wer Wegerechte hat.",
+     "wiki": "Baugrundstück",
+     "profi": "Grundbuch und Baulastenverzeichnis ansehen. In Bayern gibt es kein Baulastenverzeichnis, dort läuft es über Dienstbarkeiten."
+    },
+    {
+     "id": "was-darf-ich-bauen",
+     "titel": "Was darf ich bauen",
+     "unten": "Schritt 2",
+     "text": "Der Bebauungsplan legt Größe, Höhe und Form fest.",
+     "wiki": "Bebauungsplan",
+     "profi": "GRZ sagt, wie viel überbaut werden darf, GFZ, wie viel Geschossfläche. Ohne Plan gilt Paragraf 34 BauGB: Es muss sich einfügen."
+    },
+    {
+     "id": "baugrundgutachten",
+     "titel": "Baugrundgutachten",
+     "unten": "Schritt 3",
+     "text": "Ein Geologe prüft, was der Boden trägt und wo Wasser steht.",
+     "wiki": "Baugrundgutachten",
+     "profi": "Spart man es sich, zahlt man beim Fundament oft ein Vielfaches."
+    },
+    {
+     "id": "entwurf-und-bauantrag",
+     "titel": "Entwurf und Bauantrag",
+     "unten": "Schritt 4",
+     "text": "Ein Architekt plant, die Gemeinde und die Bauaufsicht prüfen.",
+     "wiki": "Baugenehmigung",
+     "profi": "Der Antrag braucht jemanden mit Bauvorlageberechtigung. Die Leistungsphasen der HOAI reichen von 1 bis 9."
+    },
+    {
+     "id": "finanzierung",
+     "titel": "Finanzierung",
+     "unten": "Schritt 5",
+     "text": "Zum Preis kommen Nebenkosten für Notar, Grundbuch, Steuer und oft Makler.",
+     "wiki": "Baufinanzierung",
+     "profi": "Die Grunderwerbsteuer liegt je nach Land zwischen 3,5 und 6,5 Prozent, in Bayern bei 3,5."
+    }
+   ]
+  },
+  {
+   "titel": "Rohbau",
+   "eintraege": [
+    {
+     "id": "erdarbeiten",
+     "titel": "Erdarbeiten",
+     "unten": "Schritt 6",
+     "text": "Oberboden abtragen, Baugrube ausheben, Leitungen vorbereiten.",
+     "wiki": "Baugrube",
+     "profi": "Mutterboden ist gesetzlich geschützt und muss erhalten werden."
+    },
+    {
+     "id": "fundament-und-bodenplatte",
+     "titel": "Fundament und Bodenplatte",
+     "unten": "Schritt 7",
+     "text": "Trägt das ganze Haus und muss frostfrei liegen.",
+     "wiki": "Fundament",
+     "profi": "Streifenfundamente gehen meist mindestens 80 Zentimeter tief. Der Fundamenterder muss vor dem Beton rein."
+    },
+    {
+     "id": "keller",
+     "titel": "Keller",
+     "unten": "Schritt 8",
+     "text": "Teuer, bringt aber Platz. Bei Grundwasser als weiße Wanne.",
+     "wiki": "Weiße Wanne",
+     "profi": "Weiße Wanne heißt: Der Beton selbst ist wasserundurchlässig."
+    },
+    {
+     "id": "waende",
+     "titel": "Wände",
+     "unten": "Schritt 9",
+     "text": "Ziegel, Kalksandstein, Porenbeton oder Holz.",
+     "wiki": "Mauerwerk",
+     "profi": "Massiv speichert Wärme und schluckt Schall, Holz ist schneller und dämmt bei gleicher Dicke besser."
+    },
+    {
+     "id": "decken",
+     "titel": "Decken",
+     "unten": "Schritt 10",
+     "text": "Meist Stahlbeton, oft als Fertigteil mit Aufbeton.",
+     "wiki": "Stahlbeton",
+     "profi": "Beton hält Druck aus, Stahl den Zug. Beide dehnen sich bei Wärme fast gleich, sonst ginge es nicht."
+    },
+    {
+     "id": "dachstuhl-und-richtfest",
+     "titel": "Dachstuhl und Richtfest",
+     "unten": "Schritt 11",
+     "text": "Der Zimmerer stellt das Dach, danach wird gefeiert.",
+     "wiki": "Dachstuhl",
+     "profi": "Beim Pfettendach tragen waagrechte Balken, beim Sparrendach stützen sich Sparren gegenseitig."
+    }
+   ]
+  },
+  {
+   "titel": "Ausbau",
+   "eintraege": [
+    {
+     "id": "fenster-und-dichte-huelle",
+     "titel": "Fenster und dichte Hülle",
+     "unten": "Schritt 12",
+     "text": "Jetzt ist das Haus zu und trocken.",
+     "wiki": "Differenzdruck-Messverfahren",
+     "profi": "Ein Blower-Door-Test findet undichte Stellen."
+    },
+    {
+     "id": "elektrik-wasser-heizung",
+     "titel": "Elektrik, Wasser, Heizung",
+     "unten": "Schritt 13",
+     "text": "Leitungen kommen in Wände und Böden, bevor verputzt wird.",
+     "wiki": "Gebäudetechnik",
+     "profi": "Arbeiten am Stromnetz dürfen nur eingetragene Fachbetriebe machen."
+    },
+    {
+     "id": "putz-und-estrich",
+     "titel": "Putz und Estrich",
+     "unten": "Schritt 14",
+     "text": "Der Estrich ist der glatte Boden unter dem Belag und braucht Wochen zum Trocknen.",
+     "wiki": "Estrich",
+     "profi": "Belegreif ist er erst nach einer CM-Messung. Zu früh verlegtes Parkett wellt sich."
+    },
+    {
+     "id": "daemmung",
+     "titel": "Dämmung",
+     "unten": "Schritt 15",
+     "text": "Hält Wärme im Haus.",
+     "wiki": "Wärmedämmung",
+     "profi": "Der U-Wert sagt, wie viel Wärme durchgeht. Kleiner ist besser."
+    },
+    {
+     "id": "innenausbau",
+     "titel": "Innenausbau",
+     "unten": "Schritt 16",
+     "text": "Fliesen, Türen, Böden, Farbe.",
+     "wiki": "Innenausbau",
+     "profi": "Hier läuft das Budget am häufigsten aus dem Ruder."
+    },
+    {
+     "id": "abnahme",
+     "titel": "Abnahme",
+     "unten": "Schritt 17",
+     "text": "Der wichtigste Termin: Mängel ins Protokoll, bevor du unterschreibst.",
+     "wiki": "Abnahme (Werkvertragsrecht)",
+     "profi": "Mit der Abnahme dreht sich die Beweislast und die Gewährleistung beginnt, beim Bauwerk nach BGB fünf Jahre."
+    }
+   ]
+  }
+ ]
+}

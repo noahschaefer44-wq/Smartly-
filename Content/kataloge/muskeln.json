@@ -1,0 +1,191 @@
+{
+ "id": "muskeln",
+ "bereich": "natur",
+ "titel": "Muskeln und Training",
+ "slimely": "koerper",
+ "gruppen": [
+  {
+   "titel": "Oberkörper",
+   "eintraege": [
+    {
+     "id": "brust",
+     "titel": "Brust",
+     "unten": "Pectoralis major",
+     "text": "Drückt und führt die Arme vor den Körper. Typisch: Bankdrücken, Liegestütze, Dips.",
+     "wiki": "Musculus pectoralis major",
+     "profi": "Der obere Anteil arbeitet bei schräger Bank stärker mit."
+    },
+    {
+     "id": "breiter-ruecken",
+     "titel": "Breiter Rücken",
+     "unten": "Latissimus dorsi",
+     "text": "Zieht die Arme nach unten und hinten. Typisch: Klimmzüge, Latzug, Rudern.",
+     "wiki": "Musculus latissimus dorsi",
+     "profi": "Der flächenmäßig größte Muskel des Rückens."
+    },
+    {
+     "id": "trapez",
+     "titel": "Trapez",
+     "unten": "Trapezius",
+     "text": "Hebt, senkt und zieht die Schulterblätter zusammen. Typisch: Rudern, Schulterheben, Face Pulls.",
+     "wiki": "Musculus trapezius",
+     "profi": "Besteht aus drei Teilen mit verschiedenen Aufgaben, der untere wird meist vergessen."
+    },
+    {
+     "id": "schulter",
+     "titel": "Schulter",
+     "unten": "Deltoideus",
+     "text": "Drei Köpfe: vorne, seitlich, hinten. Typisch: Überkopfdrücken, Seitheben, Reverse Flys.",
+     "wiki": "Musculus deltoideus",
+     "profi": "Die Breite kommt vom seitlichen Kopf."
+    },
+    {
+     "id": "rotatorenmanschette",
+     "titel": "Rotatorenmanschette",
+     "unten": "Vier kleine Muskeln",
+     "text": "Halten den Oberarmkopf in der Pfanne.",
+     "wiki": "Rotatorenmanschette",
+     "profi": "Schmerzen kommen oft von hier, wenn Drücken viel und Ziehen wenig trainiert wird."
+    },
+    {
+     "id": "bizeps",
+     "titel": "Bizeps",
+     "unten": "Biceps brachii",
+     "text": "Beugt den Ellbogen und dreht die Handfläche nach oben. Typisch: Curls, Klimmzüge im Untergriff.",
+     "wiki": "Musculus biceps brachii",
+     "profi": "Der Brachialis darunter ist der stärkere Beuger."
+    },
+    {
+     "id": "trizeps",
+     "titel": "Trizeps",
+     "unten": "Triceps brachii",
+     "text": "Streckt den Arm und macht den größten Teil des Oberarms aus. Typisch: Dips, Trizepsdrücken.",
+     "wiki": "Musculus triceps brachii",
+     "profi": "Der lange Kopf wird bei Übungen über Kopf stärker gedehnt."
+    },
+    {
+     "id": "unterarme",
+     "titel": "Unterarme",
+     "unten": "Beuger und Strecker",
+     "text": "Greifen und Halten. Typisch: Kreuzheben, Hängen an der Stange, Farmers Walk.",
+     "wiki": "Unterarm",
+     "profi": "Griffkraft hängt in Studien auffällig mit Gesundheit im Alter zusammen."
+    }
+   ]
+  },
+  {
+   "titel": "Rumpf und Beine",
+   "eintraege": [
+    {
+     "id": "bauch",
+     "titel": "Bauch",
+     "unten": "Rectus abdominis",
+     "text": "Beugt den Oberkörper. Sichtbar wird er über wenig Körperfett, stark über Training.",
+     "wiki": "Musculus rectus abdominis",
+     "profi": "Wie viele Päckchen man sieht, ist angeboren."
+    },
+    {
+     "id": "rueckenstrecker",
+     "titel": "Rückenstrecker",
+     "unten": "Erector spinae",
+     "text": "Hält die Wirbelsäule aufrecht. Typisch: Kreuzheben, Rückenstrecken.",
+     "wiki": "Musculus erector spinae",
+     "profi": "Wichtig für alle, die viel sitzen."
+    },
+    {
+     "id": "po",
+     "titel": "Po",
+     "unten": "Gluteus maximus",
+     "text": "Streckt die Hüfte, der kräftigste Muskel des Körpers. Typisch: Kniebeugen, Hip Thrusts.",
+     "wiki": "Musculus gluteus maximus",
+     "profi": "Nur wegen ihm kann der Mensch dauerhaft aufrecht laufen."
+    },
+    {
+     "id": "oberschenkel-vorne",
+     "titel": "Oberschenkel vorne",
+     "unten": "Quadriceps",
+     "text": "Streckt das Knie. Typisch: Kniebeugen, Beinpresse, Ausfallschritte.",
+     "wiki": "Musculus quadriceps femoris",
+     "profi": "Einer der vier Köpfe zieht über die Hüfte und arbeitet bei Kniebeugen wenig."
+    },
+    {
+     "id": "oberschenkel-hinten",
+     "titel": "Oberschenkel hinten",
+     "unten": "Beinbeuger",
+     "text": "Beugt das Knie und streckt die Hüfte. Typisch: rumänisches Kreuzheben, Beincurls.",
+     "wiki": "Ischiocrurale Muskulatur",
+     "profi": "Nordic Curls senken in Studien das Risiko für Zerrungen deutlich."
+    },
+    {
+     "id": "wade",
+     "titel": "Wade",
+     "unten": "Gastrocnemius und Soleus",
+     "text": "Drückt den Fuß nach unten. Typisch: Wadenheben im Stehen und Sitzen.",
+     "wiki": "Musculus triceps surae",
+     "profi": "Im Sitzen arbeitet vor allem der Soleus."
+    }
+   ]
+  },
+  {
+   "titel": "So funktioniert Aufbau",
+   "eintraege": [
+    {
+     "id": "progression",
+     "titel": "Progression",
+     "unten": "Grundregel",
+     "text": "Der Muskel wächst nur, wenn er langsam mehr zu tun bekommt.",
+     "wiki": "Krafttraining",
+     "profi": "Mehr Gewicht, mehr Wiederholungen oder saubere Technik zählen alle."
+    },
+    {
+     "id": "nah-ans-versagen",
+     "titel": "Nah ans Versagen",
+     "unten": "Intensität",
+     "text": "Wichtig ist, dass die letzten Wiederholungen schwer sind.",
+     "wiki": "Hypertrophie",
+     "profi": "Zwischen etwa 5 und 30 Wiederholungen wächst der Muskel ähnlich, wenn der Satz hart genug ist."
+    },
+    {
+     "id": "volumen",
+     "titel": "Volumen",
+     "unten": "Sätze pro Woche",
+     "text": "Mehr Sätze bringen mehr, aber nur bis man sich nicht mehr erholt.",
+     "wiki": "Trainingsvolumen",
+     "profi": "Übersichten sehen für viele rund zehn Sätze pro Muskel und Woche als guten Richtwert."
+    },
+    {
+     "id": "proteinsynthese",
+     "titel": "Proteinsynthese",
+     "unten": "Bauvorgang im Muskel",
+     "text": "Training sendet das Signal, Eiweiß liefert die Steine. Beides zusammen lässt Muskeln wachsen.",
+     "wiki": "Proteinbiosynthese",
+     "profi": "Ribosomen lesen mRNA und verketten Aminosäuren. Leucin schaltet über mTOR den Bau an, nach dem Training bleibt er etwa ein bis zwei Tage erhöht."
+    },
+    {
+     "id": "schlaf-und-pause",
+     "titel": "Schlaf und Pause",
+     "unten": "Erholung",
+     "text": "Gewachsen wird in der Pause, nicht beim Training.",
+     "wiki": "Regeneration (Physiologie)",
+     "profi": "Schlafmangel senkt Kraft und Testosteron schon nach wenigen Nächten."
+    },
+    {
+     "id": "muskelkater",
+     "titel": "Muskelkater",
+     "unten": "Kleine Risse",
+     "text": "Er entsteht vor allem durch ungewohnte, bremsende Bewegungen.",
+     "wiki": "Muskelkater",
+     "profi": "Kein guter Maßstab für ein gutes Training."
+    },
+    {
+     "id": "muskelgedaechtnis",
+     "titel": "Muskelgedächtnis",
+     "unten": "Wiederaufbau",
+     "text": "Verlorene Muskeln kommen schneller zurück als beim ersten Mal.",
+     "wiki": "Muskelgedächtnis",
+     "profi": "Vermutlich bleiben die zusätzlich gebildeten Zellkerne lange erhalten."
+    }
+   ]
+  }
+ ]
+}

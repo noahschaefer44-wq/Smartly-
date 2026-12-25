@@ -112,3 +112,33 @@ struct Zeile: View {
         .padding(.vertical, 8).frame(minHeight: 56).contentShape(.rect)
     }
 }
+
+/// Wie tief die Texte gehen. Eine Wahl für die ganze App.
+struct StufenWahl: View {
+    @AppStorage("stufe") private var stufe = Stufe.mittel
+    var body: some View {
+        Picker("Tiefe", selection: $stufe) { ForEach(Stufe.allCases, id: \.self) { Text($0.name).tag($0) } }
+            .pickerStyle(.segmented)
+    }
+}
+
+/// Links zum Weiterlesen am Ende jeder Seite.
+struct Weiterlinks: View {
+    let wiki: String
+    let titel: String
+    var body: some View {
+        VStack(alignment: .leading, spacing: 0) {
+            zeile("Wikipedia", "book", Weiterlesen.wikipedia(wiki))
+            zeile("Wikipedia auf Englisch", "globe", Weiterlesen.englisch(titel))
+            zeile("Videos dazu", "play.rectangle", Weiterlesen.video(titel))
+        }
+    }
+
+    @ViewBuilder private func zeile(_ name: String, _ bild: String, _ url: URL?) -> some View {
+        if let url {
+            Link(destination: url) {
+                Label(name, systemImage: bild).font(.saira(.footnote)).foregroundStyle(Farbe.leise).frame(minHeight: 44, alignment: .leading)
+            }
+        }
+    }
+}

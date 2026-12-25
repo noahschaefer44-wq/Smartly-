@@ -1,0 +1,167 @@
+{
+ "id": "bar",
+ "bereich": "genuss",
+ "titel": "Hinter der Bar",
+ "slimely": "koerper",
+ "gruppen": [
+  {
+   "titel": "Klassiker",
+   "eintraege": [
+    {
+     "id": "old-fashioned",
+     "titel": "Old Fashioned",
+     "unten": "Whiskey, Zucker, Bitter",
+     "text": "Der Urahn aller Cocktails: rühren, auf einen großen Eiswürfel, Orangenschale dazu.",
+     "wiki": "Old Fashioned (Cocktail)",
+     "profi": "Rühren statt schütteln, weil nichts Trübes drin ist."
+    },
+    {
+     "id": "negroni",
+     "titel": "Negroni",
+     "unten": "Gin, roter Wermut, Campari",
+     "text": "Drei gleiche Teile, gerührt, auf Eis.",
+     "wiki": "Negroni (Cocktail)",
+     "profi": "Entstanden um 1919 in Florenz, als ein Graf Gin statt Soda wollte."
+    },
+    {
+     "id": "martini",
+     "titel": "Martini",
+     "unten": "Gin, trockener Wermut",
+     "text": "Sehr kalt gerührt, mit Olive oder Zitronenschale.",
+     "wiki": "Martini (Cocktail)",
+     "profi": "Bond bestellt geschüttelt. Das macht ihn trüber und wässriger."
+    },
+    {
+     "id": "daiquiri",
+     "titel": "Daiquiri",
+     "unten": "Rum, Limette, Zucker",
+     "text": "Mit ihm testen Profis eine Bar, weil man nichts verstecken kann.",
+     "wiki": "Daiquiri",
+     "profi": "Lieblingsfamilie: Aus dem Sour-Prinzip stark, sauer, süß entstehen Dutzende Drinks."
+    },
+    {
+     "id": "margarita",
+     "titel": "Margarita",
+     "unten": "Tequila, Orangenlikör, Limette",
+     "text": "Ein Sour mit Salzrand.",
+     "wiki": "Margarita (Cocktail)",
+     "profi": "Nur den halben Rand salzen, dann kann jeder wählen."
+    },
+    {
+     "id": "mojito",
+     "titel": "Mojito",
+     "unten": "Rum, Minze, Limette, Soda",
+     "text": "Minze nur andrücken, nicht zermahlen, sonst wird es bitter.",
+     "wiki": "Mojito",
+     "profi": "In die Hand klatschen reicht oft, um das Aroma zu lösen."
+    },
+    {
+     "id": "whiskey-sour",
+     "titel": "Whiskey Sour",
+     "unten": "Whiskey, Zitrone, Zucker, Eiweiß",
+     "text": "Eiweiß macht den Schaum. Erst ohne, dann mit Eis schütteln.",
+     "wiki": "Whiskey Sour",
+     "profi": "Diese Technik heißt Dry Shake."
+    },
+    {
+     "id": "espresso-martini",
+     "titel": "Espresso Martini",
+     "unten": "Wodka, Espresso, Kaffeelikör",
+     "text": "Frischer Espresso und kräftiges Schütteln machen die Crema.",
+     "wiki": "Espresso Martini",
+     "profi": "Erfunden in den 1980ern in London von Dick Bradsell."
+    },
+    {
+     "id": "moscow-mule",
+     "titel": "Moscow Mule",
+     "unten": "Wodka, Ginger Beer, Limette",
+     "text": "Serviert im Kupferbecher.",
+     "wiki": "Moscow Mule",
+     "profi": "Eine Werbeidee: Jemand wurde Wodka nicht los, jemand anderes Ginger Beer."
+    },
+    {
+     "id": "aperol-spritz",
+     "titel": "Aperol Spritz",
+     "unten": "Prosecco, Aperol, Soda",
+     "text": "Drei Teile, zwei Teile, ein Teil.",
+     "wiki": "Spritz",
+     "profi": "Spritz kommt vom Spritzen: Österreicher verdünnten in Venedig den starken Wein."
+    }
+   ]
+  },
+  {
+   "titel": "Ohne Alkohol",
+   "eintraege": [
+    {
+     "id": "virgin-mojito",
+     "titel": "Virgin Mojito",
+     "unten": "Minze, Limette, Soda",
+     "text": "Ein Schuss kalter Schwarztee ersetzt die Tiefe des Rums.",
+     "wiki": "Mojito",
+     "profi": "Gerbstoffe aus Tee geben alkoholfreien Drinks Körper."
+    },
+    {
+     "id": "shirley-temple",
+     "titel": "Shirley Temple",
+     "unten": "Ginger Ale, Grenadine",
+     "text": "Der bekannteste alkoholfreie Klassiker, benannt nach einem Kinderstar.",
+     "wiki": "Shirley Temple (Cocktail)",
+     "profi": "Grenadine ist eigentlich Sirup aus Granatapfel, nicht Kirsche."
+    }
+   ]
+  },
+  {
+   "titel": "Tricks",
+   "eintraege": [
+    {
+     "id": "ruehren-oder-schuetteln",
+     "titel": "Rühren oder schütteln",
+     "unten": "Grundregel",
+     "text": "Klare Drinks rühren, alles mit Saft, Sahne oder Ei schütteln.",
+     "wiki": "Cocktail",
+     "profi": "Schütteln kühlt schneller, bringt Luft hinein und verdünnt mehr."
+    },
+    {
+     "id": "gutes-eis",
+     "titel": "Gutes Eis",
+     "unten": "Wichtiger als gedacht",
+     "text": "Große Würfel schmelzen langsamer und verwässern weniger.",
+     "wiki": "Eiswürfel",
+     "profi": "Klares Eis entsteht, wenn Wasser nur von einer Seite gefriert."
+    },
+    {
+     "id": "zuckersirup",
+     "titel": "Zuckersirup",
+     "unten": "Vorbereitung",
+     "text": "Zucker und Wasser eins zu eins lösen, fertig. Kristallzucker löst sich kalt schlecht.",
+     "wiki": "Zuckersirup",
+     "profi": "Reicher Sirup im Verhältnis zwei zu eins hält länger."
+    },
+    {
+     "id": "schichten",
+     "titel": "Schichten",
+     "unten": "Dichte nutzen",
+     "text": "Süßes ist schwerer und sinkt. Langsam über einen Löffelrücken gießen.",
+     "wiki": "Pousse Café",
+     "profi": "Deshalb liegt Grenadine im Tequila Sunrise immer unten."
+    },
+    {
+     "id": "zeste",
+     "titel": "Zeste",
+     "unten": "Duft",
+     "text": "Schale über dem Glas knicken. Die Öle riecht man bei jedem Schluck.",
+     "wiki": "Zeste",
+     "profi": "Der größte Teil von Geschmack ist Geruch."
+    },
+    {
+     "id": "salz",
+     "titel": "Salz",
+     "unten": "Geheimwaffe",
+     "text": "Ein paar Tropfen Salzlösung nehmen Bitterkeit und heben Frucht.",
+     "wiki": "Speisesalz",
+     "profi": "Salz unterdrückt bitteren Geschmack auf der Zunge."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,154 @@
+{
+ "id": "netz",
+ "bereich": "kultur",
+ "titel": "TikTok-Nischen und Trends",
+ "slimely": "reden",
+ "gruppen": [
+  {
+   "titel": "Nischen",
+   "eintraege": [
+    {
+     "id": "booktok",
+     "titel": "BookTok",
+     "unten": "Bücher",
+     "text": "Empfehlungen, die ganze Buchläden umkrempeln.",
+     "wiki": "BookTok",
+     "profi": "Colleen Hoover wurde Jahre nach Erscheinen zur Bestsellerautorin."
+    },
+    {
+     "id": "cleantok",
+     "titel": "CleanTok",
+     "unten": "Putzen",
+     "text": "Schmutzige Teppiche werden sauber, Millionen schauen zu.",
+     "wiki": "TikTok",
+     "profi": "Der Reiz ist derselbe wie bei Vorher-nachher-Bildern: Ordnung ohne Aufwand."
+    },
+    {
+     "id": "fintok",
+     "titel": "FinTok",
+     "unten": "Geld",
+     "text": "Gute Erklärungen neben gefährlichen Versprechen.",
+     "wiki": "TikTok",
+     "profi": "Werbung muss gekennzeichnet sein. Vorsicht bei Leuten, die Kurse verkaufen."
+    },
+    {
+     "id": "corecore",
+     "titel": "Corecore",
+     "unten": "Collagen",
+     "text": "Kurze Schnipsel, die Leere und Überforderung zeigen.",
+     "wiki": "TikTok",
+     "profi": "Eine Art Kunstbewegung gegen den eigenen Feed."
+    },
+    {
+     "id": "dark-academia",
+     "titel": "Dark Academia",
+     "unten": "Stil",
+     "text": "Tweed, alte Bibliotheken, Herbstlicht.",
+     "wiki": "Dark Academia",
+     "profi": "Vorbild ist oft der Roman Die geheime Geschichte von Donna Tartt."
+    },
+    {
+     "id": "cottagecore",
+     "titel": "Cottagecore",
+     "unten": "Stil",
+     "text": "Romantisches Landleben mit Brot und Blumen.",
+     "wiki": "Cottagecore",
+     "profi": "Boomte im Lockdown."
+    },
+    {
+     "id": "liminal-spaces",
+     "titel": "Liminal Spaces",
+     "unten": "Orte",
+     "text": "Leere Flure und Schwimmbäder, die sich falsch anfühlen.",
+     "wiki": "Liminal Space (Ästhetik)",
+     "profi": "Daraus entstanden die Backrooms."
+    },
+    {
+     "id": "analog-horror",
+     "titel": "Analog Horror",
+     "unten": "Grusel",
+     "text": "Falsche Lehrfilme und Fernsehsignale im Stil der 1980er.",
+     "wiki": "Analog Horror",
+     "profi": "Bekannt durch Local 58 und The Mandela Catalogue."
+    },
+    {
+     "id": "geoguessr",
+     "titel": "GeoGuessr",
+     "unten": "Orte raten",
+     "text": "Leute erkennen Länder an Strommasten und Erde.",
+     "wiki": "GeoGuessr",
+     "profi": "Profis lernen Leitpfosten, Kennzeichen und sogar die Kameragenerationen auswendig."
+    },
+    {
+     "id": "speedcubing",
+     "titel": "Speedcubing",
+     "unten": "Zauberwürfel",
+     "text": "Lösen in wenigen Sekunden.",
+     "wiki": "Speedcubing",
+     "profi": "Jede Stellung ist in höchstens 20 Zügen lösbar."
+    }
+   ]
+  },
+  {
+   "titel": "Looksmaxxing im Check",
+   "eintraege": [
+    {
+     "id": "was-es-ist",
+     "titel": "Was es ist",
+     "unten": "Trend",
+     "text": "Junge Leute versuchen, ihr Aussehen mit allen Mitteln zu verbessern.",
+     "wiki": "Looksmaxxing",
+     "profi": "Das Wort stammt aus Incel-Foren. Die Szene verbindet normale Pflege mit einem harten, oft menschenfeindlichen Punktesystem."
+    },
+    {
+     "id": "softmaxxing",
+     "titel": "Softmaxxing",
+     "unten": "Pflege",
+     "text": "Schlaf, Sonnencreme, Haarschnitt, passende Kleidung, Sport.",
+     "wiki": "Looksmaxxing",
+     "profi": "Der langweilige Teil ist der, der wirklich etwas bringt."
+    },
+    {
+     "id": "mewing",
+     "titel": "Mewing",
+     "unten": "Zunge am Gaumen",
+     "text": "Soll den Kiefer formen. Belege dafür gibt es bei Erwachsenen nicht.",
+     "wiki": "Mewing",
+     "profi": "Der Kieferorthopäde Mike Mew verlor in Großbritannien seine Zulassung."
+    },
+    {
+     "id": "kaugummi-fuer-den-kiefer",
+     "titel": "Kaugummi für den Kiefer",
+     "unten": "Masseter",
+     "text": "Der Kaumuskel kann etwas wachsen, der Knochen nicht.",
+     "wiki": "Musculus masseter",
+     "profi": "Zu viel führt zu Kieferschmerzen und Verspannungen."
+    },
+    {
+     "id": "bonesmashing",
+     "titel": "Bonesmashing",
+     "unten": "Gefährlich",
+     "text": "Sich ins Gesicht schlagen, damit Knochen wachsen. Das ist falsch und kann Brüche, Nerven- und Hirnschäden machen.",
+     "wiki": "Wolffsches Gesetz",
+     "profi": "Es beruft sich auf das Wolffsche Gesetz, das langsame Belastung meint und keine Schläge."
+    },
+    {
+     "id": "canthal-tilt-und-co",
+     "titel": "Canthal Tilt und Co.",
+     "unten": "Messwerte",
+     "text": "Winkel und Verhältnisse, mit denen Gesichter benotet werden.",
+     "wiki": "Physische Attraktivität",
+     "profi": "Attraktivität hängt stark von Ausstrahlung, Situation und Geschmack ab. Der Goldene Schnitt im Gesicht ist wissenschaftlich nicht haltbar."
+    },
+    {
+     "id": "wenn-es-zu-viel-wird",
+     "titel": "Wenn es zu viel wird",
+     "unten": "Warnzeichen",
+     "text": "Wer ständig in den Spiegel schaut, sich versteckt oder über Eingriffe nachdenkt, sollte mit jemandem reden.",
+     "wiki": "Körperdysmorphe Störung",
+     "profi": "Der Fachbegriff heißt körperdysmorphe Störung und ist gut behandelbar."
+    }
+   ]
+  }
+ ]
+}

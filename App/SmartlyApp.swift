@@ -52,6 +52,7 @@ extension EnvironmentValues {
 /// Alles, wohin man in der App gehen kann.
 enum Ziel: Hashable {
     case bereich(String), kurs(String), thema(String), debatte(String), wochenquiz, wiederholen, sprungspiel, partien
+    case katalog(String), eintrag(String, String)
 }
 
 extension View {
@@ -66,6 +67,8 @@ extension View {
             case .wiederholen: WiederholenAnsicht()
             case .sprungspiel: SprungspielAnsicht()
             case .partien: PartienListe()
+            case let .katalog(id): KatalogAnsicht(id: id)
+            case let .eintrag(k, e): EintragAnsicht(katalog: k, id: e)
             }
         }
     }
@@ -81,6 +84,8 @@ enum Startwunsch {
         case "kurs" where t.count == 2: [.kurs(t[1])]
         case "bereich" where t.count == 2: [.bereich(t[1])]
         case "debatte" where t.count == 2: [.debatte(t[1])]
+        case "katalog" where t.count == 2: [.katalog(t[1])]
+        case "eintrag" where t.count == 3: [.eintrag(t[1], t[2])]
         case "wochenquiz": [.wochenquiz]
         case "sprungspiel": [.sprungspiel]
         case "partien": [.partien]
@@ -99,8 +104,7 @@ struct Hauptansicht: View {
         TabView(selection: $tab) {
             Tab("Heute", systemImage: "sun.max", value: 0) { HeuteAnsicht() }
             Tab("Entdecken", systemImage: "square.grid.2x2", value: 1) { EntdeckenAnsicht() }
-            Tab("Üben", systemImage: "arrow.triangle.2.circlepath", value: 2) { UebenAnsicht() }
-                .badge(modell.stand.faellig().count)
+            Tab("Spielen", systemImage: "puzzlepiece", value: 2) { UebenAnsicht() }
             Tab("Debatten", systemImage: "bubble.left.and.bubble.right", value: 3) { DebattenListe() }
             Tab("Ich", systemImage: "person", value: 4) { IchAnsicht() }
         }

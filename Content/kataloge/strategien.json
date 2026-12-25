@@ -1,0 +1,464 @@
+{
+ "id": "strategien",
+ "bereich": "spiele",
+ "titel": "Strategien und Taktiken",
+ "slimely": "s03",
+ "gruppen": [
+  {
+   "titel": "Militär",
+   "eintraege": [
+    {
+     "id": "umfassung",
+     "titel": "Umfassung",
+     "unten": "Cannae, 216 v. Chr.",
+     "text": "Die Mitte weicht zurück, die Flügel schließen sich um den Gegner.",
+     "wiki": "Schlacht von Cannae",
+     "profi": "Der Preis ist eine dünne Mitte. Bricht sie, ist die Schlacht verloren."
+    },
+    {
+     "id": "schiefe-schlachtordnung",
+     "titel": "Schiefe Schlachtordnung",
+     "unten": "Friedrich der Große",
+     "text": "Man macht einen Flügel stark und hält den anderen zurück.",
+     "wiki": "Schiefe Schlachtordnung",
+     "profi": "Zuerst von Epaminondas bei Leuktra genutzt, berühmt durch Leuthen 1757."
+    },
+    {
+     "id": "verbrannte-erde",
+     "titel": "Verbrannte Erde",
+     "unten": "Russland 1812",
+     "text": "Wer sich zurückzieht, lässt nichts Brauchbares da.",
+     "wiki": "Verbrannte Erde",
+     "profi": "Funktioniert nur mit viel Raum und trifft immer auch die eigene Bevölkerung."
+    },
+    {
+     "id": "guerilla",
+     "titel": "Guerilla",
+     "unten": "Kleiner Krieg",
+     "text": "Schwächere Kräfte schlagen kurz zu und verschwinden.",
+     "wiki": "Guerilla",
+     "profi": "Sie muss nicht gewinnen, nur nicht verlieren, bis der Gegner den Willen verliert."
+    },
+    {
+     "id": "auftragstaktik",
+     "titel": "Auftragstaktik",
+     "unten": "Preußen",
+     "text": "Man gibt das Ziel vor, nicht den Weg.",
+     "wiki": "Führen mit Auftrag",
+     "profi": "Voraussetzung sind gut ausgebildete Leute und Vertrauen. Gilt heute auch als Führungsstil in Firmen."
+    },
+    {
+     "id": "nebel-des-krieges",
+     "titel": "Nebel des Krieges",
+     "unten": "Clausewitz",
+     "text": "Im Kampf weiß man nie alles, und Einfaches wird schwierig.",
+     "wiki": "Vom Kriege",
+     "profi": "Clausewitz nennt das zweite Friktion. Deshalb plant man Reserven ein."
+    },
+    {
+     "id": "ooda",
+     "titel": "OODA",
+     "unten": "John Boyd",
+     "text": "Beobachten, einordnen, entscheiden, handeln und dabei schneller sein als der andere.",
+     "wiki": "OODA-Loop",
+     "profi": "Der Vorteil liegt im Einordnen. Wer das Bild des Gegners stört, zwingt ihn zum Neustart."
+    }
+   ]
+  },
+  {
+   "titel": "Denken",
+   "eintraege": [
+    {
+     "id": "vom-ersten-her-denken",
+     "titel": "Vom Ersten her denken",
+     "unten": "Aristoteles",
+     "text": "Zerlege ein Problem in das, was sicher stimmt, und bau die Lösung neu auf.",
+     "wiki": "Erstes Prinzip",
+     "profi": "Kostet viel Zeit. Lohnt sich, wenn alle nur Bestehendes kopieren."
+    },
+    {
+     "id": "umkehren",
+     "titel": "Umkehren",
+     "unten": "Charlie Munger",
+     "text": "Frag nicht, wie es gelingt, sondern was es sicher scheitern lässt.",
+     "wiki": "Charlie Munger",
+     "profi": "Verwandt ist das Pre-Mortem: Stell dir vor, es ist schon schiefgegangen, und suche den Grund."
+    },
+    {
+     "id": "ockhams-rasiermesser",
+     "titel": "Ockhams Rasiermesser",
+     "unten": "14. Jahrhundert",
+     "text": "Von zwei gleich guten Erklärungen nimm zuerst die einfachere.",
+     "wiki": "Ockhams Rasiermesser",
+     "profi": "Es ist eine Suchregel und kein Beweis."
+    },
+    {
+     "id": "zweite-ordnung",
+     "titel": "Zweite Ordnung",
+     "unten": "Und dann?",
+     "text": "Frag nach den Folgen der Folgen.",
+     "wiki": "Kobraeffekt",
+     "profi": "Beispiel Kobra-Effekt: Eine Prämie auf Schlangen führt dazu, dass Leute Schlangen züchten."
+    },
+    {
+     "id": "bayes",
+     "titel": "Bayes",
+     "unten": "Wahrscheinlichkeit",
+     "text": "Pass deine Überzeugung Schritt für Schritt an neue Hinweise an.",
+     "wiki": "Satz von Bayes",
+     "profi": "Entscheidend ist die Grundrate. Ein guter Test auf etwas Seltenes liefert trotzdem viele Fehlalarme."
+    },
+    {
+     "id": "pareto",
+     "titel": "Pareto",
+     "unten": "80 zu 20",
+     "text": "Oft bringt ein kleiner Teil der Arbeit den größten Teil des Ergebnisses.",
+     "wiki": "Paretoprinzip",
+     "profi": "Es ist eine Beobachtung, kein Naturgesetz, und die Zahlen müssen nicht 100 ergeben."
+    },
+    {
+     "id": "eisenhower",
+     "titel": "Eisenhower",
+     "unten": "Dringend oder wichtig",
+     "text": "Sortiere Aufgaben nach zwei Fragen und mach zuerst das Wichtige.",
+     "wiki": "Eisenhower-Prinzip",
+     "profi": "Die Falle ist das Dringende, aber Unwichtige: Es fühlt sich produktiv an."
+    },
+    {
+     "id": "feynman-methode",
+     "titel": "Feynman-Methode",
+     "unten": "Erklären",
+     "text": "Erkläre es so, dass ein Kind es versteht. Wo du stockst, hast du es selbst nicht verstanden.",
+     "wiki": "Richard Feynman",
+     "profi": "Stark zusammen mit Abrufen aus dem Gedächtnis statt Wiederlesen."
+    },
+    {
+     "id": "gedaechtnispalast",
+     "titel": "Gedächtnispalast",
+     "unten": "Antike",
+     "text": "Lege Dinge in Gedanken an Orte in deiner Wohnung und geh den Weg ab.",
+     "wiki": "Loci-Methode",
+     "profi": "Gedächtnissportler merken sich so ganze Kartenspiele."
+    },
+    {
+     "id": "gefangenendilemma",
+     "titel": "Gefangenendilemma",
+     "unten": "Spieltheorie",
+     "text": "Zwei handeln jeder für sich vernünftig und schaden am Ende beiden.",
+     "wiki": "Gefangenendilemma",
+     "profi": "Bei Wiederholung ist Wie du mir, so ich dir erstaunlich stark: freundlich anfangen, sofort reagieren, schnell verzeihen."
+    }
+   ]
+  },
+  {
+   "titel": "Debattieren",
+   "eintraege": [
+    {
+     "id": "stahlmann",
+     "titel": "Stahlmann",
+     "unten": "Gegenteil vom Strohmann",
+     "text": "Gib die Meinung des anderen so stark wieder, dass er sagt: Genau. Dann erst antworte.",
+     "wiki": "Strohmann-Argument",
+     "profi": "Es nimmt Tempo raus und macht deine Kritik schwerer abzuwehren."
+    },
+    {
+     "id": "sokratische-fragen",
+     "titel": "Sokratische Fragen",
+     "unten": "Nachfragen",
+     "text": "Was genau meinst du? Woher weißt du das? Was würde dich umstimmen?",
+     "wiki": "Sokratische Methode",
+     "profi": "Wer fragt, trägt keine Beweislast. Zu oft genutzt wirkt es wie ein Verhör."
+    },
+    {
+     "id": "beweislast",
+     "titel": "Beweislast",
+     "unten": "Wer behauptet, belegt",
+     "text": "Lass dir nicht aufdrängen, das Gegenteil zu beweisen.",
+     "wiki": "Beweislast",
+     "profi": "Bekannt als Hitchens Rasiermesser: Was ohne Beleg behauptet wird, darf ohne Beleg abgelehnt werden."
+    },
+    {
+     "id": "rahmen-setzen",
+     "titel": "Rahmen setzen",
+     "unten": "Framing",
+     "text": "Wer die Begriffe wählt, lenkt die Debatte. Steuerlast klingt anders als Steuerbeitrag.",
+     "wiki": "Framing (Kommunikationswissenschaft)",
+     "profi": "Übernimm fremde Begriffe nicht unbemerkt, sondern benenne sie."
+    },
+    {
+     "id": "zugestaendnis",
+     "titel": "Zugeständnis",
+     "unten": "Ja, und trotzdem",
+     "text": "Gib zu, was stimmt. Das macht den Rest glaubwürdiger.",
+     "wiki": "Concessio",
+     "profi": "In der Rhetorik heißt das Concessio."
+    },
+    {
+     "id": "gish-galopp",
+     "titel": "Gish-Galopp",
+     "unten": "Abwehr",
+     "text": "Jemand wirft zehn schwache Punkte auf einmal. Nimm den wichtigsten und bleib dabei.",
+     "wiki": "Gish-Galopp",
+     "profi": "Widerlegen kostet mehr Zeit als behaupten, das ist der Trick dahinter."
+    },
+    {
+     "id": "whataboutism",
+     "titel": "Whataboutism",
+     "unten": "Ablenkung",
+     "text": "Und was ist mit? Antworte: Gern danach, zuerst dieser Punkt.",
+     "wiki": "Whataboutism",
+     "profi": "Nicht jeder Vergleich ist Ablenkung. Manchmal geht es um gleiche Maßstäbe."
+    }
+   ]
+  },
+  {
+   "titel": "Schachtaktik",
+   "eintraege": [
+    {
+     "id": "gabel",
+     "titel": "Gabel",
+     "unten": "Doppelangriff",
+     "text": "Eine Figur greift zwei auf einmal an, am besten kann das der Springer.",
+     "wiki": "Gabel (Schach)",
+     "profi": "Suche Felder, von denen aus er König und Dame zugleich trifft."
+    },
+    {
+     "id": "fesselung",
+     "titel": "Fesselung",
+     "unten": "Festnageln",
+     "text": "Eine Figur darf nicht ziehen, weil dahinter eine wertvollere steht.",
+     "wiki": "Fesselung (Schach)",
+     "profi": "Absolut ist sie, wenn dahinter der König steht. Dann ist Ziehen verboten."
+    },
+    {
+     "id": "spiess",
+     "titel": "Spieß",
+     "unten": "Umgekehrte Fesselung",
+     "text": "Die wertvollere Figur steht vorne und muss weichen, die dahinter geht verloren.",
+     "wiki": "Spieß (Schach)",
+     "profi": "Typisch im Endspiel mit Turm oder Läufer."
+    },
+    {
+     "id": "abzugsangriff",
+     "titel": "Abzugsangriff",
+     "unten": "Zwei Drohungen",
+     "text": "Eine Figur zieht weg und gibt den Weg für eine andere frei.",
+     "wiki": "Abzugsangriff",
+     "profi": "Am stärksten als Abzugsschach: Die ziehende Figur darf fast alles schlagen."
+    },
+    {
+     "id": "ablenkung-und-hinlenkung",
+     "titel": "Ablenkung und Hinlenkung",
+     "unten": "Opfer mit Plan",
+     "text": "Du zwingst eine Figur vom wichtigen Feld weg oder auf ein schlechtes Feld.",
+     "wiki": "Ablenkung (Schach)",
+     "profi": "Vor jedem Opfer: alle Schachs, Schläge und Drohungen durchrechnen."
+    },
+    {
+     "id": "grundreihenmatt",
+     "titel": "Grundreihenmatt",
+     "unten": "Klassiker",
+     "text": "Ein Turm oder eine Dame setzt auf der letzten Reihe matt, weil die eigenen Bauern den König einsperren.",
+     "wiki": "Grundreihe",
+     "profi": "Gegenmittel ist ein Luftloch: einen Bauern vor dem König rechtzeitig ziehen."
+    },
+    {
+     "id": "zwischenzug",
+     "titel": "Zwischenzug",
+     "unten": "Deutsches Fachwort weltweit",
+     "text": "Statt sofort zurückzuschlagen, kommt erst eine stärkere Drohung.",
+     "wiki": "Zwischenzug",
+     "profi": "Auch im Englischen heißt er Zwischenzug."
+    },
+    {
+     "id": "opposition",
+     "titel": "Opposition",
+     "unten": "Endspiel",
+     "text": "Die Könige stehen sich mit einem Feld Abstand gegenüber. Wer nicht am Zug ist, hat den Vorteil.",
+     "wiki": "Opposition (Schach)",
+     "profi": "Entscheidet fast jedes Bauernendspiel."
+    }
+   ]
+  },
+  {
+   "titel": "Dame und Mühle",
+   "eintraege": [
+    {
+     "id": "dame-mitte-halten",
+     "titel": "Dame: Mitte halten",
+     "unten": "Grundregel",
+     "text": "Steine in der Mitte haben mehr Züge als Steine am Rand.",
+     "wiki": "Dame (Spiel)",
+     "profi": "Am Rand sind sie dafür sicher. Gute Spieler wechseln bewusst."
+    },
+    {
+     "id": "dame-grundreihe-bewachen",
+     "titel": "Dame: Grundreihe bewachen",
+     "unten": "Verteidigung",
+     "text": "Lass hinten Steine stehen, damit der Gegner keine Dame bekommt.",
+     "wiki": "Dame (Spiel)",
+     "profi": "Meist reichen zwei gut verteilte Steine."
+    },
+    {
+     "id": "dame-opfer",
+     "titel": "Dame: Opfer",
+     "unten": "Schlagzwang nutzen",
+     "text": "Weil Schlagen Pflicht ist, kannst du den Gegner auf ein schlechtes Feld locken.",
+     "wiki": "Dame (Spiel)",
+     "profi": "Klassisch: einen Stein geben, zwei oder drei zurückholen."
+    },
+    {
+     "id": "muehle-zwickmuehle",
+     "titel": "Mühle: Zwickmühle",
+     "unten": "Stärkster Trick",
+     "text": "Ein Stein pendelt zwischen zwei Mühlen, jeder Zug schließt eine.",
+     "wiki": "Mühle (Spiel)",
+     "profi": "Baue am Anfang Kreuzungen statt früher Mühlen."
+    }
+   ]
+  },
+  {
+   "titel": "Monopoly",
+   "eintraege": [
+    {
+     "id": "orange-zuerst",
+     "titel": "Orange zuerst",
+     "unten": "Beste Gruppe",
+     "text": "Die orangen Straßen liegen sechs, acht und neun Felder nach dem Gefängnis. Dort landen alle ständig.",
+     "wiki": "Monopoly",
+     "profi": "Sieben ist die häufigste Summe zweier Würfel, deshalb lohnt die Zone nach dem Gefängnis."
+    },
+    {
+     "id": "drei-haeuser",
+     "titel": "Drei Häuser",
+     "unten": "Bester Sprung",
+     "text": "Beim dritten Haus steigt die Miete am stärksten. Lieber drei Häuser überall als ein Hotel.",
+     "wiki": "Monopoly",
+     "profi": "Es gibt nur 32 Häuser. Wer sie hortet, blockiert andere."
+    },
+    {
+     "id": "gefaengnis",
+     "titel": "Gefängnis",
+     "unten": "Früh raus, spät drin",
+     "text": "Am Anfang sofort raus und kaufen. Später ist das Gefängnis ein sicherer Ort.",
+     "wiki": "Monopoly",
+     "profi": "Mieten kassierst du auch hinter Gittern."
+    },
+    {
+     "id": "bahnhoefe-ja-werke-nein",
+     "titel": "Bahnhöfe ja, Werke nein",
+     "unten": "Kaufen",
+     "text": "Vier Bahnhöfe bringen stetig Geld. Elektrizitäts- und Wasserwerk lohnen selten.",
+     "wiki": "Monopoly",
+     "profi": "Kein Geld auf Frei Parken: Die beliebte Hausregel macht das Spiel nur länger."
+    }
+   ]
+  },
+  {
+   "titel": "Catan",
+   "eintraege": [
+    {
+     "id": "startplatz",
+     "titel": "Startplatz",
+     "unten": "Zahlen und Vielfalt",
+     "text": "Such dir Kreuzungen mit 6 und 8 und möglichst verschiedenen Rohstoffen.",
+     "wiki": "Catan",
+     "profi": "Zähle die Punkte unter den Zahlen: Mehr Punkte heißt häufiger gewürfelt."
+    },
+    {
+     "id": "holz-und-lehm",
+     "titel": "Holz und Lehm",
+     "unten": "Früher Ausbau",
+     "text": "Wer beides früh hat, baut Straßen und Siedlungen und sperrt andere aus.",
+     "wiki": "Catan",
+     "profi": "Gegenentwurf ist Erz und Getreide für Städte und Entwicklungskarten."
+    },
+    {
+     "id": "hafen",
+     "titel": "Hafen",
+     "unten": "Tauschkurs",
+     "text": "Ein Hafen passend zu deinem stärksten Rohstoff macht dich unabhängig vom Handeln.",
+     "wiki": "Catan",
+     "profi": "Der 2:1-Hafen lohnt erst, wenn du von einer Sorte wirklich viel bekommst."
+    },
+    {
+     "id": "raeuber-und-ritter",
+     "titel": "Räuber und Ritter",
+     "unten": "Größte Macht",
+     "text": "Drei Ritter bringen zwei Punkte und halten deine Felder frei.",
+     "wiki": "Catan",
+     "profi": "Setz den Räuber auf den Führenden, nicht auf den Nachbarn, der dich ärgert."
+    },
+    {
+     "id": "seefahrer",
+     "titel": "Seefahrer",
+     "unten": "Erweiterung",
+     "text": "Schiffe, Inseln und Goldfelder. Wer früh übersetzt, bekommt oft Sonderpunkte.",
+     "wiki": "Catan",
+     "profi": "Schiffe kosten Holz und Wolle, dadurch wird Wolle plötzlich wertvoll."
+    },
+    {
+     "id": "staedte-und-ritter",
+     "titel": "Städte und Ritter",
+     "unten": "Erweiterung für Fortgeschrittene",
+     "text": "Barbaren greifen an, Städte liefern Handelswaren, es gibt drei Ausbauwege.",
+     "wiki": "Catan",
+     "profi": "Aktive Ritter sind keine Kür: Wer beim Angriff am wenigsten beiträgt, verliert eine Stadt."
+    },
+    {
+     "id": "haendler-und-barbaren",
+     "titel": "Händler und Barbaren",
+     "unten": "Szenarien",
+     "text": "Eine Sammlung kleiner Varianten, auch gut zu zweit.",
+     "wiki": "Catan",
+     "profi": "Der Fischfang macht Randfelder lohnend."
+    },
+    {
+     "id": "entdecker-und-piraten",
+     "titel": "Entdecker und Piraten",
+     "unten": "Erweiterung",
+     "text": "Man deckt das Brett erst beim Fahren auf und erfüllt Aufträge.",
+     "wiki": "Catan",
+     "profi": "Es gibt keine Städte, sondern Hafensiedlungen und Laderaum."
+    }
+   ]
+  },
+  {
+   "titel": "Weitere Brettspiele",
+   "eintraege": [
+    {
+     "id": "risiko",
+     "titel": "Risiko",
+     "unten": "Kleine Kontinente",
+     "text": "Fang mit Australien oder Südamerika an, sie haben wenige Eingänge.",
+     "wiki": "Risiko (Spiel)",
+     "profi": "Mit vielen Armeen ist Angreifen im Vorteil, weil drei Würfel gegen zwei stehen."
+    },
+    {
+     "id": "carcassonne",
+     "titel": "Carcassonne",
+     "unten": "Bauern nicht vergessen",
+     "text": "Wiesen zählen erst am Ende, entscheiden aber oft das Spiel.",
+     "wiki": "Carcassonne (Spiel)",
+     "profi": "Halte immer einen Gefolgsmann zurück."
+    },
+    {
+     "id": "vier-gewinnt",
+     "titel": "Vier gewinnt",
+     "unten": "Gelöst",
+     "text": "Wer anfängt und in die Mitte setzt, gewinnt bei perfektem Spiel immer.",
+     "wiki": "Vier gewinnt",
+     "profi": "1988 rechnerisch bewiesen."
+    },
+    {
+     "id": "schere-stein-papier",
+     "titel": "Schere, Stein, Papier",
+     "unten": "Psychologie",
+     "text": "Viele wiederholen, was gewonnen hat, und wechseln nach einer Niederlage.",
+     "wiki": "Schere, Stein, Papier",
+     "profi": "Perfekt wäre reiner Zufall. Gewinnen kann nur, wer Muster beim anderen findet."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,271 @@
+{
+ "id": "naturgesetze",
+ "bereich": "technik",
+ "titel": "Mathe, Physik, Chemie",
+ "slimely": "ki",
+ "gruppen": [
+  {
+   "titel": "Mathe",
+   "eintraege": [
+    {
+     "id": "pi",
+     "titel": "Pi",
+     "unten": "3,14159…",
+     "text": "Umfang geteilt durch Durchmesser, bei jedem Kreis gleich.",
+     "wiki": "Kreiszahl",
+     "profi": "Irrational und transzendent. Deshalb ist die Quadratur des Kreises unmöglich."
+    },
+    {
+     "id": "satz-des-pythagoras",
+     "titel": "Satz des Pythagoras",
+     "unten": "a² + b² = c²",
+     "text": "Im rechtwinkligen Dreieck hängen die Seiten so zusammen.",
+     "wiki": "Satz des Pythagoras",
+     "profi": "Die Babylonier kannten ihn über 1.000 Jahre vor Pythagoras. Für höhere Potenzen gibt es keine ganzzahlige Lösung, bewiesen 1994."
+    },
+    {
+     "id": "fibonacci",
+     "titel": "Fibonacci",
+     "unten": "1, 1, 2, 3, 5, 8",
+     "text": "Jede Zahl ist die Summe der zwei davor.",
+     "wiki": "Fibonacci-Folge",
+     "profi": "Das Verhältnis nähert sich dem Goldenen Schnitt 1,618."
+    },
+    {
+     "id": "primzahlen",
+     "titel": "Primzahlen",
+     "unten": "2, 3, 5, 7, 11",
+     "text": "Nur durch eins und sich selbst teilbar.",
+     "wiki": "Primzahl",
+     "profi": "Es gibt unendlich viele. Die Verschlüsselung RSA lebt davon, dass Zerlegen schwer ist."
+    },
+    {
+     "id": "null",
+     "titel": "Null",
+     "unten": "Eine Erfindung",
+     "text": "Aus Indien kam sie über die Araber nach Europa.",
+     "wiki": "Null",
+     "profi": "Durch null teilen ist nicht unendlich, sondern nicht definiert."
+    },
+    {
+     "id": "unendlich",
+     "titel": "Unendlich",
+     "unten": "Nicht gleich groß",
+     "text": "Es gibt verschieden große Unendlichkeiten.",
+     "wiki": "Unendlichkeit",
+     "profi": "Cantors Diagonalbeweis: Kommazahlen lassen sich nicht durchzählen."
+    },
+    {
+     "id": "geburtstagsparadoxon",
+     "titel": "Geburtstagsparadoxon",
+     "unten": "23 Leute",
+     "text": "Schon bei 23 Personen haben zwei mit über 50 Prozent am selben Tag Geburtstag.",
+     "wiki": "Geburtstagsparadoxon",
+     "profi": "Es gibt 253 Paare. Das zählt, nicht die 23 Leute."
+    },
+    {
+     "id": "ableitung-und-integral",
+     "titel": "Ableitung und Integral",
+     "unten": "Analysis",
+     "text": "Ableiten heißt: Wie schnell ändert es sich? Integrieren heißt: Wie viel kommt zusammen?",
+     "wiki": "Analysis",
+     "profi": "Newton und Leibniz stritten erbittert, wer es zuerst hatte."
+    },
+    {
+     "id": "eulersche-zahl",
+     "titel": "Eulersche Zahl",
+     "unten": "2,71828…",
+     "text": "Die Zahl hinter Wachstum und Zerfall.",
+     "wiki": "Eulersche Zahl",
+     "profi": "Entsteht, wenn man unendlich oft verzinst. In e hoch i Pi plus 1 gleich 0 trifft sie auf Pi."
+    },
+    {
+     "id": "chaostheorie",
+     "titel": "Chaostheorie",
+     "unten": "Schmetterlingseffekt",
+     "text": "Winzige Unterschiede am Anfang machen langfristige Vorhersagen unmöglich.",
+     "wiki": "Chaosforschung",
+     "profi": "Entdeckt, als Lorenz beim Wetterrechnen eine Zahl gerundet eingab."
+    }
+   ]
+  },
+  {
+   "titel": "Physik",
+   "eintraege": [
+    {
+     "id": "schwerkraft",
+     "titel": "Schwerkraft",
+     "unten": "9,81 m/s²",
+     "text": "Ohne Luft fallen Feder und Hammer gleich schnell.",
+     "wiki": "Gravitation",
+     "profi": "Vorgeführt 1971 auf dem Mond. Für Einstein ist sie keine Kraft, sondern gekrümmte Raumzeit."
+    },
+    {
+     "id": "energieerhaltung",
+     "titel": "Energieerhaltung",
+     "unten": "Nichts geht verloren",
+     "text": "Energie wird nur umgewandelt, nie erzeugt oder vernichtet.",
+     "wiki": "Energieerhaltungssatz",
+     "profi": "Deshalb kann es kein Perpetuum mobile geben."
+    },
+    {
+     "id": "entropie",
+     "titel": "Entropie",
+     "unten": "Unordnung",
+     "text": "Kaffee kühlt ab, aber wird nie von selbst heiß.",
+     "wiki": "Entropie",
+     "profi": "Sie zählt, wie viele innere Anordnungen gleich aussehen. Sie gibt der Zeit ihre Richtung."
+    },
+    {
+     "id": "lichtgeschwindigkeit",
+     "titel": "Lichtgeschwindigkeit",
+     "unten": "299.792.458 m/s",
+     "text": "Nichts mit Masse kann sie erreichen.",
+     "wiki": "Lichtgeschwindigkeit",
+     "profi": "Seit 1983 ist der Meter über das Licht festgelegt."
+    },
+    {
+     "id": "e-mc2",
+     "titel": "E = mc²",
+     "unten": "Masse ist Energie",
+     "text": "Schon wenig Masse steckt voller Energie.",
+     "wiki": "Äquivalenz von Masse und Energie",
+     "profi": "Bei der Kernspaltung wird weniger als ein Promille der Masse frei."
+    },
+    {
+     "id": "zeitdehnung",
+     "titel": "Zeitdehnung",
+     "unten": "GPS",
+     "text": "Schnelle Uhren gehen langsamer, Uhren weit oben schneller.",
+     "wiki": "Zeitdilatation",
+     "profi": "Ohne Korrektur läge GPS nach einem Tag um mehrere Kilometer daneben."
+    },
+    {
+     "id": "quanten",
+     "titel": "Quanten",
+     "unten": "Kleinste Pakete",
+     "text": "Teilchen verhalten sich manchmal wie Wellen.",
+     "wiki": "Quantenmechanik",
+     "profi": "Im Doppelspalt entsteht das Muster sogar mit einzelnen Teilchen, verschwindet aber, wenn man den Weg misst."
+    },
+    {
+     "id": "schroedingers-katze",
+     "titel": "Schrödingers Katze",
+     "unten": "Gedankenexperiment",
+     "text": "Tot und lebendig zugleich, bis man nachsieht.",
+     "wiki": "Schrödingers Katze",
+     "profi": "Schrödinger wollte damit zeigen, wie absurd diese Deutung ist."
+    },
+    {
+     "id": "unschaerfe",
+     "titel": "Unschärfe",
+     "unten": "Heisenberg",
+     "text": "Ort und Impuls eines Teilchens sind nie beide genau bestimmt.",
+     "wiki": "Heisenbergsche Unschärferelation",
+     "profi": "Das ist keine Schwäche der Messgeräte, sondern der Natur."
+    },
+    {
+     "id": "dopplereffekt",
+     "titel": "Dopplereffekt",
+     "unten": "Sirene",
+     "text": "Kommt etwas näher, klingt es höher, fährt es weg, tiefer.",
+     "wiki": "Doppler-Effekt",
+     "profi": "So misst die Polizei Tempo und die Astronomie die Ausdehnung des Alls."
+    },
+    {
+     "id": "supraleiter",
+     "titel": "Supraleiter",
+     "unten": "Ohne Widerstand",
+     "text": "Manche Stoffe leiten bei großer Kälte Strom ohne Verlust.",
+     "wiki": "Supraleiter",
+     "profi": "Sie stoßen Magnetfelder ab und lassen Magnete schweben."
+    }
+   ]
+  },
+  {
+   "titel": "Chemie",
+   "eintraege": [
+    {
+     "id": "periodensystem",
+     "titel": "Periodensystem",
+     "unten": "118 Elemente",
+     "text": "Alles besteht aus diesen Bausteinen.",
+     "wiki": "Periodensystem",
+     "profi": "Mendelejew ließ Lücken und sagte fehlende Elemente richtig voraus."
+    },
+    {
+     "id": "atom",
+     "titel": "Atom",
+     "unten": "Fast leer",
+     "text": "Wäre der Kern eine Erbse in der Mitte eines Stadions, flögen die Elektronen auf den Rängen.",
+     "wiki": "Atom",
+     "profi": "Was wir als Berühren fühlen, ist elektrische Abstoßung."
+    },
+    {
+     "id": "saeuren-und-basen",
+     "titel": "Säuren und Basen",
+     "unten": "pH-Wert",
+     "text": "Von 0 sauer über 7 neutral bis 14 basisch.",
+     "wiki": "PH-Wert",
+     "profi": "Logarithmisch: Eine Stufe heißt zehnmal so viel."
+    },
+    {
+     "id": "oxidation",
+     "titel": "Oxidation",
+     "unten": "Rost und Feuer",
+     "text": "Beides ist dasselbe, nur unterschiedlich schnell: Elektronen wechseln den Besitzer.",
+     "wiki": "Oxidation",
+     "profi": "Aluminium schützt sich selbst mit einer dünnen Oxidschicht."
+    },
+    {
+     "id": "katalysator",
+     "titel": "Katalysator",
+     "unten": "Abkürzung",
+     "text": "Er beschleunigt eine Reaktion, ohne verbraucht zu werden.",
+     "wiki": "Katalysator",
+     "profi": "Enzyme im Körper sind Katalysatoren aus Eiweiß."
+    },
+    {
+     "id": "haber-bosch",
+     "titel": "Haber-Bosch",
+     "unten": "Brot aus Luft",
+     "text": "Stickstoff aus der Luft wird zu Dünger.",
+     "wiki": "Haber-Bosch-Verfahren",
+     "profi": "Rund die Hälfte des Stickstoffs in unserem Körper stammt aus diesem Verfahren."
+    },
+    {
+     "id": "wasser",
+     "titel": "Wasser",
+     "unten": "H₂O",
+     "text": "Eis schwimmt, weil Wasser bei 4 Grad am dichtesten ist.",
+     "wiki": "Wasser",
+     "profi": "Wasserstoffbrücken sorgen für den hohen Siedepunkt. Sonst wäre Wasser bei uns ein Gas."
+    },
+    {
+     "id": "diamant-und-graphit",
+     "titel": "Diamant und Graphit",
+     "unten": "Beides Kohlenstoff",
+     "text": "Nur die Anordnung der Atome unterscheidet Bleistift und Schmuck.",
+     "wiki": "Kohlenstoff",
+     "profi": "Bei Normaldruck ist Graphit stabiler. Diamanten sind also nicht für die Ewigkeit."
+    },
+    {
+     "id": "seife",
+     "titel": "Seife",
+     "unten": "Zwei Enden",
+     "text": "Ein Ende liebt Wasser, das andere Fett. So zieht sie Schmutz heraus.",
+     "wiki": "Seife",
+     "profi": "Sie zerstört auch die Fetthülle vieler Viren."
+    },
+    {
+     "id": "radioaktivitaet",
+     "titel": "Radioaktivität",
+     "unten": "Zerfall",
+     "text": "Instabile Kerne zerfallen und senden Strahlung aus.",
+     "wiki": "Radioaktivität",
+     "profi": "Die Halbwertszeit gilt für die Menge, beim einzelnen Atom ist der Zeitpunkt reiner Zufall."
+    }
+   ]
+  }
+ ]
+}

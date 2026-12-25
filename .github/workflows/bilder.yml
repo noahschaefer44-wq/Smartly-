@@ -14,10 +14,10 @@ permissions:
 jobs:
   bilder:
     runs-on: ${{ inputs.runner }}
-    timeout-minutes: 45
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v5
-      - run: brew install xcodegen && xcodegen generate
+      - run: brew install xcodegen coreutils && xcodegen generate
       - name: Für den Simulator bauen
         run: |
           set -o pipefail
@@ -30,13 +30,13 @@ jobs:
           xcrun simctl boot "$id"; xcrun simctl bootstatus "$id" -b
           xcrun simctl install "$id" build/Build/Products/Debug-iphonesimulator/Smartly.app
           mkdir fotos
-          foto() { name=$1; shift; xcrun simctl terminate "$id" app.smartly.lernen || true; xcrun simctl launch "$id" app.smartly.lernen "$@"; sleep 14; xcrun simctl io "$id" screenshot "fotos/$name.png"; }
+          foto() { name=$1; shift; echo "$name $(date +%T)"; timeout 40 xcrun simctl terminate "$id" app.smartly.lernen || true; timeout 120 xcrun simctl launch "$id" app.smartly.lernen "$@" || true; sleep 8; timeout 60 xcrun simctl io "$id" screenshot "fotos/$name.png" || true; }
           foto 00-aufwaermen
           foto 01-heute; foto 02-entdecken -tab 1; foto 03-ueben -tab 2; foto 04-debatten -tab 3; foto 05-ich -tab 4
           foto 06-bereich -zeige bereich:autos; foto 07-kurs -zeige kurs:mercedes
           foto 08-a-klasse -zeige thema:a-klasse; foto 09-motor -zeige thema:motor; foto 10-queen -zeige thema:queen
           foto 11-zinseszins -zeige thema:zinseszins; foto 12-partien -zeige partien; foto 13-debatte -zeige debatte:tempolimit
-          foto 14-sprungspiel -zeige sprungspiel; foto 15-quiz -zeige wochenquiz; foto 16-w123 -zeige thema:w123
+          foto 14-sprungspiel -zeige sprungspiel; foto 15-quiz -zeige wochenquiz; foto 16-w123 -zeige thema:w123; foto 17-filme -zeige katalog:filme; foto 18-firmen -zeige katalog:firmen; foto 19-kreatin -zeige eintrag:stoffe:kreatin; foto 20-waffen -zeige bereich:waffen; foto 21-profi -zeige thema:kant -stufe profi
           sips -Z 1100 fotos/*.png >/dev/null
           cp ~/Library/Logs/DiagnosticReports/Smartly* fotos/ 2>/dev/null || true
       - uses: actions/upload-artifact@v4

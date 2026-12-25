@@ -9,20 +9,22 @@ struct UebenAnsicht: View {
         NavigationStack {
             ScrollView {
                 VStack(spacing: 0) {
-                    NavigationLink(value: Ziel.wiederholen) {
-                        Zeile(titel: "Wiederholen", unten: n == 0 ? "Gerade nichts fällig" : n == 1 ? "1 Frage ist fällig" : "\(n) Fragen sind fällig", slimely: "s04")
-                    }
-                    Divider()
-                    NavigationLink(value: Ziel.wochenquiz) { Zeile(titel: "Wochenquiz", unten: "Zehn Fragen, jede Woche neu", slimely: "s00") }
-                    Divider()
                     NavigationLink(value: Ziel.sprungspiel) { Zeile(titel: "Sprungspiel", unten: "Von einem Thema zum anderen, mit möglichst wenigen Denksprüngen", slimely: "weltall") }
                     Divider()
                     NavigationLink(value: Ziel.partien) { Zeile(titel: "Schach nachspielen", unten: "Eröffnungen und die Opernpartie", slimely: "s03") }
+                    Divider()
+                    NavigationLink(value: Ziel.katalog("strategien")) { Zeile(titel: "Strategien", unten: "Catan, Monopoly, Schach, Debatte und mehr", slimely: "s03") }
+                    Divider()
+                    NavigationLink(value: Ziel.wochenquiz) { Zeile(titel: "Wochenquiz", unten: "Zehn Fragen, jede Woche neu", slimely: "s00") }
+                    if n > 0 {
+                        Divider()
+                        NavigationLink(value: Ziel.wiederholen) { Zeile(titel: "Auffrischen", unten: n == 1 ? "1 Frage von früher" : "\(n) Fragen von früher", slimely: "s04") }
+                    }
                 }
                 .padding(.horizontal, 24)
             }
             .background(.white)
-            .navigationTitle("Üben")
+            .navigationTitle("Spielen")
             .mitZielen()
         }
     }
@@ -59,7 +61,7 @@ struct WiederholenAnsicht: View {
             } else {
                 VStack(spacing: 12) {
                     Slimely(name: "s04").frame(height: 160)
-                    Text("Gerade nichts zu wiederholen").font(.saira(.title3, fett: true))
+                    Text("Gerade nichts aufzufrischen").font(.saira(.title3, fett: true))
                     Text("Beantwortete Fragen tauchen hier wieder auf, bevor du sie vergisst.")
                         .foregroundStyle(Farbe.leise).multilineTextAlignment(.center)
                 }
@@ -67,7 +69,7 @@ struct WiederholenAnsicht: View {
             }
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity).background(.white)
-        .navigationTitle("Wiederholen").navigationBarTitleDisplayMode(.inline)
+        .navigationTitle("Auffrischen").navigationBarTitleDisplayMode(.inline)
         .onAppear { if !beantwortet { naechste() } }
     }
 }

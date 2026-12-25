@@ -1,0 +1,252 @@
+{
+ "id": "memes",
+ "bereich": "kultur",
+ "titel": "Memes und Netzkultur",
+ "slimely": "reden",
+ "gruppen": [
+  {
+   "titel": "Frühzeit",
+   "eintraege": [
+    {
+     "id": "dancing-baby",
+     "titel": "Dancing Baby",
+     "unten": "1996",
+     "text": "Ein tanzendes 3D-Baby, das per E-Mail um die Welt ging.",
+     "wiki": "Dancing Baby",
+     "profi": "Oft als erstes echtes Internet-Meme genannt."
+    },
+    {
+     "id": "all-your-base",
+     "titel": "All your base",
+     "unten": "um 2000",
+     "text": "Ein grandios falsch übersetzter Satz aus dem Spiel Zero Wing.",
+     "wiki": "All your base are belong to us",
+     "profi": "Er wurde über Foren verbreitet, lange vor Social Media."
+    },
+    {
+     "id": "rickroll",
+     "titel": "Rickroll",
+     "unten": "2007",
+     "text": "Du klickst auf einen Link und landest bei Rick Astley.",
+     "wiki": "Rickrolling",
+     "profi": "Das Video hat über eine Milliarde Aufrufe."
+    },
+    {
+     "id": "leeroy-jenkins",
+     "titel": "Leeroy Jenkins",
+     "unten": "2005",
+     "text": "Ein World-of-Warcraft-Spieler ruft seinen Namen und ruiniert den Plan.",
+     "wiki": "Leeroy Jenkins",
+     "profi": "Das Video war gestellt."
+    },
+    {
+     "id": "star-wars-kid",
+     "titel": "Star Wars Kid",
+     "unten": "2003",
+     "text": "Ein Schüler übt mit einem Stab, jemand stellt es ohne Erlaubnis ins Netz.",
+     "wiki": "Star Wars Kid",
+     "profi": "Ein frühes Beispiel für Cybermobbing. Er ging vor Gericht und wurde später Anwalt."
+    }
+   ]
+  },
+  {
+   "titel": "Bildmemes",
+   "eintraege": [
+    {
+     "id": "trollface",
+     "titel": "Trollface",
+     "unten": "2008",
+     "text": "Das grinsende Gesicht aus den Rage Comics.",
+     "wiki": "Trollface",
+     "profi": "Der Zeichner verdiente mit dem Urheberrecht über 100.000 Dollar."
+    },
+    {
+     "id": "doge",
+     "titel": "Doge",
+     "unten": "2013",
+     "text": "Ein Shiba Inu mit gebrochenem Englisch: such wow.",
+     "wiki": "Doge (Meme)",
+     "profi": "Die Hündin hieß Kabosu und starb 2024. Aus dem Witz wurde die Kryptowährung Dogecoin."
+    },
+    {
+     "id": "grumpy-cat",
+     "titel": "Grumpy Cat",
+     "unten": "2012",
+     "text": "Eine Katze mit dauerhaft schlechter Laune.",
+     "wiki": "Grumpy Cat",
+     "profi": "Der Blick kam von einem Unterbiss und Kleinwuchs."
+    },
+    {
+     "id": "distracted-boyfriend",
+     "titel": "Distracted Boyfriend",
+     "unten": "2017",
+     "text": "Ein Mann schaut einer anderen nach, die Freundin ist empört.",
+     "wiki": "Distracted Boyfriend",
+     "profi": "Ursprünglich ein spanisches Agenturfoto über Untreue."
+    },
+    {
+     "id": "pepe-der-frosch",
+     "titel": "Pepe der Frosch",
+     "unten": "2008",
+     "text": "Ein Comicfrosch, erst harmlos, dann von Rechten vereinnahmt.",
+     "wiki": "Pepe der Frosch",
+     "profi": "Der Zeichner Matt Furie kämpfte juristisch darum, ihn zurückzuholen."
+    },
+    {
+     "id": "wojak",
+     "titel": "Wojak",
+     "unten": "2010",
+     "text": "Das traurige Strichgesicht: Ich kenne dieses Gefühl.",
+     "wiki": "Wojak",
+     "profi": "Daraus wurden Doomer, Bloomer, Soyjak und Chad."
+    },
+    {
+     "id": "hide-the-pain-harold",
+     "titel": "Hide the Pain Harold",
+     "unten": "2011",
+     "text": "Ein älterer Mann, der tapfer lächelt.",
+     "wiki": "András Arató",
+     "profi": "András Arató ist ein pensionierter Ingenieur aus Ungarn und findet es inzwischen gut."
+    },
+    {
+     "id": "woman-yelling-at-a-cat",
+     "titel": "Woman yelling at a cat",
+     "unten": "2019",
+     "text": "Eine schreiende Frau und eine verwirrte weiße Katze am Esstisch.",
+     "wiki": "Woman Yelling at a Cat",
+     "profi": "Zwei Bilder ohne jede Verbindung, erst ein Tweet brachte sie zusammen."
+    },
+    {
+     "id": "this-is-fine",
+     "titel": "This is fine",
+     "unten": "2013",
+     "text": "Ein Hund sitzt im brennenden Zimmer und trinkt Kaffee.",
+     "wiki": "This Is Fine (Meme)",
+     "profi": "Aus dem Webcomic Gunshow von KC Green."
+    }
+   ]
+  },
+  {
+   "titel": "Deutsche Klassiker",
+   "eintraege": [
+    {
+     "id": "der-hase-im-rausch",
+     "titel": "Der Hase im Rausch",
+     "unten": "Netzfund",
+     "text": "Alte Gedichtvorträge, die als Clip wieder auftauchten.",
+     "wiki": "Eberhard Esche",
+     "profi": "Der Text stammt von Sergei Michalkow, berühmt durch Eberhard Esche."
+    },
+    {
+     "id": "halt-stopp",
+     "titel": "Halt Stopp",
+     "unten": "2009",
+     "text": "Jetzt rede ich: Andreas aus Frauentausch.",
+     "wiki": "Frauentausch",
+     "profi": "Es bleibt alles so, wie’s hier ist, wurde zum geflügelten Wort."
+    },
+    {
+     "id": "technoviking",
+     "titel": "Technoviking",
+     "unten": "2000",
+     "text": "Ein Mann mit nacktem Oberkörper tanzt auf der Berliner Fuckparade.",
+     "wiki": "Technoviking",
+     "profi": "Er klagte erfolgreich gegen die Verbreitung seines Bildes."
+    },
+    {
+     "id": "das-ist-ein-tisch",
+     "titel": "Das ist ein Tisch",
+     "unten": "Loriot",
+     "text": "Loriots Sätze sind Memes aus der Zeit vor dem Internet.",
+     "wiki": "Loriot",
+     "profi": "Früher war mehr Lametta ist bis heute überall."
+    },
+    {
+     "id": "vong",
+     "titel": "Vong",
+     "unten": "2016",
+     "text": "Absichtlich falsche Sprache: Was ist das für 1 Life?",
+     "wiki": "Vong-Sprache",
+     "profi": "Groß gemacht durch Nachdenkliche Sprüche mit Bilder."
+    },
+    {
+     "id": "drachenlord",
+     "titel": "Drachenlord",
+     "unten": "ab 2011",
+     "text": "Ein Streamer, der jahrelang organisiert gemobbt wurde.",
+     "wiki": "Rainer Winkler",
+     "profi": "Kein Witz, sondern ein Lehrstück, wie aus Netzspott reale Gewalt wird."
+    }
+   ]
+  },
+  {
+   "titel": "Zoomer und Brainrot",
+   "eintraege": [
+    {
+     "id": "harambe",
+     "titel": "Harambe",
+     "unten": "2016",
+     "text": "Ein Gorilla wurde im Zoo erschossen, das Netz trauerte halb ernst, halb ironisch.",
+     "wiki": "Harambe",
+     "profi": "Gilt als Beginn der völlig ironischen Meme-Zeit."
+    },
+    {
+     "id": "ohio",
+     "titel": "Ohio",
+     "unten": "2022",
+     "text": "Nur in Ohio: Ein normaler US-Staat wird zum Ort des Absurden.",
+     "wiki": "Ohio",
+     "profi": "Später ein Wort für merkwürdig."
+    },
+    {
+     "id": "skibidi-toilet",
+     "titel": "Skibidi Toilet",
+     "unten": "2023",
+     "text": "Köpfe in Toiletten gegen Kameramänner, gebaut mit alter Spieltechnik.",
+     "wiki": "Skibidi Toilet",
+     "profi": "Einer der erfolgreichsten Kanäle der Welt, für viele Erwachsene unverständlich."
+    },
+    {
+     "id": "sigma",
+     "titel": "Sigma",
+     "unten": "2021",
+     "text": "Der einsame Wolf, der keine Regeln braucht. Erst ernst, dann als Witz.",
+     "wiki": "Sigma-Mann",
+     "profi": "Die Einteilung in Alpha und Beta stammt aus überholter Wolfsforschung."
+    },
+    {
+     "id": "rizz",
+     "titel": "Rizz",
+     "unten": "2021",
+     "text": "Kurz für Charisma, also beim Flirten gut ankommen.",
+     "wiki": "Rizz",
+     "profi": "Wort des Jahres 2023 bei Oxford."
+    },
+    {
+     "id": "6-7",
+     "titel": "6-7",
+     "unten": "2025",
+     "text": "Zwei Zahlen und eine Handbewegung, die nichts bedeuten.",
+     "wiki": "6-7 (Meme)",
+     "profi": "Genau das ist der Witz. Dictionary.com wählte 67 zum Wort des Jahres 2025."
+    },
+    {
+     "id": "italian-brainrot",
+     "titel": "Italian Brainrot",
+     "unten": "2025",
+     "text": "KI-Tiere mit italienisch klingenden Namen wie Tralalero Tralala.",
+     "wiki": "Italian Brainrot",
+     "profi": "Entstand fast vollständig aus Bild- und Sprach-KI."
+    },
+    {
+     "id": "npc",
+     "titel": "NPC",
+     "unten": "2016",
+     "text": "Menschen, die sich wie Nebenfiguren im Spiel verhalten.",
+     "wiki": "NPC (Meme)",
+     "profi": "Wurde auch politisch benutzt, um Gegner als gedankenlos darzustellen."
+    }
+   ]
+  }
+ ]
+}

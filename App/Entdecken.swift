@@ -16,25 +16,33 @@ struct HeuteAnsicht: View {
                         Strich().stroke(Farbe.slimely, style: .init(lineWidth: 3, lineCap: .round))
                             .frame(width: 118, height: 9).accessibilityHidden(true)
                     }
-                    Text(thema.frage).font(.saira(.title, fett: true))
-                    Slimely(name: inhalte.bereich(von: thema.id)?.slimely ?? "s00")
-                        .scaleEffect(modell.stand.slimelyGroesse / 1.6)
-                        .frame(maxWidth: .infinity).frame(height: 220)
-                    Button("Antwort herausfinden") { pfad.append(.thema(thema.id)) }.buttonStyle(HauptKnopf())
+                    Button { pfad.append(.thema(thema.id)) } label: {
+                        VStack(alignment: .leading, spacing: 16) {
+                            Slimely(name: inhalte.bereich(von: thema.id)?.slimely ?? "s00")
+                                .scaleEffect(modell.stand.slimelyGroesse / 1.6)
+                                .frame(maxWidth: .infinity).frame(height: 200)
+                            Text(thema.titel).font(.saira(.title, fett: true))
+                            Text(thema.unbekannt ?? thema.kurz).font(.saira(.title3))
+                        }
+                        .multilineTextAlignment(.leading).contentShape(.rect)
+                    }
+                    Button("Lesen") { pfad.append(.thema(thema.id)) }.buttonStyle(HauptKnopf())
                     VStack(spacing: 0) {
                         if let id = modell.stand.letztes, id != thema.id, let t = inhalte.thema(id) {
-                            NavigationLink(value: Ziel.thema(id)) { Zeile(titel: t.titel, unten: "Zuletzt offen", slimely: inhalte.bereich(von: id)?.slimely) }
+                            NavigationLink(value: Ziel.thema(id)) { Zeile(titel: t.titel, unten: "Zuletzt gelesen", slimely: inhalte.bereich(von: id)?.slimely) }
                             Divider()
                         }
                         Button {
                             if let t = inhalte.themen.randomElement() { pfad.append(.thema(t.id)) }
                         } label: { Zeile(titel: "Zufallsthema", unten: "Eins von \(inhalte.themen.count)", slimely: "s01") }
-                        Divider()
-                        NavigationLink(value: Ziel.wochenquiz) { Zeile(titel: "Wochenquiz", unten: "Zehn Fragen, jede Woche neu", slimely: "s04") }
+                        ForEach(inhalte.kataloge.filter(\.hatPoster)) { k in
+                            Divider()
+                            NavigationLink(value: Ziel.katalog(k.id)) { Zeile(titel: k.titel, unten: "\(k.eintraege.count) zum Entdecken", slimely: k.slimely) }
+                        }
                     }
                     let serie = modell.stand.serie()
                     if serie > 0 {
-                        Text(serie == 1 ? "1 Tag gelernt. Morgen weiter?" : "\(serie) Tage in Folge gelernt")
+                        Text(serie == 1 ? "Heute schon etwas gelesen" : "\(serie) Tage in Folge dabei")
                             .font(.saira(.subheadline)).foregroundStyle(Farbe.leise)
                     }
                 }
@@ -61,7 +69,7 @@ struct EntdeckenAnsicht: View {
                                 VStack(spacing: 4) {
                                     Slimely(name: b.slimely).frame(height: 76)
                                     Text(b.titel).font(.saira(.subheadline, fett: true)).multilineTextAlignment(.center)
-                                    Text("\(b.kurse.count) Kurse").font(.saira(.footnote)).foregroundStyle(Farbe.leise)
+                                    Text("\(b.kurse.flatMap(\.themen).count + inhalte.kataloge(in: b.id).flatMap(\.eintraege).count) Themen").font(.saira(.footnote)).foregroundStyle(Farbe.leise)
                                 }
                                 .padding(12).frame(maxWidth: .infinity, minHeight: 152)
                                 .background(Farbe.flaeche, in: .rect(cornerRadius: 18))
@@ -73,7 +81,14 @@ struct EntdeckenAnsicht: View {
                     let treffer = inhalte.suche(suche)
                     LazyVStack(spacing: 0) {
                         ForEach(treffer) { t in ThemenZeile(thema: t, zeigtKurs: true) }
-                        if treffer.isEmpty { ContentUnavailableView.search(text: suche) }
+                        let funde = inhalte.sucheEintraege(suche)
+                        ForEach(funde) { f in
+                            NavigationLink(value: Ziel.eintrag(f.katalog.id, f.eintrag.id)) {
+                                Zeile(titel: f.eintrag.titel, unten: f.katalog.titel, slimely: f.katalog.slimely)
+                            }
+                            Divider()
+                        }
+                        if treffer.isEmpty, funde.isEmpty { ContentUnavailableView.search(text: suche) }
                     }
                     .padding(.horizontal, 24)
                 }
@@ -122,6 +137,18 @@ struct BereichAnsicht: View {
                                     .accessibilityHidden(true)
                             }
                         }
+                    }
+                    let kataloge = inhalte.kataloge(in: id)
+                    if !kataloge.isEmpty {
+                        Block(titel: "Nachschlagen") {
+                            VStack(spacing: 0) {
+                                ForEach(kataloge) { k in
+                                    NavigationLink(value: Ziel.katalog(k.id)) { Zeile(titel: k.titel, unten: "\(k.eintraege.count) Einträge") }
+                                    Divider()
+                                }
+                            }
+                        }
+                        .padding(.top, 32)
                     }
                 }
                 .padding(.horizontal, 24)

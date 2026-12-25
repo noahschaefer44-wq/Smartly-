@@ -1,0 +1,265 @@
+{
+ "id": "bundeswehr",
+ "bereich": "waffen",
+ "titel": "Bundeswehr von A bis Z",
+ "slimely": "s02",
+ "gruppen": [
+  {
+   "titel": "Aufbau",
+   "eintraege": [
+    {
+     "id": "gruendung",
+     "titel": "Gründung",
+     "unten": "1955",
+     "text": "Zehn Jahre nach Kriegsende bekam die Bundesrepublik wieder eine Armee, als Teil der NATO.",
+     "wiki": "Bundeswehr",
+     "profi": "Die ersten 101 Freiwilligen wurden am 12. November 1955 ernannt, dem 200. Geburtstag des Heeresreformers Scharnhorst."
+    },
+    {
+     "id": "parlamentsarmee",
+     "titel": "Parlamentsarmee",
+     "unten": "Prinzip",
+     "text": "Über bewaffnete Einsätze im Ausland entscheidet der Bundestag, nicht die Regierung allein.",
+     "wiki": "Parlamentsbeteiligungsgesetz",
+     "profi": "Grundlage ist ein Urteil des Bundesverfassungsgerichts von 1994."
+    },
+    {
+     "id": "wer-fuehrt",
+     "titel": "Wer führt",
+     "unten": "Befehlsgewalt",
+     "text": "Im Frieden hat der Verteidigungsminister das Kommando, im Verteidigungsfall der Bundeskanzler.",
+     "wiki": "Befehls- und Kommandogewalt",
+     "profi": "Artikel 65a und 115b des Grundgesetzes."
+    },
+    {
+     "id": "heer",
+     "titel": "Heer",
+     "unten": "Teilstreitkraft",
+     "text": "Das Heer kämpft an Land: Infanterie, Panzer, Artillerie, Pioniere.",
+     "wiki": "Heer (Bundeswehr)",
+     "profi": "Der größte Verband ist die Division, darunter Brigade, Bataillon, Kompanie, Zug und Gruppe."
+    },
+    {
+     "id": "luftwaffe",
+     "titel": "Luftwaffe",
+     "unten": "Teilstreitkraft",
+     "text": "Sie schützt den Luftraum und fliegt unter anderem den Eurofighter.",
+     "wiki": "Luftwaffe (Bundeswehr)",
+     "profi": "Eine Alarmrotte steigt innerhalb von etwa 15 Minuten auf, wenn ein Flugzeug nicht antwortet."
+    },
+    {
+     "id": "marine",
+     "titel": "Marine",
+     "unten": "Teilstreitkraft",
+     "text": "Fregatten, Korvetten, U-Boote und Minenjäger für Nord- und Ostsee und darüber hinaus.",
+     "wiki": "Deutsche Marine",
+     "profi": "Die U-Boote der Klasse 212 A fahren mit Brennstoffzelle wochenlang getaucht."
+    },
+    {
+     "id": "cyber-und-informationsraum",
+     "titel": "Cyber- und Informationsraum",
+     "unten": "Teilstreitkraft",
+     "text": "Schützt Netze, klärt auf und kümmert sich um Funk und Satelliten.",
+     "wiki": "Cyber- und Informationsraum (Bundeswehr)",
+     "profi": "Seit 2024 eigene Teilstreitkraft, vorher Organisationsbereich."
+    },
+    {
+     "id": "bundespolizei-ist-keine-bundeswehr",
+     "titel": "Bundespolizei ist keine Bundeswehr",
+     "unten": "Verwechslung",
+     "text": "Die Bundespolizei gehört zum Innenministerium. Im Inland darf die Bundeswehr nur in engen Ausnahmen helfen.",
+     "wiki": "Bundespolizei (Deutschland)",
+     "profi": "Katastrophenhilfe läuft über Artikel 35 des Grundgesetzes."
+    }
+   ]
+  },
+  {
+   "titel": "Dienstgrade",
+   "eintraege": [
+    {
+     "id": "mannschaften",
+     "titel": "Mannschaften",
+     "unten": "Schütze bis Korporal",
+     "text": "Der Einstieg, vom Schützen über Gefreiter und Obergefreiter bis zum Korporal.",
+     "wiki": "Dienstgrade der Bundeswehr",
+     "profi": "Den Korporal gibt es erst seit 2021."
+    },
+    {
+     "id": "unteroffiziere",
+     "titel": "Unteroffiziere",
+     "unten": "Unteroffizier bis Oberstabsfeldwebel",
+     "text": "Sie führen kleine Gruppen und bilden aus. Feldwebel gelten als Rückgrat der Truppe.",
+     "wiki": "Unteroffizier",
+     "profi": "Man trennt Unteroffiziere ohne und mit Portepee, benannt nach dem Band am Säbel."
+    },
+    {
+     "id": "offiziere",
+     "titel": "Offiziere",
+     "unten": "Leutnant bis Oberst",
+     "text": "Sie führen Züge, Kompanien und Bataillone. Viele studieren an den Universitäten der Bundeswehr in Hamburg oder München.",
+     "wiki": "Offizier",
+     "profi": "Eine Kompanie führt meist ein Hauptmann oder Major."
+    },
+    {
+     "id": "generale",
+     "titel": "Generale",
+     "unten": "Brigadegeneral bis General",
+     "text": "Vier Stufen, erkennbar an ein bis vier goldenen Sternen. Bei der Marine heißen sie Admirale.",
+     "wiki": "General",
+     "profi": "Der ranghöchste Soldat ist der Generalinspekteur."
+    }
+   ]
+  },
+  {
+   "titel": "Truppen und Verbände",
+   "eintraege": [
+    {
+     "id": "fallschirmjaeger",
+     "titel": "Fallschirmjäger",
+     "unten": "Bordeauxrotes Barett",
+     "text": "Leichte Infanterie, die aus der Luft kommt und zuerst vor Ort ist.",
+     "wiki": "Fallschirmjägertruppe (Bundeswehr)",
+     "profi": "Leitspruch: Glück ab."
+    },
+    {
+     "id": "gebirgsjaeger",
+     "titel": "Gebirgsjäger",
+     "unten": "Bergmütze mit Edelweiß",
+     "text": "Spezialisten für Berge, Kälte und schwieriges Gelände, vor allem in Bayern.",
+     "wiki": "Gebirgsjäger",
+     "profi": "Sie haben bis heute Tragtiere, also Maultiere und Pferde, in Bad Reichenhall."
+    },
+    {
+     "id": "ksk",
+     "titel": "KSK",
+     "unten": "Calw",
+     "text": "Das Kommando Spezialkräfte befreit Geiseln und klärt auf. Fast alles daran ist geheim.",
+     "wiki": "Kommando Spezialkräfte",
+     "profi": "2020 wurde eine Kompanie wegen rechtsextremer Vorfälle aufgelöst."
+    },
+    {
+     "id": "ksm",
+     "titel": "KSM",
+     "unten": "Eckernförde",
+     "text": "Die Spezialkräfte der Marine, bekannt sind die Kampfschwimmer.",
+     "wiki": "Kommando Spezialkräfte Marine",
+     "profi": "Die Kampfschwimmer sind der älteste Spezialverband der Bundeswehr."
+    },
+    {
+     "id": "wachbataillon",
+     "titel": "Wachbataillon",
+     "unten": "Berlin",
+     "text": "Es steht bei Staatsbesuchen stramm und zeigt Drill mit dem Karabiner 98k.",
+     "wiki": "Wachbataillon beim Bundesministerium der Verteidigung",
+     "profi": "Sein Abzeichen ist ein gotisches W."
+    }
+   ]
+  },
+  {
+   "titel": "Ausrüstung",
+   "eintraege": [
+    {
+     "id": "leopard-2",
+     "titel": "Leopard 2",
+     "unten": "Kampfpanzer",
+     "text": "Über 55 Tonnen, 120-Millimeter-Kanone, vier Mann Besatzung.",
+     "wiki": "Leopard 2",
+     "profi": "Neue Ausführungen heißen A7V und A8."
+    },
+    {
+     "id": "puma",
+     "titel": "Puma",
+     "unten": "Schützenpanzer",
+     "text": "Bringt Infanterie ins Gefecht und unterstützt sie mit einer Maschinenkanone.",
+     "wiki": "Puma (Schützenpanzer)",
+     "profi": "Der Turm ist unbemannt, die Besatzung sitzt geschützt darunter."
+    },
+    {
+     "id": "panzerhaubitze-2000",
+     "titel": "Panzerhaubitze 2000",
+     "unten": "Artillerie",
+     "text": "Ein Geschütz auf Ketten, das über 30 Kilometer weit schießt.",
+     "wiki": "Panzerhaubitze 2000",
+     "profi": "Sie kann mehrere Granaten so abfeuern, dass sie gleichzeitig einschlagen."
+    },
+    {
+     "id": "boxer",
+     "titel": "Boxer",
+     "unten": "Radpanzer",
+     "text": "Ein Achtradfahrzeug, dessen hinterer Teil sich je nach Aufgabe tauschen lässt.",
+     "wiki": "GTK Boxer",
+     "profi": "Vom Sanitätswagen bis zum Führungsfahrzeug."
+    },
+    {
+     "id": "eurofighter",
+     "titel": "Eurofighter",
+     "unten": "Kampfflugzeug",
+     "text": "Gemeinsam gebaut von Deutschland, Großbritannien, Italien und Spanien.",
+     "wiki": "Eurofighter Typhoon",
+     "profi": "Aerodynamisch instabil gebaut: Ein Computer hält ihn in der Luft, dafür ist er sehr wendig."
+    },
+    {
+     "id": "g36",
+     "titel": "G36",
+     "unten": "Sturmgewehr",
+     "text": "Leichtes Gewehr mit viel Kunststoff, Standard seit den 1990ern.",
+     "wiki": "HK G36",
+     "profi": "Nach Streit über die Treffgenauigkeit bei Hitze soll das G95 es ablösen."
+    }
+   ]
+  },
+  {
+   "titel": "Alltag und Begriffe",
+   "eintraege": [
+    {
+     "id": "grundausbildung",
+     "titel": "Grundausbildung",
+     "unten": "Rund drei Monate",
+     "text": "Marschieren, Schießen, Erste Hilfe, Leben im Feld und viel Aufräumen.",
+     "wiki": "Allgemeine Grundausbildung",
+     "profi": "Am Ende steht oft eine Übung über mehrere Tage, die Rekrutenbesichtigung."
+    },
+    {
+     "id": "innere-fuehrung",
+     "titel": "Innere Führung",
+     "unten": "Leitbild",
+     "text": "Soldaten sind Staatsbürger in Uniform. Befehle, die Straftaten wären, dürfen sie nicht ausführen.",
+     "wiki": "Innere Führung",
+     "profi": "Entstanden als Lehre aus dem blinden Gehorsam der NS-Zeit."
+    },
+    {
+     "id": "feldjaeger",
+     "titel": "Feldjäger",
+     "unten": "Militärpolizei",
+     "text": "Sie regeln Verkehr, schützen Kolonnen und ermitteln in der Truppe.",
+     "wiki": "Feldjägertruppe (Bundeswehr)",
+     "profi": "Erkennbar am roten Barett und der weißen Koppel im Verkehrsdienst."
+    },
+    {
+     "id": "epa",
+     "titel": "EPa",
+     "unten": "Einmannpackung",
+     "text": "Die Tagesration in der Tüte, mit Fertiggericht, Panzerkeksen und Kaffee.",
+     "wiki": "Einmannpackung",
+     "profi": "Panzerkekse sind ein sehr fester Hartkeks und fast Kult."
+    },
+    {
+     "id": "soldatensprache",
+     "titel": "Soldatensprache",
+     "unten": "Slang",
+     "text": "Die Stube ist das Zimmer, der Spieß der Kompaniefeldwebel, ein Rödeln ist hektisches Arbeiten.",
+     "wiki": "Soldatensprache",
+     "profi": "Der Spieß heißt auch Mutter der Kompanie und trägt eine gelbe Schnur."
+    },
+    {
+     "id": "alphabet",
+     "titel": "Alphabet",
+     "unten": "Alfa, Bravo, Charlie",
+     "text": "Im Funk buchstabiert man international, damit nichts verwechselt wird.",
+     "wiki": "ICAO-Alphabet",
+     "profi": "Offiziell schreibt man Alfa mit f und Juliett mit zwei t, damit es niemand falsch ausspricht."
+    }
+   ]
+  }
+ ]
+}

@@ -141,6 +141,18 @@ final class SmartlyCoreTests: XCTestCase {
         XCTAssertNil(i.aufgabe(lektion: "motor-1", schritt: 0), "keine Aufgabe")
     }
 
+    func testKataloge() {
+        XCTAssertGreaterThanOrEqual(i.kataloge.first { $0.id == "firmen" }!.eintraege.count, 100)
+        XCTAssertEqual(i.sucheEintraege("nvidia").first?.eintrag.titel, "Nvidia")
+        XCTAssertEqual(i.kataloge.first { $0.id == "filme" }!.eintraege.first { $0.titel == "Oldboy" }?.jahr, 2003)
+        XCTAssertTrue(i.sucheEintraege("").isEmpty)
+    }
+
+    func testWeiterlesen() {
+        XCTAssertEqual(Weiterlesen.wikipedia("H&M")?.absoluteString, "https://de.wikipedia.org/w/index.php?go=Go&search=H%26M")
+        XCTAssertEqual(Weiterlesen.wikipedia("en:Atomic Habits")?.host, "en.wikipedia.org")
+    }
+
     func testRechner() {
         XCTAssertEqual(Rechner.zinseszins(start: 100, rate: 0, prozent: 7, jahre: 10).last!, 196.72, accuracy: 0.01)
         XCTAssertEqual(Rechner.zinseszins(start: 0, rate: 100, prozent: 0, jahre: 30).last!, 36_000, accuracy: 0.01)

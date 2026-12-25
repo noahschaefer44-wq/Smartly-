@@ -120,8 +120,9 @@ public struct Lernstand: Codable, Sendable {
         if let i = gemerkt.firstIndex(of: id) { gemerkt.remove(at: i) } else { gemerkt.insert(id, at: 0) }
     }
 
-    /// Thema direkt geöffnet: Liegt es schon auf dem Faden, geht es dort weiter, sonst beginnt ein neuer.
-    public mutating func geoeffnet(_ id: String) {
+    /// Lesen zählt als geschafft. Liegt das Thema schon auf dem Faden, geht es dort weiter, sonst beginnt ein neuer.
+    public mutating func geoeffnet(_ id: String, am datum: Date = .now, kalender: Calendar = .current) {
+        beendet(lektion: id, am: datum, kalender: kalender)
         letztes = id
         if let i = faden.lastIndex(of: id) { faden.removeSubrange((i + 1)...) } else { faden = [id] }
     }

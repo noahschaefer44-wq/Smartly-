@@ -1,0 +1,332 @@
+{
+ "id": "menschen",
+ "bereich": "europa",
+ "titel": "Menschen, die die Welt veränderten",
+ "slimely": "menschen",
+ "gruppen": [
+  {
+   "titel": "Denker und Forscher",
+   "eintraege": [
+    {
+     "id": "isaac-newton",
+     "titel": "Isaac Newton",
+     "unten": "1643 bis 1727",
+     "text": "Erklärte mit einem Gesetz, warum Äpfel fallen und Planeten kreisen.",
+     "wiki": "Isaac Newton",
+     "profi": "Er verlor viel Geld in der Südseeblase und beschäftigte sich mehr mit Alchemie, als bekannt ist."
+    },
+    {
+     "id": "galileo-galilei",
+     "titel": "Galileo Galilei",
+     "unten": "1564 bis 1642",
+     "text": "Sah durchs Fernrohr, dass sich nicht alles um die Erde dreht.",
+     "wiki": "Galileo Galilei",
+     "profi": "Der Satz Und sie bewegt sich doch ist nicht belegt."
+    },
+    {
+     "id": "nikolaus-kopernikus",
+     "titel": "Nikolaus Kopernikus",
+     "unten": "1473 bis 1543",
+     "text": "Stellte die Sonne in die Mitte.",
+     "wiki": "Nikolaus Kopernikus",
+     "profi": "Sein Buch erschien erst in seinem Todesjahr."
+    },
+    {
+     "id": "archimedes",
+     "titel": "Archimedes",
+     "unten": "um 287 bis 212 v. Chr.",
+     "text": "Auftrieb, Hebel und Kreisberechnung.",
+     "wiki": "Archimedes",
+     "profi": "Das Heureka in der Badewanne ist eine spätere Legende."
+    },
+    {
+     "id": "louis-pasteur",
+     "titel": "Louis Pasteur",
+     "unten": "1822 bis 1895",
+     "text": "Bewies, dass Keime Krankheiten machen, und entwickelte Impfungen.",
+     "wiki": "Louis Pasteur",
+     "profi": "Seine Notizbücher zeigen, dass er nicht immer ehrlich über Versuche berichtete."
+    },
+    {
+     "id": "sigmund-freud",
+     "titel": "Sigmund Freud",
+     "unten": "1856 bis 1939",
+     "text": "Machte das Unbewusste zum Thema.",
+     "wiki": "Sigmund Freud",
+     "profi": "Vieles gilt heute als widerlegt, die Idee der Gesprächstherapie blieb."
+    },
+    {
+     "id": "ada-lovelace",
+     "titel": "Ada Lovelace",
+     "unten": "1815 bis 1852",
+     "text": "Schrieb das erste Programm für eine Maschine, die nie fertig wurde.",
+     "wiki": "Ada Lovelace",
+     "profi": "Tochter des Dichters Lord Byron."
+    },
+    {
+     "id": "stephen-hawking",
+     "titel": "Stephen Hawking",
+     "unten": "1942 bis 2018",
+     "text": "Zeigte, dass Schwarze Löcher strahlen müssen.",
+     "wiki": "Stephen Hawking",
+     "profi": "Lebte über 50 Jahre mit ALS, obwohl Ärzte ihm zwei gaben."
+    },
+    {
+     "id": "nikola-tesla",
+     "titel": "Nikola Tesla",
+     "unten": "1856 bis 1943",
+     "text": "Drehstrom und Motoren, auf denen unser Stromnetz beruht.",
+     "wiki": "Nikola Tesla",
+     "profi": "Starb arm in einem New Yorker Hotel."
+    }
+   ]
+  },
+  {
+   "titel": "Macht und Politik",
+   "eintraege": [
+    {
+     "id": "alexander-der-grosse",
+     "titel": "Alexander der Große",
+     "unten": "356 bis 323 v. Chr.",
+     "text": "Eroberte in gut zehn Jahren ein Reich bis Indien.",
+     "wiki": "Alexander der Große",
+     "profi": "Starb mit 32, sein Grab ist verschollen."
+    },
+    {
+     "id": "dschingis-khan",
+     "titel": "Dschingis Khan",
+     "unten": "um 1162 bis 1227",
+     "text": "Schuf das größte zusammenhängende Landreich der Geschichte.",
+     "wiki": "Dschingis Khan",
+     "profi": "Ein beträchtlicher Teil der Männer in Zentralasien könnte von ihm oder seiner Familie abstammen."
+    },
+    {
+     "id": "kleopatra",
+     "titel": "Kleopatra",
+     "unten": "69 bis 30 v. Chr.",
+     "text": "Letzte Königin des alten Ägyptens.",
+     "wiki": "Kleopatra VII.",
+     "profi": "Sie lebte zeitlich näher an der Mondlandung als am Bau der großen Pyramide."
+    },
+    {
+     "id": "karl-der-grosse",
+     "titel": "Karl der Große",
+     "unten": "748 bis 814",
+     "text": "Einigte große Teile Westeuropas und wurde im Jahr 800 Kaiser.",
+     "wiki": "Karl der Große",
+     "profi": "Übte noch als Alter heimlich das Schreiben."
+    },
+    {
+     "id": "katharina-die-grosse",
+     "titel": "Katharina die Große",
+     "unten": "1729 bis 1796",
+     "text": "Eine deutsche Prinzessin machte Russland zur Großmacht.",
+     "wiki": "Katharina II.",
+     "profi": "Kam durch einen Putsch gegen ihren Mann an die Macht."
+    },
+    {
+     "id": "george-washington",
+     "titel": "George Washington",
+     "unten": "1732 bis 1799",
+     "text": "Erster Präsident der USA.",
+     "wiki": "George Washington",
+     "profi": "Er ging nach zwei Amtszeiten freiwillig und setzte damit den Maßstab."
+    },
+    {
+     "id": "abraham-lincoln",
+     "titel": "Abraham Lincoln",
+     "unten": "1809 bis 1865",
+     "text": "Hielt die USA zusammen und beendete die Sklaverei.",
+     "wiki": "Abraham Lincoln",
+     "profi": "Er war auch ein geschickter Ringer."
+    },
+    {
+     "id": "mahatma-gandhi",
+     "titel": "Mahatma Gandhi",
+     "unten": "1869 bis 1948",
+     "text": "Führte Indien mit gewaltlosem Widerstand in die Unabhängigkeit.",
+     "wiki": "Mohandas Karamchand Gandhi",
+     "profi": "Den Friedensnobelpreis bekam er nie."
+    },
+    {
+     "id": "winston-churchill",
+     "titel": "Winston Churchill",
+     "unten": "1874 bis 1965",
+     "text": "Führte Großbritannien gegen Hitler.",
+     "wiki": "Winston Churchill",
+     "profi": "Bekam den Nobelpreis für Literatur. Seine Rolle in den Kolonien wird scharf kritisiert."
+    },
+    {
+     "id": "lenin",
+     "titel": "Lenin",
+     "unten": "1870 bis 1924",
+     "text": "Führte die Oktoberrevolution und gründete die Sowjetunion.",
+     "wiki": "Wladimir Iljitsch Lenin",
+     "profi": "Reiste 1917 mit deutscher Hilfe im Zug durch Deutschland."
+    },
+    {
+     "id": "stalin",
+     "titel": "Stalin",
+     "unten": "1878 bis 1953",
+     "text": "Diktator der Sowjetunion, verantwortlich für Millionen Tote.",
+     "wiki": "Josef Stalin",
+     "profi": "Nach seinem Schlaganfall traute sich stundenlang niemand in sein Zimmer."
+    },
+    {
+     "id": "mao-zedong",
+     "titel": "Mao Zedong",
+     "unten": "1893 bis 1976",
+     "text": "Gründete die Volksrepublik China.",
+     "wiki": "Mao Zedong",
+     "profi": "Der Große Sprung nach vorn löste die wohl schlimmste Hungersnot der Geschichte aus."
+    },
+    {
+     "id": "nelson-mandela",
+     "titel": "Nelson Mandela",
+     "unten": "1918 bis 2013",
+     "text": "27 Jahre in Haft, danach erster schwarzer Präsident Südafrikas.",
+     "wiki": "Nelson Mandela",
+     "profi": "Vom Mandela-Effekt spricht man, weil viele falsch erinnern, er sei in Haft gestorben."
+    },
+    {
+     "id": "martin-luther-king",
+     "titel": "Martin Luther King",
+     "unten": "1929 bis 1968",
+     "text": "Führte die Bürgerrechtsbewegung der USA.",
+     "wiki": "Martin Luther King Jr.",
+     "profi": "Der berühmteste Teil seiner Traum-Rede war improvisiert."
+    },
+    {
+     "id": "konrad-adenauer",
+     "titel": "Konrad Adenauer",
+     "unten": "1876 bis 1967",
+     "text": "Erster Bundeskanzler, band Deutschland an den Westen.",
+     "wiki": "Konrad Adenauer",
+     "profi": "Ließ sich als junger Mann eine Sojawurst patentieren."
+    }
+   ]
+  },
+  {
+   "titel": "Religion und Entdeckung",
+   "eintraege": [
+    {
+     "id": "jesus-von-nazaret",
+     "titel": "Jesus von Nazaret",
+     "unten": "um 4 v. Chr. bis um 30",
+     "text": "Seine Lehre von Nächstenliebe wurde zur größten Religion der Welt.",
+     "wiki": "Jesus von Nazaret",
+     "profi": "Dass er gelebt hat, halten fast alle Historiker für sicher."
+    },
+    {
+     "id": "mohammed",
+     "titel": "Mohammed",
+     "unten": "um 570 bis 632",
+     "text": "Gilt Muslimen als letzter Prophet und einte die Stämme Arabiens.",
+     "wiki": "Mohammed",
+     "profi": "Er war Kaufmann, bevor er mit etwa 40 die erste Offenbarung erlebte."
+    },
+    {
+     "id": "buddha",
+     "titel": "Buddha",
+     "unten": "um 5. Jh. v. Chr.",
+     "text": "Verließ den Reichtum und suchte den Weg aus dem Leiden.",
+     "wiki": "Siddhartha Gautama",
+     "profi": "Der dicke lachende Buddha ist jemand anderes: der Mönch Budai."
+    },
+    {
+     "id": "christoph-kolumbus",
+     "titel": "Christoph Kolumbus",
+     "unten": "1451 bis 1506",
+     "text": "Kam 1492 in Amerika an und hielt es für Asien.",
+     "wiki": "Christoph Kolumbus",
+     "profi": "Für die Ureinwohner begann damit Krankheit, Sklaverei und Tod."
+    },
+    {
+     "id": "marco-polo",
+     "titel": "Marco Polo",
+     "unten": "1254 bis 1324",
+     "text": "Berichtete Europa von China.",
+     "wiki": "Marco Polo",
+     "profi": "Ob er wirklich dort war, bezweifeln einige."
+    },
+    {
+     "id": "johannes-gutenberg",
+     "titel": "Johannes Gutenberg",
+     "unten": "um 1400 bis 1468",
+     "text": "Der Mann hinter dem Buchdruck.",
+     "wiki": "Johannes Gutenberg",
+     "profi": "Er verlor seine Werkstatt im Streit mit seinem Geldgeber."
+    }
+   ]
+  },
+  {
+   "titel": "Reichste Menschen",
+   "eintraege": [
+    {
+     "id": "elon-musk",
+     "titel": "Elon Musk",
+     "unten": "Tesla, SpaceX",
+     "text": "Laut Forbes Ende Dezember 2026 der reichste Mensch der Welt.",
+     "wiki": "Elon Musk",
+     "profi": "Im Juni 2026 überschritt er als Erster eine Billion Dollar, fiel danach wieder darunter. Solche Zahlen schwanken täglich mit den Aktien."
+    },
+    {
+     "id": "jeff-bezos",
+     "titel": "Jeff Bezos",
+     "unten": "Amazon",
+     "text": "Machte aus einem Buchladen im Netz Amazon.",
+     "wiki": "Jeff Bezos",
+     "profi": "Stand im Dezember 2026 auf Platz zwei der Forbes-Liste."
+    },
+    {
+     "id": "larry-page",
+     "titel": "Larry Page",
+     "unten": "Google",
+     "text": "Entwickelte mit Sergey Brin an der Uni die Google-Suche.",
+     "wiki": "Larry Page",
+     "profi": "Lebt extrem zurückgezogen."
+    },
+    {
+     "id": "sergey-brin",
+     "titel": "Sergey Brin",
+     "unten": "Google",
+     "text": "Kam mit sechs Jahren aus der Sowjetunion in die USA.",
+     "wiki": "Sergey Brin",
+     "profi": "Kehrte wegen des KI-Rennens in die tägliche Arbeit zurück."
+    },
+    {
+     "id": "mark-zuckerberg",
+     "titel": "Mark Zuckerberg",
+     "unten": "Meta",
+     "text": "Startete Facebook mit 19 im Studentenwohnheim.",
+     "wiki": "Mark Zuckerberg",
+     "profi": "Hält durch Sonderaktien die Mehrheit der Stimmen."
+    },
+    {
+     "id": "michael-dell",
+     "titel": "Michael Dell",
+     "unten": "Dell",
+     "text": "Baute mit 19 Computer im Studentenzimmer.",
+     "wiki": "Michael Dell",
+     "profi": "Profitierte zuletzt stark vom Bedarf an KI-Servern."
+    },
+    {
+     "id": "amancio-ortega",
+     "titel": "Amancio Ortega",
+     "unten": "Zara",
+     "text": "Ende 2026 der reichste Mensch außerhalb der USA.",
+     "wiki": "Amancio Ortega",
+     "profi": "Begann mit 13 als Laufbursche in einem Hemdenladen."
+    },
+    {
+     "id": "mansa-musa",
+     "titel": "Mansa Musa",
+     "unten": "Mali, 14. Jh.",
+     "text": "Gilt oft als reichster Mensch der Geschichte.",
+     "wiki": "Mansa Musa",
+     "profi": "Auf seiner Pilgerreise soll er in Kairo so viel Gold verschenkt haben, dass der Preis fiel."
+    }
+   ]
+  }
+ ]
+}

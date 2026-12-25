@@ -14,6 +14,9 @@ Fehlende Bilder neu auflisten: dasselbe mit `--medien > MEDIEN.md`
 | `debatten/<id>.json` | Mindestens drei Argumente je Seite, `konter` nennt das stärkste Gegenargument |
 | `lieder.json` | Lied, Interpret, worum es geht, Kennung im Apple-Katalog |
 | `partien.json` | Schachpartien zum Nachspielen |
+| `kataloge/<id>.json` | Nachschlagewerk mit Gruppen und kurzen Einträgen, `profi` ist der tiefere Text |
+| `fachbegriffe.json` | Fachbegriffe je Kurs |
+| `profi.json` | Profi-Text je Thema |
 
 Bilder: `Assets/Bilder/<id>.jpg` oder `.png`. Sie erscheinen dann automatisch oben auf der Seite.
 
@@ -29,4 +32,5 @@ Bilder: `Assets/Bilder/<id>.jpg` oder `.png`. Sie erscheinen dann automatisch ob
 - Politik und Konflikte: jede Seite so darstellen, dass ihre Anhänger zustimmen würden. Keine Gewaltbilder.
 - Verschwörungen nie ohne Widerlegung. Nicht verurteilte Personen nicht als schuldig nennen.
 - Waffen: Geschichte, Bauart, Erkennen und Recht wie im Museum. Keine Anleitungen zum Bauen, Umbauen oder Beschaffen. Opfer und Folgen mitnennen.
-- Alkohol und Tabak: Risiken immer dabei.
+- Alkohol, Tabak, Drogen, Doping, Medikamente: Wirkung, Beleglage, Risiko und Rechtslage. Keine Dosierungen, keine Bezugsquellen, keine Herstellung.
+- Aussehen und Körper: nichts empfehlen, was verletzt oder hungern lässt.

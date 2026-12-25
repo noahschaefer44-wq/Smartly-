@@ -1,0 +1,223 @@
+{
+ "id": "philosophen",
+ "bereich": "kunst",
+ "titel": "Philosophen",
+ "slimely": "menschen",
+ "gruppen": [
+  {
+   "titel": "Antike",
+   "eintraege": [
+    {
+     "id": "heraklit",
+     "titel": "Heraklit",
+     "unten": "um 500 v. Chr.",
+     "text": "Alles fließt. Man steigt nie zweimal in denselben Fluss.",
+     "wiki": "Heraklit",
+     "profi": "Einheit entsteht aus Gegensätzen, geordnet durch den Logos."
+    },
+    {
+     "id": "platon",
+     "titel": "Platon",
+     "unten": "428 bis 348 v. Chr.",
+     "text": "Hinter den Dingen stehen vollkommene Ideen. Bekannt ist sein Höhlengleichnis.",
+     "wiki": "Platon",
+     "profi": "Staatsideal: Philosophen sollen herrschen. Popper sah darin einen Vorläufer totalitären Denkens."
+    },
+    {
+     "id": "aristoteles",
+     "titel": "Aristoteles",
+     "unten": "384 bis 322 v. Chr.",
+     "text": "Er ordnete fast alles Wissen seiner Zeit und erfand die formale Logik.",
+     "wiki": "Aristoteles",
+     "profi": "Tugend ist die Mitte zwischen zwei Extremen, etwa Mut zwischen Feigheit und Tollkühnheit."
+    },
+    {
+     "id": "epikur",
+     "titel": "Epikur",
+     "unten": "341 bis 270 v. Chr.",
+     "text": "Glück ist vor allem die Abwesenheit von Schmerz und Angst.",
+     "wiki": "Epikur",
+     "profi": "Der Tod geht uns nichts an: Solange wir sind, ist er nicht da."
+    },
+    {
+     "id": "diogenes",
+     "titel": "Diogenes",
+     "unten": "4. Jh. v. Chr.",
+     "text": "Lebte in einem Fass und bat Alexander den Großen nur, ihm aus der Sonne zu gehen.",
+     "wiki": "Diogenes von Sinope",
+     "profi": "Die Kyniker wollten zeigen, wie wenig man wirklich braucht."
+    },
+    {
+     "id": "konfuzius",
+     "titel": "Konfuzius",
+     "unten": "551 bis 479 v. Chr.",
+     "text": "Gute Ordnung entsteht durch Vorbild, Respekt und Pflichten.",
+     "wiki": "Konfuzius",
+     "profi": "Er formulierte die Goldene Regel lange vor der Aufklärung."
+    }
+   ]
+  },
+  {
+   "titel": "Neuzeit",
+   "eintraege": [
+    {
+     "id": "descartes",
+     "titel": "Descartes",
+     "unten": "1596 bis 1650",
+     "text": "Ich denke, also bin ich: das Einzige, woran er nicht zweifeln konnte.",
+     "wiki": "René Descartes",
+     "profi": "Er trennte Geist und Körper. Wie beide zusammenwirken, ist als Leib-Seele-Problem offen."
+    },
+    {
+     "id": "spinoza",
+     "titel": "Spinoza",
+     "unten": "1632 bis 1677",
+     "text": "Gott und Natur sind dasselbe.",
+     "wiki": "Baruch de Spinoza",
+     "profi": "Wurde mit 23 aus der jüdischen Gemeinde ausgeschlossen und schliff Linsen."
+    },
+    {
+     "id": "hobbes",
+     "titel": "Hobbes",
+     "unten": "1588 bis 1679",
+     "text": "Ohne Staat lebt der Mensch im Krieg aller gegen alle.",
+     "wiki": "Thomas Hobbes",
+     "profi": "Im Leviathan geben alle Macht ab und bekommen dafür Sicherheit."
+    },
+    {
+     "id": "locke",
+     "titel": "Locke",
+     "unten": "1632 bis 1704",
+     "text": "Leben, Freiheit und Eigentum gehören dem Menschen von Natur aus.",
+     "wiki": "John Locke",
+     "profi": "Prägte die Unabhängigkeitserklärung der USA."
+    },
+    {
+     "id": "hume",
+     "titel": "Hume",
+     "unten": "1711 bis 1776",
+     "text": "Dass die Sonne morgen aufgeht, ist Gewohnheit, kein Beweis.",
+     "wiki": "David Hume",
+     "profi": "Aus dem, was ist, folgt nicht, was sein soll. Das heißt Humes Gesetz."
+    },
+    {
+     "id": "rousseau",
+     "titel": "Rousseau",
+     "unten": "1712 bis 1778",
+     "text": "Der Mensch ist von Natur aus gut, die Gesellschaft verdirbt ihn.",
+     "wiki": "Jean-Jacques Rousseau",
+     "profi": "Schrieb ein berühmtes Erziehungsbuch und gab seine eigenen Kinder ins Findelhaus."
+    },
+    {
+     "id": "mill",
+     "titel": "Mill",
+     "unten": "1806 bis 1873",
+     "text": "Jeder darf tun, was er will, solange er anderen nicht schadet.",
+     "wiki": "John Stuart Mill",
+     "profi": "Utilitarismus: Richtig ist, was das meiste Glück bringt. Kritiker fragen nach den Rechten Einzelner."
+    },
+    {
+     "id": "hegel",
+     "titel": "Hegel",
+     "unten": "1770 bis 1831",
+     "text": "Geschichte entwickelt sich durch Widersprüche, die in etwas Höherem aufgehen.",
+     "wiki": "Georg Wilhelm Friedrich Hegel",
+     "profi": "Das Schema These, Antithese, Synthese hat er selbst so kaum benutzt."
+    },
+    {
+     "id": "schopenhauer",
+     "titel": "Schopenhauer",
+     "unten": "1788 bis 1860",
+     "text": "Hinter allem steckt ein blinder Wille, der nie satt wird.",
+     "wiki": "Arthur Schopenhauer",
+     "profi": "Sein Text über Eristik sammelt 38 Kunstgriffe, um recht zu behalten."
+    },
+    {
+     "id": "kierkegaard",
+     "titel": "Kierkegaard",
+     "unten": "1813 bis 1855",
+     "text": "Man versteht das Leben rückwärts, muss es aber vorwärts leben.",
+     "wiki": "Søren Kierkegaard",
+     "profi": "Gilt als Vater des Existenzialismus."
+    }
+   ]
+  },
+  {
+   "titel": "20. Jahrhundert",
+   "eintraege": [
+    {
+     "id": "wittgenstein",
+     "titel": "Wittgenstein",
+     "unten": "1889 bis 1951",
+     "text": "Die Grenzen meiner Sprache bedeuten die Grenzen meiner Welt.",
+     "wiki": "Ludwig Wittgenstein",
+     "profi": "Widerlegte später seine eigene frühe Theorie: Bedeutung ist Gebrauch."
+    },
+    {
+     "id": "heidegger",
+     "titel": "Heidegger",
+     "unten": "1889 bis 1976",
+     "text": "Wer ernst nimmt, dass er stirbt, lebt eigentlicher.",
+     "wiki": "Martin Heidegger",
+     "profi": "Hauptwerk Sein und Zeit. Seine NSDAP-Mitgliedschaft belastet sein Werk bis heute."
+    },
+    {
+     "id": "sartre",
+     "titel": "Sartre",
+     "unten": "1905 bis 1980",
+     "text": "Der Mensch ist zur Freiheit verurteilt.",
+     "wiki": "Jean-Paul Sartre",
+     "profi": "Existenz geht der Essenz voraus: Wir sind zuerst da und machen uns dann selbst."
+    },
+    {
+     "id": "camus",
+     "titel": "Camus",
+     "unten": "1913 bis 1960",
+     "text": "Das Leben hat keinen Sinn, und trotzdem kann man glücklich sein.",
+     "wiki": "Albert Camus",
+     "profi": "Man muss sich Sisyphos als glücklichen Menschen vorstellen."
+    },
+    {
+     "id": "simone-de-beauvoir",
+     "titel": "Simone de Beauvoir",
+     "unten": "1908 bis 1986",
+     "text": "Man kommt nicht als Frau zur Welt, man wird es.",
+     "wiki": "Simone de Beauvoir",
+     "profi": "Das andere Geschlecht von 1949 wurde zur Grundlage des modernen Feminismus."
+    },
+    {
+     "id": "hannah-arendt",
+     "titel": "Hannah Arendt",
+     "unten": "1906 bis 1975",
+     "text": "Prägte den Ausdruck von der Banalität des Bösen.",
+     "wiki": "Hannah Arendt",
+     "profi": "Gemeint war nicht, dass das Böse harmlos ist, sondern dass es durch Gedankenlosigkeit entsteht."
+    },
+    {
+     "id": "popper",
+     "titel": "Popper",
+     "unten": "1902 bis 1994",
+     "text": "Eine Theorie ist nur wissenschaftlich, wenn man sie widerlegen könnte.",
+     "wiki": "Karl Popper",
+     "profi": "Paradox der Toleranz: Grenzenlose Toleranz gegenüber Intoleranten schafft Toleranz ab."
+    },
+    {
+     "id": "rawls",
+     "titel": "Rawls",
+     "unten": "1921 bis 2002",
+     "text": "Denk dir eine Gesellschaft aus, ohne zu wissen, wer du darin bist.",
+     "wiki": "John Rawls",
+     "profi": "Dieser Schleier des Nichtwissens soll faire Regeln liefern. Nozick hielt mit Freiheit und Eigentum dagegen."
+    },
+    {
+     "id": "foucault",
+     "titel": "Foucault",
+     "unten": "1926 bis 1984",
+     "text": "Macht steckt nicht nur im Staat, sondern in Schulen, Kliniken und Normen.",
+     "wiki": "Michel Foucault",
+     "profi": "Bild dafür ist das Panopticon: Wer sich beobachtet fühlt, kontrolliert sich selbst."
+    }
+   ]
+  }
+ ]
+}

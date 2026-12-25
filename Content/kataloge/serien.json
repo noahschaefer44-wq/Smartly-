@@ -1,0 +1,226 @@
+{
+ "id": "serien",
+ "bereich": "kunst",
+ "titel": "Serien",
+ "slimely": "kunst",
+ "gruppen": [
+  {
+   "titel": "Bekannt",
+   "eintraege": [
+    {
+     "id": "breaking-bad",
+     "titel": "Breaking Bad",
+     "unten": "2008, USA",
+     "text": "Ein Chemielehrer wird zum Drogenproduzenten.",
+     "wiki": "Breaking Bad",
+     "profi": "Jede Farbe der Kleidung ist geplant."
+    },
+    {
+     "id": "die-sopranos",
+     "titel": "Die Sopranos",
+     "unten": "1999, USA",
+     "text": "Ein Mafiaboss geht zur Therapie.",
+     "wiki": "Die Sopranos",
+     "profi": "Das abrupte Ende spaltet Fans bis heute."
+    },
+    {
+     "id": "the-wire",
+     "titel": "The Wire",
+     "unten": "2002, USA",
+     "text": "Baltimore aus Sicht von Polizei, Dealern, Hafen, Schule und Presse.",
+     "wiki": "The Wire",
+     "profi": "Der Autor war Polizeireporter."
+    },
+    {
+     "id": "game-of-thrones",
+     "titel": "Game of Thrones",
+     "unten": "2011, USA",
+     "text": "Adelshäuser kämpfen um einen Thron.",
+     "wiki": "Game of Thrones",
+     "profi": "Die Rote Hochzeit hat ein echtes Vorbild in Schottland."
+    },
+    {
+     "id": "better-call-saul",
+     "titel": "Better Call Saul",
+     "unten": "2015, USA",
+     "text": "Wie aus einem kleinen Anwalt Saul Goodman wurde.",
+     "wiki": "Better Call Saul",
+     "profi": "Über 50 Emmy-Nominierungen, kein einziger Sieg."
+    },
+    {
+     "id": "sherlock",
+     "titel": "Sherlock",
+     "unten": "2010, Großbritannien",
+     "text": "Sherlock Holmes im heutigen London.",
+     "wiki": "Sherlock (Fernsehserie)",
+     "profi": "Jede Folge ist so lang wie ein Film."
+    },
+    {
+     "id": "chernobyl",
+     "titel": "Chernobyl",
+     "unten": "2019, USA und Großbritannien",
+     "text": "Fünf Folgen über die Katastrophe von 1986.",
+     "wiki": "Chernobyl (Fernsehserie)",
+     "profi": "Einige Figuren stehen für viele echte Wissenschaftler."
+    },
+    {
+     "id": "peaky-blinders",
+     "titel": "Peaky Blinders",
+     "unten": "2013, Großbritannien",
+     "text": "Eine Bande im Birmingham der 1920er.",
+     "wiki": "Peaky Blinders – Gangs of Birmingham",
+     "profi": "Es gab sie wirklich, aber früher und kleiner."
+    },
+    {
+     "id": "black-mirror",
+     "titel": "Black Mirror",
+     "unten": "2011, Großbritannien",
+     "text": "Jede Folge ein neuer Albtraum über Technik.",
+     "wiki": "Black Mirror",
+     "profi": "Der Titel meint den schwarzen, ausgeschalteten Bildschirm."
+    },
+    {
+     "id": "squid-game",
+     "titel": "Squid Game",
+     "unten": "2021, Südkorea",
+     "text": "Verschuldete spielen Kinderspiele auf Leben und Tod.",
+     "wiki": "Squid Game",
+     "profi": "Der Autor bekam zehn Jahre lang nur Absagen."
+    }
+   ]
+  },
+  {
+   "titel": "Weniger bekannt",
+   "eintraege": [
+    {
+     "id": "dark",
+     "titel": "Dark",
+     "unten": "2017, Deutschland",
+     "text": "Ein verschwundener Junge und ein Atomkraftwerk führen durch die Zeit.",
+     "wiki": "Dark (Fernsehserie)",
+     "profi": "Der Stammbaum ist so verworren, dass Netflix eine eigene Hilfsseite baute."
+    },
+    {
+     "id": "mr-robot",
+     "titel": "Mr. Robot",
+     "unten": "2015, USA",
+     "text": "Ein Hacker will einen Konzern stürzen.",
+     "wiki": "Mr. Robot",
+     "profi": "Die gezeigten Hacks sind ungewöhnlich realistisch."
+    },
+    {
+     "id": "severance",
+     "titel": "Severance",
+     "unten": "2022, USA",
+     "text": "Angestellte trennen ihr Gedächtnis in Arbeit und Privatleben.",
+     "wiki": "Severance (Fernsehserie)",
+     "profi": "Regie führt oft Ben Stiller."
+    },
+    {
+     "id": "utopia",
+     "titel": "Utopia",
+     "unten": "2013, Großbritannien",
+     "text": "Fans eines Comics geraten in eine echte Verschwörung.",
+     "wiki": "Utopia (britische Fernsehserie)",
+     "profi": "Auffällig durch knallige Farben und Musik."
+    },
+    {
+     "id": "fleabag",
+     "titel": "Fleabag",
+     "unten": "2016, Großbritannien",
+     "text": "Eine Londonerin redet ständig mit dem Publikum.",
+     "wiki": "Fleabag",
+     "profi": "Entstand aus einem Ein-Personen-Theaterstück."
+    },
+    {
+     "id": "succession",
+     "titel": "Succession",
+     "unten": "2018, USA",
+     "text": "Die Kinder eines Medienmoguls kämpfen um die Nachfolge.",
+     "wiki": "Succession (Fernsehserie)",
+     "profi": "Lose angelehnt an echte Medienfamilien."
+    },
+    {
+     "id": "mindhunter",
+     "titel": "Mindhunter",
+     "unten": "2017, USA",
+     "text": "Zwei FBI-Leute befragen Serienmörder und erfinden das Profiling.",
+     "wiki": "Mindhunter (Fernsehserie)",
+     "profi": "Beruht auf dem Buch von John Douglas."
+    },
+    {
+     "id": "4-blocks",
+     "titel": "4 Blocks",
+     "unten": "2017, Deutschland",
+     "text": "Ein Clan in Berlin-Neukölln.",
+     "wiki": "4 Blocks",
+     "profi": "Machte deutsche Gangsterserien international bekannt."
+    },
+    {
+     "id": "der-tatortreiniger",
+     "titel": "Der Tatortreiniger",
+     "unten": "2011, Deutschland",
+     "text": "Schotty putzt, wo andere gestorben sind, und kommt ins Gespräch.",
+     "wiki": "Der Tatortreiniger",
+     "profi": "Der NDR versteckte die erste Staffel zuerst im Nachtprogramm."
+    },
+    {
+     "id": "babylon-berlin",
+     "titel": "Babylon Berlin",
+     "unten": "2017, Deutschland",
+     "text": "Ein Kommissar im Berlin von 1929.",
+     "wiki": "Babylon Berlin",
+     "profi": "War beim Start die teuerste deutsche Serie."
+    },
+    {
+     "id": "haus-des-geldes",
+     "titel": "Haus des Geldes",
+     "unten": "2017, Spanien",
+     "text": "Der Überfall auf die Banknotendruckerei.",
+     "wiki": "Haus des Geldes",
+     "profi": "In Spanien schon abgesetzt, bevor Netflix sie weltberühmt machte."
+    },
+    {
+     "id": "bojack-horseman",
+     "titel": "Bojack Horseman",
+     "unten": "2014, USA",
+     "text": "Ein abgehalfterter Serienstar mit Pferdekopf.",
+     "wiki": "BoJack Horseman",
+     "profi": "Beginnt albern und wird eine der ernstesten Serien über Depression."
+    },
+    {
+     "id": "death-note",
+     "titel": "Death Note",
+     "unten": "2006, Japan",
+     "text": "Ein Schüler findet ein Heft, das tötet.",
+     "wiki": "Death Note",
+     "profi": "Reines Gedankenduell zwischen zwei Genies."
+    },
+    {
+     "id": "monster",
+     "titel": "Monster",
+     "unten": "2004, Japan",
+     "text": "Ein Arzt rettet ein Kind, das zum Mörder wird.",
+     "wiki": "Monster (Manga)",
+     "profi": "Spielt größtenteils in Deutschland."
+    },
+    {
+     "id": "attack-on-titan",
+     "titel": "Attack on Titan",
+     "unten": "2013, Japan",
+     "text": "Menschen leben hinter Mauern, draußen warten Riesen.",
+     "wiki": "Attack on Titan",
+     "profi": "Fans fühlen sich bei den Mauern an Nördlingen erinnert, eine Stadt nahe Augsburg."
+    },
+    {
+     "id": "over-the-garden-wall",
+     "titel": "Over the Garden Wall",
+     "unten": "2014, USA",
+     "text": "Zwei Brüder verlaufen sich in einem seltsamen Wald.",
+     "wiki": "Hinter der Gartenmauer",
+     "profi": "Nur rund 110 Minuten insgesamt, perfekt für den Herbst."
+    }
+   ]
+  }
+ ]
+}

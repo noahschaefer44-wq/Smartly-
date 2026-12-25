@@ -1,0 +1,188 @@
+{
+ "id": "rechte",
+ "bereich": "deutschland",
+ "titel": "Rechte, die man kennen sollte",
+ "slimely": "geschichte",
+ "gruppen": [
+  {
+   "titel": "Polizei und Straße",
+   "eintraege": [
+    {
+     "id": "ausweis",
+     "titel": "Ausweis",
+     "unten": "Alltag",
+     "text": "Du musst einen besitzen, aber nicht immer dabeihaben.",
+     "wiki": "Personalausweis (Deutschland)",
+     "profi": "Ab 16 gilt die Ausweispflicht. Bei berechtigtem Anlass darf die Polizei deine Identität feststellen."
+    },
+    {
+     "id": "schweigen",
+     "titel": "Schweigen",
+     "unten": "Als Beschuldigter",
+     "text": "Du musst nur Angaben zur Person machen und darfst zur Sache schweigen.",
+     "wiki": "Aussageverweigerungsrecht",
+     "profi": "Niemand muss sich selbst belasten. Schweigen darf nicht gegen dich ausgelegt werden."
+    },
+    {
+     "id": "polizei-filmen",
+     "titel": "Polizei filmen",
+     "unten": "Umstritten",
+     "text": "Bilder sind oft erlaubt, der Ton kann strafbar sein.",
+     "wiki": "Verletzung der Vertraulichkeit des Wortes",
+     "profi": "Gerichte streiten, ob Paragraf 201 StGB bei öffentlichen Einsätzen gilt."
+    },
+    {
+     "id": "jedermann-festnahme",
+     "titel": "Jedermann-Festnahme",
+     "unten": "Auf frischer Tat",
+     "text": "Jeder darf einen Täter festhalten, bis die Polizei kommt.",
+     "wiki": "Vorläufige Festnahme",
+     "profi": "Paragraf 127 StPO. Die Gewalt muss verhältnismäßig bleiben."
+    },
+    {
+     "id": "notwehr",
+     "titel": "Notwehr",
+     "unten": "Verteidigung",
+     "text": "Man darf einen gegenwärtigen Angriff abwehren, mit dem mildesten sicheren Mittel.",
+     "wiki": "Notwehr (Deutschland)",
+     "profi": "Paragraf 32 StGB. Wer nachtritt, wenn der Angriff vorbei ist, macht sich strafbar."
+    },
+    {
+     "id": "hilfe-leisten",
+     "titel": "Hilfe leisten",
+     "unten": "Pflicht",
+     "text": "Wer bei Unglück nicht hilft, obwohl es zumutbar ist, macht sich strafbar.",
+     "wiki": "Unterlassene Hilfeleistung",
+     "profi": "Paragraf 323c StGB. Den Notruf 112 wählen zählt schon als Hilfe."
+    }
+   ]
+  },
+  {
+   "titel": "Einkaufen",
+   "eintraege": [
+    {
+     "id": "widerruf",
+     "titel": "Widerruf",
+     "unten": "Onlinekauf",
+     "text": "14 Tage zurückgeben ohne Grund.",
+     "wiki": "Widerrufsrecht",
+     "profi": "Gilt EU-weit, nicht im Laden und nicht bei Maßanfertigung."
+    },
+    {
+     "id": "gewaehrleistung",
+     "titel": "Gewährleistung",
+     "unten": "Zwei Jahre",
+     "text": "Der Verkäufer haftet für Mängel, die schon da waren.",
+     "wiki": "Gewährleistung",
+     "profi": "Im ersten Jahr muss der Händler beweisen, dass die Ware in Ordnung war. Garantie ist etwas anderes und freiwillig."
+    },
+    {
+     "id": "umtausch",
+     "titel": "Umtausch",
+     "unten": "Kulanz",
+     "text": "Im Laden gibt es kein Recht auf Umtausch, nur weil es nicht gefällt.",
+     "wiki": "Umtausch",
+     "profi": "Fast alle Händler machen es trotzdem freiwillig."
+    },
+    {
+     "id": "preis-an-der-kasse",
+     "titel": "Preis an der Kasse",
+     "unten": "Irrtum",
+     "text": "Das Preisschild ist nur eine Einladung, kein bindendes Angebot.",
+     "wiki": "Invitatio ad offerendum",
+     "profi": "Juristisch heißt das invitatio ad offerendum. Bewusst falsche Schilder sind aber unzulässig."
+    }
+   ]
+  },
+  {
+   "titel": "Arbeit und Wohnen",
+   "eintraege": [
+    {
+     "id": "mindestlohn",
+     "titel": "Mindestlohn",
+     "unten": "Fast alle",
+     "text": "Gilt für fast alle Arbeitnehmer, Azubis haben eine eigene Mindestvergütung.",
+     "wiki": "Mindestlohngesetz (Deutschland)",
+     "profi": "Den Betrag legt eine Kommission regelmäßig neu fest."
+    },
+    {
+     "id": "urlaub",
+     "titel": "Urlaub",
+     "unten": "Mindestens vier Wochen",
+     "text": "Bei einer Fünftagewoche sind es 20 Tage.",
+     "wiki": "Bundesurlaubsgesetz",
+     "profi": "Wer im Urlaub krank wird, bekommt die Tage mit Attest zurück."
+    },
+    {
+     "id": "zeugnis",
+     "titel": "Zeugnis",
+     "unten": "Anspruch",
+     "text": "Am Ende steht dir ein wohlwollendes Zeugnis zu.",
+     "wiki": "Arbeitszeugnis",
+     "profi": "Stets zu unserer vollsten Zufriedenheit ist eine Eins, zu unserer Zufriedenheit eine Vier."
+    },
+    {
+     "id": "kuendigung-der-wohnung",
+     "titel": "Kündigung der Wohnung",
+     "unten": "Drei Monate",
+     "text": "Mieter können ohne Grund kündigen, Vermieter nur mit berechtigtem Interesse.",
+     "wiki": "Kündigung (Mietvertrag)",
+     "profi": "Für Vermieter verlängert sich die Frist nach fünf und acht Jahren."
+    },
+    {
+     "id": "vermieter-in-der-wohnung",
+     "titel": "Vermieter in der Wohnung",
+     "unten": "Nur mit Anlass",
+     "text": "Er darf nicht einfach hinein und keinen Schlüssel behalten.",
+     "wiki": "Hausrecht",
+     "profi": "Ein allgemeines Besichtigungsrecht ohne Grund gibt es nicht."
+    }
+   ]
+  },
+  {
+   "titel": "EU und Daten",
+   "eintraege": [
+    {
+     "id": "auskunft-ueber-daten",
+     "titel": "Auskunft über Daten",
+     "unten": "DSGVO",
+     "text": "Jede Firma muss dir sagen, was sie über dich speichert.",
+     "wiki": "Datenschutz-Grundverordnung",
+     "profi": "Artikel 15, in der Regel innerhalb eines Monats und kostenlos."
+    },
+    {
+     "id": "loeschen-lassen",
+     "titel": "Löschen lassen",
+     "unten": "DSGVO",
+     "text": "Du kannst verlangen, dass Daten gelöscht werden.",
+     "wiki": "Recht auf Vergessenwerden",
+     "profi": "Artikel 17, das Recht auf Vergessenwerden. Gesetzliche Aufbewahrungspflichten gehen vor."
+    },
+    {
+     "id": "flug-verspaetet",
+     "titel": "Flug verspätet",
+     "unten": "Bis zu 600 Euro",
+     "text": "Bei mehr als drei Stunden Verspätung steht dir oft Geld zu.",
+     "wiki": "Verordnung (EG) Nr. 261/2004",
+     "profi": "EU-Verordnung 261 von 2004. Außergewöhnliche Umstände wie Unwetter sind ausgenommen. An den Regeln wird in der EU gearbeitet."
+    },
+    {
+     "id": "roaming",
+     "titel": "Roaming",
+     "unten": "In der EU",
+     "text": "Dein Handytarif gilt im EU-Ausland ohne Aufpreis.",
+     "wiki": "Roaming",
+     "profi": "Gilt nicht in der Schweiz und seit dem Brexit nicht automatisch in Großbritannien."
+    },
+    {
+     "id": "eigenes-bild",
+     "titel": "Eigenes Bild",
+     "unten": "Fotos",
+     "text": "Andere dürfen dein Bild meist nur mit Erlaubnis veröffentlichen.",
+     "wiki": "Recht am eigenen Bild (Deutschland)",
+     "profi": "Ausnahmen: Versammlungen, Beiwerk und Personen der Zeitgeschichte, Paragraf 23 KunstUrhG."
+    }
+   ]
+  }
+ ]
+}

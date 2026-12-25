@@ -19,6 +19,7 @@ do {
     }
     let fehler = Pruefung.fehler(inhalte)
     print("\(inhalte.bereiche.count) Bereiche, \(inhalte.bereiche.flatMap(\.kurse).count) Kurse, \(inhalte.themen.count) Themen, \(inhalte.spruenge.count) Denksprünge, \(inhalte.debatten.count) Debatten")
+    print("\(inhalte.kataloge.count) Kataloge mit \(inhalte.kataloge.flatMap(\.eintraege).count) Einträgen, \(inhalte.begriffe.values.joined().count) Fachbegriffe, \(inhalte.profi.count) Profi-Texte")
     print("\(inhalte.seiten.count) ausgeschriebene Seiten, \(offen.count) Themen noch ohne Bild")
     fehler.forEach { print("Fehler: \($0)") }
     exit(fehler.isEmpty ? 0 : 1)

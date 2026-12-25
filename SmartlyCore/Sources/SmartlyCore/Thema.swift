@@ -117,12 +117,7 @@ public struct Thema: Codable, Identifiable, Hashable, Sendable {
     public let wiki: String
     public let werkzeug: Werkzeug?
 
-    public var wikiURL: URL? {
-        let englisch = wiki.hasPrefix("en:")
-        var teile = URLComponents(string: "https://\(englisch ? "en" : "de").wikipedia.org")
-        teile?.path = "/wiki/" + (englisch ? String(wiki.dropFirst(3)) : wiki).replacingOccurrences(of: " ", with: "_")
-        return teile?.url
-    }
+    public var wikiURL: URL? { Weiterlesen.wikipedia(wiki) }
 
     /// Frage als Schritt, damit Quiz und Wiederholung dieselbe Aufgabe zeigen.
     public var aufgabe: Schritt {
@@ -134,6 +129,71 @@ public struct Punkt: Codable, Hashable, Sendable {
     public let titel: String
     public let text: String
     public let thema: String?
+}
+
+/// Wie tief eine Seite geht. Gilt in der ganzen App.
+public enum Stufe: String, CaseIterable, Sendable {
+    case einstieg, mittel, profi
+    public var name: String { ["Einstieg", "Mittel", "Profi"][Self.allCases.firstIndex(of: self)!] }
+
+    public func zeigt(_ a: Abschnitt) -> Bool {
+        switch a {
+        case .steckbrief, .unbekannt, .geschichte, .verwandt: true
+        case .zeitstrahl, .varianten, .wertung: self != .einstieg
+        case .aufbau: self == .profi
+        }
+    }
+}
+
+/// Nachschlagewerk mit vielen kurzen Einträgen, zum Beispiel 100 Unternehmen.
+public struct Katalog: Codable, Identifiable, Hashable, Sendable {
+    public struct Gruppe: Codable, Hashable, Sendable {
+        public let titel: String
+        public let eintraege: [Eintrag]
+    }
+    public struct Eintrag: Codable, Hashable, Identifiable, Sendable {
+        public let id: String
+        public let titel: String
+        public let unten: String
+        public let text: String
+        public let profi: String?
+        public let wiki: String
+        /// Erscheinungsjahr, falls die zweite Zeile damit beginnt
+        public var jahr: Int? { Int(unten.prefix(4)) }
+    }
+    public let id: String
+    public let bereich: String
+    public let titel: String
+    public let slimely: String
+    public let gruppen: [Gruppe]
+    public var eintraege: [Eintrag] { gruppen.flatMap(\.eintraege) }
+    public var hatPoster: Bool { id == "filme" || id == "serien" }
+}
+
+public struct Fund: Hashable, Identifiable, Sendable {
+    public let katalog: Katalog
+    public let eintrag: Katalog.Eintrag
+    public var id: String { katalog.id + "/" + eintrag.id }
+}
+
+public enum Weiterlesen {
+    /// Springt direkt zum Artikel. Heißt er etwas anders, zeigt Wikipedia die passende Suche statt eines Fehlers.
+    public static func wikipedia(_ titel: String) -> URL? {
+        let englisch = titel.hasPrefix("en:")
+        return adresse("https://\(englisch ? "en" : "de").wikipedia.org/w/index.php", ["search": englisch ? String(titel.dropFirst(3)) : titel, "go": "Go"])
+    }
+
+    public static func englisch(_ titel: String) -> URL? { adresse("https://en.wikipedia.org/w/index.php", ["search": titel]) }
+    public static func video(_ titel: String) -> URL? { adresse("https://www.youtube.com/results", ["search_query": titel]) }
+
+    static func adresse(_ basis: String, _ werte: [String: String]) -> URL? {
+        var c = URLComponents(string: basis)
+        c?.queryItems = werte.sorted { $0.key < $1.key }.map { .init(name: $0.key, value: $0.value) }
+        // Ein Plus im Titel würde sonst als Leerzeichen gelesen.
+        let anfrage = c?.percentEncodedQuery?.replacingOccurrences(of: "+", with: "%2B")
+        c?.percentEncodedQuery = anfrage
+        return c?.url
+    }
 }
 
 public struct Zusatzfrage: Codable, Hashable, Sendable {
@@ -213,6 +273,11 @@ public struct Inhalte: Sendable {
     public let europa: Europakarte
     public let motorTeile: [String: String]
     public let modelle: [String: Automodell]
+    public let kataloge: [Katalog]
+    /// Fachbegriffe je Kurs-id
+    public let begriffe: [String: [Punkt]]
+    /// Vertiefter Text je Thema-id
+    public let profi: [String: String]
     public let themen: [Thema]
     private let nachId: [String: Thema]
     private let ort: [String: (Bereich, Kurs)]
@@ -241,11 +306,15 @@ public struct Inhalte: Sendable {
             partien: try datei([Partie].self, "partien.json"),
             europa: try datei(Europakarte.self, "europa.json"),
             motorTeile: try datei([String: String].self, "motor-teile.json"),
-            modelle: try datei([String: Automodell].self, "modelle-herkunft.json"))
+            modelle: try datei([String: Automodell].self, "modelle-herkunft.json"),
+            kataloge: try alle(Katalog.self, "kataloge"),
+            begriffe: try datei([String: [Punkt]].self, "fachbegriffe.json"),
+            profi: try datei([String: String].self, "profi.json"))
     }
 
     private init(bereiche: [Bereich], spruenge: [Sprung], vertiefungen: [Vertiefung], seiten: [Seite], debatten: [Debatte], lieder: [Lied],
-                 partien: [Partie], europa: Europakarte, motorTeile: [String: String], modelle: [String: Automodell]) {
+                 partien: [Partie], europa: Europakarte, motorTeile: [String: String], modelle: [String: Automodell],
+                 kataloge: [Katalog], begriffe: [String: [Punkt]], profi: [String: String]) {
         self.bereiche = bereiche
         self.spruenge = spruenge
         self.vertiefungen = Dictionary(vertiefungen.map { ($0.id, $0) }) { a, _ in a }
@@ -256,6 +325,9 @@ public struct Inhalte: Sendable {
         self.europa = europa
         self.motorTeile = motorTeile
         self.modelle = modelle
+        self.kataloge = kataloge
+        self.begriffe = begriffe
+        self.profi = profi
         themen = bereiche.flatMap { $0.kurse.flatMap(\.themen) }
         nachId = Dictionary(themen.map { ($0.id, $0) }) { a, _ in a }
         var wo: [String: (Bereich, Kurs)] = [:]
@@ -266,7 +338,7 @@ public struct Inhalte: Sendable {
 
     /// Platzhalter, bis die App die echten Inhalte geladen hat.
     public static let leer = Inhalte(bereiche: [], spruenge: [], vertiefungen: [], seiten: [], debatten: [], lieder: [], partien: [],
-                                     europa: .init(breite: 1, hoehe: 1, stand: "", laender: []), motorTeile: [:], modelle: [:])
+                                     europa: .init(breite: 1, hoehe: 1, stand: "", laender: []), motorTeile: [:], modelle: [:], kataloge: [], begriffe: [:], profi: [:])
 
     public func thema(_ id: String) -> Thema? { nachId[id] }
     public func bereich(von id: String) -> Bereich? { ort[id]?.0 }
@@ -305,6 +377,16 @@ public struct Inhalte: Sendable {
         }
         return themen.enumerated().compactMap { i, t in rang(t).map { ($0, i, t) } }
             .sorted { ($0.0, $0.1) < ($1.0, $1.1) }.map(\.2)
+    }
+
+    public func kataloge(in bereich: String) -> [Katalog] { kataloge.filter { $0.bereich == bereich } }
+
+    public func sucheEintraege(_ text: String) -> [Fund] {
+        let s = Self.falte(text.trimmingCharacters(in: .whitespaces))
+        guard s.count > 1 else { return [] }
+        let alle = kataloge.flatMap { k in k.eintraege.map { Fund(katalog: k, eintrag: $0) } }
+        let imTitel = alle.filter { Self.falte($0.eintrag.titel).contains(s) }
+        return imTitel + alle.filter { !Self.falte($0.eintrag.titel).contains(s) && Self.falte($0.eintrag.text).contains(s) }
     }
 
     static func falte(_ s: String) -> String { s.folding(options: [.caseInsensitive, .diacriticInsensitive], locale: Locale(identifier: "de_DE")) }

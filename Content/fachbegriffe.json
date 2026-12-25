@@ -1,0 +1,964 @@
+{
+ "mercedes": [
+  {
+   "titel": "Baureihe",
+   "text": "interner Code wie W123"
+  },
+  {
+   "titel": "Facelift",
+   "text": "Überarbeitung mitten in der Laufzeit"
+  },
+  {
+   "titel": "Plattform",
+   "text": "gemeinsame technische Basis mehrerer Modelle"
+  }
+ ],
+ "bmw": [
+  {
+   "titel": "Reihensechszylinder",
+   "text": "sechs Zylinder hintereinander, laufruhig"
+  },
+  {
+   "titel": "Nieren",
+   "text": "die zwei Öffnungen im Grill"
+  },
+  {
+   "titel": "Hinterradantrieb",
+   "text": "Kraft an die hinteren Räder"
+  }
+ ],
+ "audi": [
+  {
+   "titel": "Allradantrieb",
+   "text": "Kraft an alle vier Räder"
+  },
+  {
+   "titel": "Konzernplattform",
+   "text": "Technik, die sich Marken teilen"
+  },
+  {
+   "titel": "Homologation",
+   "text": "Zulassung eines Autos für den Rennsport"
+  }
+ ],
+ "vw": [
+  {
+   "titel": "Boxermotor",
+   "text": "Zylinder liegen sich waagrecht gegenüber"
+  },
+  {
+   "titel": "MQB",
+   "text": "Baukasten für viele VW-Modelle"
+  },
+  {
+   "titel": "GTI",
+   "text": "sportliche Kompaktklasse mit Frontantrieb"
+  }
+ ],
+ "porsche": [
+  {
+   "titel": "Heckmotor",
+   "text": "Motor hinter der Hinterachse"
+  },
+  {
+   "titel": "Lastwechsel",
+   "text": "Gewichtsverlagerung beim Gaswegnehmen"
+  },
+  {
+   "titel": "Baureihe 992",
+   "text": "interne Nummer eines 911"
+  }
+ ],
+ "legenden": [
+  {
+   "titel": "Fließband",
+   "text": "Arbeit kommt zum Arbeiter"
+  },
+  {
+   "titel": "Duroplast",
+   "text": "Kunststoff, der nicht mehr schmilzt"
+  },
+  {
+   "titel": "Mittelmotor",
+   "text": "Motor zwischen den Achsen"
+  }
+ ],
+ "autotechnik": [
+  {
+   "titel": "Hubraum",
+   "text": "Raum, den die Kolben verdrängen"
+  },
+  {
+   "titel": "Drehmoment",
+   "text": "Kraft, mit der die Welle dreht"
+  },
+  {
+   "titel": "Klopfen",
+   "text": "zu frühe Selbstzündung"
+  },
+  {
+   "titel": "Rekuperation",
+   "text": "Bremsenergie zurückgewinnen"
+  }
+ ],
+ "maschinen": [
+  {
+   "titel": "Wirkungsgrad",
+   "text": "nutzbarer Anteil der Energie"
+  },
+  {
+   "titel": "Auftrieb",
+   "text": "Kraft nach oben am Flügel"
+  },
+  {
+   "titel": "Hemmung",
+   "text": "Taktgeber der Uhr"
+  }
+ ],
+ "digital": [
+  {
+   "titel": "Algorithmus",
+   "text": "Schritt-für-Schritt-Vorschrift"
+  },
+  {
+   "titel": "Transistor",
+   "text": "winziger Schalter"
+  },
+  {
+   "titel": "Token",
+   "text": "Wortstück für ein Sprachmodell"
+  },
+  {
+   "titel": "Blockchain",
+   "text": "verkettete, öffentliche Liste"
+  }
+ ],
+ "natur": [
+  {
+   "titel": "Halbwertszeit",
+   "text": "Zeit, bis die Hälfte zerfallen ist"
+  },
+  {
+   "titel": "Spannung",
+   "text": "Antrieb des Stroms in Volt"
+  },
+  {
+   "titel": "Selektion",
+   "text": "Auslese durch die Umwelt"
+  }
+ ],
+ "medizin": [
+  {
+   "titel": "Antikörper",
+   "text": "Abwehrstoff, der genau passt"
+  },
+  {
+   "titel": "Resistenz",
+   "text": "Mittel wirkt nicht mehr"
+  },
+  {
+   "titel": "Placebo",
+   "text": "Scheinmittel zum Vergleich"
+  }
+ ],
+ "koerper": [
+  {
+   "titel": "Synapse",
+   "text": "Kontaktstelle zweier Nervenzellen"
+  },
+  {
+   "titel": "Homöostase",
+   "text": "Gleichgewicht im Körper"
+  },
+  {
+   "titel": "ATP",
+   "text": "Energiewährung der Zelle"
+  }
+ ],
+ "erde": [
+  {
+   "titel": "Subduktion",
+   "text": "eine Platte taucht unter die andere"
+  },
+  {
+   "titel": "Magma",
+   "text": "Gestein im Inneren, außen heißt es Lava"
+  },
+  {
+   "titel": "Fossil",
+   "text": "versteinerter Rest"
+  }
+ ],
+ "weltall": [
+  {
+   "titel": "Lichtjahr",
+   "text": "Strecke, die Licht im Jahr zurücklegt"
+  },
+  {
+   "titel": "Rotverschiebung",
+   "text": "Licht wird durch Entfernen langwelliger"
+  },
+  {
+   "titel": "Zwergplanet",
+   "text": "rund, aber Bahn nicht freigeräumt"
+  }
+ ],
+ "grundlagen-geld": [
+  {
+   "titel": "Leitzins",
+   "text": "Zins der Zentralbank"
+  },
+  {
+   "titel": "Kaufkraft",
+   "text": "was man für Geld bekommt"
+  },
+  {
+   "titel": "Progression",
+   "text": "Satz steigt mit dem Einkommen"
+  },
+  {
+   "titel": "Deflation",
+   "text": "Preise fallen auf breiter Front"
+  }
+ ],
+ "anlegen": [
+  {
+   "titel": "Dividende",
+   "text": "Gewinnanteil je Aktie"
+  },
+  {
+   "titel": "Diversifikation",
+   "text": "Streuen des Risikos"
+  },
+  {
+   "titel": "Volatilität",
+   "text": "Stärke der Schwankung"
+  },
+  {
+   "titel": "Hebel",
+   "text": "Kauf mit geliehenem Geld"
+  },
+  {
+   "titel": "Annuität",
+   "text": "gleichbleibende Kreditrate"
+  }
+ ],
+ "buecher-geld": [
+  {
+   "titel": "Survivorship Bias",
+   "text": "man sieht nur die Gewinner"
+  },
+  {
+   "titel": "Cashflow",
+   "text": "was am Monatsende übrig bleibt"
+  },
+  {
+   "titel": "Anekdote",
+   "text": "Einzelfall statt Beleg"
+  }
+ ],
+ "karriere": [
+  {
+   "titel": "Monopol",
+   "text": "ein Anbieter ohne Konkurrenz"
+  },
+  {
+   "titel": "BATNA",
+   "text": "beste Alternative ohne Einigung"
+  },
+  {
+   "titel": "Anker",
+   "text": "erste Zahl, die alles prägt"
+  }
+ ],
+ "warnungen": [
+  {
+   "titel": "Ponzi",
+   "text": "alte Anleger werden mit neuem Geld bezahlt"
+  },
+  {
+   "titel": "MLM",
+   "text": "Verdienst über geworbene Leute"
+  },
+  {
+   "titel": "Exit Scam",
+   "text": "Betreiber verschwinden mit dem Geld"
+  }
+ ],
+ "schach": [
+  {
+   "titel": "Elo",
+   "text": "Zahl für die Spielstärke"
+  },
+  {
+   "titel": "Gambit",
+   "text": "Bauernopfer in der Eröffnung"
+  },
+  {
+   "titel": "Remis",
+   "text": "Unentschieden"
+  },
+  {
+   "titel": "Zugzwang",
+   "text": "jeder Zug verschlechtert"
+  }
+ ],
+ "karten": [
+  {
+   "titel": "Bluff",
+   "text": "Stärke vortäuschen"
+  },
+  {
+   "titel": "Reizen",
+   "text": "Bieten um das Spiel beim Skat"
+  },
+  {
+   "titel": "Trumpf",
+   "text": "Farbe, die sticht"
+  }
+ ],
+ "casino": [
+  {
+   "titel": "Hausvorteil",
+   "text": "Gewinnspanne der Bank"
+  },
+  {
+   "titel": "Erwartungswert",
+   "text": "Gewinn im langen Durchschnitt"
+  },
+  {
+   "titel": "Varianz",
+   "text": "Streuung ums Mittel"
+  }
+ ],
+ "sport": [
+  {
+   "titel": "Pole Position",
+   "text": "erster Startplatz"
+  },
+  {
+   "titel": "Abseits",
+   "text": "Regel zur Stellung beim Pass"
+  },
+  {
+   "titel": "Tiebreak",
+   "text": "Entscheidung bei Gleichstand"
+  }
+ ],
+ "autoren": [
+  {
+   "titel": "Prosa",
+   "text": "Text ohne Verse"
+  },
+  {
+   "titel": "Drama",
+   "text": "Text für die Bühne"
+  },
+  {
+   "titel": "Sturm und Drang",
+   "text": "Epoche des jungen Goethe"
+  },
+  {
+   "titel": "Motiv",
+   "text": "wiederkehrendes Element"
+  }
+ ],
+ "denken": [
+  {
+   "titel": "Ethik",
+   "text": "Lehre vom richtigen Handeln"
+  },
+  {
+   "titel": "Metaphysik",
+   "text": "Fragen hinter der Natur"
+  },
+  {
+   "titel": "Imperativ",
+   "text": "Gebot"
+  },
+  {
+   "titel": "Mythos",
+   "text": "erzählte Welterklärung"
+  }
+ ],
+ "musik": [
+  {
+   "titel": "Fuge",
+   "text": "Stimmen setzen nacheinander mit demselben Thema ein"
+  },
+  {
+   "titel": "Sinfonie",
+   "text": "großes Werk für Orchester"
+  },
+  {
+   "titel": "Leitmotiv",
+   "text": "Melodie für Figur oder Idee"
+  },
+  {
+   "titel": "Arie",
+   "text": "Sologesang der Oper"
+  }
+ ],
+ "popmusik": [
+  {
+   "titel": "Sample",
+   "text": "Ausschnitt einer anderen Aufnahme"
+  },
+  {
+   "titel": "Riff",
+   "text": "kurze, wiederholte Figur"
+  },
+  {
+   "titel": "Hook",
+   "text": "Stelle, die hängen bleibt"
+  },
+  {
+   "titel": "BPM",
+   "text": "Schläge pro Minute"
+  }
+ ],
+ "bilder": [
+  {
+   "titel": "Fresko",
+   "text": "Malerei auf feuchtem Putz"
+  },
+  {
+   "titel": "Zentralperspektive",
+   "text": "Linien laufen auf einen Punkt zu"
+  },
+  {
+   "titel": "Sfumato",
+   "text": "weiche Übergänge bei Leonardo"
+  }
+ ],
+ "film": [
+  {
+   "titel": "Schnitt",
+   "text": "Wechsel der Einstellung"
+  },
+  {
+   "titel": "Plansequenz",
+   "text": "lange Szene ohne Schnitt"
+  },
+  {
+   "titel": "Score",
+   "text": "Filmmusik"
+  }
+ ],
+ "religionen": [
+  {
+   "titel": "Monotheismus",
+   "text": "Glaube an einen Gott"
+  },
+  {
+   "titel": "Prophet",
+   "text": "Verkünder"
+  },
+  {
+   "titel": "Orthodox",
+   "text": "streng an der Lehre"
+  }
+ ],
+ "braeuche": [
+  {
+   "titel": "Brauchtum",
+   "text": "gelebte Tradition"
+  },
+  {
+   "titel": "Advent",
+   "text": "Wochen vor Weihnachten"
+  },
+  {
+   "titel": "Festzelt",
+   "text": "heißt in München Wiesnzelt"
+  }
+ ],
+ "benehmen": [
+  {
+   "titel": "Black Tie",
+   "text": "Smoking"
+  },
+  {
+   "titel": "Couvert",
+   "text": "Gedeck"
+  },
+  {
+   "titel": "Etikette",
+   "text": "Regeln des Umgangs"
+  }
+ ],
+ "essen": [
+  {
+   "titel": "Fermentation",
+   "text": "Reifen durch Mikroben"
+  },
+  {
+   "titel": "Röstgrad",
+   "text": "hell bis dunkel"
+  },
+  {
+   "titel": "Umami",
+   "text": "fünfter Grundgeschmack"
+  }
+ ],
+ "de-geschichte": [
+  {
+   "titel": "Reichsgründung",
+   "text": "Einigung von 1871"
+  },
+  {
+   "titel": "Gleichschaltung",
+   "text": "Zerstörung aller Gegengewichte 1933"
+  },
+  {
+   "titel": "Reparationen",
+   "text": "Zahlungen nach dem Krieg"
+  },
+  {
+   "titel": "SED",
+   "text": "Staatspartei der DDR"
+  }
+ ],
+ "de-staat": [
+  {
+   "titel": "Föderalismus",
+   "text": "Länder mit eigener Macht"
+  },
+  {
+   "titel": "Fraktion",
+   "text": "Abgeordnete einer Partei"
+  },
+  {
+   "titel": "Subsidiarität",
+   "text": "so weit unten wie möglich entscheiden"
+  },
+  {
+   "titel": "Misstrauensvotum",
+   "text": "Kanzler abwählen"
+  }
+ ],
+ "de-land": [
+  {
+   "titel": "Stadtstaat",
+   "text": "Stadt und Land zugleich"
+  },
+  {
+   "titel": "Welterbe",
+   "text": "von der UNESCO geschützt"
+  },
+  {
+   "titel": "Mundart",
+   "text": "anderes Wort für Dialekt"
+  }
+ ],
+ "de-recht": [
+  {
+   "titel": "BGB",
+   "text": "Bürgerliches Gesetzbuch"
+  },
+  {
+   "titel": "Willenserklärung",
+   "text": "rechtlich bindende Äußerung"
+  },
+  {
+   "titel": "Kaution",
+   "text": "Sicherheit für den Vermieter"
+  },
+  {
+   "titel": "Verjährung",
+   "text": "Anspruch nicht mehr durchsetzbar"
+  }
+ ],
+ "eu": [
+  {
+   "titel": "Kommission",
+   "text": "Regierung und Gesetzesvorschlag"
+  },
+  {
+   "titel": "Ratspräsidentschaft",
+   "text": "wechselt jedes halbe Jahr"
+  },
+  {
+   "titel": "Veto",
+   "text": "Einspruch, der blockiert"
+  }
+ ],
+ "laender": [
+  {
+   "titel": "BIP",
+   "text": "Wert aller Waren und Dienste im Jahr"
+  },
+  {
+   "titel": "Enklave",
+   "text": "vom anderen Land umschlossen"
+  },
+  {
+   "titel": "Monarchie",
+   "text": "Staat mit König oder Königin"
+  }
+ ],
+ "eu-geschichte": [
+  {
+   "titel": "Republik",
+   "text": "Staat ohne König"
+  },
+  {
+   "titel": "Absolutismus",
+   "text": "König ohne Schranken"
+  },
+  {
+   "titel": "Koalition",
+   "text": "Bündnis auf Zeit"
+  },
+  {
+   "titel": "Kapitulation",
+   "text": "Aufgabe"
+  }
+ ],
+ "grundlagen-politik": [
+  {
+   "titel": "Ideologie",
+   "text": "geschlossenes Weltbild"
+  },
+  {
+   "titel": "Gewaltenteilung",
+   "text": "Macht auf drei Säulen"
+  },
+  {
+   "titel": "Populismus",
+   "text": "das wahre Volk gegen die Elite"
+  },
+  {
+   "titel": "Pluralismus",
+   "text": "viele Meinungen nebeneinander"
+  }
+ ],
+ "streitfragen": [
+  {
+   "titel": "Generationenvertrag",
+   "text": "Junge zahlen für Alte"
+  },
+  {
+   "titel": "Asyl",
+   "text": "Schutz vor Verfolgung"
+  },
+  {
+   "titel": "Musterung",
+   "text": "Prüfung der Tauglichkeit"
+  }
+ ],
+ "konflikte": [
+  {
+   "titel": "Stellvertreterkrieg",
+   "text": "Großmächte kämpfen über andere"
+  },
+  {
+   "titel": "Annexion",
+   "text": "gewaltsame Aneignung von Land"
+  },
+  {
+   "titel": "Waffenstillstand",
+   "text": "Pause, kein Frieden"
+  },
+  {
+   "titel": "Sanktion",
+   "text": "Strafmaßnahme"
+  }
+ ],
+ "macht": [
+  {
+   "titel": "HUMINT",
+   "text": "Information von Menschen"
+  },
+  {
+   "titel": "Doppelagent",
+   "text": "arbeitet für beide Seiten"
+  },
+  {
+   "titel": "Asymmetrisch",
+   "text": "ungleiche Gegner"
+  }
+ ],
+ "theorien": [
+  {
+   "titel": "Falsifizierbar",
+   "text": "könnte widerlegt werden"
+  },
+  {
+   "titel": "Cherry Picking",
+   "text": "nur Passendes auswählen"
+  },
+  {
+   "titel": "Beweislast",
+   "text": "wer behauptet, belegt"
+  }
+ ],
+ "skandale": [
+  {
+   "titel": "Whistleblower",
+   "text": "gibt Missstände weiter"
+  },
+  {
+   "titel": "Vertuschung",
+   "text": "aktives Verstecken"
+  },
+  {
+   "titel": "Untersuchungsausschuss",
+   "text": "Parlament ermittelt"
+  }
+ ],
+ "raetsel": [
+  {
+   "titel": "Kryptografie",
+   "text": "Lehre der Geheimschriften"
+  },
+  {
+   "titel": "Primärquelle",
+   "text": "Zeugnis aus der Zeit selbst"
+  },
+  {
+   "titel": "Hypothese",
+   "text": "prüfbare Vermutung"
+  }
+ ],
+ "denken-falsch": [
+  {
+   "titel": "Confirmation Bias",
+   "text": "Bestätigungsfehler"
+  },
+  {
+   "titel": "Gaslighting",
+   "text": "jemanden an sich zweifeln lassen"
+  },
+  {
+   "titel": "Framing",
+   "text": "Rahmen, der die Deutung lenkt"
+  }
+ ],
+ "coups": [
+  {
+   "titel": "Hehlerei",
+   "text": "Handel mit Gestohlenem"
+  },
+  {
+   "titel": "Provenienz",
+   "text": "Herkunft eines Kunstwerks"
+  },
+  {
+   "titel": "Modus Operandi",
+   "text": "Vorgehensweise"
+  }
+ ],
+ "betrueger": [
+  {
+   "titel": "Bilanzfälschung",
+   "text": "erfundene Zahlen"
+  },
+  {
+   "titel": "Insolvenz",
+   "text": "Zahlungsunfähigkeit"
+  },
+  {
+   "titel": "Social Engineering",
+   "text": "Menschen statt Technik austricksen"
+  }
+ ],
+ "deutsche-faelle": [
+  {
+   "titel": "Erpressung",
+   "text": "Drohung für Geld"
+  },
+  {
+   "titel": "Terrorismus",
+   "text": "Gewalt für politische Ziele"
+  },
+  {
+   "titel": "Pressekodex",
+   "text": "Regeln der Medien"
+  }
+ ],
+ "ungeloest": [
+  {
+   "titel": "Cold Case",
+   "text": "alter, offener Fall"
+  },
+  {
+   "titel": "Indiz",
+   "text": "Hinweis, kein Beweis"
+  },
+  {
+   "titel": "Chiffre",
+   "text": "Geheimschrift"
+  }
+ ],
+ "ermittlung": [
+  {
+   "titel": "Forensik",
+   "text": "Wissenschaft der Spuren"
+  },
+  {
+   "titel": "Alibi",
+   "text": "Nachweis, woanders gewesen zu sein"
+  },
+  {
+   "titel": "Ransomware",
+   "text": "Software, die Daten sperrt"
+  }
+ ],
+ "trinken": [
+  {
+   "titel": "Destillation",
+   "text": "Trennen durch Verdampfen"
+  },
+  {
+   "titel": "Terroir",
+   "text": "Prägung durch Boden und Klima"
+  },
+  {
+   "titel": "Cuvée",
+   "text": "Verschnitt"
+  },
+  {
+   "titel": "Maische",
+   "text": "Brei vor der Gärung"
+  }
+ ],
+ "tabak": [
+  {
+   "titel": "Humidor",
+   "text": "Kiste mit fester Feuchte"
+  },
+  {
+   "titel": "Deckblatt",
+   "text": "äußerstes Blatt der Zigarre"
+  },
+  {
+   "titel": "Kondensat",
+   "text": "Teer im Rauch"
+  }
+ ],
+ "kennerwissen": [
+  {
+   "titel": "Kaliber",
+   "text": "Uhrwerk"
+  },
+  {
+   "titel": "Komplikation",
+   "text": "Zusatzfunktion der Uhr"
+  },
+  {
+   "titel": "Basisnote",
+   "text": "Duft, der lange bleibt"
+  }
+ ],
+ "klingen": [
+  {
+   "titel": "Parierstange",
+   "text": "schützt die Hand"
+  },
+  {
+   "titel": "Hohlkehle",
+   "text": "Rinne, die Gewicht spart"
+  },
+  {
+   "titel": "Hamon",
+   "text": "Härtelinie beim Katana"
+  },
+  {
+   "titel": "Knauf",
+   "text": "Gegengewicht am Griff"
+  }
+ ],
+ "fernwaffen": [
+  {
+   "titel": "Zuggewicht",
+   "text": "Kraft zum Spannen"
+  },
+  {
+   "titel": "Sehne",
+   "text": "Schnur des Bogens"
+  },
+  {
+   "titel": "Nuss",
+   "text": "hält die gespannte Armbrust"
+  }
+ ],
+ "pulver": [
+  {
+   "titel": "Vorderlader",
+   "text": "von vorne geladen"
+  },
+  {
+   "titel": "Kaliber",
+   "text": "Durchmesser des Laufs"
+  },
+  {
+   "titel": "Bajonett",
+   "text": "Klinge am Gewehr"
+  }
+ ],
+ "handfeuer": [
+  {
+   "titel": "Selbstlader",
+   "text": "lädt nach jedem Schuss nach"
+  },
+  {
+   "titel": "Verschluss",
+   "text": "schließt den Lauf hinten"
+  },
+  {
+   "titel": "Repetierer",
+   "text": "von Hand nachladen"
+  },
+  {
+   "titel": "Rückstoß",
+   "text": "Gegenkraft beim Schuss"
+  }
+ ],
+ "schwere": [
+  {
+   "titel": "Schützenpanzer",
+   "text": "trägt Infanterie"
+  },
+  {
+   "titel": "Kampfpanzer",
+   "text": "kämpft gegen Panzer"
+  },
+  {
+   "titel": "Sonar",
+   "text": "Orten mit Schall"
+  },
+  {
+   "titel": "Radarquerschnitt",
+   "text": "wie groß etwas im Radar wirkt"
+  }
+ ],
+ "raketen-bomben": [
+  {
+   "titel": "Ballistisch",
+   "text": "fliegt nach dem Schub antriebslos"
+  },
+  {
+   "titel": "Fallout",
+   "text": "radioaktiver Niederschlag"
+  },
+  {
+   "titel": "Abschreckung",
+   "text": "Angriff lohnt nicht"
+  }
+ ],
+ "waffen-wissen": [
+  {
+   "titel": "Züge und Felder",
+   "text": "Rillen im Lauf"
+  },
+  {
+   "titel": "Kleiner Waffenschein",
+   "text": "Erlaubnis zum Tragen von Schreckschusswaffen"
+  },
+  {
+   "titel": "Kombattant",
+   "text": "rechtmäßiger Kämpfer"
+  }
+ ]
+}

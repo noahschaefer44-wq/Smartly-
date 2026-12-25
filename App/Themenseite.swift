@@ -6,6 +6,7 @@ struct Themenseite: View {
     let id: String
     @Environment(\.inhalte) private var inhalte
     @Environment(AppModell.self) private var modell
+    @AppStorage("stufe") private var stufe = Stufe.mittel
     @State private var lektion: Lektion?
     @State private var vorleser = Vorleser()
 
@@ -16,16 +17,27 @@ struct Themenseite: View {
                 VStack(alignment: .leading, spacing: 36) {
                     kopf(t)
                     Medienkopf(thema: t)
+                    StufenWahl()
                     Text(t.kurz).font(.saira(.title3))
                     if let u = t.unbekannt, s?.unbekannt == nil { Block(titel: "Kaum bekannt") { Text(u) } }
                     if let s { abschnitte(t, s) }
+                    if stufe == .profi {
+                        Block(titel: "Genauer") {
+                            if let p = inhalte.profi[id] { Text(p) }
+                            else { Text("Die Profi-Fassung zu diesem Thema ist noch nicht geschrieben.").foregroundStyle(Farbe.leise) }
+                        }
+                    }
+                    if stufe != .einstieg, let k = inhalte.kurs(von: id), let b = inhalte.begriffe[k.id] {
+                        Block(titel: "Fachbegriffe") { Tabelle(punkte: b) }
+                    }
                     let lieder = inhalte.lieder(zu: id)
                     if !lieder.isEmpty { LiederBlock(lieder: lieder) }
                     if let w = t.werkzeug { WerkzeugBlock(werkzeug: w, thema: t) }
                     if let v = inhalte.vertiefungen[id] { lektionen(v) }
                     SprungBlock(thema: t)
-                    FragenBlock(thema: t, weitere: s?.fragen ?? [])
                     debatten
+                    DisclosureGroup("Kurz testen") { FragenBlock(thema: t, weitere: s?.fragen ?? []).padding(.top, 12) }
+                        .font(.saira(.body)).tint(Farbe.leise)
                     schluss(t, s)
                 }
                 .padding(24)
@@ -58,11 +70,11 @@ struct Themenseite: View {
     }
 
     @ViewBuilder private func abschnitte(_ t: Thema, _ s: Seite) -> some View {
-        if let p = s.steckbrief { Block(titel: t.typ.titel(.steckbrief)) { Tabelle(punkte: p) } }
-        if let p = s.zeitstrahl { Block(titel: t.typ.titel(.zeitstrahl)) { Zeitleiste(punkte: p) } }
-        if let p = s.aufbau { Block(titel: t.typ.titel(.aufbau)) { Tabelle(punkte: p) } }
-        if let p = s.varianten { Block(titel: t.typ.titel(.varianten)) { Tabelle(punkte: p) } }
-        if s.hat(.wertung) {
+        if stufe.zeigt(.steckbrief), let p = s.steckbrief { Block(titel: t.typ.titel(.steckbrief)) { Tabelle(punkte: p) } }
+        if stufe.zeigt(.zeitstrahl), let p = s.zeitstrahl { Block(titel: t.typ.titel(.zeitstrahl)) { Zeitleiste(punkte: p) } }
+        if stufe.zeigt(.aufbau), let p = s.aufbau { Block(titel: t.typ.titel(.aufbau)) { Tabelle(punkte: p) } }
+        if stufe.zeigt(.varianten), let p = s.varianten { Block(titel: t.typ.titel(.varianten)) { Tabelle(punkte: p) } }
+        if stufe.zeigt(.wertung), s.hat(.wertung) {
             Block(titel: t.typ.titel(.wertung)) {
                 ForEach(s.gut ?? [], id: \.self) { Label($0, systemImage: "plus").labelStyle(.titleAndIcon) }
                 ForEach(s.schlecht ?? [], id: \.self) { Label($0, systemImage: "minus").foregroundStyle(Farbe.leise) }
@@ -111,11 +123,7 @@ struct Themenseite: View {
                     .font(.saira(.footnote)).foregroundStyle(Farbe.leise)
             }
             QuellenZeile(quellen: s?.quellen ?? [])
-            if let url = t.wikiURL {
-                Link(destination: url) {
-                    Label("Weiterlesen bei Wikipedia", systemImage: "book").font(.saira(.footnote)).foregroundStyle(Farbe.leise).frame(minHeight: 44)
-                }
-            }
+            Weiterlinks(wiki: t.wiki, titel: t.titel)
         }
     }
 }

@@ -1,0 +1,289 @@
+{
+ "id": "handwaffen",
+ "bereich": "waffen",
+ "titel": "Schusswaffen aus aller Welt",
+ "slimely": "s02",
+ "gruppen": [
+  {
+   "titel": "USA",
+   "eintraege": [
+    {
+     "id": "m1911",
+     "titel": "M1911",
+     "unten": "USA, 1911",
+     "text": "Die Dienstpistole der US-Armee für über 70 Jahre, entworfen von John Moses Browning.",
+     "wiki": "Colt M1911",
+     "profi": "Der kurze Rückstoßlader mit abkippendem Lauf ist das Muster fast aller modernen Pistolen."
+    },
+    {
+     "id": "m1-garand",
+     "titel": "M1 Garand",
+     "unten": "USA, 1936",
+     "text": "Das erste Selbstladegewehr, das eine ganze Armee als Standard bekam.",
+     "wiki": "M1 Garand",
+     "profi": "General Patton nannte es das beste Kampfgerät, das je entworfen wurde. Typisch ist das helle Klingeln, wenn der leere Ladestreifen herausspringt."
+    },
+    {
+     "id": "m4",
+     "titel": "M4",
+     "unten": "USA, 1994",
+     "text": "Die kurze Fassung des M16 und heute Standard vieler Einheiten.",
+     "wiki": "M4 (Karabiner)",
+     "profi": "Kürzerer Lauf heißt handlicher, aber auch weniger Geschossgeschwindigkeit."
+    },
+    {
+     "id": "ar-15",
+     "titel": "AR-15",
+     "unten": "USA, 1959",
+     "text": "Die zivile halbautomatische Schwester des M16 und das Zentrum der Waffendebatte in den USA.",
+     "wiki": "AR-15",
+     "profi": "AR steht für ArmaLite Rifle, den ersten Hersteller, nicht für Assault Rifle."
+    },
+    {
+     "id": "remington-870",
+     "titel": "Remington 870",
+     "unten": "USA, 1950",
+     "text": "Eine Vorderschaftrepetierflinte, erkennbar am beweglichen Handschutz.",
+     "wiki": "Remington 870",
+     "profi": "Mit über 11 Millionen Stück die meistverkaufte Flinte dieser Bauart."
+    },
+    {
+     "id": "barrett-m82",
+     "titel": "Barrett M82",
+     "unten": "USA, 1989 bei der Armee",
+     "text": "Ein schweres Gewehr im Kaliber .50, eigentlich gegen Material gedacht.",
+     "wiki": "Barrett M82",
+     "profi": "Ronnie Barrett war Fotograf und hatte nie Waffenbau gelernt."
+    },
+    {
+     "id": "smith-wesson-model-29",
+     "titel": "Smith & Wesson Model 29",
+     "unten": "USA, 1955",
+     "text": "Der große Revolver aus Dirty Harry.",
+     "wiki": "Smith & Wesson Model 29",
+     "profi": "Nach dem Film war er zeitweise ausverkauft."
+    },
+    {
+     "id": "gatling",
+     "titel": "Gatling",
+     "unten": "USA, 1862",
+     "text": "Ein Geschütz mit drehbarem Laufbündel, per Kurbel bedient.",
+     "wiki": "Gatling-Kanone",
+     "profi": "Richard Gatling behauptete, er wolle damit Armeen kleiner machen und so Leben retten."
+    },
+    {
+     "id": "m2-browning",
+     "titel": "M2 Browning",
+     "unten": "USA, 1933",
+     "text": "Ein schweres Maschinengewehr, das seit rund 90 Jahren fast unverändert im Dienst ist.",
+     "wiki": "Browning M2",
+     "profi": "Die Grundidee stammt noch aus dem Ersten Weltkrieg."
+    }
+   ]
+  },
+  {
+   "titel": "Schweiz und Österreich",
+   "eintraege": [
+    {
+     "id": "sig-p226",
+     "titel": "SIG P226",
+     "unten": "Schweiz, 1980er",
+     "text": "Eine Pistole mit sehr gutem Ruf, lange von US-Spezialkräften genutzt.",
+     "wiki": "SIG Sauer P226",
+     "profi": "In der US-Ausschreibung unterlag sie 1985 der Beretta knapp beim Preis."
+    },
+    {
+     "id": "sig-p210",
+     "titel": "SIG P210",
+     "unten": "Schweiz, 1949",
+     "text": "Sie gilt als eine der präzisesten Dienstpistolen überhaupt.",
+     "wiki": "SIG P210",
+     "profi": "Der Schlitten läuft innen im Griffstück statt außen, das verringert Spiel."
+    },
+    {
+     "id": "sturmgewehr-90",
+     "titel": "Sturmgewehr 90",
+     "unten": "Schweiz, 1990",
+     "text": "Das Dienstgewehr der Schweizer Armee, international SIG 550.",
+     "wiki": "SIG 550",
+     "profi": "Viele Schweizer lagern ihr Dienstgewehr zu Hause, die Munition dafür seit 2007 in der Regel nicht mehr."
+    },
+    {
+     "id": "karabiner-31",
+     "titel": "Karabiner 31",
+     "unten": "Schweiz, 1931",
+     "text": "Ein Gewehr mit Geradezugverschluss: ziehen und schieben statt drehen.",
+     "wiki": "Karabiner 31",
+     "profi": "Unter manchen Schaftkappen fanden Sammler Zettel mit dem Namen des früheren Soldaten."
+    },
+    {
+     "id": "steyr-aug",
+     "titel": "Steyr AUG",
+     "unten": "Österreich, 1977",
+     "text": "Ein futuristisches Gewehr mit dem Magazin hinter dem Abzug.",
+     "wiki": "Steyr AUG",
+     "profi": "Diese Bauart heißt Bullpup: gleicher Lauf, kürzere Waffe."
+    }
+   ]
+  },
+  {
+   "titel": "Deutschland",
+   "eintraege": [
+    {
+     "id": "mp40",
+     "titel": "MP40",
+     "unten": "Deutschland, 1940",
+     "text": "Die Maschinenpistole mit Klappschulterstütze aus vielen Kriegsfilmen.",
+     "wiki": "MP 40",
+     "profi": "Sie wird oft Schmeisser genannt, obwohl Hugo Schmeisser sie nicht entworfen hat."
+    },
+    {
+     "id": "sturmgewehr-44",
+     "titel": "Sturmgewehr 44",
+     "unten": "Deutschland, 1944",
+     "text": "Es gilt als erstes Sturmgewehr der Welt und prägte alles danach.",
+     "wiki": "Sturmgewehr 44",
+     "profi": "Die Idee: eine Patrone zwischen Pistole und Gewehr. Hitler lehnte das Projekt zuerst ab."
+    },
+    {
+     "id": "mg42",
+     "titel": "MG42",
+     "unten": "Deutschland, 1942",
+     "text": "Ein Maschinengewehr mit so hoher Schussfolge, dass man einzelne Schüsse nicht mehr hört.",
+     "wiki": "MG 42",
+     "profi": "Als MG3 mit neuer Munition nutzte die Bundeswehr die Konstruktion jahrzehntelang weiter."
+    },
+    {
+     "id": "mp5",
+     "titel": "MP5",
+     "unten": "Deutschland, 1966",
+     "text": "Die bekannteste Maschinenpistole der Polizei, weltberühmt durch die Befreiung der Botschaft in London 1980.",
+     "wiki": "HK MP5",
+     "profi": "Sie schießt aus geschlossenem, verzögertem Verschluss und ist deshalb ungewöhnlich präzise."
+    },
+    {
+     "id": "walther-p38",
+     "titel": "Walther P38",
+     "unten": "Deutschland, 1938",
+     "text": "Nachfolgerin der Luger und später als P1 bei der Bundeswehr.",
+     "wiki": "Walther P38",
+     "profi": "Der Spannabzug für den ersten Schuss wurde zum Vorbild vieler Pistolen."
+    },
+    {
+     "id": "mauser-c96",
+     "titel": "Mauser C96",
+     "unten": "Deutschland, 1896",
+     "text": "Die Pistole mit dem Magazin vor dem Abzug und dem Besenstielgriff.",
+     "wiki": "Mauser C96",
+     "profi": "Aus ihr wurde im Kino Han Solos Blaster."
+    }
+   ]
+  },
+  {
+   "titel": "Russland und Osteuropa",
+   "eintraege": [
+    {
+     "id": "mosin-nagant",
+     "titel": "Mosin-Nagant",
+     "unten": "Russland, 1891",
+     "text": "Das Repetiergewehr der Zaren und der Sowjetunion, über 37 Millionen Mal gebaut.",
+     "wiki": "Mosin-Nagant",
+     "profi": "Der finnische Scharfschütze Simo Häyhä nutzte eine finnische Variante, ohne Zielfernrohr."
+    },
+    {
+     "id": "ppsch-41",
+     "titel": "PPSch-41",
+     "unten": "Sowjetunion, 1941",
+     "text": "Die Maschinenpistole mit dem Trommelmagazin, einfach und massenhaft gebaut.",
+     "wiki": "PPSch-41",
+     "profi": "Teile wurden gestanzt statt gefräst, so konnten auch kleine Werkstätten liefern."
+    },
+    {
+     "id": "dragunow",
+     "titel": "Dragunow",
+     "unten": "Sowjetunion, 1963",
+     "text": "Ein halbautomatisches Präzisionsgewehr für den Gruppenschützen.",
+     "wiki": "Dragunow-Scharfschützengewehr",
+     "profi": "Es sieht aus wie eine lange AK, ist innen aber anders gebaut."
+    },
+    {
+     "id": "makarow",
+     "titel": "Makarow",
+     "unten": "Sowjetunion, 1951",
+     "text": "Die Dienstpistole des Ostblocks, auch bei der Volkspolizei der DDR.",
+     "wiki": "Makarow (Pistole)",
+     "profi": "Angelehnt an die Walther PP."
+    },
+    {
+     "id": "ak-74",
+     "titel": "AK-74",
+     "unten": "Sowjetunion, 1974",
+     "text": "Der Nachfolger der AK-47 mit kleinerem Kaliber.",
+     "wiki": "AK-74",
+     "profi": "Sie war die Antwort auf das kleine Kaliber des M16."
+    }
+   ]
+  },
+  {
+   "titel": "Weitere Klassiker",
+   "eintraege": [
+    {
+     "id": "uzi",
+     "titel": "Uzi",
+     "unten": "Israel, 1950er",
+     "text": "Eine kompakte Maschinenpistole, benannt nach Konstrukteur Uziel Gal.",
+     "wiki": "Uzi",
+     "profi": "Das Magazin sitzt im Griff, dadurch wird die Waffe kurz. Gal wollte nicht, dass sie seinen Namen trägt."
+    },
+    {
+     "id": "desert-eagle",
+     "titel": "Desert Eagle",
+     "unten": "USA und Israel, 1983",
+     "text": "Eine riesige Pistole, berühmter durch Filme und Spiele als durch echten Einsatz.",
+     "wiki": "Desert Eagle",
+     "profi": "Sie arbeitet mit Gasdruck wie ein Gewehr, für Pistolen ungewöhnlich."
+    },
+    {
+     "id": "beretta-92",
+     "titel": "Beretta 92",
+     "unten": "Italien, 1975",
+     "text": "Die Pistole aus Stirb langsam und lange Dienstwaffe der US-Armee.",
+     "wiki": "Beretta 92",
+     "profi": "Beretta baut seit 1526 Waffen und ist eine der ältesten Firmen der Welt."
+    },
+    {
+     "id": "fn-fal",
+     "titel": "FN FAL",
+     "unten": "Belgien, 1953",
+     "text": "Das Gewehr vieler NATO-Staaten im Kalten Krieg.",
+     "wiki": "FN FAL",
+     "profi": "Auch die Bundeswehr nutzte es kurz als G1, bekam aber keine Lizenz zum Nachbau. So kam das G3."
+    },
+    {
+     "id": "fn-p90",
+     "titel": "FN P90",
+     "unten": "Belgien, 1990",
+     "text": "Eine Waffe wie aus einem Science-Fiction-Film, mit dem Magazin oben quer.",
+     "wiki": "FN P90",
+     "profi": "Leere Hülsen fallen nach unten heraus, deshalb ist sie für Links- und Rechtshänder gleich."
+    },
+    {
+     "id": "famas",
+     "titel": "FAMAS",
+     "unten": "Frankreich, 1978",
+     "text": "Wegen des Tragegriffs Trompete genannt.",
+     "wiki": "FAMAS",
+     "profi": "Ebenfalls ein Bullpup. Seit 2017 ersetzt durch ein deutsches Gewehr, das HK416."
+    },
+    {
+     "id": "lee-enfield",
+     "titel": "Lee-Enfield",
+     "unten": "Großbritannien, 1895",
+     "text": "Das Standardgewehr des Empire in beiden Weltkriegen.",
+     "wiki": "Lee-Enfield",
+     "profi": "Geübte Schützen waren so schnell, dass Gegner es für Maschinengewehre gehalten haben sollen."
+    }
+   ]
+  }
+ ]
+}

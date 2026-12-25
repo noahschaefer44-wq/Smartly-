@@ -78,6 +78,17 @@ public enum Pruefung {
             for z in p.zuege where Brett.feld(z.von) == nil || Brett.feld(z.nach) == nil { f.append("\(p.id): Zug \(z.name) ungültig") }
         }
 
+        doppelt(i.kataloge.map(\.id), "Kataloge")
+        for k in i.kataloge {
+            if !i.bereiche.contains(where: { $0.id == k.bereich }) { f.append("Katalog \(k.id): Bereich „\(k.bereich)“ fehlt") }
+            doppelt(k.eintraege.map(\.id), "Katalog \(k.id)")
+            for e in k.eintraege where e.text.isEmpty || e.titel.isEmpty || Weiterlesen.wikipedia(e.wiki) == nil { f.append("Katalog \(k.id): \(e.id) unvollständig") }
+        }
+        let kurse = Set(i.bereiche.flatMap { $0.kurse.map(\.id) })
+        for k in kurse where i.begriffe[k] == nil { f.append("Kurs \(k): keine Fachbegriffe") }
+        for k in i.begriffe.keys where !kurse.contains(k) { f.append("Fachbegriffe: Kurs „\(k)“ fehlt") }
+        for t in i.profi.keys { thema(t, "Profi-Text") }
+
         doppelt(i.debatten.map(\.id), "Debatten")
         for d in i.debatten {
             thema(d.thema, "Debatte \(d.id)")

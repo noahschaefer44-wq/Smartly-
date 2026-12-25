@@ -1,0 +1,138 @@
+{
+ "id": "theorien2",
+ "bereich": "mythen",
+ "titel": "Noch mehr Verschwörungstheorien",
+ "slimely": "weltall",
+ "gruppen": [
+  {
+   "titel": "Klassiker im Check",
+   "eintraege": [
+    {
+     "id": "chemtrails",
+     "titel": "Chemtrails",
+     "unten": "Behauptung: Gift vom Himmel",
+     "text": "Kondensstreifen seien versprühte Chemikalien. In Wahrheit gefriert Wasserdampf aus dem Triebwerk.",
+     "wiki": "Chemtrail",
+     "profi": "Ob ein Streifen lange bleibt, hängt nur von Feuchte und Kälte ab."
+    },
+    {
+     "id": "illuminaten",
+     "titel": "Illuminaten",
+     "unten": "Behauptung: Geheime Weltregierung",
+     "text": "Den Orden gab es wirklich, gegründet 1776 in Ingolstadt. Er wurde nach wenigen Jahren verboten.",
+     "wiki": "Illuminatenorden",
+     "profi": "Die Dreieck-mit-Auge-Symbolik auf dem Dollar hat damit nichts zu tun."
+    },
+    {
+     "id": "freimaurer",
+     "titel": "Freimaurer",
+     "unten": "Behauptung: Heimliche Macht",
+     "text": "Eine echte Bruderschaft mit Ritualen, aber ohne gemeinsamen Plan.",
+     "wiki": "Freimaurerei",
+     "profi": "Viele Gründer der USA waren Mitglied, viele ihrer Gegner auch."
+    },
+    {
+     "id": "bilderberg",
+     "titel": "Bilderberg",
+     "unten": "Behauptung: Dort wird alles entschieden",
+     "text": "Ein echtes privates Treffen mächtiger Leute ohne Presse.",
+     "wiki": "Bilderberg-Konferenz",
+     "profi": "Die Kritik an der Geheimhaltung ist berechtigt, für geheime Beschlüsse fehlen Belege."
+    },
+    {
+     "id": "qanon",
+     "titel": "QAnon",
+     "unten": "Behauptung: Geheimer Kinderhändlerring",
+     "text": "Entstand 2017 in einem Forum. Keine der Vorhersagen traf ein.",
+     "wiki": "QAnon",
+     "profi": "Greift uralte judenfeindliche Lügen auf und führte zu echten Straftaten."
+    },
+    {
+     "id": "reptiloide",
+     "titel": "Reptiloide",
+     "unten": "Behauptung: Echsen regieren",
+     "text": "Verbreitet vom früheren Sportreporter David Icke.",
+     "wiki": "Reptiloid",
+     "profi": "Funktioniert, weil man es nicht widerlegen kann: Wer nichts sieht, sei eben getäuscht."
+    },
+    {
+     "id": "neue-weltordnung",
+     "titel": "Neue Weltordnung",
+     "unten": "Behauptung: Eine Elite plant die Weltregierung",
+     "text": "Echte Zitate von Politikern werden aus dem Zusammenhang gerissen.",
+     "wiki": "Neue Weltordnung (Verschwörungstheorie)",
+     "profi": "Sie ist oft das Dach, unter dem andere Theorien zusammenlaufen."
+    },
+    {
+     "id": "protokolle-der-weisen-von-zion",
+     "titel": "Protokolle der Weisen von Zion",
+     "unten": "Eine Fälschung",
+     "text": "Ein erfundener Text über eine jüdische Weltverschwörung, um 1903 in Russland verbreitet.",
+     "wiki": "Protokolle der Weisen von Zion",
+     "profi": "Schon 1921 wies die Times nach, dass große Teile abgeschrieben waren. Die Nazis nutzten ihn trotzdem."
+    }
+   ]
+  },
+  {
+   "titel": "Pop und Popkultur",
+   "eintraege": [
+    {
+     "id": "paul-ist-tot",
+     "titel": "Paul ist tot",
+     "unten": "Behauptung: Ersetzt seit 1966",
+     "text": "Paul McCartney sei gestorben und ersetzt worden, versteckte Hinweise lägen auf den Alben.",
+     "wiki": "Paul is dead",
+     "profi": "Er nannte 1993 ein Livealbum Paul Is Live."
+    },
+    {
+     "id": "titanic-vertauscht",
+     "titel": "Titanic vertauscht",
+     "unten": "Behauptung: Versicherungsbetrug",
+     "text": "Angeblich sank das Schwesterschiff Olympic. Am Wrack fand man aber die Baunummer 401 der Titanic.",
+     "wiki": "RMS Olympic",
+     "profi": "Die Olympic fuhr bis 1935 weiter."
+    },
+    {
+     "id": "pyramiden-und-ausserirdische",
+     "titel": "Pyramiden und Außerirdische",
+     "unten": "Behauptung: Menschen konnten das nicht",
+     "text": "Man fand Dörfer der Arbeiter, Werkzeuge und sogar das Tagebuch eines Transportleiters.",
+     "wiki": "Prä-Astronautik",
+     "profi": "Der Papyrus von Merer beschreibt Steinlieferungen für die Cheops-Pyramide."
+    },
+    {
+     "id": "hohle-erde",
+     "titel": "Hohle Erde",
+     "unten": "Behauptung: Leben im Inneren",
+     "text": "Erdbebenwellen zeigen, dass innen Mantel und Kern liegen.",
+     "wiki": "Hohlwelttheorie",
+     "profi": "Edmond Halley, der mit dem Kometen, schlug die Idee einmal ernsthaft vor."
+    },
+    {
+     "id": "roswell",
+     "titel": "Roswell",
+     "unten": "Behauptung: UFO-Absturz 1947",
+     "text": "Es war ein geheimer Ballon, der sowjetische Atomtests abhören sollte.",
+     "wiki": "Roswell-Zwischenfall",
+     "profi": "Das Militär log also wirklich, nur nicht über Außerirdische."
+    },
+    {
+     "id": "bielefeld-auf-finnisch",
+     "titel": "Bielefeld auf Finnisch",
+     "unten": "Behauptung: Finnland gibt es nicht",
+     "text": "Ein Witz aus dem Netz: Japan und Russland hätten das Land erfunden, um Fischgründe zu verstecken.",
+     "wiki": "Finnland",
+     "profi": "Zeigt, wie leicht sich jede Lücke mit einer Geschichte füllen lässt."
+    },
+    {
+     "id": "totes-internet",
+     "titel": "Totes Internet",
+     "unten": "Behauptung: Nur noch Bots",
+     "text": "Das meiste im Netz sei von Maschinen gemacht. Übertrieben, aber mit wahrem Kern.",
+     "wiki": "Dead-Internet-Theorie",
+     "profi": "Automatischer Verkehr macht tatsächlich einen großen Anteil aus."
+    }
+   ]
+  }
+ ]
+}

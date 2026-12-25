@@ -1,0 +1,772 @@
+{
+ "id": "filme",
+ "bereich": "kunst",
+ "titel": "Filme",
+ "slimely": "kunst",
+ "gruppen": [
+  {
+   "titel": "Klassiker",
+   "eintraege": [
+    {
+     "id": "casablanca",
+     "titel": "Casablanca",
+     "unten": "1942, USA",
+     "text": "Ein Barbesitzer in Marokko trifft seine große Liebe wieder.",
+     "wiki": "Casablanca (Film)",
+     "profi": "Spiels noch einmal, Sam, sagt im Film niemand."
+    },
+    {
+     "id": "citizen-kane",
+     "titel": "Citizen Kane",
+     "unten": "1941, USA",
+     "text": "Reporter suchen die Bedeutung des letzten Wortes eines Medienzaren.",
+     "wiki": "Citizen Kane",
+     "profi": "Die Tiefenschärfe war damals revolutionär: Vorne und hinten ist alles scharf."
+    },
+    {
+     "id": "die-zwoelf-geschworenen",
+     "titel": "Die zwölf Geschworenen",
+     "unten": "1957, USA",
+     "text": "Ein einziger Geschworener zweifelt an der Schuld.",
+     "wiki": "Die zwölf Geschworenen (1957)",
+     "profi": "Die Brennweiten werden immer länger, der Raum wirkt dadurch immer enger."
+    },
+    {
+     "id": "m",
+     "titel": "M",
+     "unten": "1931, Deutschland",
+     "text": "Polizei und Unterwelt jagen gleichzeitig einen Kindermörder.",
+     "wiki": "M (1931)",
+     "profi": "Ein gepfiffenes Lied verrät den Täter, einer der ersten Leitmotiveinsätze im Tonfilm."
+    },
+    {
+     "id": "die-sieben-samurai",
+     "titel": "Die sieben Samurai",
+     "unten": "1954, Japan",
+     "text": "Arme Bauern heuern Krieger an.",
+     "wiki": "Die sieben Samurai",
+     "profi": "Wurde als Western Die glorreichen Sieben neu verfilmt."
+    },
+    {
+     "id": "2001-odyssee-im-weltraum",
+     "titel": "2001: Odyssee im Weltraum",
+     "unten": "1968, Großbritannien und USA",
+     "text": "Ein Bordcomputer wird zur Gefahr.",
+     "wiki": "2001: Odyssee im Weltraum",
+     "profi": "Zwischen Knochen und Raumschiff liegt der wohl größte Zeitsprung der Filmgeschichte."
+    },
+    {
+     "id": "zwei-glorreiche-halunken",
+     "titel": "Zwei glorreiche Halunken",
+     "unten": "1966, Italien",
+     "text": "Drei Männer suchen einen Goldschatz im Bürgerkrieg.",
+     "wiki": "Zwei glorreiche Halunken",
+     "profi": "Gedreht in Spanien, Musik von Ennio Morricone."
+    },
+    {
+     "id": "das-boot",
+     "titel": "Das Boot",
+     "unten": "1981, Deutschland",
+     "text": "Die Enge und Angst in einem deutschen U-Boot.",
+     "wiki": "Das Boot (Film)",
+     "profi": "Die Schauspieler blieben monatelang ohne Sonne, um blass auszusehen."
+    }
+   ]
+  },
+  {
+   "titel": "Große Kinofilme",
+   "eintraege": [
+    {
+     "id": "pulp-fiction",
+     "titel": "Pulp Fiction",
+     "unten": "1994, USA",
+     "text": "Mehrere Gangstergeschichten greifen ineinander, nicht in der richtigen Reihenfolge.",
+     "wiki": "Pulp Fiction",
+     "profi": "Was im Koffer ist, wird nie verraten."
+    },
+    {
+     "id": "fight-club",
+     "titel": "Fight Club",
+     "unten": "1999, USA",
+     "text": "Ein müder Angestellter gründet einen geheimen Club.",
+     "wiki": "Fight Club (Film)",
+     "profi": "Fiel im Kino durch und wurde erst auf DVD zum Kult."
+    },
+    {
+     "id": "matrix",
+     "titel": "Matrix",
+     "unten": "1999, USA",
+     "text": "Die Welt ist nicht, was sie scheint.",
+     "wiki": "Matrix (Film)",
+     "profi": "Der grüne Code sind gespiegelte Zeichen aus einem Sushi-Kochbuch."
+    },
+    {
+     "id": "inception",
+     "titel": "Inception",
+     "unten": "2010, USA und Großbritannien",
+     "text": "Diebe steigen in Träume ein.",
+     "wiki": "Inception",
+     "profi": "Der drehende Flur war echt gebaut."
+    },
+    {
+     "id": "interstellar",
+     "titel": "Interstellar",
+     "unten": "2014, USA und Großbritannien",
+     "text": "Eine Reise durch ein Wurmloch, um die Menschheit zu retten.",
+     "wiki": "Interstellar",
+     "profi": "Für das Schwarze Loch rechnete der Physiker Kip Thorne mit."
+    },
+    {
+     "id": "the-dark-knight",
+     "titel": "The Dark Knight",
+     "unten": "2008, USA",
+     "text": "Batman gegen den Joker.",
+     "wiki": "The Dark Knight",
+     "profi": "Heath Ledger bekam den Oscar nach seinem Tod."
+    },
+    {
+     "id": "schindlers-liste",
+     "titel": "Schindlers Liste",
+     "unten": "1993, USA",
+     "text": "Ein Unternehmer rettet jüdische Zwangsarbeiter.",
+     "wiki": "Schindlers Liste",
+     "profi": "Spielberg nahm dafür kein Honorar."
+    },
+    {
+     "id": "die-verurteilten",
+     "titel": "Die Verurteilten",
+     "unten": "1994, USA",
+     "text": "Ein Unschuldiger im Gefängnis gibt nicht auf.",
+     "wiki": "Die Verurteilten",
+     "profi": "An der Kasse schwach, seit Jahren an der Spitze der IMDb-Liste."
+    },
+    {
+     "id": "goodfellas",
+     "titel": "Goodfellas",
+     "unten": "1990, USA",
+     "text": "Aufstieg und Fall eines echten Gangsters.",
+     "wiki": "GoodFellas – Drei Jahrzehnte in der Mafia",
+     "profi": "Die lange Kamerafahrt durch die Küche des Copacabana ist legendär."
+    },
+    {
+     "id": "das-schweigen-der-laemmer",
+     "titel": "Das Schweigen der Lämmer",
+     "unten": "1991, USA",
+     "text": "Eine FBI-Schülerin sucht Hilfe bei einem Kannibalen.",
+     "wiki": "Das Schweigen der Lämmer (Film)",
+     "profi": "Anthony Hopkins ist nur rund 16 Minuten zu sehen und gewann den Oscar."
+    },
+    {
+     "id": "sieben",
+     "titel": "Sieben",
+     "unten": "1995, USA",
+     "text": "Zwei Ermittler jagen einen Mörder, der nach den Todsünden vorgeht.",
+     "wiki": "Sieben (1995)",
+     "profi": "Das Studio wollte das Ende ändern, Brad Pitt weigerte sich."
+    },
+    {
+     "id": "gladiator",
+     "titel": "Gladiator",
+     "unten": "2000, USA und Großbritannien",
+     "text": "Ein General wird Sklave und kämpft in Rom.",
+     "wiki": "Gladiator (2000)",
+     "profi": "Historisch frei erfunden, aber Commodus trat wirklich in der Arena auf."
+    },
+    {
+     "id": "the-wolf-of-wall-street",
+     "titel": "The Wolf of Wall Street",
+     "unten": "2013, USA",
+     "text": "Aktienbetrug, Partys und der Absturz.",
+     "wiki": "The Wolf of Wall Street",
+     "profi": "Beruht auf den Erinnerungen des echten Jordan Belfort."
+    },
+    {
+     "id": "oppenheimer",
+     "titel": "Oppenheimer",
+     "unten": "2023, USA und Großbritannien",
+     "text": "Der Vater der Atombombe und sein Gewissen.",
+     "wiki": "Oppenheimer (2023)",
+     "profi": "Die Explosion entstand ohne Computerbilder."
+    },
+    {
+     "id": "dune",
+     "titel": "Dune",
+     "unten": "2021, USA",
+     "text": "Ein junger Adliger auf dem Wüstenplaneten.",
+     "wiki": "Dune (2021)",
+     "profi": "Das Buch von 1965 galt lange als unverfilmbar."
+    }
+   ]
+  },
+  {
+   "titel": "Weniger bekannt",
+   "eintraege": [
+    {
+     "id": "coherence",
+     "titel": "Coherence",
+     "unten": "2013, USA",
+     "text": "Ein Abendessen, ein Komet und plötzlich stimmt nichts mehr.",
+     "wiki": "Coherence (Film)",
+     "profi": "An fünf Abenden gedreht, die Schauspieler kannten die Handlung nicht."
+    },
+    {
+     "id": "primer",
+     "titel": "Primer",
+     "unten": "2004, USA",
+     "text": "Zwei Ingenieure bauen aus Versehen eine Zeitmaschine.",
+     "wiki": "Primer (Film)",
+     "profi": "Kostete etwa 7.000 Dollar und erklärt nichts."
+    },
+    {
+     "id": "triangle",
+     "titel": "Triangle",
+     "unten": "2009, Großbritannien und Australien",
+     "text": "Freunde betreten ein leeres Schiff.",
+     "wiki": "Triangle – Die Angst kommt in Wellen",
+     "profi": "Achte auf den Namen des Schiffes."
+    },
+    {
+     "id": "the-man-from-earth",
+     "titel": "The Man from Earth",
+     "unten": "2007, USA",
+     "text": "Ein Professor behauptet, 14.000 Jahre alt zu sein.",
+     "wiki": "The Man from Earth",
+     "profi": "Spielt fast ganz in einem Zimmer."
+    },
+    {
+     "id": "nightcrawler",
+     "titel": "Nightcrawler",
+     "unten": "2014, USA",
+     "text": "Ein Mann filmt nachts Unfälle für das Fernsehen und kennt keine Grenzen.",
+     "wiki": "Nightcrawler – Jede Nacht hat ihren Preis",
+     "profi": "Jake Gyllenhaal nahm dafür stark ab."
+    },
+    {
+     "id": "prisoners",
+     "titel": "Prisoners",
+     "unten": "2013, USA",
+     "text": "Ein Vater sucht seine Tochter mit allen Mitteln.",
+     "wiki": "Prisoners (2013)",
+     "profi": "Vom späteren Dune-Regisseur Denis Villeneuve."
+    },
+    {
+     "id": "enemy",
+     "titel": "Enemy",
+     "unten": "2013, Kanada",
+     "text": "Ein Lehrer entdeckt seinen Doppelgänger.",
+     "wiki": "Enemy (2013)",
+     "profi": "Das letzte Bild diskutieren Fans bis heute."
+    },
+    {
+     "id": "oldboy",
+     "titel": "Oldboy",
+     "unten": "2003, Südkorea",
+     "text": "15 Jahre eingesperrt, ohne zu wissen warum.",
+     "wiki": "Oldboy (2003)",
+     "profi": "Der Kampf im Flur ist eine einzige Einstellung."
+    },
+    {
+     "id": "memories-of-murder",
+     "titel": "Memories of Murder",
+     "unten": "2003, Südkorea",
+     "text": "Zwei Polizisten jagen einen Serienmörder.",
+     "wiki": "Memories of Murder",
+     "profi": "Der echte Täter wurde erst 2019 gefunden."
+    },
+    {
+     "id": "parasite",
+     "titel": "Parasite",
+     "unten": "2019, Südkorea",
+     "text": "Eine arme Familie schleicht sich bei einer reichen ein.",
+     "wiki": "Parasite (2019)",
+     "profi": "Erster nicht englischsprachiger Film mit dem Hauptoscar."
+    },
+    {
+     "id": "burning",
+     "titel": "Burning",
+     "unten": "2018, Südkorea",
+     "text": "Eine Frau verschwindet, ein Verdacht bleibt.",
+     "wiki": "Burning (2018)",
+     "profi": "Nach einer Kurzgeschichte von Haruki Murakami."
+    },
+    {
+     "id": "city-of-god",
+     "titel": "City of God",
+     "unten": "2002, Brasilien",
+     "text": "Kindheit zwischen Drogenbanden in Rio.",
+     "wiki": "City of God",
+     "profi": "Viele Darsteller kamen selbst aus den Favelas."
+    },
+    {
+     "id": "das-leben-der-anderen",
+     "titel": "Das Leben der Anderen",
+     "unten": "2006, Deutschland",
+     "text": "Ein Stasi-Offizier hört ein Künstlerpaar ab.",
+     "wiki": "Das Leben der Anderen",
+     "profi": "Oscar als bester fremdsprachiger Film."
+    },
+    {
+     "id": "lola-rennt",
+     "titel": "Lola rennt",
+     "unten": "1998, Deutschland",
+     "text": "20 Minuten, um 100.000 Mark zu besorgen, dreimal erzählt.",
+     "wiki": "Lola rennt",
+     "profi": "Machte Regisseur Tom Tykwer weltweit bekannt."
+    },
+    {
+     "id": "victoria",
+     "titel": "Victoria",
+     "unten": "2015, Deutschland",
+     "text": "Eine Nacht in Berlin läuft aus dem Ruder.",
+     "wiki": "Victoria (2015)",
+     "profi": "140 Minuten ohne einen einzigen Schnitt."
+    },
+    {
+     "id": "who-am-i",
+     "titel": "Who Am I",
+     "unten": "2014, Deutschland",
+     "text": "Junge Hacker spielen mit den Falschen.",
+     "wiki": "Who Am I – Kein System ist sicher",
+     "profi": "Ein deutscher Thriller mit doppeltem Boden."
+    },
+    {
+     "id": "der-untergang",
+     "titel": "Der Untergang",
+     "unten": "2004, Deutschland",
+     "text": "Die letzten Tage im Führerbunker.",
+     "wiki": "Der Untergang",
+     "profi": "Die Wutrede wurde zum Meme mit tausend falschen Untertiteln."
+    },
+    {
+     "id": "die-jagd",
+     "titel": "Die Jagd",
+     "unten": "2012, Dänemark",
+     "text": "Ein Erzieher wird zu Unrecht beschuldigt.",
+     "wiki": "Die Jagd (2012)",
+     "profi": "Mads Mikkelsen gewann dafür in Cannes."
+    },
+    {
+     "id": "der-rausch",
+     "titel": "Der Rausch",
+     "unten": "2020, Dänemark",
+     "text": "Vier Lehrer testen, ob ein leichter Pegel das Leben verbessert.",
+     "wiki": "Der Rausch (2020)",
+     "profi": "Die Tochter des Regisseurs starb kurz nach Drehbeginn, der Film ist ihr gewidmet."
+    },
+    {
+     "id": "der-unsichtbare-gast",
+     "titel": "Der unsichtbare Gast",
+     "unten": "2016, Spanien",
+     "text": "Ein Geschäftsmann, ein verschlossenes Zimmer, eine Leiche.",
+     "wiki": "Der unsichtbare Gast",
+     "profi": "Wurde in mehreren Ländern neu verfilmt."
+    },
+    {
+     "id": "wild-tales",
+     "titel": "Wild Tales",
+     "unten": "2014, Argentinien",
+     "text": "Sechs Geschichten über Menschen, die ausrasten.",
+     "wiki": "Wild Tales – Jeder dreht mal durch!",
+     "profi": "Schwarzer Humor von der ersten Minute an."
+    },
+    {
+     "id": "in-den-gaengen",
+     "titel": "In den Gängen",
+     "unten": "2018, Deutschland",
+     "text": "Liebe zwischen Gabelstapler und Getränkemarkt.",
+     "wiki": "In den Gängen",
+     "profi": "Ein leiser Film über Arbeit und Einsamkeit."
+    },
+    {
+     "id": "moon",
+     "titel": "Moon",
+     "unten": "2009, Großbritannien",
+     "text": "Ein Mann arbeitet allein auf dem Mond.",
+     "wiki": "Moon (Film)",
+     "profi": "Regie führte der Sohn von David Bowie."
+    },
+    {
+     "id": "ex-machina",
+     "titel": "Ex Machina",
+     "unten": "2014, Großbritannien",
+     "text": "Ein Programmierer testet eine Roboterfrau.",
+     "wiki": "Ex Machina (Film)",
+     "profi": "Oscar für die besten Effekte trotz kleinem Budget."
+    },
+    {
+     "id": "upgrade",
+     "titel": "Upgrade",
+     "unten": "2018, Australien",
+     "text": "Ein Gelähmter bekommt einen Chip, der seinen Körper steuert.",
+     "wiki": "Upgrade (Film)",
+     "profi": "Die Kamera ist bei Kämpfen fest an den Darsteller gekoppelt."
+    },
+    {
+     "id": "whiplash",
+     "titel": "Whiplash",
+     "unten": "2014, USA",
+     "text": "Ein Schlagzeuger und sein brutaler Lehrer.",
+     "wiki": "Whiplash (Film)",
+     "profi": "In 19 Tagen gedreht."
+    },
+    {
+     "id": "the-big-short",
+     "titel": "The Big Short",
+     "unten": "2015, USA",
+     "text": "Ein paar Außenseiter wetten gegen den Häusermarkt.",
+     "wiki": "The Big Short (Film)",
+     "profi": "Erklärt Finanzprodukte mit Promis in der Badewanne."
+    },
+    {
+     "id": "margin-call",
+     "titel": "Margin Call",
+     "unten": "2011, USA",
+     "text": "36 Stunden in einer Bank vor dem Crash.",
+     "wiki": "Der große Crash – Margin Call",
+     "profi": "Erinnert stark an Lehman Brothers."
+    },
+    {
+     "id": "perfect-blue",
+     "titel": "Perfect Blue",
+     "unten": "1997, Japan",
+     "text": "Ein Popstar verliert den Halt zwischen Rolle und Wirklichkeit.",
+     "wiki": "Perfect Blue",
+     "profi": "Zeichentrick für Erwachsene, oft als Vorbild für Black Swan genannt."
+    },
+    {
+     "id": "chihiros-reise-ins-zauberland",
+     "titel": "Chihiros Reise ins Zauberland",
+     "unten": "2001, Japan",
+     "text": "Ein Mädchen landet im Badehaus der Geister.",
+     "wiki": "Chihiros Reise ins Zauberland",
+     "profi": "Oscar als bester Animationsfilm."
+    },
+    {
+     "id": "akira",
+     "titel": "Akira",
+     "unten": "1988, Japan",
+     "text": "Motorradbanden und übersinnliche Kräfte in Neo-Tokio.",
+     "wiki": "Akira (Film)",
+     "profi": "Gezeichnet mit über 160.000 Einzelbildern."
+    },
+    {
+     "id": "stalker",
+     "titel": "Stalker",
+     "unten": "1979, Sowjetunion",
+     "text": "Drei Männer gehen durch eine verbotene Zone.",
+     "wiki": "Stalker (Film)",
+     "profi": "Langsam, rätselhaft und Vorbild für eine ganze Spielereihe."
+    },
+    {
+     "id": "komm-und-sieh",
+     "titel": "Komm und sieh",
+     "unten": "1985, Sowjetunion",
+     "text": "Der Krieg durch die Augen eines Jungen.",
+     "wiki": "Komm und sieh",
+     "profi": "Gilt als einer der härtesten Antikriegsfilme."
+    }
+   ]
+  },
+  {
+   "titel": "Noch mehr Filme",
+   "eintraege": [
+    {
+     "id": "ziemlich-beste-freunde",
+     "titel": "Ziemlich beste Freunde",
+     "unten": "2011, Frankreich",
+     "text": "Ein Gelähmter und sein Pfleger aus der Vorstadt.",
+     "wiki": "Ziemlich beste Freunde",
+     "profi": "Beruht auf einer wahren Freundschaft."
+    },
+    {
+     "id": "die-fabelhafte-welt-der-amelie",
+     "titel": "Die fabelhafte Welt der Amélie",
+     "unten": "2001, Frankreich",
+     "text": "Eine schüchterne Kellnerin macht heimlich andere glücklich.",
+     "wiki": "Die fabelhafte Welt der Amélie",
+     "profi": "Paris wurde digital aufgeräumt und eingefärbt."
+    },
+    {
+     "id": "hass",
+     "titel": "Hass",
+     "unten": "1995, Frankreich",
+     "text": "24 Stunden mit drei Freunden in der Banlieue.",
+     "wiki": "Hass (1995)",
+     "profi": "In Schwarz-Weiß gedreht, der Premierminister ließ sein Kabinett den Film ansehen."
+    },
+    {
+     "id": "leon-der-profi",
+     "titel": "Léon – Der Profi",
+     "unten": "1994, Frankreich",
+     "text": "Ein Auftragsmörder nimmt ein Mädchen auf.",
+     "wiki": "Léon – Der Profi",
+     "profi": "Das Verhältnis der beiden wird heute kritischer gesehen."
+    },
+    {
+     "id": "das-leben-ist-schoen",
+     "titel": "Das Leben ist schön",
+     "unten": "1997, Italien",
+     "text": "Ein Vater erklärt seinem Sohn das KZ als Spiel.",
+     "wiki": "Das Leben ist schön (1997)",
+     "profi": "Roberto Benigni kletterte bei den Oscars über die Sitze."
+    },
+    {
+     "id": "pans-labyrinth",
+     "titel": "Pans Labyrinth",
+     "unten": "2006, Spanien und Mexiko",
+     "text": "Ein Mädchen flieht aus dem Faschismus in eine dunkle Märchenwelt.",
+     "wiki": "Pans Labyrinth",
+     "profi": "Guillermo del Toro verzichtete auf sein Honorar."
+    },
+    {
+     "id": "toni-erdmann",
+     "titel": "Toni Erdmann",
+     "unten": "2016, Deutschland",
+     "text": "Ein Vater nervt seine Tochter mit falschen Zähnen.",
+     "wiki": "Toni Erdmann",
+     "profi": "Kritiker in Cannes liebten ihn, einen Preis gab es nicht."
+    },
+    {
+     "id": "good-bye-lenin",
+     "titel": "Good Bye, Lenin!",
+     "unten": "2003, Deutschland",
+     "text": "Die Mutter darf nicht erfahren, dass es die DDR nicht mehr gibt.",
+     "wiki": "Good Bye, Lenin!",
+     "profi": "Danach waren Spreewaldgurken plötzlich Kult."
+    },
+    {
+     "id": "im-westen-nichts-neues",
+     "titel": "Im Westen nichts Neues",
+     "unten": "2022, Deutschland",
+     "text": "Ein Schüler zieht begeistert in den Ersten Weltkrieg.",
+     "wiki": "Im Westen nichts Neues (2022)",
+     "profi": "Vier Oscars."
+    },
+    {
+     "id": "fargo",
+     "titel": "Fargo",
+     "unten": "1996, USA",
+     "text": "Ein verpfuschter Plan im Schnee von Minnesota.",
+     "wiki": "Fargo (Film)",
+     "profi": "Behauptet am Anfang, wahr zu sein. Das stimmt nicht."
+    },
+    {
+     "id": "no-country-for-old-men",
+     "titel": "No Country for Old Men",
+     "unten": "2007, USA",
+     "text": "Ein Mann findet Drogengeld und wird gejagt.",
+     "wiki": "No Country for Old Men (Film)",
+     "profi": "Fast ganz ohne Filmmusik."
+    },
+    {
+     "id": "the-big-lebowski",
+     "titel": "The Big Lebowski",
+     "unten": "1998, USA",
+     "text": "Der Dude will nur seinen Teppich zurück.",
+     "wiki": "The Big Lebowski",
+     "profi": "Fans gründeten eine eigene Religion, den Dudeismus."
+    },
+    {
+     "id": "there-will-be-blood",
+     "titel": "There Will Be Blood",
+     "unten": "2007, USA",
+     "text": "Ein Ölsucher verliert alles Menschliche.",
+     "wiki": "There Will Be Blood",
+     "profi": "Die ersten 14 Minuten kommen fast ohne Worte aus."
+    },
+    {
+     "id": "taxi-driver",
+     "titel": "Taxi Driver",
+     "unten": "1976, USA",
+     "text": "Ein schlafloser Taxifahrer dreht durch.",
+     "wiki": "Taxi Driver",
+     "profi": "Redest du mit mir? war improvisiert."
+    },
+    {
+     "id": "shining",
+     "titel": "Shining",
+     "unten": "1980, Großbritannien und USA",
+     "text": "Eine Familie allein im Winterhotel.",
+     "wiki": "Shining (1980)",
+     "profi": "Eine Szene wurde weit über hundertmal wiederholt."
+    },
+    {
+     "id": "alien",
+     "titel": "Alien",
+     "unten": "1979, Großbritannien und USA",
+     "text": "Ein Raumschiff hat einen Passagier zu viel.",
+     "wiki": "Alien – Das unheimliche Wesen aus einer fremden Welt",
+     "profi": "Das Wesen entwarf der Schweizer H. R. Giger."
+    },
+    {
+     "id": "das-ding-aus-einer-anderen-welt",
+     "titel": "Das Ding aus einer anderen Welt",
+     "unten": "1982, USA",
+     "text": "In einer Antarktisstation kann jeder das Monster sein.",
+     "wiki": "Das Ding aus einer anderen Welt (1982)",
+     "profi": "Damals verrissen, heute ein Meisterwerk des Horrors."
+    },
+    {
+     "id": "blade-runner",
+     "titel": "Blade Runner",
+     "unten": "1982, USA",
+     "text": "Ein Polizist jagt künstliche Menschen.",
+     "wiki": "Blade Runner",
+     "profi": "Es gibt sieben Fassungen."
+    },
+    {
+     "id": "donnie-darko",
+     "titel": "Donnie Darko",
+     "unten": "2001, USA",
+     "text": "Ein Jugendlicher, ein Hase und das Ende der Welt.",
+     "wiki": "Donnie Darko",
+     "profi": "Kam kurz nach dem 11. September ins Kino und ging unter."
+    },
+    {
+     "id": "memento",
+     "titel": "Memento",
+     "unten": "2000, USA",
+     "text": "Ein Mann ohne Kurzzeitgedächtnis sucht einen Mörder, rückwärts erzählt.",
+     "wiki": "Memento (Film)",
+     "profi": "Farbszenen laufen rückwärts, schwarz-weiße vorwärts."
+    },
+    {
+     "id": "prestige",
+     "titel": "Prestige",
+     "unten": "2006, USA und Großbritannien",
+     "text": "Zwei Zauberer zerstören sich gegenseitig.",
+     "wiki": "Prestige – Die Meister der Magie",
+     "profi": "David Bowie spielt Nikola Tesla."
+    },
+    {
+     "id": "zodiac",
+     "titel": "Zodiac",
+     "unten": "2007, USA",
+     "text": "Die Jagd nach dem echten Zodiac-Killer.",
+     "wiki": "Zodiac – Die Spur des Killers",
+     "profi": "Regisseur David Fincher recherchierte den Fall selbst."
+    },
+    {
+     "id": "gone-girl",
+     "titel": "Gone Girl",
+     "unten": "2014, USA",
+     "text": "Eine Frau verschwindet, der Ehemann wird verdächtigt.",
+     "wiki": "Gone Girl – Das perfekte Opfer",
+     "profi": "Ab der Mitte ist alles anders."
+    },
+    {
+     "id": "vergiss-mein-nicht",
+     "titel": "Vergiss mein nicht!",
+     "unten": "2004, USA",
+     "text": "Ein Paar lässt die Erinnerung aneinander löschen.",
+     "wiki": "Vergiss mein nicht! (2004)",
+     "profi": "Der englische Titel ist eine Gedichtzeile."
+    },
+    {
+     "id": "her",
+     "titel": "Her",
+     "unten": "2013, USA",
+     "text": "Ein Mann verliebt sich in sein Betriebssystem.",
+     "wiki": "Her (Film)",
+     "profi": "Spielt ungefähr in unserer Gegenwart."
+    },
+    {
+     "id": "die-truman-show",
+     "titel": "Die Truman Show",
+     "unten": "1998, USA",
+     "text": "Ein Mann merkt, dass sein Leben eine Fernsehsendung ist.",
+     "wiki": "Die Truman Show",
+     "profi": "Kam vor Big Brother."
+    },
+    {
+     "id": "get-out",
+     "titel": "Get Out",
+     "unten": "2017, USA",
+     "text": "Ein Wochenende bei den Eltern der Freundin wird zum Albtraum.",
+     "wiki": "Get Out (Film)",
+     "profi": "Oscar für das Drehbuch."
+    },
+    {
+     "id": "hereditary",
+     "titel": "Hereditary",
+     "unten": "2018, USA",
+     "text": "Eine Familie erbt etwas Schreckliches.",
+     "wiki": "Hereditary – Das Vermächtnis",
+     "profi": "Die Puppenhäuser spiegeln, dass jemand anderes die Fäden zieht."
+    },
+    {
+     "id": "der-leuchtturm",
+     "titel": "Der Leuchtturm",
+     "unten": "2019, USA",
+     "text": "Zwei Leuchtturmwärter verlieren den Verstand.",
+     "wiki": "Der Leuchtturm (2019)",
+     "profi": "Fast quadratisches Bild, gedreht mit alten Objektiven."
+    },
+    {
+     "id": "everything-everywhere-all-at-once",
+     "titel": "Everything Everywhere All at Once",
+     "unten": "2022, USA",
+     "text": "Eine Waschsalonbesitzerin rettet das Multiversum.",
+     "wiki": "Everything Everywhere All at Once",
+     "profi": "Die Effekte machte ein winziges Team."
+    },
+    {
+     "id": "ip-man",
+     "titel": "Ip Man",
+     "unten": "2008, Hongkong",
+     "text": "Der spätere Lehrer von Bruce Lee gegen die Besatzer.",
+     "wiki": "Ip Man",
+     "profi": "Zeigt den Kampfstil Wing Chun."
+    },
+    {
+     "id": "in-the-mood-for-love",
+     "titel": "In the Mood for Love",
+     "unten": "2000, Hongkong",
+     "text": "Zwei Nachbarn merken, dass ihre Ehepartner sie betrügen.",
+     "wiki": "In the Mood for Love",
+     "profi": "Gilt oft als einer der schönsten Filme überhaupt."
+    },
+    {
+     "id": "the-raid",
+     "titel": "The Raid",
+     "unten": "2011, Indonesien",
+     "text": "Ein Polizeitrupp kämpft sich durch ein Hochhaus.",
+     "wiki": "The Raid",
+     "profi": "Machte die Kampfkunst Pencak Silat bekannt."
+    },
+    {
+     "id": "rrr",
+     "titel": "RRR",
+     "unten": "2022, Indien",
+     "text": "Zwei Freiheitskämpfer, völlig übertrieben und mitreißend.",
+     "wiki": "RRR (Film)",
+     "profi": "Oscar für das Lied Naatu Naatu."
+    },
+    {
+     "id": "nader-und-simin",
+     "titel": "Nader und Simin",
+     "unten": "2011, Iran",
+     "text": "Eine Trennung und eine Lüge, bei der jeder recht hat.",
+     "wiki": "Nader und Simin – Eine Trennung",
+     "profi": "Oscar und Goldener Bär."
+    },
+    {
+     "id": "die-letzten-gluehwuermchen",
+     "titel": "Die letzten Glühwürmchen",
+     "unten": "1988, Japan",
+     "text": "Zwei Geschwister im Krieg.",
+     "wiki": "Die letzten Glühwürmchen",
+     "profi": "Lief im Doppelprogramm mit dem fröhlichen Totoro."
+    },
+    {
+     "id": "your-name",
+     "titel": "Your Name",
+     "unten": "2016, Japan",
+     "text": "Zwei Jugendliche tauschen im Schlaf die Körper.",
+     "wiki": "Your Name. – Gestern, heute und für immer",
+     "profi": "Die Orte gibt es wirklich, Fans reisen hin."
+    }
+   ]
+  }
+ ]
+}

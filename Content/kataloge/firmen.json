@@ -1,0 +1,859 @@
+{
+ "id": "firmen",
+ "bereich": "geld",
+ "titel": "100 Unternehmen",
+ "slimely": "geld",
+ "gruppen": [
+  {
+   "titel": "Technik und Internet",
+   "eintraege": [
+    {
+     "id": "apple",
+     "titel": "Apple",
+     "unten": "1976, Cupertino",
+     "text": "iPhone, Mac und Dienste. Gegründet von Steve Jobs, Steve Wozniak und Ronald Wayne.",
+     "wiki": "Apple",
+     "profi": "Wayne verkaufte seine zehn Prozent nach zwölf Tagen für 800 Dollar."
+    },
+    {
+     "id": "microsoft",
+     "titel": "Microsoft",
+     "unten": "1975, Redmond",
+     "text": "Windows, Office und Cloud. Gegründet von Bill Gates und Paul Allen.",
+     "wiki": "Microsoft",
+     "profi": "Der Durchbruch war, das Betriebssystem an IBM nur zu lizenzieren und die Rechte zu behalten."
+    },
+    {
+     "id": "alphabet",
+     "titel": "Alphabet",
+     "unten": "1998, Mountain View",
+     "text": "Die Mutter von Google und YouTube, verdient vor allem mit Werbung.",
+     "wiki": "Alphabet Inc.",
+     "profi": "Der Suchtrick PageRank zählt Links wie Empfehlungen."
+    },
+    {
+     "id": "amazon",
+     "titel": "Amazon",
+     "unten": "1994, Seattle",
+     "text": "Vom Online-Buchladen zum größten Händler im Netz.",
+     "wiki": "Amazon",
+     "profi": "Den größten Teil des Gewinns liefert lange schon die Cloud-Sparte AWS."
+    },
+    {
+     "id": "meta",
+     "titel": "Meta",
+     "unten": "2004, Menlo Park",
+     "text": "Facebook, Instagram und WhatsApp.",
+     "wiki": "Meta Platforms",
+     "profi": "Instagram kostete 2012 eine Milliarde Dollar und hatte 13 Mitarbeiter."
+    },
+    {
+     "id": "nvidia",
+     "titel": "Nvidia",
+     "unten": "1993, Santa Clara",
+     "text": "Grafikchips, heute die Grundlage der meisten KI-Rechenzentren.",
+     "wiki": "Nvidia",
+     "profi": "Der wahre Burggraben ist die Software CUDA."
+    },
+    {
+     "id": "tesla",
+     "titel": "Tesla",
+     "unten": "2003, Austin",
+     "text": "Elektroautos und Stromspeicher.",
+     "wiki": "Tesla, Inc.",
+     "profi": "Verkauft direkt statt über Händler."
+    },
+    {
+     "id": "netflix",
+     "titel": "Netflix",
+     "unten": "1997, Los Gatos",
+     "text": "Erst DVD-Versand, dann Streaming.",
+     "wiki": "Netflix",
+     "profi": "Blockbuster lehnte 2000 den Kauf für 50 Millionen Dollar ab."
+    },
+    {
+     "id": "intel",
+     "titel": "Intel",
+     "unten": "1968, Santa Clara",
+     "text": "Prozessoren für PC und Server.",
+     "wiki": "Intel",
+     "profi": "Mitgründer Gordon Moore sagte voraus, dass sich die Zahl der Transistoren regelmäßig verdoppelt."
+    },
+    {
+     "id": "amd",
+     "titel": "AMD",
+     "unten": "1969, Santa Clara",
+     "text": "Der ewige Rivale von Intel.",
+     "wiki": "AMD",
+     "profi": "Lässt seine Chips seit 2009 fremd fertigen."
+    },
+    {
+     "id": "tsmc",
+     "titel": "TSMC",
+     "unten": "1987, Hsinchu, Taiwan",
+     "text": "Fertigt Chips für fast alle anderen.",
+     "wiki": "TSMC",
+     "profi": "Weil so viel davon abhängt, nennt man die Firma Taiwans Silizium-Schild."
+    },
+    {
+     "id": "asml",
+     "titel": "ASML",
+     "unten": "1984, Veldhoven, Niederlande",
+     "text": "Baut als einzige Firma die Maschinen für die feinsten Chips.",
+     "wiki": "ASML",
+     "profi": "Das Licht entsteht, indem ein Laser winzige Zinntropfen trifft."
+    },
+    {
+     "id": "samsung",
+     "titel": "Samsung",
+     "unten": "1938, Suwon, Südkorea",
+     "text": "Handys, Speicherchips, Bildschirme.",
+     "wiki": "Samsung",
+     "profi": "Begann als Handel mit Trockenfisch und Nudeln."
+    },
+    {
+     "id": "sony",
+     "titel": "Sony",
+     "unten": "1946, Tokio",
+     "text": "PlayStation, Kameras, Musik und Film.",
+     "wiki": "Sony",
+     "profi": "Das erste Produkt war ein Reiskocher, der nicht richtig funktionierte."
+    },
+    {
+     "id": "nintendo",
+     "titel": "Nintendo",
+     "unten": "1889, Kyoto",
+     "text": "Mario, Zelda und Pokémon-Spiele.",
+     "wiki": "Nintendo",
+     "profi": "Machte zuerst Spielkarten."
+    },
+    {
+     "id": "ibm",
+     "titel": "IBM",
+     "unten": "1911, Armonk",
+     "text": "Prägte Großrechner und Büro-Computer.",
+     "wiki": "IBM",
+     "profi": "Heute vor allem Dienste und Software, nicht mehr PCs."
+    },
+    {
+     "id": "oracle",
+     "titel": "Oracle",
+     "unten": "1977, Austin",
+     "text": "Datenbanken für Unternehmen.",
+     "wiki": "Oracle",
+     "profi": "Der erste Kunde soll die CIA gewesen sein."
+    },
+    {
+     "id": "adobe",
+     "titel": "Adobe",
+     "unten": "1982, San José",
+     "text": "Photoshop, PDF und Illustrator.",
+     "wiki": "Adobe Inc.",
+     "profi": "Der Name kommt von einem Bach hinter dem Haus des Gründers."
+    },
+    {
+     "id": "sap",
+     "titel": "SAP",
+     "unten": "1972, Walldorf",
+     "text": "Software, mit der Konzerne Einkauf, Lager und Buchhaltung steuern.",
+     "wiki": "SAP",
+     "profi": "Gegründet von fünf früheren IBM-Leuten."
+    },
+    {
+     "id": "spotify",
+     "titel": "Spotify",
+     "unten": "2006, Stockholm",
+     "text": "Musikstreaming mit Gratis- und Bezahlmodell.",
+     "wiki": "Spotify",
+     "profi": "Rund zwei Drittel der Einnahmen gehen an Rechteinhaber."
+    },
+    {
+     "id": "openai",
+     "titel": "OpenAI",
+     "unten": "2015, San Francisco",
+     "text": "Entwickelt ChatGPT.",
+     "wiki": "OpenAI",
+     "profi": "Startete als gemeinnützige Organisation."
+    },
+    {
+     "id": "anthropic",
+     "titel": "Anthropic",
+     "unten": "2021, San Francisco",
+     "text": "Entwickelt den KI-Assistenten Claude, der auch beim Bau dieser App geholfen hat.",
+     "wiki": "Anthropic",
+     "profi": "Gegründet von früheren OpenAI-Leuten um Dario und Daniela Amodei."
+    },
+    {
+     "id": "bytedance",
+     "titel": "ByteDance",
+     "unten": "2012, Peking",
+     "text": "Die Firma hinter TikTok.",
+     "wiki": "ByteDance",
+     "profi": "In China heißt die App Douyin und ist getrennt."
+    },
+    {
+     "id": "tencent",
+     "titel": "Tencent",
+     "unten": "1998, Shenzhen",
+     "text": "WeChat und Beteiligungen an sehr vielen Spielefirmen.",
+     "wiki": "Tencent",
+     "profi": "WeChat ist Chat, Geldbörse und Ausweis in einem."
+    },
+    {
+     "id": "alibaba",
+     "titel": "Alibaba",
+     "unten": "1999, Hangzhou",
+     "text": "Chinas Riese im Onlinehandel.",
+     "wiki": "Alibaba Group",
+     "profi": "Gründer Jack Ma war Englischlehrer."
+    },
+    {
+     "id": "huawei",
+     "titel": "Huawei",
+     "unten": "1987, Shenzhen",
+     "text": "Netztechnik und Handys.",
+     "wiki": "Huawei",
+     "profi": "Seit 2019 durch US-Verbote von wichtigen Chips abgeschnitten."
+    },
+    {
+     "id": "uber",
+     "titel": "Uber",
+     "unten": "2009, San Francisco",
+     "text": "Fahrten und Essenslieferung per App.",
+     "wiki": "Uber",
+     "profi": "Besitzt fast keine eigenen Autos."
+    },
+    {
+     "id": "airbnb",
+     "titel": "Airbnb",
+     "unten": "2008, San Francisco",
+     "text": "Vermittelt private Unterkünfte.",
+     "wiki": "Airbnb",
+     "profi": "Begann mit drei Luftmatratzen in einer Wohnung."
+    }
+   ]
+  },
+  {
+   "titel": "Autos und Maschinen",
+   "eintraege": [
+    {
+     "id": "volkswagen",
+     "titel": "Volkswagen",
+     "unten": "1937, Wolfsburg",
+     "text": "Zum Konzern gehören Audi, Porsche, Škoda, Seat, Lamborghini, Bentley und mehr.",
+     "wiki": "Volkswagen AG",
+     "profi": "Das Land Niedersachsen hält rund 20 Prozent der Stimmen."
+    },
+    {
+     "id": "mercedes-benz-group",
+     "titel": "Mercedes-Benz Group",
+     "unten": "1926, Stuttgart",
+     "text": "Autos und Transporter mit Stern.",
+     "wiki": "Mercedes-Benz Group",
+     "profi": "Lkw sind seit 2021 als Daimler Truck eine eigene Firma."
+    },
+    {
+     "id": "bmw-group",
+     "titel": "BMW Group",
+     "unten": "1916, München",
+     "text": "BMW, Mini, Rolls-Royce und Motorräder.",
+     "wiki": "BMW",
+     "profi": "Fast die Hälfte gehört der Familie Quandt."
+    },
+    {
+     "id": "toyota",
+     "titel": "Toyota",
+     "unten": "1937, Toyota-Stadt",
+     "text": "Seit Jahren einer der größten Autobauer der Welt.",
+     "wiki": "Toyota",
+     "profi": "Die Firma kommt vom Webstuhlbau und erfand die schlanke Produktion."
+    },
+    {
+     "id": "ford",
+     "titel": "Ford",
+     "unten": "1903, Dearborn",
+     "text": "Machte das Auto zur Massenware.",
+     "wiki": "Ford",
+     "profi": "Die Gründerfamilie hat durch Sonderaktien bis heute viel Einfluss."
+    },
+    {
+     "id": "stellantis",
+     "titel": "Stellantis",
+     "unten": "2021, Hoofddorp",
+     "text": "Opel, Peugeot, Fiat, Jeep und weitere Marken.",
+     "wiki": "Stellantis",
+     "profi": "Entstand aus der Fusion von PSA und Fiat Chrysler."
+    },
+    {
+     "id": "byd",
+     "titel": "BYD",
+     "unten": "1995, Shenzhen",
+     "text": "Chinesischer Riese bei Elektroautos und Batterien.",
+     "wiki": "BYD",
+     "profi": "Begann mit Akkus für Handys."
+    },
+    {
+     "id": "bosch",
+     "titel": "Bosch",
+     "unten": "1886, Gerlingen",
+     "text": "Größter Autozulieferer der Welt, dazu Werkzeug und Hausgeräte.",
+     "wiki": "Robert Bosch GmbH",
+     "profi": "Gehört fast ganz einer gemeinnützigen Stiftung."
+    },
+    {
+     "id": "siemens",
+     "titel": "Siemens",
+     "unten": "1847, München",
+     "text": "Automatisierung, Züge und Gebäudetechnik.",
+     "wiki": "Siemens",
+     "profi": "Begann mit dem Zeigertelegrafen in einem Berliner Hinterhof."
+    },
+    {
+     "id": "zf",
+     "titel": "ZF",
+     "unten": "1915, Friedrichshafen",
+     "text": "Getriebe und Fahrwerke.",
+     "wiki": "ZF Friedrichshafen",
+     "profi": "Entstand, um Zahnräder für Zeppeline zu bauen."
+    },
+    {
+     "id": "man",
+     "titel": "MAN",
+     "unten": "1758, München",
+     "text": "Lkw, Busse und große Motoren.",
+     "wiki": "MAN",
+     "profi": "In Augsburg half die Firma Rudolf Diesel beim ersten Motor."
+    },
+    {
+     "id": "kuka",
+     "titel": "KUKA",
+     "unten": "1898, Augsburg",
+     "text": "Orangefarbene Industrieroboter.",
+     "wiki": "KUKA",
+     "profi": "Der Name steht für Keller und Knappich Augsburg. Seit 2016 gehört KUKA zum chinesischen Konzern Midea."
+    },
+    {
+     "id": "airbus",
+     "titel": "Airbus",
+     "unten": "1970, Toulouse",
+     "text": "Flugzeuge, gebaut in mehreren Ländern Europas.",
+     "wiki": "Airbus",
+     "profi": "Große Teile fliegen mit einem eigenen Frachter namens Beluga durch Europa."
+    },
+    {
+     "id": "boeing",
+     "titel": "Boeing",
+     "unten": "1916, Arlington",
+     "text": "Der große US-Gegner von Airbus.",
+     "wiki": "Boeing",
+     "profi": "Zwei Abstürze der 737 MAX lösten 2019 eine tiefe Krise aus."
+    },
+    {
+     "id": "rheinmetall",
+     "titel": "Rheinmetall",
+     "unten": "1889, Düsseldorf",
+     "text": "Panzertechnik, Munition und Flugabwehr.",
+     "wiki": "Rheinmetall",
+     "profi": "Seit 2022 stark gewachsen, seit 2023 im DAX."
+    },
+    {
+     "id": "lockheed-martin",
+     "titel": "Lockheed Martin",
+     "unten": "1995, Bethesda",
+     "text": "Größter Rüstungskonzern der Welt, unter anderem F-35.",
+     "wiki": "Lockheed Martin",
+     "profi": "Die geheime Entwicklungsabteilung heißt Skunk Works."
+    },
+    {
+     "id": "spacex",
+     "titel": "SpaceX",
+     "unten": "2002, Texas",
+     "text": "Raketen, die wieder landen, und das Satelliteninternet Starlink.",
+     "wiki": "SpaceX",
+     "profi": "Die ersten drei Starts scheiterten, der vierte rettete die Firma."
+    },
+    {
+     "id": "trumpf",
+     "titel": "Trumpf",
+     "unten": "1923, Ditzingen",
+     "text": "Laser und Werkzeugmaschinen, liefert den Laser für ASML.",
+     "wiki": "Trumpf (Unternehmen)",
+     "profi": "Familienbetrieb und typischer deutscher Weltmarktführer."
+    }
+   ]
+  },
+  {
+   "titel": "Handel und Marken",
+   "eintraege": [
+    {
+     "id": "walmart",
+     "titel": "Walmart",
+     "unten": "1962, Bentonville",
+     "text": "Größter Händler und größter privater Arbeitgeber der Welt.",
+     "wiki": "Walmart",
+     "profi": "In Deutschland gab Walmart 2006 auf."
+    },
+    {
+     "id": "costco",
+     "titel": "Costco",
+     "unten": "1983, Issaquah",
+     "text": "Großmarkt mit Mitgliedskarte.",
+     "wiki": "Costco",
+     "profi": "Der Gewinn kommt vor allem aus den Mitgliedsbeiträgen. Der Hotdog kostet seit den 1980ern 1,50 Dollar."
+    },
+    {
+     "id": "aldi",
+     "titel": "Aldi",
+     "unten": "1913, Essen und Mülheim",
+     "text": "Discounter, geteilt in Nord und Süd.",
+     "wiki": "Aldi",
+     "profi": "In den USA gehört Trader Joe’s zu Aldi Nord."
+    },
+    {
+     "id": "schwarz-gruppe",
+     "titel": "Schwarz-Gruppe",
+     "unten": "1930, Neckarsulm",
+     "text": "Lidl und Kaufland, größter Händler Europas.",
+     "wiki": "Schwarz-Gruppe",
+     "profi": "Den Namen Lidl kaufte Dieter Schwarz einem Lehrer für 1.000 Mark ab."
+    },
+    {
+     "id": "ikea",
+     "titel": "Ikea",
+     "unten": "1943, Delft",
+     "text": "Möbel zum Selberaufbauen.",
+     "wiki": "Ikea",
+     "profi": "Der Name steht für Ingvar Kamprad, den Hof Elmtaryd und das Dorf Agunnaryd."
+    },
+    {
+     "id": "otto",
+     "titel": "Otto",
+     "unten": "1949, Hamburg",
+     "text": "Vom Versandkatalog zum Onlinehändler.",
+     "wiki": "Otto Group",
+     "profi": "Der erste Katalog hatte 14 Seiten und handgeklebte Fotos."
+    },
+    {
+     "id": "zalando",
+     "titel": "Zalando",
+     "unten": "2008, Berlin",
+     "text": "Mode im Netz.",
+     "wiki": "Zalando",
+     "profi": "Begann mit Flipflops."
+    },
+    {
+     "id": "inditex",
+     "titel": "Inditex",
+     "unten": "1985, Arteixo, Spanien",
+     "text": "Zara und weitere Modeketten.",
+     "wiki": "Inditex",
+     "profi": "Neue Entwürfe kommen in wenigen Wochen in die Läden."
+    },
+    {
+     "id": "h-m",
+     "titel": "H&M",
+     "unten": "1947, Stockholm",
+     "text": "Günstige Mode weltweit.",
+     "wiki": "H&M",
+     "profi": "H stand für Hennes, schwedisch: ihres. Erst mit dem Kauf von Mauritz kam Herrenmode."
+    },
+    {
+     "id": "nike",
+     "titel": "Nike",
+     "unten": "1964, Beaverton",
+     "text": "Größte Sportmarke der Welt.",
+     "wiki": "Nike",
+     "profi": "Das Logo kostete 35 Dollar, gezeichnet von einer Studentin."
+    },
+    {
+     "id": "adidas",
+     "titel": "Adidas",
+     "unten": "1949, Herzogenaurach",
+     "text": "Sportmarke mit drei Streifen.",
+     "wiki": "Adidas",
+     "profi": "Die Streifen kaufte Adi Dassler 1951 einer finnischen Firma ab."
+    },
+    {
+     "id": "puma",
+     "titel": "Puma",
+     "unten": "1948, Herzogenaurach",
+     "text": "Gegründet vom Bruder Rudolf Dassler.",
+     "wiki": "Puma SE",
+     "profi": "Pelé band sich 1970 vor laufenden Kameras die Puma-Schuhe zu."
+    },
+    {
+     "id": "lvmh",
+     "titel": "LVMH",
+     "unten": "1987, Paris",
+     "text": "Louis Vuitton, Dior, Moët, Hennessy und rund 70 weitere Marken.",
+     "wiki": "LVMH",
+     "profi": "Die Marken sollen bewusst wie eigene kleine Häuser wirken."
+    },
+    {
+     "id": "hermes",
+     "titel": "Hermès",
+     "unten": "1837, Paris",
+     "text": "Luxustaschen und Seidentücher.",
+     "wiki": "Hermès (Unternehmen)",
+     "profi": "Eine Birkin-Tasche kann man meist nicht einfach kaufen, man bekommt sie angeboten."
+    },
+    {
+     "id": "rolex",
+     "titel": "Rolex",
+     "unten": "1905, Genf",
+     "text": "Die bekannteste Luxusuhr.",
+     "wiki": "Rolex",
+     "profi": "Gehört einer Stiftung und veröffentlicht keine Zahlen."
+    },
+    {
+     "id": "lego",
+     "titel": "Lego",
+     "unten": "1932, Billund, Dänemark",
+     "text": "Steine, die seit 1958 zusammenpassen.",
+     "wiki": "Lego",
+     "profi": "2003 stand die Firma kurz vor der Pleite."
+    },
+    {
+     "id": "disney",
+     "titel": "Disney",
+     "unten": "1923, Burbank",
+     "text": "Filme, Parks und Marken wie Marvel, Pixar und Star Wars.",
+     "wiki": "The Walt Disney Company",
+     "profi": "Die Parks bringen einen großen Teil des Gewinns."
+    }
+   ]
+  },
+  {
+   "titel": "Essen und Trinken",
+   "eintraege": [
+    {
+     "id": "coca-cola",
+     "titel": "Coca-Cola",
+     "unten": "1892, Atlanta",
+     "text": "Das bekannteste Getränk der Welt.",
+     "wiki": "The Coca-Cola Company",
+     "profi": "Die Firma verkauft vor allem Sirup, abfüllen tun andere."
+    },
+    {
+     "id": "pepsico",
+     "titel": "PepsiCo",
+     "unten": "1965, Purchase",
+     "text": "Pepsi, Lay’s, Doritos und mehr.",
+     "wiki": "PepsiCo",
+     "profi": "1989 bekam Pepsi von der Sowjetunion alte Kriegsschiffe als Bezahlung."
+    },
+    {
+     "id": "nestle",
+     "titel": "Nestlé",
+     "unten": "1866, Vevey, Schweiz",
+     "text": "Größter Lebensmittelkonzern der Welt.",
+     "wiki": "Nestlé",
+     "profi": "Steht immer wieder wegen Babynahrung und Wasserrechten in der Kritik."
+    },
+    {
+     "id": "unilever",
+     "titel": "Unilever",
+     "unten": "1929, London",
+     "text": "Dove, Knorr und viele weitere Alltagsmarken.",
+     "wiki": "Unilever",
+     "profi": "Entstand aus Margarine und Seife, beides braucht Pflanzenfett."
+    },
+    {
+     "id": "mcdonalds",
+     "titel": "McDonald’s",
+     "unten": "1940, Chicago",
+     "text": "Schnellrestaurants in über 100 Ländern.",
+     "wiki": "McDonald’s",
+     "profi": "Das Geschäft sind auch Immobilien: Viele Betreiber zahlen Miete an den Konzern."
+    },
+    {
+     "id": "starbucks",
+     "titel": "Starbucks",
+     "unten": "1971, Seattle",
+     "text": "Kaffeehauskette.",
+     "wiki": "Starbucks",
+     "profi": "Benannt nach dem Steuermann aus Moby Dick."
+    },
+    {
+     "id": "red-bull",
+     "titel": "Red Bull",
+     "unten": "1984, Fuschl am See",
+     "text": "Energydrinks und riesiges Marketing.",
+     "wiki": "Red Bull",
+     "profi": "Vorbild war ein thailändischer Muntermacher für Arbeiter."
+    },
+    {
+     "id": "ferrero",
+     "titel": "Ferrero",
+     "unten": "1946, Alba, Italien",
+     "text": "Nutella, Kinder, Rocher.",
+     "wiki": "Ferrero",
+     "profi": "Nutella entstand, weil Kakao nach dem Krieg knapp und Haselnüsse billig waren."
+    },
+    {
+     "id": "haribo",
+     "titel": "Haribo",
+     "unten": "1920, Bonn",
+     "text": "Goldbären.",
+     "wiki": "Haribo",
+     "profi": "Hans Riegel Bonn, daraus wurde der Name."
+    },
+    {
+     "id": "dr-oetker",
+     "titel": "Dr. Oetker",
+     "unten": "1891, Bielefeld",
+     "text": "Backpulver, Pudding, Pizza.",
+     "wiki": "Dr. Oetker",
+     "profi": "August Oetker verkaufte Backpulver in Tütchen für genau ein Pfund Mehl."
+    },
+    {
+     "id": "ab-inbev",
+     "titel": "AB InBev",
+     "unten": "2008, Löwen, Belgien",
+     "text": "Größter Bierbrauer der Welt, auch Beck’s.",
+     "wiki": "Anheuser-Busch InBev",
+     "profi": "Braut etwa jedes vierte Bier weltweit."
+    }
+   ]
+  },
+  {
+   "titel": "Geld und Versicherung",
+   "eintraege": [
+    {
+     "id": "jpmorgan-chase",
+     "titel": "JPMorgan Chase",
+     "unten": "1799, New York",
+     "text": "Größte Bank der USA.",
+     "wiki": "JPMorgan Chase",
+     "profi": "J. P. Morgan rettete 1907 fast allein das US-Finanzsystem."
+    },
+    {
+     "id": "goldman-sachs",
+     "titel": "Goldman Sachs",
+     "unten": "1869, New York",
+     "text": "Investmentbank, berät und handelt für Konzerne und Staaten.",
+     "wiki": "Goldman Sachs",
+     "profi": "Viele frühere Mitarbeiter wurden Minister oder Notenbanker."
+    },
+    {
+     "id": "berkshire-hathaway",
+     "titel": "Berkshire Hathaway",
+     "unten": "1839, Omaha",
+     "text": "Beteiligungskonzern, groß gemacht von Warren Buffett.",
+     "wiki": "Berkshire Hathaway",
+     "profi": "Die A-Aktie wurde nie geteilt und kostet mehr als viele Häuser."
+    },
+    {
+     "id": "blackrock",
+     "titel": "BlackRock",
+     "unten": "1988, New York",
+     "text": "Größter Vermögensverwalter der Welt, bekannt für iShares-ETFs.",
+     "wiki": "BlackRock",
+     "profi": "Das Geld gehört den Anlegern, die Stimmrechte übt meist BlackRock aus."
+    },
+    {
+     "id": "vanguard",
+     "titel": "Vanguard",
+     "unten": "1975, Malvern",
+     "text": "Machte billige Indexfonds groß.",
+     "wiki": "Vanguard Group",
+     "profi": "Die Firma gehört ihren eigenen Fonds, also indirekt den Anlegern."
+    },
+    {
+     "id": "visa",
+     "titel": "Visa",
+     "unten": "1958, San Francisco",
+     "text": "Zahlungsnetz, keine Bank.",
+     "wiki": "Visa Inc.",
+     "profi": "Verdient an jeder Buchung einen winzigen Anteil."
+    },
+    {
+     "id": "paypal",
+     "titel": "PayPal",
+     "unten": "1998, San José",
+     "text": "Bezahlen im Netz.",
+     "wiki": "PayPal",
+     "profi": "Aus dem Gründerteam kamen YouTube, LinkedIn und Tesla-Geldgeber. Man nennt sie PayPal-Mafia."
+    },
+    {
+     "id": "allianz",
+     "titel": "Allianz",
+     "unten": "1890, München",
+     "text": "Einer der größten Versicherer der Welt.",
+     "wiki": "Allianz SE",
+     "profi": "Versicherte 1906 Schäden beim Erdbeben von San Francisco."
+    },
+    {
+     "id": "munich-re",
+     "titel": "Munich Re",
+     "unten": "1880, München",
+     "text": "Versichert die Versicherungen.",
+     "wiki": "Münchener Rück",
+     "profi": "Sammelt seit Jahrzehnten Daten zu Naturkatastrophen."
+    },
+    {
+     "id": "deutsche-bank",
+     "titel": "Deutsche Bank",
+     "unten": "1870, Frankfurt",
+     "text": "Größte Bank Deutschlands.",
+     "wiki": "Deutsche Bank",
+     "profi": "Finanzierte früh die Bagdadbahn."
+    },
+    {
+     "id": "sparkassen",
+     "titel": "Sparkassen",
+     "unten": "1778, überall",
+     "text": "Rund 350 öffentliche Banken mit demselben roten S.",
+     "wiki": "Sparkasse",
+     "profi": "Jede gehört ihrer Stadt oder ihrem Kreis."
+    }
+   ]
+  },
+  {
+   "titel": "Chemie, Medizin, Energie",
+   "eintraege": [
+    {
+     "id": "basf",
+     "titel": "BASF",
+     "unten": "1865, Ludwigshafen",
+     "text": "Größter Chemiekonzern der Welt.",
+     "wiki": "BASF",
+     "profi": "Am Stammsitz fließt der Abfall einer Anlage als Rohstoff in die nächste. Das heißt Verbund."
+    },
+    {
+     "id": "bayer",
+     "titel": "Bayer",
+     "unten": "1863, Leverkusen",
+     "text": "Medikamente und Pflanzenschutz, bekannt durch Aspirin.",
+     "wiki": "Bayer AG",
+     "profi": "Der Kauf von Monsanto 2018 brachte Tausende Klagen."
+    },
+    {
+     "id": "merck",
+     "titel": "Merck",
+     "unten": "1668, Darmstadt",
+     "text": "Älteste noch bestehende Pharmafirma der Welt.",
+     "wiki": "Merck KGaA",
+     "profi": "Die US-Firma Merck wurde im Ersten Weltkrieg abgespalten."
+    },
+    {
+     "id": "biontech",
+     "titel": "BioNTech",
+     "unten": "2008, Mainz",
+     "text": "Entwickelte einen der ersten mRNA-Impfstoffe gegen Corona.",
+     "wiki": "Biontech",
+     "profi": "Die Adresse passt: An der Goldgrube 12."
+    },
+    {
+     "id": "pfizer",
+     "titel": "Pfizer",
+     "unten": "1849, New York",
+     "text": "Pharmakonzern, gegründet von zwei Schwaben.",
+     "wiki": "Pfizer",
+     "profi": "Viagra war eigentlich als Herzmittel gedacht."
+    },
+    {
+     "id": "novo-nordisk",
+     "titel": "Novo Nordisk",
+     "unten": "1923, Bagsværd, Dänemark",
+     "text": "Insulin und die Abnehmspritze Wegovy.",
+     "wiki": "Novo Nordisk",
+     "profi": "War zeitweise mehr wert als die gesamte jährliche Wirtschaftsleistung Dänemarks."
+    },
+    {
+     "id": "roche",
+     "titel": "Roche",
+     "unten": "1896, Basel",
+     "text": "Medikamente gegen Krebs und Diagnostik.",
+     "wiki": "Roche",
+     "profi": "Machte früher ein Vermögen mit Valium."
+    },
+    {
+     "id": "fielmann",
+     "titel": "Fielmann",
+     "unten": "1972, Hamburg",
+     "text": "Brillenkette.",
+     "wiki": "Fielmann",
+     "profi": "Machte Kassenbrillen schick und den Nulltarif bekannt."
+    },
+    {
+     "id": "saudi-aramco",
+     "titel": "Saudi Aramco",
+     "unten": "1933, Dhahran",
+     "text": "Der größte Ölkonzern der Welt, gehört fast ganz dem Staat.",
+     "wiki": "Saudi Aramco",
+     "profi": "Der Gewinn übertrifft in guten Jahren den der größten Tech-Firmen."
+    },
+    {
+     "id": "exxonmobil",
+     "titel": "ExxonMobil",
+     "unten": "1999, Texas",
+     "text": "Nachfolger von Rockefellers Standard Oil.",
+     "wiki": "ExxonMobil",
+     "profi": "Eigene Forscher sagten die Erderwärmung schon um 1980 recht genau voraus."
+    },
+    {
+     "id": "shell",
+     "titel": "Shell",
+     "unten": "1907, London",
+     "text": "Öl, Gas und Tankstellen.",
+     "wiki": "Shell plc",
+     "profi": "Der Name kommt vom Handel mit Muscheln."
+    },
+    {
+     "id": "rwe",
+     "titel": "RWE",
+     "unten": "1898, Essen",
+     "text": "Stromerzeuger, früher Kohle, heute auch viel Wind.",
+     "wiki": "RWE",
+     "profi": "Beim Hambacher Forst wurde die Firma zum Symbol des Kohlestreits."
+    }
+   ]
+  },
+  {
+   "titel": "Dienste und Verkehr",
+   "eintraege": [
+    {
+     "id": "deutsche-bahn",
+     "titel": "Deutsche Bahn",
+     "unten": "1994, Berlin",
+     "text": "Entstand aus Bundesbahn und Reichsbahn.",
+     "wiki": "Deutsche Bahn",
+     "profi": "Eine Aktiengesellschaft, die zu 100 Prozent dem Bund gehört."
+    },
+    {
+     "id": "dhl-group",
+     "titel": "DHL Group",
+     "unten": "1969, Bonn",
+     "text": "Post und Pakete weltweit.",
+     "wiki": "DHL Group",
+     "profi": "DHL sind die Anfangsbuchstaben der drei Gründer: Dalsey, Hillblom, Lynn."
+    },
+    {
+     "id": "lufthansa",
+     "titel": "Lufthansa",
+     "unten": "1953, Köln",
+     "text": "Größte deutsche Fluggesellschaft.",
+     "wiki": "Lufthansa",
+     "profi": "Der Kranich im Logo stammt schon von 1918."
+    },
+    {
+     "id": "deutsche-telekom",
+     "titel": "Deutsche Telekom",
+     "unten": "1995, Bonn",
+     "text": "Telefon und Internet.",
+     "wiki": "Deutsche Telekom",
+     "profi": "Der größte Teil des Geldes kommt inzwischen aus den USA."
+    },
+    {
+     "id": "vonovia",
+     "titel": "Vonovia",
+     "unten": "2001, Bochum",
+     "text": "Größter Vermieter Deutschlands.",
+     "wiki": "Vonovia",
+     "profi": "Entstand unter anderem aus alten Eisenbahnerwohnungen."
+    }
+   ]
+  }
+ ]
+}
