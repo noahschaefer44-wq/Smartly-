@@ -216,7 +216,7 @@ final class AutoModell {
         wurzel.addChild(e)
         let b = e.visualBounds(relativeTo: wurzel)
         e.position -= b.center
-        wurzel.scale = .init(repeating: 1.75 / max(b.extents.x, b.extents.y, b.extents.z, 0.001))
+        wurzel.scale = .init(repeating: 2.4 / max(b.extents.x, b.extents.y, b.extents.z, 0.001))
         // Leicht schräg von vorne, wie auf einem Katalogfoto
         wurzel.orientation = simd_quatf(angle: 0.16, axis: [1, 0, 0]) * simd_quatf(angle: -0.65, axis: [0, 1, 0])
         return wurzel
