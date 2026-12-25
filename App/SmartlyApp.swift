@@ -38,12 +38,12 @@ final class AppModell {
 }
 
 private struct InhalteSchluessel: EnvironmentKey {
-    static let defaultValue: Inhalte? = nil
+    static let defaultValue = Inhalte.leer
 }
 
 extension EnvironmentValues {
     /// Wird ganz oben gesetzt, bevor irgendeine Ansicht erscheint.
-    var inhalte: Inhalte! {
+    var inhalte: Inhalte {
         get { self[InhalteSchluessel.self] }
         set { self[InhalteSchluessel.self] = newValue }
     }

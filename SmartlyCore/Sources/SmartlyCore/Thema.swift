@@ -231,16 +231,31 @@ public struct Inhalte: Sendable {
                 .filter { $0.pathExtension == "json" }.sorted { $0.lastPathComponent < $1.lastPathComponent }
                 .map { try lies(typ, $0) }
         }
-        bereiche = try datei([Bereich].self, "themen.json")
-        spruenge = try datei([Sprung].self, "spruenge.json")
-        vertiefungen = Dictionary(try alle(Vertiefung.self, "vertiefung").map { ($0.id, $0) }) { a, _ in a }
-        seiten = Dictionary(try alle(Seite.self, "seiten").map { ($0.id, $0) }) { a, _ in a }
-        debatten = try alle(Debatte.self, "debatten")
-        lieder = try datei([Lied].self, "lieder.json")
-        partien = try datei([Partie].self, "partien.json")
-        europa = try datei(Europakarte.self, "europa.json")
-        motorTeile = try datei([String: String].self, "motor-teile.json")
-        modelle = try datei([String: Automodell].self, "modelle-herkunft.json")
+        self.init(
+            bereiche: try datei([Bereich].self, "themen.json"),
+            spruenge: try datei([Sprung].self, "spruenge.json"),
+            vertiefungen: try alle(Vertiefung.self, "vertiefung"),
+            seiten: try alle(Seite.self, "seiten"),
+            debatten: try alle(Debatte.self, "debatten"),
+            lieder: try datei([Lied].self, "lieder.json"),
+            partien: try datei([Partie].self, "partien.json"),
+            europa: try datei(Europakarte.self, "europa.json"),
+            motorTeile: try datei([String: String].self, "motor-teile.json"),
+            modelle: try datei([String: Automodell].self, "modelle-herkunft.json"))
+    }
+
+    private init(bereiche: [Bereich], spruenge: [Sprung], vertiefungen: [Vertiefung], seiten: [Seite], debatten: [Debatte], lieder: [Lied],
+                 partien: [Partie], europa: Europakarte, motorTeile: [String: String], modelle: [String: Automodell]) {
+        self.bereiche = bereiche
+        self.spruenge = spruenge
+        self.vertiefungen = Dictionary(vertiefungen.map { ($0.id, $0) }) { a, _ in a }
+        self.seiten = Dictionary(seiten.map { ($0.id, $0) }) { a, _ in a }
+        self.debatten = debatten
+        self.lieder = lieder
+        self.partien = partien
+        self.europa = europa
+        self.motorTeile = motorTeile
+        self.modelle = modelle
         themen = bereiche.flatMap { $0.kurse.flatMap(\.themen) }
         nachId = Dictionary(themen.map { ($0.id, $0) }) { a, _ in a }
         var wo: [String: (Bereich, Kurs)] = [:]
@@ -248,6 +263,10 @@ public struct Inhalte: Sendable {
         ort = wo
         netz = Sprungnetz(spruenge)
     }
+
+    /// Platzhalter, bis die App die echten Inhalte geladen hat.
+    public static let leer = Inhalte(bereiche: [], spruenge: [], vertiefungen: [], seiten: [], debatten: [], lieder: [], partien: [],
+                                     europa: .init(breite: 1, hoehe: 1, stand: "", laender: []), motorTeile: [:], modelle: [:])
 
     public func thema(_ id: String) -> Thema? { nachId[id] }
     public func bereich(von id: String) -> Bereich? { ort[id]?.0 }
