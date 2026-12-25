@@ -1,0 +1,86 @@
+{
+ "id": "atomkraft",
+ "thema": "atomkraft",
+ "frage": "Soll Deutschland wieder auf Atomkraft setzen?",
+ "stand": "2026-12-25",
+ "worum": "Die letzten drei deutschen Atomkraftwerke gingen im April 2023 vom Netz.",
+ "pro": [
+  {
+   "id": "p1",
+   "punkt": "Wenig CO2",
+   "text": "Kernkraft erzeugt im Betrieb kaum Treibhausgase und braucht wenig Fläche.",
+   "stichworte": [
+    "klima",
+    "co2",
+    "fläche"
+   ],
+   "konter": "c1"
+  },
+  {
+   "id": "p2",
+   "punkt": "Strom bei jedem Wetter",
+   "text": "Sie liefert auch, wenn kein Wind weht und keine Sonne scheint.",
+   "stichworte": [
+    "wind",
+    "sonne",
+    "wetter",
+    "sicher"
+   ],
+   "konter": "c2"
+  },
+  {
+   "id": "p3",
+   "punkt": "Andere Länder bauen weiter",
+   "text": "Frankreich und andere setzen darauf. Deutschland kauft notfalls deren Strom.",
+   "stichworte": [
+    "frankreich",
+    "ausland",
+    "import"
+   ],
+   "konter": "c3"
+  }
+ ],
+ "contra": [
+  {
+   "id": "c1",
+   "punkt": "Neubau dauert zu lange",
+   "text": "Neue Reaktoren brauchen oft weit über zehn Jahre und werden teurer als geplant. Für die Klimaziele kommt das zu spät.",
+   "stichworte": [
+    "klima",
+    "co2",
+    "teuer",
+    "kosten",
+    "jahre"
+   ],
+   "konter": "p1"
+  },
+  {
+   "id": "c2",
+   "punkt": "Schlecht regelbar im Wechselspiel",
+   "text": "Zu viel Wind und Sonne passen schnelle Speicher und Gaskraftwerke besser als träge Großkraftwerke.",
+   "stichworte": [
+    "wind",
+    "sonne",
+    "speicher",
+    "wetter"
+   ],
+   "konter": "p2"
+  },
+  {
+   "id": "c3",
+   "punkt": "Müll ohne Endlager",
+   "text": "Hoch radioaktiver Abfall muss sehr lange sicher liegen. Ein Endlager dafür gibt es in Deutschland noch nicht.",
+   "stichworte": [
+    "müll",
+    "endlager",
+    "abfall",
+    "risiko"
+   ],
+   "konter": "p3"
+  }
+ ],
+ "fakten": [
+  "Am 15. April 2023 wurden Isar 2, Emsland und Neckarwestheim 2 abgeschaltet."
+ ],
+ "quellen": []
+}

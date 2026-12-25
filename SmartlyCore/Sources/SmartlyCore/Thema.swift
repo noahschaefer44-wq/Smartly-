@@ -1,0 +1,336 @@
+import Foundation
+
+public struct Bereich: Codable, Identifiable, Hashable, Sendable {
+    public let id: String
+    public let titel: String
+    public let slimely: String
+    public let kurse: [Kurs]
+}
+
+/// Ein Kurs ist eine geordnete Reihe von Themen, zum Beispiel Mercedes.
+public struct Kurs: Codable, Identifiable, Hashable, Sendable {
+    public let id: String
+    public let titel: String
+    public let themen: [Thema]
+}
+
+public enum Typ: String, Codable, CaseIterable, Sendable {
+    case auto, waffe, marke, person, buch, musik, kunstwerk, film, bauwerk, ort, land, epoche, ereignis, krieg, krimi
+    case theorie, raetsel, debatte, genuss, spiel, sport, technik, erfindung, konzept, recht, staat
+    case religion, mythos, brauch, benehmen, sprache
+
+    /// Welche Bildart oben auf die Seite gehört, solange nichts anderes angegeben ist.
+    public var medium: Medium {
+        switch self {
+        case .auto, .waffe: .modell
+        case .marke: .logo
+        case .musik: .ton
+        case .land, .ort, .krieg, .krimi, .epoche: .karte
+        case .spiel: .brett
+        case .technik, .erfindung: .schnittbild
+        case .person: .portraet
+        case .kunstwerk: .gemaelde
+        default: .bild
+        }
+    }
+
+    /// Überschriften der Abschnitte. Der Aufbau ist überall gleich, nur die Namen passen sich an.
+    public func titel(_ a: Abschnitt) -> String {
+        switch (a, self) {
+        case (.zeitstrahl, .person): "Lebenslauf"
+        case (.zeitstrahl, .krimi): "Von der Tat bis zum Urteil"
+        case (.zeitstrahl, .theorie), (.zeitstrahl, .buch), (.zeitstrahl, .musik): "Entstehung"
+        case (.zeitstrahl, .auto): "Generationen und Facelifts"
+        case (.zeitstrahl, _): "Zeitstrahl"
+        case (.aufbau, .person): "Was sie oder er geleistet hat"
+        case (.aufbau, .land): "Staat, Wirtschaft, Regionen"
+        case (.aufbau, .krieg): "Ursachen und Beteiligte"
+        case (.aufbau, .krimi): "Tatort und Route"
+        case (.aufbau, .theorie): "Die Behauptung"
+        case (.aufbau, .buch), (.aufbau, .film): "Handlung"
+        case (.aufbau, .genuss): "Herstellung und Inhaltsstoffe"
+        case (.aufbau, .spiel), (.aufbau, .sport): "Regeln"
+        case (.aufbau, .auto), (.aufbau, .waffe), (.aufbau, .technik), (.aufbau, .marke): "Technik"
+        case (.aufbau, _): "Aufbau"
+        case (.varianten, .person): "Werke und Ämter"
+        case (.varianten, .land): "Regionen und Städte"
+        case (.varianten, .krieg): "Phasen und Schlachten"
+        case (.varianten, .krimi): "Verdächtige und Theorien"
+        case (.varianten, .buch), (.varianten, .musik): "Fassungen und Verfilmungen"
+        case (.varianten, .genuss): "Sorten und Formate"
+        case (.varianten, .spiel): "Eröffnungen und Spielarten"
+        case (.varianten, .auto): "Modelle und Tuning"
+        case (.varianten, .waffe): "Ausführungen"
+        case (.wertung, .waffe): "Einsatz und Folgen"
+        case (.varianten, _): "Varianten"
+        case (.wertung, .person), (.wertung, .buch), (.wertung, .musik), (.wertung, .film): "Lob und Kritik"
+        case (.wertung, .krieg): "Sichtweisen und Folgen"
+        case (.wertung, .krimi): "Belegt und offen"
+        case (.wertung, .theorie): "Angeführte Belege und Widerlegung"
+        case (.wertung, .genuss): "Geschmack und Gesundheitsrisiken"
+        case (.wertung, .land): "Stärken und Probleme"
+        case (.wertung, _): "Vorteile und Nachteile"
+        case (.steckbrief, _): "Steckbrief"
+        case (.unbekannt, _): "Kaum bekannt"
+        case (.geschichte, _): "Die Geschichte dazu"
+        case (.verwandt, _): "Verwandtschaft"
+        }
+    }
+}
+
+public enum Medium: String, Codable, CaseIterable, Sendable {
+    case modell, logo, ton, karte, brett, schnittbild, portraet, gemaelde, bild
+    public var name: String {
+        switch self {
+        case .modell: "3D-Modell"
+        case .logo: "Logo"
+        case .ton: "Hörprobe"
+        case .karte: "Karte"
+        case .brett: "Spielbild"
+        case .schnittbild: "Schnittbild oder 3D"
+        case .portraet: "Porträt"
+        case .gemaelde: "Gemälde"
+        case .bild: "Bild"
+        }
+    }
+}
+
+public enum Abschnitt: String, CaseIterable, Sendable {
+    case steckbrief, zeitstrahl, aufbau, varianten, wertung, unbekannt, geschichte, verwandt
+}
+
+/// Kleine Rechner und Simulationen, die ohne Bilder auskommen.
+public enum Werkzeug: String, Codable, CaseIterable, Sendable {
+    case zinseszins, rendite, roulette, ziegen, schneeball, schach, motor, europakarte
+}
+
+public struct Thema: Codable, Identifiable, Hashable, Sendable {
+    public let id: String
+    public let titel: String
+    public let typ: Typ
+    public let kurz: String
+    public let unbekannt: String?
+    public let frage: String
+    /// Die erste Antwort ist richtig, die App mischt beim Anzeigen.
+    public let antworten: [String]
+    /// Titel des Wikipedia-Artikels zum Weiterlesen, mit „en:“ davor für die englische Ausgabe
+    public let wiki: String
+    public let werkzeug: Werkzeug?
+
+    public var wikiURL: URL? {
+        let englisch = wiki.hasPrefix("en:")
+        var teile = URLComponents(string: "https://\(englisch ? "en" : "de").wikipedia.org")
+        teile?.path = "/wiki/" + (englisch ? String(wiki.dropFirst(3)) : wiki).replacingOccurrences(of: " ", with: "_")
+        return teile?.url
+    }
+
+    /// Frage als Schritt, damit Quiz und Wiederholung dieselbe Aufgabe zeigen.
+    public var aufgabe: Schritt {
+        .init(inhalt: .auswahl(frage: frage, antworten: antworten, richtig: 0, erklaerung: kurz))
+    }
+}
+
+public struct Punkt: Codable, Hashable, Sendable {
+    public let titel: String
+    public let text: String
+    public let thema: String?
+}
+
+public struct Zusatzfrage: Codable, Hashable, Sendable {
+    public let frage: String
+    public let antworten: [String]
+    public let erklaerung: String
+}
+
+/// Ausgeschriebene Themenseite. Alles ist freiwillig, was fehlt, zeigt die App als offen.
+public struct Seite: Codable, Identifiable, Hashable, Sendable {
+    public let id: String
+    public let stand: String
+    public let modelle: [String]?
+    public let steckbrief: [Punkt]?
+    public let zeitstrahl: [Punkt]?
+    public let aufbau: [Punkt]?
+    public let varianten: [Punkt]?
+    public let gut: [String]?
+    public let schlecht: [String]?
+    public let unbekannt: [Punkt]?
+    public let geschichte: Punkt?
+    public let verwandt: [Punkt]?
+    public let fragen: [Zusatzfrage]?
+    /// Nur gemeinfreie Texte, etwa von Goethe oder Schiller
+    public let original: Punkt?
+    public let quellen: [Quelle]
+
+    public func hat(_ a: Abschnitt) -> Bool {
+        switch a {
+        case .steckbrief: steckbrief != nil
+        case .zeitstrahl: zeitstrahl != nil
+        case .aufbau: aufbau != nil
+        case .varianten: varianten != nil
+        case .wertung: gut != nil || schlecht != nil
+        case .unbekannt: unbekannt != nil
+        case .geschichte: geschichte != nil
+        case .verwandt: verwandt != nil
+        }
+    }
+}
+
+/// Verbindung zweier Themen. Der Satz funktioniert in beide Richtungen.
+public struct Sprung: Codable, Hashable, Sendable {
+    public let a: String
+    public let b: String
+    public let satz: String
+}
+
+public struct Lied: Codable, Hashable, Identifiable, Sendable {
+    public let thema: String
+    public let titel: String
+    public let von: String
+    public let worum: String
+    /// Kennung im Apple-Katalog. Darüber lädt die App die offizielle Hörprobe.
+    public let apple: Int?
+    public var id: String { thema + titel }
+}
+
+public struct Automodell: Codable, Hashable, Sendable {
+    public let titel: String
+    public let urheber: String
+    public let lizenz: String
+    public let quelle: String
+    public let geaendert: String
+    /// Namen der Teile im Modell, die umlackiert werden
+    public let lack: [String]
+}
+
+public struct Inhalte: Sendable {
+    public let bereiche: [Bereich]
+    public let spruenge: [Sprung]
+    public let vertiefungen: [String: Vertiefung]
+    public let seiten: [String: Seite]
+    public let debatten: [Debatte]
+    public let lieder: [Lied]
+    public let partien: [Partie]
+    public let europa: Europakarte
+    public let motorTeile: [String: String]
+    public let modelle: [String: Automodell]
+    public let themen: [Thema]
+    private let nachId: [String: Thema]
+    private let ort: [String: (Bereich, Kurs)]
+    public let netz: Sprungnetz
+
+    /// `ordner` ist Content im Repo oder im App-Bundle.
+    public init(ordner: URL) throws {
+        let d = JSONDecoder()
+        func lies<T: Decodable>(_ typ: T.Type, _ url: URL) throws -> T {
+            do { return try d.decode(typ, from: Data(contentsOf: url)) }
+            catch { throw InhaltsFehler(datei: url.lastPathComponent, grund: "\(error)") }
+        }
+        func datei<T: Decodable>(_ typ: T.Type, _ name: String) throws -> T { try lies(typ, ordner.appendingPathComponent(name)) }
+        func alle<T: Decodable>(_ typ: T.Type, _ name: String) throws -> [T] {
+            try FileManager.default.contentsOfDirectory(at: ordner.appendingPathComponent(name), includingPropertiesForKeys: nil)
+                .filter { $0.pathExtension == "json" }.sorted { $0.lastPathComponent < $1.lastPathComponent }
+                .map { try lies(typ, $0) }
+        }
+        bereiche = try datei([Bereich].self, "themen.json")
+        spruenge = try datei([Sprung].self, "spruenge.json")
+        vertiefungen = Dictionary(try alle(Vertiefung.self, "vertiefung").map { ($0.id, $0) }) { a, _ in a }
+        seiten = Dictionary(try alle(Seite.self, "seiten").map { ($0.id, $0) }) { a, _ in a }
+        debatten = try alle(Debatte.self, "debatten")
+        lieder = try datei([Lied].self, "lieder.json")
+        partien = try datei([Partie].self, "partien.json")
+        europa = try datei(Europakarte.self, "europa.json")
+        motorTeile = try datei([String: String].self, "motor-teile.json")
+        modelle = try datei([String: Automodell].self, "modelle-herkunft.json")
+        themen = bereiche.flatMap { $0.kurse.flatMap(\.themen) }
+        nachId = Dictionary(themen.map { ($0.id, $0) }) { a, _ in a }
+        var wo: [String: (Bereich, Kurs)] = [:]
+        for b in bereiche { for k in b.kurse { for t in k.themen { wo[t.id] = (b, k) } } }
+        ort = wo
+        netz = Sprungnetz(spruenge)
+    }
+
+    public func thema(_ id: String) -> Thema? { nachId[id] }
+    public func bereich(von id: String) -> Bereich? { ort[id]?.0 }
+    public func kurs(von id: String) -> Kurs? { ort[id]?.1 }
+    public func debatten(zu id: String) -> [Debatte] { debatten.filter { $0.thema == id } }
+    public func lieder(zu id: String) -> [Lied] { lieder.filter { $0.thema == id } }
+
+    /// Nächstes Thema im selben Kurs
+    public func nach(_ id: String) -> Thema? {
+        guard let t = kurs(von: id)?.themen, let i = t.firstIndex(where: { $0.id == id }), i + 1 < t.count else { return nil }
+        return t[i + 1]
+    }
+
+    /// Jeden Tag ein anderes Thema, am selben Tag immer dasselbe.
+    public func themaDesTages(_ datum: Date, kalender: Calendar = .current) -> Thema {
+        let tag = kalender.dateComponents([.day], from: Date(timeIntervalSinceReferenceDate: 0), to: kalender.startOfDay(for: datum)).day ?? 0
+        // Schrittweite ohne gemeinsamen Teiler mit der Anzahl: erst nach allen Themen kommt eines wieder.
+        let n = themen.count
+        var weite = 101 % n
+        while weite < 1 || Self.ggt(weite, n) != 1 { weite += 1 }
+        return themen[((tag % n + n) % n) * weite % n]
+    }
+
+    static func ggt(_ a: Int, _ b: Int) -> Int { b == 0 ? a : ggt(b, a % b) }
+
+    /// Sucht in Titeln zuerst, dann in Kursnamen und Kurztexten.
+    public func suche(_ text: String) -> [Thema] {
+        let s = Self.falte(text.trimmingCharacters(in: .whitespaces))
+        guard !s.isEmpty else { return [] }
+        func rang(_ t: Thema) -> Int? {
+            let titel = Self.falte(t.titel)
+            if titel.hasPrefix(s) { return 0 }
+            if titel.contains(s) { return 1 }
+            if let k = kurs(von: t.id), Self.falte(k.titel).contains(s) { return 2 }
+            return Self.falte(t.kurz).contains(s) ? 3 : nil
+        }
+        return themen.enumerated().compactMap { i, t in rang(t).map { ($0, i, t) } }
+            .sorted { ($0.0, $0.1) < ($1.0, $1.1) }.map(\.2)
+    }
+
+    static func falte(_ s: String) -> String { s.folding(options: [.caseInsensitive, .diacriticInsensitive], locale: Locale(identifier: "de_DE")) }
+
+    /// Aufgabe zu einer Lernkarte: entweder die Frage der Themenseite oder ein Schritt aus einer Lektion.
+    public func aufgabe(lektion: String, schritt: Int) -> Schritt? {
+        if let t = thema(lektion) {
+            if schritt == 0 { return t.aufgabe }
+            guard let f = seiten[lektion]?.fragen, f.indices.contains(schritt - 1) else { return nil }
+            return .init(inhalt: .auswahl(frage: f[schritt - 1].frage, antworten: f[schritt - 1].antworten, richtig: 0, erklaerung: f[schritt - 1].erklaerung))
+        }
+        for v in vertiefungen.values {
+            if let l = v.lektionen.first(where: { $0.id == lektion }) {
+                return l.schritte.indices.contains(schritt) && l.schritte[schritt].istAufgabe ? l.schritte[schritt] : nil
+            }
+        }
+        return nil
+    }
+
+    /// Zehn Fragen, die ganze Woche dieselben. Gelerntes kommt bevorzugt, der Rest ist neu.
+    public func wochenquiz(_ datum: Date, fertig: Set<String>, kalender: Calendar = .current) -> [Thema] {
+        let k = kalender.dateComponents([.weekOfYear, .yearForWeekOfYear], from: datum)
+        var zufall = Zufall(UInt64((k.yearForWeekOfYear ?? 0) * 100 + (k.weekOfYear ?? 0)))
+        let gemischt = themen.shuffled(using: &zufall)
+        let gelernt = gemischt.filter { fertig.contains($0.id) }.prefix(6)
+        let rest = gemischt.filter { t in !gelernt.contains { $0.id == t.id } }.prefix(10 - gelernt.count)
+        return Array(gelernt) + Array(rest)
+    }
+}
+
+public struct InhaltsFehler: Error, CustomStringConvertible {
+    public let datei: String
+    public let grund: String
+    public var description: String { "\(datei): \(grund)" }
+}
+
+/// Zufall mit festem Startwert, damit Tests und Wochenquiz gleich bleiben (SplitMix64).
+public struct Zufall: RandomNumberGenerator, Sendable {
+    private var s: UInt64
+    public init(_ start: UInt64) { s = start }
+    public mutating func next() -> UInt64 {
+        s &+= 0x9E37_79B9_7F4A_7C15
+        var z = s
+        z = (z ^ (z >> 30)) &* 0xBF58_476D_1CE4_E5B9
+        z = (z ^ (z >> 27)) &* 0x94D0_49BB_1331_11EB
+        return z ^ (z >> 31)
+    }
+}

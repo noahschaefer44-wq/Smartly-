@@ -1,0 +1,107 @@
+{
+ "frage": "Soll die EU bald neue Länder aufnehmen?",
+ "stand": "2026-12-16",
+ "worum": "Neun Länder sind Kandidaten. Montenegro ist am weitesten, auch Albanien, Moldau und die Ukraine verhandeln. Jede Aufnahme braucht die Zustimmung aller Mitglieder.",
+ "pro": [
+  {
+   "id": "p1",
+   "punkt": "Sicherheit",
+   "text": "Länder zwischen EU und Russland sind stabiler, wenn sie fest dazugehören. Ein Vakuum nutzt Moskau.",
+   "stichworte": [
+    "sicherheit",
+    "russland",
+    "krieg",
+    "ukraine"
+   ],
+   "konter": "c3"
+  },
+  {
+   "id": "p2",
+   "punkt": "Reformen brauchen ein Ziel",
+   "text": "Die Aussicht auf den Beitritt bringt Länder dazu, Gerichte und Verwaltung zu verbessern. Ohne Aussicht erlahmt das.",
+   "stichworte": [
+    "reform",
+    "korruption",
+    "rechtsstaat",
+    "gericht"
+   ],
+   "konter": "c2"
+  },
+  {
+   "id": "p3",
+   "punkt": "Größerer Markt",
+   "text": "Mehr Mitglieder heißt mehr Handel, mehr Arbeitskräfte und mehr Gewicht gegenüber den USA und China.",
+   "stichworte": [
+    "markt",
+    "handel",
+    "wirtschaft",
+    "geld"
+   ],
+   "konter": "c1"
+  }
+ ],
+ "contra": [
+  {
+   "id": "c1",
+   "punkt": "Es wird teuer",
+   "text": "Viele Kandidaten sind ärmer als der EU-Schnitt. Fördergelder und Agrarhilfen müssten neu verteilt werden.",
+   "stichworte": [
+    "geld",
+    "teuer",
+    "kosten",
+    "wirtschaft",
+    "agrar"
+   ],
+   "konter": "p3"
+  },
+  {
+   "id": "c2",
+   "punkt": "Der Rechtsstaat muss zuerst stehen",
+   "text": "Ist ein Land einmal drin, lässt sich schwer nachbessern. Korruption und abhängige Gerichte gehören vorher gelöst.",
+   "stichworte": [
+    "korruption",
+    "rechtsstaat",
+    "reform",
+    "gericht"
+   ],
+   "konter": "p2"
+  },
+  {
+   "id": "c3",
+   "punkt": "Die EU ist jetzt schon träge",
+   "text": "Mit über 30 Ländern und Einstimmigkeit wird jede heikle Entscheidung noch schwerer. Erst reformieren, dann erweitern.",
+   "stichworte": [
+    "einstimmig",
+    "veto",
+    "entscheidung",
+    "langsam",
+    "sicherheit"
+   ],
+   "konter": "p1"
+  }
+ ],
+ "fakten": [
+  "Kandidaten sind Albanien, Bosnien und Herzegowina, Georgien, Moldau, Montenegro, Nordmazedonien, Serbien, die Türkei und die Ukraine.",
+  "Montenegro strebt den Beitritt 2028 an.",
+  "Eine Aufnahme müssen alle Mitgliedstaaten einstimmig beschließen."
+ ],
+ "quellen": [
+  {
+   "id": "news-at",
+   "titel": "News: Wo stehen die Kandidatenländer?",
+   "url": "https://www.news.at/politik/eu-beitrittskandidaten-2026"
+  },
+  {
+   "id": "wko",
+   "titel": "WKO: EU-Erweiterungspaket 2026",
+   "url": "https://www.wko.at/oe/news/eu-erweiterungspaket-2026"
+  },
+  {
+   "id": "eu-und-ich",
+   "titel": "EU & ich: Wie funktioniert die EU?",
+   "url": "https://op.europa.eu/webpub/com/eu-and-me/de/HOW_DOES_THE_EU_WORK.html"
+  }
+ ],
+ "id": "europa",
+ "thema": "europa"
+}

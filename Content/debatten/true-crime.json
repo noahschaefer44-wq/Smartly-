@@ -1,0 +1,82 @@
+{
+ "id": "true-crime",
+ "thema": "gladbeck",
+ "frage": "Ist True Crime als Unterhaltung in Ordnung?",
+ "stand": "2026-12-25",
+ "worum": "Podcasts und Serien erzählen echte Verbrechen, oft ohne die Familien zu fragen.",
+ "pro": [
+  {
+   "id": "p1",
+   "punkt": "Aufmerksamkeit kann helfen",
+   "text": "Alte Fälle kommen wieder ins Gespräch, manchmal melden sich Zeugen.",
+   "stichworte": [
+    "fall",
+    "zeuge",
+    "lösen",
+    "hinweis"
+   ],
+   "konter": "c1"
+  },
+  {
+   "id": "p2",
+   "punkt": "Man lernt Warnzeichen kennen",
+   "text": "Viele hören zu, um Betrug und Gefahr besser zu erkennen.",
+   "stichworte": [
+    "lernen",
+    "warn",
+    "erkennen"
+   ],
+   "konter": "c2"
+  },
+  {
+   "id": "p3",
+   "punkt": "Einblick in Justiz und Polizei",
+   "text": "Gute Formate zeigen auch Fehler von Behörden.",
+   "stichworte": [
+    "polizei",
+    "justiz",
+    "gericht"
+   ],
+   "konter": "c3"
+  }
+ ],
+ "contra": [
+  {
+   "id": "c1",
+   "punkt": "Leid wird zur Ware",
+   "text": "Angehörige müssen erleben, wie mit dem schlimmsten Tag ihres Lebens Geld verdient wird.",
+   "stichworte": [
+    "familie",
+    "opfer",
+    "geld",
+    "leid"
+   ],
+   "konter": "p1"
+  },
+  {
+   "id": "c2",
+   "punkt": "Verzerrtes Bild",
+   "text": "Man hält Morde für häufiger, als sie sind, und fürchtet sich vor dem Falschen.",
+   "stichworte": [
+    "angst",
+    "häufig",
+    "warn"
+   ],
+   "konter": "p2"
+  },
+  {
+   "id": "c3",
+   "punkt": "Der Täter wird zum Star",
+   "text": "Bekannt wird sein Name, nicht der des Opfers.",
+   "stichworte": [
+    "täter",
+    "star",
+    "name",
+    "justiz"
+   ],
+   "konter": "p3"
+  }
+ ],
+ "fakten": [],
+ "quellen": []
+}

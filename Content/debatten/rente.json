@@ -1,0 +1,100 @@
+{
+ "id": "rente",
+ "thema": "rente",
+ "frage": "Soll das Rentenalter an die Lebenserwartung gekoppelt werden?",
+ "stand": "2026-12-25",
+ "worum": "Bisher steigt die Regelaltersgrenze bis 67. Kommission und Koalition wollen sie ab 2032 an die Lebenserwartung koppeln. Beschlossen ist das noch nicht.",
+ "pro": [
+  {
+   "id": "p1",
+   "punkt": "Weniger Last für Junge",
+   "text": "Wenn Leute länger leben und gleich lang arbeiten, zahlen immer weniger Junge für immer mehr Rentner.",
+   "stichworte": [
+    "jung",
+    "beitrag",
+    "generation",
+    "geld"
+   ],
+   "konter": "c1"
+  },
+  {
+   "id": "p2",
+   "punkt": "Automatisch statt Dauerstreit",
+   "text": "Eine feste Regel nimmt das Thema aus dem Wahlkampf und macht es planbar.",
+   "stichworte": [
+    "plan",
+    "politik",
+    "regel",
+    "streit"
+   ],
+   "konter": "c3"
+  },
+  {
+   "id": "p3",
+   "punkt": "Gewonnene Jahre teilen",
+   "text": "Nur ein Teil der zusätzlichen Lebenszeit geht in Arbeit, der Rest bleibt als längere Rente.",
+   "stichworte": [
+    "länger",
+    "leben",
+    "fair",
+    "jahre"
+   ],
+   "konter": "c2"
+  }
+ ],
+ "contra": [
+  {
+   "id": "c1",
+   "punkt": "Es gibt andere Wege",
+   "text": "Man könnte mehr Gruppen einzahlen lassen, etwa Beamte und Selbstständige, bevor alle länger arbeiten.",
+   "stichworte": [
+    "beitrag",
+    "beamte",
+    "geld",
+    "jung"
+   ],
+   "konter": "p1"
+  },
+  {
+   "id": "c2",
+   "punkt": "Nicht alle leben gleich lang",
+   "text": "Wer wenig verdient oder körperlich arbeitet, stirbt im Schnitt früher. Die Kopplung trifft diese Leute am härtesten.",
+   "stichworte": [
+    "länger",
+    "leben",
+    "fair",
+    "arm"
+   ],
+   "konter": "p3"
+  },
+  {
+   "id": "c3",
+   "punkt": "Manche Berufe gehen nicht so lange",
+   "text": "Dachdecker oder Pflegekräfte schaffen es oft jetzt schon nicht bis zur Grenze. Für sie ist es eine Rentenkürzung.",
+   "stichworte": [
+    "dach",
+    "pflege",
+    "körper",
+    "beruf"
+   ],
+   "konter": "p2"
+  }
+ ],
+ "fakten": [
+  "Nach geltendem Recht liegt die Regelaltersgrenze ab Jahrgang 1964 bei 67 Jahren.",
+  "Die Alterssicherungskommission übergab am 23. Juni 2026 insgesamt 33 Empfehlungen.",
+  "Stand 21. Dezember 2026 war die Reform noch nicht beschlossen."
+ ],
+ "quellen": [
+  {
+   "id": "q1",
+   "titel": "Deutsche Rentenversicherung: Vorschläge zur Reform",
+   "url": "https://www.deutsche-rentenversicherung.de/DRV/DE/Rente/Rentenreform/vorschlaege-zur-rentenreform"
+  },
+  {
+   "id": "q2",
+   "titel": "abgeordnetenwatch, 18.12.2026",
+   "url": "https://www.abgeordnetenwatch.de/bundestag/21/abstimmungen/ablehnung-eines-antrags-der-linken-zur-regelaltersgrenze-bei-der-rente-beschlussempfehlung"
+  }
+ ]
+}

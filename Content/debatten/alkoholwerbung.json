@@ -1,0 +1,82 @@
+{
+ "id": "alkoholwerbung",
+ "thema": "bier",
+ "frage": "Soll Werbung für Alkohol verboten werden?",
+ "stand": "2026-12-25",
+ "worum": "Tabakwerbung ist in Deutschland stark eingeschränkt, Alkohol darf weiter beworben werden.",
+ "pro": [
+  {
+   "id": "p1",
+   "punkt": "Schützt Jugendliche",
+   "text": "Werbung verknüpft Trinken mit Freundschaft und Erfolg. Das prägt früh.",
+   "stichworte": [
+    "jugend",
+    "jung",
+    "kinder"
+   ],
+   "konter": "c1"
+  },
+  {
+   "id": "p2",
+   "punkt": "Alkohol richtet großen Schaden an",
+   "text": "Krankheiten, Unfälle und Gewalt zahlen am Ende alle.",
+   "stichworte": [
+    "schaden",
+    "krank",
+    "unfall",
+    "gesund"
+   ],
+   "konter": "c2"
+  },
+  {
+   "id": "p3",
+   "punkt": "Bei Tabak ging es auch",
+   "text": "Die Einschränkungen dort wurden akzeptiert.",
+   "stichworte": [
+    "tabak",
+    "zigaretten"
+   ],
+   "konter": "c3"
+  }
+ ],
+ "contra": [
+  {
+   "id": "c1",
+   "punkt": "Regeln gibt es schon",
+   "text": "Werbung darf sich nicht an Minderjährige richten. Man müsste das nur besser kontrollieren.",
+   "stichworte": [
+    "jugend",
+    "kinder",
+    "regel"
+   ],
+   "konter": "p1"
+  },
+  {
+   "id": "c2",
+   "punkt": "Erwachsene entscheiden selbst",
+   "text": "Ein legales Produkt muss man auch zeigen dürfen.",
+   "stichworte": [
+    "freiheit",
+    "erwachsen",
+    "schaden",
+    "legal"
+   ],
+   "konter": "p2"
+  },
+  {
+   "id": "c3",
+   "punkt": "Vereine und Feste hängen daran",
+   "text": "Viele Sportvereine und Volksfeste leben von Brauereien.",
+   "stichworte": [
+    "verein",
+    "sport",
+    "fest",
+    "geld",
+    "tabak"
+   ],
+   "konter": "p3"
+  }
+ ],
+ "fakten": [],
+ "quellen": []
+}

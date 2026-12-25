@@ -1,0 +1,46 @@
+name: Smartly
+options:
+  bundleIdPrefix: app.smartly
+  deploymentTarget:
+    iOS: "26.0"
+packages:
+  SmartlyCore:
+    path: SmartlyCore
+targets:
+  Smartly:
+    type: application
+    platform: iOS
+    sources:
+      - path: App
+      - path: Assets/Assets.xcassets
+      - path: Assets/Fonts
+        excludes: ["OFL.txt"]
+        buildPhase: resources
+      - path: Assets/Modelle
+        buildPhase: resources
+      - path: Assets/Bilder
+        excludes: [".gitkeep"]
+        buildPhase: resources
+        optional: true
+      - path: Content
+        type: folder
+        buildPhase: resources
+    dependencies:
+      - package: SmartlyCore
+    info:
+      path: App/Info.plist
+      properties:
+        CFBundleDisplayName: Smartly
+        CFBundleShortVersionString: "0.1"
+        CFBundleVersion: "1"
+        CFBundleDevelopmentRegion: de
+        UIAppFonts: [Saira-400.ttf, Saira-500.ttf, Saira-600.ttf]
+        UILaunchScreen: {}
+        UIUserInterfaceStyle: Light
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.smartly.lernen
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon

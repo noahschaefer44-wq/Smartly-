@@ -1,0 +1,102 @@
+{
+ "frage": "Darf der Staat Dieben Strafnachlass geben, um Kunst zurückzubekommen?",
+ "stand": "2023-05-16",
+ "worum": "Im Dresdner Prozess gaben die Angeklagten den Großteil der Beute zurück und erhielten im Gegenzug mildere Strafen.",
+ "pro": [
+  {
+   "id": "p1",
+   "punkt": "Die Kunst ist unersetzlich",
+   "text": "Ein Jahr mehr Haft bringt kein eingeschmolzenes Stück zurück. Der Schmuck gehört der Allgemeinheit, seine Rettung zählt mehr.",
+   "stichworte": [
+    "kunst",
+    "beute",
+    "rettung",
+    "museum"
+   ],
+   "konter": "c1"
+  },
+  {
+   "id": "p2",
+   "punkt": "Das Gesetz sieht es vor",
+   "text": "Wer den Schaden wiedergutmacht, darf milder bestraft werden. Das gilt für alle, nicht nur für berühmte Fälle.",
+   "stichworte": [
+    "gesetz",
+    "recht",
+    "gericht",
+    "strafe"
+   ],
+   "konter": "c2"
+  },
+  {
+   "id": "p3",
+   "punkt": "Geständnisse sparen Jahre",
+   "text": "Ohne Absprache dauern solche Prozesse lange und können mit Freisprüchen enden.",
+   "stichworte": [
+    "prozess",
+    "dauer",
+    "geständnis",
+    "beweis"
+   ],
+   "konter": "c3"
+  }
+ ],
+ "contra": [
+  {
+   "id": "c1",
+   "punkt": "Beute wird zum Pfand",
+   "text": "Künftige Diebe lernen: Versteck etwas, dann hast du vor Gericht etwas zum Tauschen.",
+   "stichworte": [
+    "kunst",
+    "beute",
+    "rettung",
+    "museum",
+    "anreiz"
+   ],
+   "konter": "p1"
+  },
+  {
+   "id": "c2",
+   "punkt": "Es wirkt ungerecht",
+   "text": "Wer im Supermarkt klaut, hat keine Juwelen zum Verhandeln. Das Vertrauen in gleiches Recht leidet.",
+   "stichworte": [
+    "gesetz",
+    "recht",
+    "gericht",
+    "strafe",
+    "gerecht"
+   ],
+   "konter": "p2"
+  },
+  {
+   "id": "c3",
+   "punkt": "Der Deal war unvollständig",
+   "text": "Drei bedeutende Stücke fehlen weiter und viele andere sind beschädigt. Trotzdem gab es den Nachlass.",
+   "stichworte": [
+    "fehlt",
+    "beschädigt",
+    "prozess",
+    "geständnis"
+   ],
+   "konter": "p3"
+  }
+ ],
+ "fakten": [
+  "Fünf Männer wurden am 16. Mai 2023 verurteilt, einer wurde freigesprochen.",
+  "Drei bedeutende Stücke fehlen weiter.",
+  "Paragraf 46 Strafgesetzbuch erlaubt, Wiedergutmachung bei der Strafe zu berücksichtigen."
+ ],
+ "quellen": [
+  {
+   "id": "lto",
+   "titel": "LTO: Urteil Grünes Gewölbe",
+   "url": "https://www.lto.de/recht/nachrichten/n/lg-dresden-diebstahl-juwelen-gruenes-gewoelbe-freiheitsstrafen"
+  },
+  {
+   "id": "bz-stuecke",
+   "titel": "Berliner Zeitung: fehlende Stücke",
+   "url": "https://www.berliner-zeitung.de/article/349194"
+  }
+ ],
+ "id": "kunstdiebstahl",
+ "thema": "kunstdiebstahl"
+}

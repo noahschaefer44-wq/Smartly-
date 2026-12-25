@@ -1,0 +1,46 @@
+name: Bildschirmfotos
+
+on:
+  workflow_dispatch:
+    inputs:
+      runner:
+        type: choice
+        options: [macos-26, macos-26-intel]
+        default: macos-26
+
+permissions:
+  contents: read
+
+jobs:
+  bilder:
+    runs-on: ${{ inputs.runner }}
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v5
+      - run: brew install xcodegen && xcodegen generate
+      - name: Für den Simulator bauen
+        run: |
+          set -o pipefail
+          xcodebuild -project Smartly.xcodeproj -scheme Smartly -configuration Debug -sdk iphonesimulator \
+            -destination 'generic/platform=iOS Simulator' -derivedDataPath build CODE_SIGNING_ALLOWED=NO \
+            build | tee build.log | grep -E "error:|warning: .*App/|BUILD"
+      - name: Fotografieren
+        run: |
+          id=$(xcrun simctl list devices available -j | python3 -c "import json,sys; d=json.load(sys.stdin)['devices']; print([x['udid'] for k,v in sorted(d.items()) if 'iOS' in k for x in v if x['name']=='iPhone 17 Pro'][-1])")
+          xcrun simctl boot "$id"; xcrun simctl bootstatus "$id" -b
+          xcrun simctl install "$id" build/Build/Products/Debug-iphonesimulator/Smartly.app
+          mkdir fotos
+          foto() { name=$1; shift; xcrun simctl terminate "$id" app.smartly.lernen || true; xcrun simctl launch "$id" app.smartly.lernen "$@"; sleep 14; xcrun simctl io "$id" screenshot "fotos/$name.png"; }
+          foto 00-aufwaermen
+          foto 01-heute; foto 02-entdecken -tab 1; foto 03-ueben -tab 2; foto 04-debatten -tab 3; foto 05-ich -tab 4
+          foto 06-bereich -zeige bereich:autos; foto 07-kurs -zeige kurs:mercedes
+          foto 08-a-klasse -zeige thema:a-klasse; foto 09-motor -zeige thema:motor; foto 10-queen -zeige thema:queen
+          foto 11-zinseszins -zeige thema:zinseszins; foto 12-partien -zeige partien; foto 13-debatte -zeige debatte:tempolimit
+          foto 14-sprungspiel -zeige sprungspiel; foto 15-quiz -zeige wochenquiz; foto 16-w123 -zeige thema:w123
+          sips -Z 1100 fotos/*.png >/dev/null
+          cp ~/Library/Logs/DiagnosticReports/Smartly* fotos/ 2>/dev/null || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fotos
+          path: fotos

@@ -1,0 +1,253 @@
+{
+ "id": "europa",
+ "stand": "2026-12-25",
+ "lektionen": [
+  {
+   "id": "europa-1",
+   "titel": "Von 6 auf 27",
+   "schritte": [
+    {
+     "art": "text",
+     "titel": "Der Anfang",
+     "text": "1951 taten sich sechs Länder bei Kohle und Stahl zusammen. Wer die Rohstoffe für Waffen gemeinsam verwaltet, kann schlechter Krieg gegeneinander führen.",
+     "quellen": [
+      "eu",
+      "ezb"
+     ]
+    },
+    {
+     "art": "karte",
+     "titel": "Die ersten Sechs",
+     "text": "Belgien, Deutschland, Frankreich, Italien, Luxemburg und die Niederlande.",
+     "faerbung": "keine",
+     "hervorheben": [
+      "BE",
+      "DE",
+      "FR",
+      "IT",
+      "LU",
+      "NL"
+     ]
+    },
+    {
+     "art": "karte",
+     "titel": "Heute",
+     "text": "27 Länder. Großbritannien ist am 31. Januar 2020 ausgetreten.",
+     "faerbung": "eu",
+     "hervorheben": [],
+     "quellen": [
+      "eu",
+      "oesterreich"
+     ]
+    },
+    {
+     "art": "tippen",
+     "frage": "Tipp auf das Land, das die EU verlassen hat.",
+     "land": "GB",
+     "erklaerung": "Großbritannien war von 1973 bis 2020 dabei.",
+     "quellen": [
+      "oesterreich"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "europa-2",
+   "titel": "EU, Euro, Schengen",
+   "schritte": [
+    {
+     "art": "text",
+     "titel": "Drei Clubs, drei Listen",
+     "text": "EU heißt gemeinsame Regeln. Euro heißt gemeinsames Geld. Schengen heißt normalerweise keine Grenzkontrollen. Nicht jedes Land ist überall dabei."
+    },
+    {
+     "art": "karte",
+     "titel": "Der Euro",
+     "text": "21 Länder zahlen damit. Bulgarien kam am 1. Januar 2026 dazu.",
+     "faerbung": "euro",
+     "hervorheben": [
+      "BG"
+     ],
+     "quellen": [
+      "bundesbank"
+     ]
+    },
+    {
+     "art": "karte",
+     "titel": "Schengen",
+     "text": "Alle EU-Länder außer Irland und Zypern, dazu Island, Liechtenstein, Norwegen und die Schweiz.",
+     "faerbung": "schengen",
+     "hervorheben": [],
+     "quellen": [
+      "eu"
+     ]
+    },
+    {
+     "art": "tippen",
+     "frage": "Tipp auf ein EU-Land, das nicht zu Schengen gehört und auf einer Insel im Nordwesten liegt.",
+     "land": "IE",
+     "erklaerung": "Irland. Zypern ist ebenfalls nicht dabei.",
+     "quellen": [
+      "eu"
+     ]
+    },
+    {
+     "art": "auswahl",
+     "frage": "Welches dieser Länder ist in der EU, hat aber keinen Euro?",
+     "antworten": [
+      "Polen",
+      "Kroatien",
+      "Schweiz",
+      "Portugal"
+     ],
+     "richtig": 0,
+     "erklaerung": "Ohne Euro sind in der EU Schweden, Polen, Tschechien, Ungarn, Rumänien und Dänemark. Die Schweiz ist gar nicht in der EU.",
+     "quellen": [
+      "zdf-euro"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "europa-3",
+   "titel": "Wer macht die Gesetze?",
+   "schritte": [
+    {
+     "art": "text",
+     "titel": "Die Kommission schlägt vor",
+     "text": "In aller Regel darf nur sie neue Gesetze vorschlagen. Jedes Land schickt eine Person, also 27.",
+     "quellen": [
+      "bpb-organe"
+     ]
+    },
+    {
+     "art": "text",
+     "titel": "Parlament und Rat entscheiden",
+     "text": "Das Parlament hat 720 direkt gewählte Abgeordnete. Im Rat sitzen die Ministerinnen und Minister der Länder. Meist müssen beide zustimmen.",
+     "quellen": [
+      "bpb-spicker",
+      "parlament"
+     ]
+    },
+    {
+     "art": "text",
+     "titel": "Die doppelte Mehrheit",
+     "text": "Im Rat reicht oft: 55 Prozent der Länder, die zusammen 65 Prozent der Menschen vertreten. So können weder nur die Großen noch nur die Kleinen bestimmen.",
+     "quellen": [
+      "bpb-gang"
+     ]
+    },
+    {
+     "art": "reihenfolge",
+     "frage": "Wie wird aus einer Idee meist ein EU-Gesetz?",
+     "richtig": [
+      "Kommission schlägt vor",
+      "Parlament und Rat verhandeln",
+      "Beide stimmen zu",
+      "Das Gesetz gilt"
+     ],
+     "erklaerung": "Ohne Vorschlag der Kommission geht fast nichts los, ohne Parlament und Rat nichts zu Ende.",
+     "quellen": [
+      "parlament"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "europa-4",
+   "titel": "Wer will noch rein?",
+   "schritte": [
+    {
+     "art": "karte",
+     "titel": "Neun Kandidaten",
+     "text": "Albanien, Bosnien und Herzegowina, Georgien, Moldau, Montenegro, Nordmazedonien, Serbien, die Türkei und die Ukraine. Georgien liegt östlich außerhalb der Karte.",
+     "faerbung": "kandidat",
+     "hervorheben": [],
+     "quellen": [
+      "news-at"
+     ]
+    },
+    {
+     "art": "text",
+     "titel": "Ganz vorne: Montenegro",
+     "text": "Das kleine Land will 2028 beitreten. Am Ende müssen alle Mitglieder Ja sagen. Ein einziges Nein reicht zum Blockieren.",
+     "quellen": [
+      "wko",
+      "eu-und-ich"
+     ]
+    },
+    {
+     "art": "tippen",
+     "frage": "Wo liegt Montenegro?",
+     "land": "ME",
+     "erklaerung": "An der Adria, zwischen Bosnien und Albanien.",
+     "quellen": [
+      "news-at"
+     ]
+    }
+   ]
+  }
+ ],
+ "quellen": [
+  {
+   "id": "eu",
+   "titel": "Europäische Union: Zahlen und Fakten",
+   "url": "https://european-union.europa.eu/principles-countries-history/facts-and-figures-european-union_de"
+  },
+  {
+   "id": "ezb",
+   "titel": "EZB: Geschichte",
+   "url": "https://ecb.europa.eu/ecb/history-arts-culture/history/ec/html/index.de.html"
+  },
+  {
+   "id": "oesterreich",
+   "titel": "oesterreich.gv.at: Mitgliedstaaten der EU",
+   "url": "https://www.oesterreich.gv.at/de/themen/eu_und_international/recht_in_der_eu/die-eu/Seite.2393003"
+  },
+  {
+   "id": "bundesbank",
+   "titel": "Bundesbank: Bulgarien führt den Euro ein",
+   "url": "https://www.bundesbank.de/de/aufgaben/themen/bulgarien-fuehrt-den-euro-ein-974352"
+  },
+  {
+   "id": "zdf-euro",
+   "titel": "ZDFheute: Bulgarien bekommt den Euro",
+   "url": "https://www.zdfheute.de/politik/ausland/bulgarien-euro-2026-eu-waehrung-100.html"
+  },
+  {
+   "id": "bpb-organe",
+   "titel": "bpb: EU-Parlament, wie funktioniert das eigentlich?",
+   "url": "https://www.bpb.de/system/files/dokument_pdf/izpb_Infoaktuell_41_Plakat.pdf"
+  },
+  {
+   "id": "bpb-spicker",
+   "titel": "bpb: Spicker EU-Parlament",
+   "url": "https://www.bpb.de/system/files/dokument_pdf/bpb_Spicker_34_EU_Parlament_chronologisch_DINa4_WEB.pdf"
+  },
+  {
+   "id": "bpb-gang",
+   "titel": "bpb: Gang der europäischen Gesetzgebung",
+   "url": "https://www.bpb.de/themen/europaeische-union/dossier-europaeische-union/570676/gang-der-europaeischen-gesetzgebung/"
+  },
+  {
+   "id": "parlament",
+   "titel": "Europäisches Parlament: Die Legislativbefugnis",
+   "url": "https://www.europarl.europa.eu/about-parliament/de/parliaments-powers/legislative-powers"
+  },
+  {
+   "id": "news-at",
+   "titel": "News: Wo stehen die Kandidatenländer?",
+   "url": "https://www.news.at/politik/eu-beitrittskandidaten-2026"
+  },
+  {
+   "id": "wko",
+   "titel": "WKO: EU-Erweiterungspaket 2026",
+   "url": "https://www.wko.at/oe/news/eu-erweiterungspaket-2026"
+  },
+  {
+   "id": "eu-und-ich",
+   "titel": "EU & ich: Wie funktioniert die EU?",
+   "url": "https://op.europa.eu/webpub/com/eu-and-me/de/HOW_DOES_THE_EU_WORK.html"
+  }
+ ]
+}

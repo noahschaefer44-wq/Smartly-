@@ -1,0 +1,84 @@
+{
+ "id": "ki-schule",
+ "thema": "ki",
+ "frage": "Soll KI bei Hausaufgaben erlaubt sein?",
+ "stand": "2026-12-25",
+ "worum": "Schulen gehen sehr unterschiedlich damit um.",
+ "pro": [
+  {
+   "id": "p1",
+   "punkt": "Gehört zum späteren Beruf",
+   "text": "Wer damit umgehen kann, ist im Vorteil. Das muss man üben.",
+   "stichworte": [
+    "beruf",
+    "zukunft",
+    "üben",
+    "arbeit"
+   ],
+   "konter": "c1"
+  },
+  {
+   "id": "p2",
+   "punkt": "Nachhilfe für alle",
+   "text": "Wer sich keinen Lehrer leisten kann, bekommt trotzdem Erklärungen.",
+   "stichworte": [
+    "nachhilfe",
+    "arm",
+    "erklär",
+    "geld"
+   ],
+   "konter": "c2"
+  },
+  {
+   "id": "p3",
+   "punkt": "Verbote funktionieren nicht",
+   "text": "Niemand kann sicher erkennen, ob ein Text von einer KI stammt.",
+   "stichworte": [
+    "verbot",
+    "erkennen",
+    "kontroll"
+   ],
+   "konter": "c3"
+  }
+ ],
+ "contra": [
+  {
+   "id": "c1",
+   "punkt": "Denken lernt man durch Denken",
+   "text": "Wer sich den Text schreiben lässt, übt genau das nicht, worum es geht.",
+   "stichworte": [
+    "üben",
+    "denken",
+    "lernen",
+    "beruf"
+   ],
+   "konter": "p1"
+  },
+  {
+   "id": "c2",
+   "punkt": "Klingt richtig, ist aber oft falsch",
+   "text": "Ohne eigenes Wissen merkt man die Fehler nicht.",
+   "stichworte": [
+    "fehler",
+    "falsch",
+    "erklär",
+    "wissen"
+   ],
+   "konter": "p2"
+  },
+  {
+   "id": "c3",
+   "punkt": "Noten werden unfair",
+   "text": "Bewertet wird dann, wer das bessere Werkzeug hat.",
+   "stichworte": [
+    "note",
+    "fair",
+    "erkennen",
+    "geld"
+   ],
+   "konter": "p3"
+  }
+ ],
+ "fakten": [],
+ "quellen": []
+}

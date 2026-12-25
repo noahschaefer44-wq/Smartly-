@@ -1,0 +1,82 @@
+{
+ "id": "falschmeldungen",
+ "thema": "propaganda",
+ "frage": "Sollen Plattformen Falschmeldungen löschen?",
+ "stand": "2026-12-25",
+ "worum": "Es geht um falsche, aber nicht verbotene Aussagen. Strafbares muss ohnehin entfernt werden.",
+ "pro": [
+  {
+   "id": "p1",
+   "punkt": "Lügen verbreiten sich schnell",
+   "text": "Bis die Richtigstellung kommt, haben Millionen die falsche Fassung gesehen.",
+   "stichworte": [
+    "schnell",
+    "verbreit",
+    "million"
+   ],
+   "konter": "c1"
+  },
+  {
+   "id": "p2",
+   "punkt": "Falsches kann verletzen",
+   "text": "Bei Gesundheit oder Gewaltaufrufen entsteht echter Schaden.",
+   "stichworte": [
+    "schaden",
+    "gesundheit",
+    "gefahr"
+   ],
+   "konter": "c2"
+  },
+  {
+   "id": "p3",
+   "punkt": "Plattformen wählen sowieso aus",
+   "text": "Ihr Algorithmus entscheidet längst, was groß wird. Also tragen sie Verantwortung.",
+   "stichworte": [
+    "algorithmus",
+    "auswahl",
+    "verantwort"
+   ],
+   "konter": "c3"
+  }
+ ],
+ "contra": [
+  {
+   "id": "c1",
+   "punkt": "Hinweise statt Löschen",
+   "text": "Zusätzliche Informationen erreichen auch Leute, die dem Löschen misstrauen.",
+   "stichworte": [
+    "hinweis",
+    "schnell",
+    "misstrau",
+    "verbreit"
+   ],
+   "konter": "p1"
+  },
+  {
+   "id": "c2",
+   "punkt": "Wahrheit ist manchmal erst später klar",
+   "text": "Was heute falsch aussieht, stellt sich gelegentlich als richtig heraus.",
+   "stichworte": [
+    "wahr",
+    "irrtum",
+    "später",
+    "schaden"
+   ],
+   "konter": "p2"
+  },
+  {
+   "id": "c3",
+   "punkt": "Zu viel Macht für Konzerne",
+   "text": "Wenige Firmen sollten nicht festlegen, was gesagt werden darf.",
+   "stichworte": [
+    "macht",
+    "konzern",
+    "meinung",
+    "zensur"
+   ],
+   "konter": "p3"
+  }
+ ],
+ "fakten": [],
+ "quellen": []
+}

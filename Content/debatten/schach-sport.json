@@ -1,0 +1,82 @@
+{
+ "id": "schach-sport",
+ "thema": "schach-regeln",
+ "frage": "Ist Schach ein Sport?",
+ "stand": "2026-12-25",
+ "worum": "Das Internationale Olympische Komitee erkennt den Weltschachbund an, olympisch ist Schach aber nicht.",
+ "pro": [
+  {
+   "id": "p1",
+   "punkt": "Es ist Wettkampf mit Training",
+   "text": "Profis trainieren täglich, haben Trainer, Ligen und Weltranglisten.",
+   "stichworte": [
+    "training",
+    "liga",
+    "wettkampf",
+    "profi"
+   ],
+   "konter": "c1"
+  },
+  {
+   "id": "p2",
+   "punkt": "Es kostet echte Kraft",
+   "text": "Stundenlange Konzentration treibt Puls und Stress nach oben. Viele Profis achten auf Fitness.",
+   "stichworte": [
+    "körper",
+    "puls",
+    "fit",
+    "kraft"
+   ],
+   "konter": "c2"
+  },
+  {
+   "id": "p3",
+   "punkt": "Auch andere Sportarten brauchen wenig Bewegung",
+   "text": "Beim Schießen steht man auch fast still.",
+   "stichworte": [
+    "schieß",
+    "bewegung",
+    "still"
+   ],
+   "konter": "c3"
+  }
+ ],
+ "contra": [
+  {
+   "id": "c1",
+   "punkt": "Wettkampf allein reicht nicht",
+   "text": "Auch Kochwettbewerbe haben Regeln und Sieger, ohne Sport zu sein.",
+   "stichworte": [
+    "wettkampf",
+    "regel",
+    "liga"
+   ],
+   "konter": "p1"
+  },
+  {
+   "id": "c2",
+   "punkt": "Der Körper entscheidet nicht",
+   "text": "Der Zug bleibt gleich gut, egal wer die Figur bewegt.",
+   "stichworte": [
+    "körper",
+    "puls",
+    "bewegung",
+    "kraft"
+   ],
+   "konter": "p2"
+  },
+  {
+   "id": "c3",
+   "punkt": "Beim Schießen zählt die Ausführung",
+   "text": "Ruhige Hand und Atmung bestimmen das Ergebnis. Beim Schach könnte ein Helfer ziehen.",
+   "stichworte": [
+    "schieß",
+    "hand",
+    "still"
+   ],
+   "konter": "p3"
+  }
+ ],
+ "fakten": [],
+ "quellen": []
+}

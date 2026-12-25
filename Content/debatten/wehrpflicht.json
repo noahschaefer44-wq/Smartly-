@@ -1,0 +1,98 @@
+{
+ "id": "wehrpflicht",
+ "thema": "wehrpflicht",
+ "frage": "Soll die Wehrpflicht zurückkommen?",
+ "stand": "2026-12-25",
+ "worum": "Seit 1. Januar 2026 ist der Dienst freiwillig, 18-jährige Männer müssen aber einen Fragebogen ausfüllen. Eine Pflicht müsste der Bundestag eigens beschließen.",
+ "pro": [
+  {
+   "id": "p1",
+   "punkt": "Abschreckung braucht Leute",
+   "text": "Die Bundeswehr will deutlich wachsen. Freiwillige allein reichen dafür womöglich nicht.",
+   "stichworte": [
+    "soldat",
+    "russland",
+    "verteidig",
+    "abschreck"
+   ],
+   "konter": "c1"
+  },
+  {
+   "id": "p2",
+   "punkt": "Lasten gerecht verteilen",
+   "text": "Sicherheit geht alle an, nicht nur die, die sich melden.",
+   "stichworte": [
+    "gerecht",
+    "alle",
+    "pflicht",
+    "fair"
+   ],
+   "konter": "c2"
+  },
+  {
+   "id": "p3",
+   "punkt": "Zusammenhalt",
+   "text": "Ein Dienst bringt Menschen zusammen, die sich sonst nie treffen würden.",
+   "stichworte": [
+    "gesellschaft",
+    "zusammen",
+    "gemein"
+   ],
+   "konter": "c3"
+  }
+ ],
+ "contra": [
+  {
+   "id": "c1",
+   "punkt": "Freiwilligkeit wirkt",
+   "text": "Die Truppe hatte im Herbst 2026 mit rund 190.000 Soldaten den höchsten Stand seit 13 Jahren.",
+   "stichworte": [
+    "soldat",
+    "personal",
+    "freiwillig",
+    "verteidig"
+   ],
+   "konter": "p1"
+  },
+  {
+   "id": "c2",
+   "punkt": "Eingriff in die Freiheit",
+   "text": "Der Staat nimmt jungen Leuten Lebenszeit, ausgerechnet denen, die ohnehin viele Lasten tragen.",
+   "stichworte": [
+    "freiheit",
+    "jung",
+    "pflicht",
+    "zwang"
+   ],
+   "konter": "p2"
+  },
+  {
+   "id": "c3",
+   "punkt": "Eine moderne Armee braucht Profis",
+   "text": "Komplizierte Technik lernt man nicht in ein paar Monaten. Ausbilder und Kasernen fehlen ebenfalls.",
+   "stichworte": [
+    "technik",
+    "profi",
+    "kaserne",
+    "ausbild"
+   ],
+   "konter": "p3"
+  }
+ ],
+ "fakten": [
+  "Die Wehrpflicht ist seit 2011 ausgesetzt, steht aber weiter im Grundgesetz.",
+  "Das Wehrdienst-Modernisierungsgesetz gilt seit 1. Januar 2026."
+ ],
+ "quellen": [
+  {
+   "id": "q1",
+   "titel": "Bundesregierung: Fragen zum neuen Wehrdienst",
+   "url": "https://www.bundesregierung.de/breg-de/aktuelles/antworten-zum-neuer-wehrdienst-2397476"
+  },
+  {
+   "id": "q2",
+   "titel": "Yahoo Nachrichten, November 2026",
+   "url": "https://de.nachrichten.yahoo.com/zukunft-gucken-pistorius-l%C3%A4sst-hintert%C3%BCr-130415306.html"
+  }
+ ]
+}

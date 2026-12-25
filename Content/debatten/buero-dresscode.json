@@ -1,0 +1,81 @@
+{
+ "id": "buero-dresscode",
+ "thema": "dresscode",
+ "frage": "Braucht es im Büro noch einen Dresscode?",
+ "stand": "2026-12-25",
+ "worum": "Viele Firmen haben die Krawatte abgeschafft, manche verlangen weiter Hemd oder Sakko.",
+ "pro": [
+  {
+   "id": "p1",
+   "punkt": "Respekt vor Kunden",
+   "text": "Ordentliche Kleidung zeigt: Du bist mir wichtig.",
+   "stichworte": [
+    "kunde",
+    "respekt",
+    "eindruck"
+   ],
+   "konter": "c1"
+  },
+  {
+   "id": "p2",
+   "punkt": "Klare Regel, weniger Stress",
+   "text": "Wer weiß, was gilt, muss morgens nicht raten.",
+   "stichworte": [
+    "regel",
+    "stress",
+    "einfach"
+   ],
+   "konter": "c2"
+  },
+  {
+   "id": "p3",
+   "punkt": "Trennt Arbeit und Freizeit",
+   "text": "Mit dem Umziehen schaltet man auch im Kopf um.",
+   "stichworte": [
+    "freizeit",
+    "kopf",
+    "arbeit"
+   ],
+   "konter": "c3"
+  }
+ ],
+ "contra": [
+  {
+   "id": "c1",
+   "punkt": "Leistung zählt, nicht der Kragen",
+   "text": "Kunden wollen gute Arbeit. Ein T-Shirt macht niemanden schlechter.",
+   "stichworte": [
+    "kunde",
+    "leistung",
+    "eindruck"
+   ],
+   "konter": "p1"
+  },
+  {
+   "id": "c2",
+   "punkt": "Dresscodes kosten Geld",
+   "text": "Anzüge sind teuer, besonders in der Ausbildung.",
+   "stichworte": [
+    "geld",
+    "teuer",
+    "ausbildung",
+    "regel"
+   ],
+   "konter": "p2"
+  },
+  {
+   "id": "c3",
+   "punkt": "Wohlfühlen macht produktiver",
+   "text": "Wer sich verkleidet fühlt, denkt an den Kragen statt an die Aufgabe.",
+   "stichworte": [
+    "wohl",
+    "bequem",
+    "kopf",
+    "arbeit"
+   ],
+   "konter": "p3"
+  }
+ ],
+ "fakten": [],
+ "quellen": []
+}

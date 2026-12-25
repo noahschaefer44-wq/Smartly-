@@ -1,0 +1,89 @@
+{
+ "id": "kleiner-mercedes",
+ "thema": "a-klasse",
+ "frage": "Braucht Mercedes überhaupt ein kleines Auto?",
+ "stand": "2026-12-25",
+ "worum": "Für die A-Klasse ist laut auto motor und sport ab 2028 ein Nachfolger angekündigt.",
+ "pro": [
+  {
+   "id": "p1",
+   "punkt": "Einstieg für junge Käufer",
+   "text": "Wer mit der A-Klasse anfängt, kauft später vielleicht eine E-Klasse.",
+   "stichworte": [
+    "jung",
+    "einstieg",
+    "käufer"
+   ],
+   "konter": "c1"
+  },
+  {
+   "id": "p2",
+   "punkt": "Stückzahl hält Werke am Laufen",
+   "text": "Viele verkaufte Autos verteilen die Entwicklungskosten.",
+   "stichworte": [
+    "werk",
+    "stück",
+    "kosten",
+    "arbeit"
+   ],
+   "konter": "c2"
+  },
+  {
+   "id": "p3",
+   "punkt": "Passt in die Stadt",
+   "text": "Parkplätze werden nicht größer, viele Autos schon.",
+   "stichworte": [
+    "stadt",
+    "park",
+    "klein"
+   ],
+   "konter": "c3"
+  }
+ ],
+ "contra": [
+  {
+   "id": "c1",
+   "punkt": "Der Stern verliert Glanz",
+   "text": "Wenn jeder einen fährt, ist er weniger besonders.",
+   "stichworte": [
+    "marke",
+    "luxus",
+    "stern",
+    "jung"
+   ],
+   "konter": "p1"
+  },
+  {
+   "id": "c2",
+   "punkt": "An kleinen Autos verdient man wenig",
+   "text": "Technik kostet fast gleich viel, der Preis ist aber niedriger.",
+   "stichworte": [
+    "gewinn",
+    "preis",
+    "kosten",
+    "geld"
+   ],
+   "konter": "p2"
+  },
+  {
+   "id": "c3",
+   "punkt": "Das können andere besser",
+   "text": "VW und Audi haben mehr Erfahrung in dieser Klasse.",
+   "stichworte": [
+    "vw",
+    "audi",
+    "golf",
+    "klein"
+   ],
+   "konter": "p3"
+  }
+ ],
+ "fakten": [],
+ "quellen": [
+  {
+   "id": "q1",
+   "titel": "auto motor und sport: Nachfolger 2028",
+   "url": "https://www.auto-motor-und-sport.de/neuheiten/neue-mercedes-a-klasse-fuenftes-mma-modell-ab-2028/"
+  }
+ ]
+}

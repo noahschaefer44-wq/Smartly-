@@ -1,0 +1,85 @@
+{
+ "id": "waffenrecht",
+ "thema": "waffenrecht",
+ "frage": "Braucht Deutschland ein strengeres Waffenrecht?",
+ "stand": "2026-12-25",
+ "worum": "Legal bekommt eine scharfe Schusswaffe nur, wer Zuverlässigkeit, Sachkunde und ein Bedürfnis nachweist, etwa Jäger und Sportschützen.",
+ "pro": [
+  {
+   "id": "p1",
+   "punkt": "Weniger Waffen, weniger Risiko",
+   "text": "Auch legale Waffen wurden schon für Amokläufe benutzt. Jede Waffe weniger zu Hause senkt das Risiko.",
+   "stichworte": [
+    "amok",
+    "risiko",
+    "sicher",
+    "weniger"
+   ],
+   "konter": "c1"
+  },
+  {
+   "id": "p2",
+   "punkt": "Kontrollen haben Lücken",
+   "text": "Zwischen zwei Prüfungen kann viel passieren, etwa eine schwere Krise.",
+   "stichworte": [
+    "kontroll",
+    "prüf",
+    "behörde",
+    "lücke"
+   ],
+   "konter": "c2"
+  },
+  {
+   "id": "p3",
+   "punkt": "Großkaliber braucht kein Sport",
+   "text": "Schießsport ginge auch mit kleineren Kalibern oder Lichtgewehren.",
+   "stichworte": [
+    "sport",
+    "schütz",
+    "kaliber",
+    "hobby"
+   ],
+   "konter": "c3"
+  }
+ ],
+ "contra": [
+  {
+   "id": "c1",
+   "punkt": "Illegale Waffen sind das größere Problem",
+   "text": "Ein strengeres Gesetz trifft die, die sich ohnehin daran halten.",
+   "stichworte": [
+    "illegal",
+    "kriminell",
+    "risiko",
+    "weniger"
+   ],
+   "konter": "p1"
+  },
+  {
+   "id": "c2",
+   "punkt": "Regeln besser umsetzen statt verschärfen",
+   "text": "Den Behörden fehlt Personal, nicht der Paragraf.",
+   "stichworte": [
+    "kontroll",
+    "behörde",
+    "personal",
+    "prüf"
+   ],
+   "konter": "p2"
+  },
+  {
+   "id": "c3",
+   "punkt": "Tradition und Naturschutz",
+   "text": "Schützenvereine und Jagd gehören für viele zum Leben, und Jäger halten Wildbestände im Gleichgewicht.",
+   "stichworte": [
+    "jagd",
+    "verein",
+    "sport",
+    "schütz"
+   ],
+   "konter": "p3"
+  }
+ ],
+ "fakten": [],
+ "quellen": []
+}

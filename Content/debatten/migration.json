@@ -1,0 +1,99 @@
+{
+ "id": "migration",
+ "thema": "migration",
+ "frage": "Sollen die Grenzkontrollen innerhalb der EU bleiben?",
+ "stand": "2026-12-25",
+ "worum": "Seit 12. Juni 2026 gelten neue gemeinsame Asylregeln. Deutschland hielt seine Kontrollen an den Binnengrenzen zunächst trotzdem aufrecht.",
+ "pro": [
+  {
+   "id": "p1",
+   "punkt": "Der Staat muss wissen, wer kommt",
+   "text": "Solange die Außengrenzen nicht zuverlässig funktionieren, braucht es eigene Kontrollen.",
+   "stichworte": [
+    "kontrolle",
+    "sicher",
+    "außengrenze",
+    "wer"
+   ],
+   "konter": "c1"
+  },
+  {
+   "id": "p2",
+   "punkt": "Schleuser werden gefasst",
+   "text": "Kontrollen treffen auch Schmuggel und gesuchte Straftäter.",
+   "stichworte": [
+    "schleus",
+    "schmuggel",
+    "kriminal",
+    "polizei"
+   ],
+   "konter": "c2"
+  },
+  {
+   "id": "p3",
+   "punkt": "Kommunen entlasten",
+   "text": "Viele Städte melden, dass Wohnungen, Schulen und Betreuung am Limit sind.",
+   "stichworte": [
+    "stadt",
+    "kommun",
+    "wohn",
+    "schule"
+   ],
+   "konter": "c3"
+  }
+ ],
+ "contra": [
+  {
+   "id": "c1",
+   "punkt": "Offene Grenzen sind der Kern der EU",
+   "text": "Die gemeinsamen Regeln sollen Kontrollen im Inneren gerade überflüssig machen.",
+   "stichworte": [
+    "europa",
+    "schengen",
+    "außengrenze",
+    "regel"
+   ],
+   "konter": "p1"
+  },
+  {
+   "id": "c2",
+   "punkt": "Teuer für Pendler und Firmen",
+   "text": "Staus an der Grenze kosten Zeit und Geld und binden viel Polizei.",
+   "stichworte": [
+    "stau",
+    "pendler",
+    "polizei",
+    "wirtschaft"
+   ],
+   "konter": "p2"
+  },
+  {
+   "id": "c3",
+   "punkt": "Das eigentliche Problem liegt woanders",
+   "text": "Schnellere Verfahren, Arbeitserlaubnis und mehr Wohnungen helfen Städten mehr als Schlagbäume.",
+   "stichworte": [
+    "arbeit",
+    "wohn",
+    "verfahren",
+    "kommun"
+   ],
+   "konter": "p3"
+  }
+ ],
+ "fakten": [
+  "Die neuen EU-Asylregeln, kurz GEAS, sind seit dem 12. Juni 2026 anwendbar.",
+  "2025 wurden in der EU 669.365 Asyl-Erstanträge registriert."
+ ],
+ "quellen": [
+  {
+   "id": "q1",
+   "titel": "ZDFheute, 12.06.2026",
+   "url": "https://www.zdfheute.de/politik/neue-eu-asylregeln-treten-in-kraft-100.html"
+  },
+  {
+   "id": "q2",
+   "titel": "LTO, 11.06.2026",
+   "url": "https://www.lto.de/recht/nachrichten/n/eu-asylreform-geas-in-kraft-lager-aussengrenze-grenzkontrolle-dublin"
+  }
+ ]
+}

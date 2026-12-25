@@ -1,0 +1,84 @@
+{
+ "id": "mieten-kaufen",
+ "thema": "immobilienrendite",
+ "frage": "Ist Kaufen besser als Mieten?",
+ "stand": "2026-12-25",
+ "worum": "Es geht um die eigene Wohnung zum Selberwohnen, nicht um eine Geldanlage zum Vermieten.",
+ "pro": [
+  {
+   "id": "p1",
+   "punkt": "Am Ende gehört dir etwas",
+   "text": "Die Rate baut Vermögen auf, die Miete ist weg.",
+   "stichworte": [
+    "vermögen",
+    "eigentum",
+    "rate",
+    "miete"
+   ],
+   "konter": "c1"
+  },
+  {
+   "id": "p2",
+   "punkt": "Schutz im Alter",
+   "text": "Eine abbezahlte Wohnung senkt die Kosten in der Rente deutlich.",
+   "stichworte": [
+    "alter",
+    "rente",
+    "sicher"
+   ],
+   "konter": "c2"
+  },
+  {
+   "id": "p3",
+   "punkt": "Freiheit in den eigenen Wänden",
+   "text": "Umbauen, Haustier, keine Kündigung wegen Eigenbedarf.",
+   "stichworte": [
+    "kündigung",
+    "umbau",
+    "frei"
+   ],
+   "konter": "c3"
+  }
+ ],
+ "contra": [
+  {
+   "id": "c1",
+   "punkt": "Auch Kaufen verbrennt Geld",
+   "text": "Zinsen, Notar, Grunderwerbsteuer und Reparaturen bekommst du nie zurück.",
+   "stichworte": [
+    "zins",
+    "notar",
+    "steuer",
+    "rate",
+    "vermögen"
+   ],
+   "konter": "p1"
+  },
+  {
+   "id": "c2",
+   "punkt": "Alles auf eine Karte",
+   "text": "Fast das ganze Vermögen steckt in einem Haus an einem Ort. Ein ETF streut über tausende Firmen.",
+   "stichworte": [
+    "risiko",
+    "etf",
+    "streu",
+    "alter"
+   ],
+   "konter": "p2"
+  },
+  {
+   "id": "c3",
+   "punkt": "Mieter sind beweglich",
+   "text": "Neuer Job, Trennung, Kinder: Ein Umzug ist leichter als ein Verkauf.",
+   "stichworte": [
+    "umzug",
+    "job",
+    "frei",
+    "flexibel"
+   ],
+   "konter": "p3"
+  }
+ ],
+ "fakten": [],
+ "quellen": []
+}

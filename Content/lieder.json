@@ -1,0 +1,212 @@
+[
+ {
+  "thema": "bach",
+  "titel": "Toccata und Fuge d-Moll",
+  "von": "Johann Sebastian Bach",
+  "worum": "Der Orgelklang, den jeder aus Gruselfilmen kennt. Ob das Stück wirklich von Bach ist, bezweifeln einige Fachleute.",
+  "apple": 1503272177
+ },
+ {
+  "thema": "bach",
+  "titel": "Cellosuite Nr. 1, Prélude",
+  "von": "Yo-Yo Ma",
+  "worum": "Ein einziges Cello klingt wie mehrere Stimmen.",
+  "apple": 1398581234
+ },
+ {
+  "thema": "mozart",
+  "titel": "Eine kleine Nachtmusik",
+  "von": "Columbia Symphony Orchestra, Bruno Walter",
+  "worum": "Leichte Abendmusik für Streicher. Erst nach Mozarts Tod gedruckt.",
+  "apple": 352691410
+ },
+ {
+  "thema": "mozart",
+  "titel": "Requiem, Lacrimosa",
+  "von": "Symphonieorchester des Schwedischen Rundfunks",
+  "worum": "Mozart starb über dieser Totenmesse. Vom Lacrimosa schrieb er nur die ersten Takte selbst.",
+  "apple": 294220874
+ },
+ {
+  "thema": "beethoven",
+  "titel": "Sinfonie Nr. 5, 1. Satz",
+  "von": "Wiener Philharmoniker, Carlos Kleiber",
+  "worum": "Vier Töne, aus denen ein ganzer Satz wächst.",
+  "apple": 1644892943
+ },
+ {
+  "thema": "beethoven",
+  "titel": "Für Elise",
+  "von": "Pianopassion",
+  "worum": "Wer Elise war, ist bis heute nicht sicher.",
+  "apple": 1559882769
+ },
+ {
+  "thema": "wagner",
+  "titel": "Walkürenritt",
+  "von": "London Philharmonic Orchestra",
+  "worum": "Götterbotinnen holen gefallene Krieger ab. Durch Apocalypse Now auch Filmgeschichte.",
+  "apple": 339006422
+ },
+ {
+  "thema": "wagner",
+  "titel": "Tannhäuser, Ouvertüre",
+  "von": "Berliner Philharmoniker, Claudio Abbado",
+  "worum": "Der Kampf zwischen frommer Ruhe und wilder Lust, nur mit Orchester erzählt.",
+  "apple": 1452662616
+ },
+ {
+  "thema": "oper",
+  "titel": "Carmen, Habanera",
+  "von": "Maria Callas",
+  "worum": "Carmen singt, dass Liebe sich nicht einfangen lässt. Die Melodie übernahm Bizet versehentlich von Sebastián Iradier.",
+  "apple": 696271534
+ },
+ {
+  "thema": "oper",
+  "titel": "Königin der Nacht",
+  "von": "Zdzisława Donat, Wiener Philharmoniker, James Levine",
+  "worum": "Eine Mutter verlangt von ihrer Tochter einen Mord. Technisch eine der schwersten Arien.",
+  "apple": 382727626
+ },
+ {
+  "thema": "oper",
+  "titel": "La donna è mobile",
+  "von": "Luciano Pavarotti",
+  "worum": "Ein Herzog spottet, Frauen seien wechselhaft. Dabei ist er selbst es.",
+  "apple": 1440491520
+ },
+ {
+  "thema": "ode-an-die-freude",
+  "titel": "Ode an die Freude",
+  "von": "London Philharmonic Orchestra",
+  "worum": "Alle Menschen sollen Brüder werden. Hör auf den Moment, in dem zum ersten Mal der Chor einsetzt.",
+  "apple": 339006506
+ },
+ {
+  "thema": "jazz",
+  "titel": "Take Five",
+  "von": "The Dave Brubeck Quartet",
+  "worum": "Fünf Schläge statt vier im Takt. Daher der Name.",
+  "apple": 193085790
+ },
+ {
+  "thema": "jazz",
+  "titel": "What a Wonderful World",
+  "von": "Louis Armstrong",
+  "worum": "Ein ruhiger Blick auf das Schöne im Alltag, 1967 mitten in unruhiger Zeit aufgenommen.",
+  "apple": 1440787254
+ },
+ {
+  "thema": "jazz",
+  "titel": "So What",
+  "von": "Miles Davis",
+  "worum": "Statt vieler Akkorde nur zwei Tonleitern. Damit begann der modale Jazz im Großen.",
+  "apple": 268443097
+ },
+ {
+  "thema": "elvis",
+  "titel": "Jailhouse Rock",
+  "von": "Elvis Presley",
+  "worum": "Eine Party im Gefängnis, geschrieben für den gleichnamigen Film.",
+  "apple": 388127937
+ },
+ {
+  "thema": "elvis",
+  "titel": "Can’t Help Falling in Love",
+  "von": "Elvis Presley",
+  "worum": "Liebe, gegen die man sich nicht wehren kann. Die Melodie stammt von einem französischen Lied aus dem 18. Jahrhundert.",
+  "apple": 388128266
+ },
+ {
+  "thema": "beatles",
+  "titel": "Hey Jude",
+  "von": "The Beatles",
+  "worum": "Trost für Johns Sohn Julian nach der Trennung der Eltern. Paul änderte Jules später zu Jude.",
+  "apple": 1440834224
+ },
+ {
+  "thema": "beatles",
+  "titel": "Komm, gib mir deine Hand",
+  "von": "The Beatles",
+  "worum": "Die deutsche Fassung von I Want to Hold Your Hand, 1964 in Paris aufgenommen.",
+  "apple": 1441133650
+ },
+ {
+  "thema": "queen",
+  "titel": "Bohemian Rhapsody",
+  "von": "Queen",
+  "worum": "Ein Mann gesteht eine Tat und verabschiedet sich. Was genau gemeint ist, verriet Freddie Mercury nie.",
+  "apple": 6781080934
+ },
+ {
+  "thema": "queen",
+  "titel": "We Will Rock You",
+  "von": "Queen",
+  "worum": "Stampfen und Klatschen statt Schlagzeug, damit das ganze Stadion mitmachen kann.",
+  "apple": 6781080737
+ },
+ {
+  "thema": "michael-jackson",
+  "titel": "Billie Jean",
+  "von": "Michael Jackson",
+  "worum": "Der Sänger bestreitet, der Vater eines Kindes zu sein. Die Basslinie trägt das ganze Stück.",
+  "apple": 269573364
+ },
+ {
+  "thema": "michael-jackson",
+  "titel": "Thriller",
+  "von": "Michael Jackson",
+  "worum": "Ein Date wird zum Horrorfilm. Das Video dauert fast 14 Minuten.",
+  "apple": 336644202
+ },
+ {
+  "thema": "hiphop",
+  "titel": "Rapper’s Delight",
+  "von": "The Sugarhill Gang",
+  "worum": "1979 der erste große Rap-Hit, über die Basslinie von Good Times.",
+  "apple": 1709475425
+ },
+ {
+  "thema": "hiphop",
+  "titel": "The Message",
+  "von": "Grandmaster Flash & The Furious Five",
+  "worum": "Statt Party der harte Alltag in armen Vierteln. Damit wurde Rap politisch.",
+  "apple": 1451097737
+ },
+ {
+  "thema": "hiphop",
+  "titel": "My Adidas",
+  "von": "Run-DMC",
+  "worum": "Eine Liebeserklärung an Schuhe, die zum Werbevertrag führte.",
+  "apple": 254344928
+ },
+ {
+  "thema": "deutschrap",
+  "titel": "Die da!?!",
+  "von": "Die Fantastischen Vier",
+  "worum": "Zwei Freunde schwärmen von einer Frau und merken, dass es dieselbe ist.",
+  "apple": 948650760
+ },
+ {
+  "thema": "deutschrap",
+  "titel": "Fremd im eigenen Land",
+  "von": "Advanced Chemistry",
+  "worum": "Ein Deutscher mit Pass, dem trotzdem keiner glaubt, dass er Deutscher ist.",
+  "apple": 1517107791
+ },
+ {
+  "thema": "techno",
+  "titel": "Strings of Life",
+  "von": "Rhythim Is Rhythim",
+  "worum": "Ein Klassiker aus Detroit, fast ohne Bass, getragen von Klavier und Streichern.",
+  "apple": 1678920653
+ },
+ {
+  "thema": "techno",
+  "titel": "Around the World",
+  "von": "Daft Punk",
+  "worum": "Eine einzige Zeile, 144 Mal wiederholt. Daft Punk brachten so Technoideen in die Charts.",
+  "apple": 696886431
+ }
+]

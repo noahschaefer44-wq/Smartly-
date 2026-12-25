@@ -1,0 +1,242 @@
+{
+ "id": "a-klasse",
+ "stand": "2026-12-25",
+ "modelle": [
+  "W177",
+  "W176"
+ ],
+ "steckbrief": [
+  {
+   "titel": "Hersteller",
+   "text": "Mercedes-Benz, Deutschland"
+  },
+  {
+   "titel": "Gebaut seit",
+   "text": "Oktober 1997"
+  },
+  {
+   "titel": "Generationen",
+   "text": "4"
+  },
+  {
+   "titel": "Fahrzeugklasse",
+   "text": "Kompaktklasse, wie der VW Golf"
+  },
+  {
+   "titel": "Karosserie heute",
+   "text": "Schrägheck und Limousine"
+  },
+  {
+   "titel": "Werke",
+   "text": "Zuerst Rastatt, zeitweise Finnland, laut Plan ab dem zweiten Quartal 2026 nur noch Kecskemét in Ungarn"
+  }
+ ],
+ "zeitstrahl": [
+  {
+   "titel": "1997 bis 2004",
+   "text": "W168: kurz und hoch, mit Sandwichboden, ab 2001 auch lang. Facelift 2001 mit besserem Innenraum."
+  },
+  {
+   "titel": "2004 bis 2012",
+   "text": "W169: erstmals auch als Dreitürer."
+  },
+  {
+   "titel": "2012 bis 2018",
+   "text": "W176: flach und sportlich auf neuer Plattform, ohne Sandwichboden. Facelift 2015 mit LED statt Xenon."
+  },
+  {
+   "titel": "Seit 2018",
+   "text": "W177: Sprachsteuerung „Hey Mercedes“, auch als Limousine. Facelift Oktober 2022 mit 48-Volt-Netz und ohne Schaltgetriebe."
+  },
+  {
+   "titel": "2028",
+   "text": "Ein Nachfolger ist angekündigt."
+  }
+ ],
+ "aufbau": [
+  {
+   "titel": "Länge, Breite, Höhe",
+   "text": "4,42 × 1,80 × 1,42 bis 1,44 m"
+  },
+  {
+   "titel": "Radstand",
+   "text": "2,73 m"
+  },
+  {
+   "titel": "Kofferraum",
+   "text": "bis 370 Liter"
+  },
+  {
+   "titel": "Luftwiderstand",
+   "text": "cw ab 0,25"
+  },
+  {
+   "titel": "Benziner",
+   "text": "1,3 bis 2,0 Liter, 109 bis 421 PS"
+  },
+  {
+   "titel": "Diesel",
+   "text": "1,5 bis 2,0 Liter, 95 bis 190 PS"
+  },
+  {
+   "titel": "A 250 e",
+   "text": "Plug-in-Hybrid mit 218 PS zusammen"
+  },
+  {
+   "titel": "Hinterachse",
+   "text": "Verbundlenker bei schwächeren Motoren, Vierlenker bei stärkeren und bei Allrad"
+  }
+ ],
+ "varianten": [
+  {
+   "titel": "AMG A 35",
+   "text": "306 PS"
+  },
+  {
+   "titel": "AMG A 45 S",
+   "text": "421 PS"
+  },
+  {
+   "titel": "A 45 AMG (W176)",
+   "text": "360 PS, nach dem Facelift 381 PS"
+  },
+  {
+   "titel": "A 38 AMG",
+   "text": "Zwei Motoren, zusammen 250 PS, nur vier Stück",
+   "thema": "haekkinen"
+  }
+ ],
+ "gut": [
+  "Fährt sicher und agil",
+  "Sehr gutes LED-Licht gegen Aufpreis",
+  "Zuverlässig: 93,6 Prozent bestehen die erste HU ohne Mängel"
+ ],
+ "schlecht": [
+  "Bedienung braucht Eingewöhnung und lenkt ab",
+  "Vieles kostet extra",
+  "Hoher Preis",
+  "Beim W168: Rost an den Türkanten, gebrochene Federn, defekte Kupplungen"
+ ],
+ "unbekannt": [
+  {
+   "titel": "Zwei Motoren",
+   "text": "Der A 38 AMG hatte vorne und hinten je einen Motor. Zwei der vier Autos gingen an Häkkinen und Coulthard."
+  },
+  {
+   "titel": "Der Trick mit dem Boden",
+   "text": "Beim ersten Modell rutscht der Motor bei einem Frontalunfall unter die Fahrgastzelle statt in sie hinein."
+  },
+  {
+   "titel": "Der leere Boden",
+   "text": "Der Raum war für Batterien gedacht. Weil er leer blieb, lag der Schwerpunkt höher, was beim Elchtest mit schadete."
+  },
+  {
+   "titel": "Heimlicher Verwandter",
+   "text": "Der Infiniti Q30 steht auf derselben Technik wie der W176."
+  }
+ ],
+ "geschichte": {
+  "titel": "Der Elchtest",
+  "text": "Am 21. Oktober 1997, drei Tage nach der Vorstellung, kippt die A-Klasse bei einem schwedischen Ausweichtest um. Mercedes stoppt den Verkauf und rüstet alle Autos mit ESP und neuem Fahrwerk nach.",
+  "thema": "elchtest"
+ },
+ "verwandt": [
+  {
+   "titel": "CLA",
+   "text": "Gleiche Plattform, Form eines flachen Coupés. Seit 2013.",
+   "thema": "cla"
+  },
+  {
+   "titel": "GLA",
+   "text": "Gleiche Plattform als kleiner SUV. Seit 2013."
+  },
+  {
+   "titel": "B-Klasse",
+   "text": "Gleiche Technik, höher und geräumiger."
+  },
+  {
+   "titel": "GLB",
+   "text": "Gleiche Plattform, kantiger SUV. Seit 2019."
+  }
+ ],
+ "fragen": [
+  {
+   "frage": "Wie heißt die Baureihe von 2012 bis 2018?",
+   "antworten": [
+    "W176",
+    "W168",
+    "W123"
+   ],
+   "erklaerung": "W168, W169, W176, W177: Das sind die vier Generationen."
+  },
+  {
+   "frage": "Wofür war der Sandwichboden der ersten A-Klasse gedacht?",
+   "antworten": [
+    "Batterien",
+    "Gepäck",
+    "Klimaanlage"
+   ],
+   "erklaerung": "Er blieb leer, dadurch lag der Schwerpunkt höher."
+  },
+  {
+   "frage": "Wie viele Motoren hatte der A 38 AMG?",
+   "antworten": [
+    "Zwei",
+    "Einen",
+    "Vier"
+   ],
+   "erklaerung": "Einer vorne, einer hinten, zusammen 250 PS."
+  },
+  {
+   "frage": "Was bekam die A-Klasse nach dem Elchtest serienmäßig?",
+   "antworten": [
+    "ESP",
+    "ABS",
+    "Airbags"
+   ],
+   "erklaerung": "ESP bremst einzelne Räder und hält das Auto in der Spur."
+  }
+ ],
+ "quellen": [
+  {
+   "id": "q1",
+   "titel": "Wikipedia: A-Klasse",
+   "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_A-Klasse"
+  },
+  {
+   "id": "q2",
+   "titel": "Wikipedia: W168",
+   "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_168"
+  },
+  {
+   "id": "q3",
+   "titel": "Wikipedia: W176",
+   "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_176"
+  },
+  {
+   "id": "q4",
+   "titel": "Wikipedia: W177",
+   "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
+  },
+  {
+   "id": "q5",
+   "titel": "ADAC: Stärken und Schwächen",
+   "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes/a-klasse/177/288039"
+  },
+  {
+   "id": "q6",
+   "titel": "firmenauto: TÜV-Report 2025",
+   "url": "https://www.firmenauto.de/fahrzeuge/pkw/mercedes-a-klasse-w177-gebrauchtwagen-kompaktmodell-tuv-diesel-benzin/"
+  },
+  {
+   "id": "q7",
+   "titel": "auto motor und sport: Nachfolger 2028",
+   "url": "https://www.auto-motor-und-sport.de/neuheiten/neue-mercedes-a-klasse-fuenftes-mma-modell-ab-2028/"
+  },
+  {
+   "id": "q8",
+   "titel": "auto motor und sport: Umzug nach Ungarn",
+   "url": "https://www.auto-motor-und-sport.de/verkehr/die-a-klasse-kommt-nicht-mehr-aus-deutschland-neuer-produktionsstandort/"
+  }
+ ]
+}

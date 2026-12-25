@@ -1,0 +1,35 @@
+{
+ "W123": {
+  "titel": "Mercedes 300 D (W123)",
+  "urheber": "lazercar",
+  "lizenz": "CC BY 4.0",
+  "quelle": "https://sketchfab.com/3d-models/8ba814a14e2e41dab69f127bdbf222d8",
+  "geaendert": "verkleinert, Hintergrund und Kennzeichen entfernt",
+  "lack": [
+   "Object_11",
+   "Object_12",
+   "Object_13"
+  ]
+ },
+ "W176": {
+  "titel": "Mercedes-AMG A 45 (W176)",
+  "urheber": "Lexyc16",
+  "lizenz": "CC BY-NC 4.0",
+  "quelle": "https://sketchfab.com/3d-models/9482f251f9c34a6e91d7777db5934cfc",
+  "geaendert": "verkleinert, Hintergrund und Kennzeichen entfernt",
+  "lack": [
+   "Object_12"
+  ]
+ },
+ "W177": {
+  "titel": "Mercedes-AMG A 45 S (W177)",
+  "urheber": "jack010303",
+  "lizenz": "CC BY 4.0",
+  "quelle": "https://sketchfab.com/3d-models/632048f4104547e38d8835e67091613a",
+  "geaendert": "verkleinert, Hintergrund und Kennzeichen entfernt",
+  "lack": [
+   "defaultMaterial_5",
+   "defaultMaterial_6"
+  ]
+ }
+}

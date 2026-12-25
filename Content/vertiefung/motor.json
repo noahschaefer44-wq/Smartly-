@@ -1,0 +1,196 @@
+{
+ "id": "motor",
+ "stand": "2026-12-25",
+ "lektionen": [
+  {
+   "id": "motor-1",
+   "titel": "Vier Takte",
+   "schritte": [
+    {
+     "art": "modell",
+     "titel": "Ansaugen",
+     "text": "Der Kolben geht runter. Das Einlassventil ist offen, Luft und Benzin strömen ein.",
+     "winkel": 90,
+     "teil": "Einlassventil"
+    },
+    {
+     "art": "modell",
+     "titel": "Verdichten",
+     "text": "Beide Ventile sind zu. Der Kolben drückt das Gemisch auf wenig Platz zusammen.",
+     "winkel": 300,
+     "teil": "Kolben"
+    },
+    {
+     "art": "modell",
+     "titel": "Arbeiten",
+     "text": "Die Kerze zündet, das heiße Gas drückt den Kolben runter. Nur dieser Takt liefert Kraft.",
+     "winkel": 400,
+     "teil": "Zuendkerze"
+    },
+    {
+     "art": "modell",
+     "titel": "Ausstoßen",
+     "text": "Das Auslassventil öffnet. Der Kolben schiebt die verbrannten Gase hinaus.",
+     "winkel": 630,
+     "teil": "Auslassventil"
+    },
+    {
+     "art": "reihenfolge",
+     "frage": "Bring die Takte in die richtige Reihenfolge.",
+     "richtig": [
+      "Ansaugen",
+      "Verdichten",
+      "Arbeiten",
+      "Ausstoßen"
+     ],
+     "erklaerung": "Erst rein, dann drücken, dann knallen, dann raus. Danach geht es von vorn los.",
+     "quellen": [
+      "bamberg"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "motor-2",
+   "titel": "Vom Auf und Ab zum Drehen",
+   "schritte": [
+    {
+     "art": "modell",
+     "titel": "Pleuel und Kurbelwelle",
+     "text": "Der Kolben kann nur hoch und runter. Das Pleuel gibt die Bewegung an die Kurbelwelle weiter, und die macht daraus eine Drehung. Wie dein Bein am Fahrradpedal.",
+     "winkel": 450,
+     "teil": "Pleuel"
+    },
+    {
+     "art": "modell",
+     "titel": "Das Schwungrad",
+     "text": "Drei von vier Takten kosten Kraft. Das schwere Schwungrad trägt die Drehung darüber hinweg.",
+     "winkel": 540,
+     "teil": "Schwungrad"
+    },
+    {
+     "art": "auswahl",
+     "frage": "Wie oft dreht sich die Kurbelwelle für alle vier Takte?",
+     "antworten": [
+      "Zweimal",
+      "Einmal",
+      "Viermal",
+      "Achtmal"
+     ],
+     "richtig": 0,
+     "erklaerung": "Jeder Takt ist eine halbe Umdrehung. Vier halbe sind zwei ganze, also 720 Grad.",
+     "quellen": [
+      "bamberg"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "motor-3",
+   "titel": "Wer die Ventile öffnet",
+   "schritte": [
+    {
+     "art": "modell",
+     "titel": "Die Nocken",
+     "text": "Oben drehen sich Wellen mit eiförmigen Nocken. Zeigt die Nase nach unten, drückt sie das Ventil auf. Eine Feder schließt es wieder.",
+     "winkel": 90,
+     "teil": "Nocken_Einlass"
+    },
+    {
+     "art": "text",
+     "titel": "Halb so schnell",
+     "text": "Jedes Ventil öffnet in zwei Umdrehungen der Kurbelwelle nur einmal. Deshalb dreht sich die Nockenwelle genau halb so schnell. Verbunden sind beide über Kette oder Zahnriemen.",
+     "quellen": [
+      "quarks",
+      "autoscout"
+     ]
+    },
+    {
+     "art": "auswahl",
+     "frage": "Die Kurbelwelle macht 3.000 Umdrehungen pro Minute. Und die Nockenwelle?",
+     "antworten": [
+      "1.500",
+      "3.000",
+      "6.000",
+      "750"
+     ],
+     "richtig": 0,
+     "erklaerung": "Immer genau die Hälfte.",
+     "quellen": [
+      "quarks"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "motor-4",
+   "titel": "Otto und das Jahr 1876",
+   "schritte": [
+    {
+     "art": "text",
+     "titel": "Der Trick war das Drücken",
+     "text": "1876 baute Nicolaus August Otto in Deutz einen brauchbaren Viertaktmotor. Entscheidend: Er verdichtete das Gemisch vor dem Zünden.",
+     "quellen": [
+      "ingenieur"
+     ]
+    },
+    {
+     "art": "text",
+     "titel": "Viel Hitze, wenig Vortrieb",
+     "text": "Ein guter Ottomotor macht höchstens rund 35 bis 40 Prozent der Energie im Benzin zu Bewegung. Der Rest geht vor allem als Wärme verloren.",
+     "quellen": [
+      "lernhelfer",
+      "wikibooks"
+     ]
+    },
+    {
+     "art": "auswahl",
+     "frage": "Was machte Ottos Motor so viel besser?",
+     "antworten": [
+      "Das Gemisch wurde vor der Zündung verdichtet",
+      "Er lief zum ersten Mal mit elektrischem Strom",
+      "Er kam ganz ohne Zylinder und Kolben aus",
+      "Er brauchte keine Zündung mehr"
+     ],
+     "richtig": 0,
+     "erklaerung": "Vorher zusammengedrücktes Gemisch liefert deutlich mehr Kraft.",
+     "quellen": [
+      "ingenieur"
+     ]
+    }
+   ]
+  }
+ ],
+ "quellen": [
+  {
+   "id": "bamberg",
+   "titel": "Universität Bamberg: Sachanalyse Ottomotor",
+   "url": "https://www.uni-bamberg.de/fileadmin/grundschuldidaktik/Unterrichtsvorschlaege_Ottomotor/Sachanalyse_Ottomotor.pdf"
+  },
+  {
+   "id": "quarks",
+   "titel": "Quarks: So funktioniert ein Verbrennungsmotor",
+   "url": "https://www.quarks.de/?p=15871"
+  },
+  {
+   "id": "autoscout",
+   "titel": "AutoScout24: Verbrennungsmotor erklärt",
+   "url": "https://www.autoscout24.de/informieren/ratgeber/kfz-technik/verbrennungsmotor-die-technik-anschaulich-erklaert/"
+  },
+  {
+   "id": "ingenieur",
+   "titel": "ingenieur.de: Geschichte des Verbrennungsmotors",
+   "url": "https://www.ingenieur.de/geschichte-des-verbrennungsmotors-wie-otto-diesel-und-benz-die-welt-veraenderten-f4769b54-ec38-477b-85a2-5fe5cc8636ea/"
+  },
+  {
+   "id": "lernhelfer",
+   "titel": "Lernhelfer: Ottomotor",
+   "url": "https://www.lernhelfer.de/schuelerlexikon/physik/artikel/ottomotor"
+  },
+  {
+   "id": "wikibooks",
+   "titel": "Wikibooks: Viertaktmotor",
+   "url": "https://de.wikibooks.org/wiki/Motoren_aus_technischer_Sicht/_Viertaktmotor"
+  }
+ ]
+}

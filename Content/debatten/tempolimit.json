@@ -1,0 +1,94 @@
+{
+ "id": "tempolimit",
+ "thema": "tempolimit",
+ "frage": "Soll es auf Autobahnen ein allgemeines Tempolimit geben?",
+ "stand": "2026-12-25",
+ "worum": "Heute gilt ohne Schild nur eine Richtgeschwindigkeit von 130. Diskutiert wird meist über ein festes Limit von 130.",
+ "pro": [
+  {
+   "id": "p1",
+   "punkt": "Sicherheit",
+   "text": "Weniger Tempo heißt kürzerer Bremsweg und geringere Unterschiede zwischen den Autos. Das senkt das Risiko schwerer Unfälle.",
+   "stichworte": [
+    "unfall",
+    "sicher",
+    "tote",
+    "bremsweg"
+   ],
+   "konter": "c2"
+  },
+  {
+   "id": "p2",
+   "punkt": "Klima ohne Kosten",
+   "text": "Langsamer fahren spart sofort CO2 und kostet fast nichts, nur Schilder.",
+   "stichworte": [
+    "klima",
+    "co2",
+    "umwelt",
+    "sprit"
+   ],
+   "konter": "c1"
+  },
+  {
+   "id": "p3",
+   "punkt": "Ruhiger Verkehr",
+   "text": "Gleichmäßiges Tempo bedeutet weniger Drängeln und weniger Stau.",
+   "stichworte": [
+    "stau",
+    "stress",
+    "drängel",
+    "ruhig"
+   ],
+   "konter": "c3"
+  }
+ ],
+ "contra": [
+  {
+   "id": "c1",
+   "punkt": "Kleiner Klimaeffekt",
+   "text": "Die Bundesanstalt für Straßenwesen kommt nur auf 1,3 bis 2 Millionen Tonnen CO2 im Jahr. Mit mehr E-Autos wird es noch weniger.",
+   "stichworte": [
+    "klima",
+    "co2",
+    "umwelt",
+    "sprit"
+   ],
+   "konter": "p2"
+  },
+  {
+   "id": "c2",
+   "punkt": "Autobahnen sind schon sicher",
+   "text": "Pro gefahrenem Kilometer sind Autobahnen sicherer als Landstraßen. Dort müsste man ansetzen.",
+   "stichworte": [
+    "unfall",
+    "sicher",
+    "tote",
+    "landstraße"
+   ],
+   "konter": "p1"
+  },
+  {
+   "id": "c3",
+   "punkt": "Flexible Schilder statt Pauschalverbot",
+   "text": "Anzeigen, die sich nach Verkehr und Wetter richten, helfen gezielter als ein Limit nachts auf leerer Strecke.",
+   "stichworte": [
+    "freiheit",
+    "stau",
+    "schild",
+    "nacht"
+   ],
+   "konter": "p3"
+  }
+ ],
+ "fakten": [
+  "BASt-Studie von 2025: Tempo 130 spart je nach Befolgung 1,3 bis 2,0 Millionen Tonnen CO2 pro Jahr.",
+  "Umweltbundesamt 2023: 4,5 Millionen Tonnen, dort sind mehr Straßen und Verhaltensänderungen eingerechnet."
+ ],
+ "quellen": [
+  {
+   "id": "q1",
+   "titel": "ADAC-Standpunkt, April 2026",
+   "url": "https://assets.adac.de/image/upload/v1776860121/ADAC-eV/Verkehrspolitik/PDFs/tempolimit-autobahn-adac-sp_efqlnn.pdf"
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+name: IPA bauen
+
+on:
+  push:
+    branches: [main]
+    paths-ignore: ["**.md"]
+  workflow_dispatch:
+    inputs:
+      runner:
+        description: Rechner, falls macos-26 lange wartet
+        type: choice
+        options: [macos-26, macos-26-intel]
+        default: macos-26
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ${{ inputs.runner || 'macos-26' }}
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Kern testen und Inhalte prüfen
+        run: |
+          swift test --package-path SmartlyCore
+          swift run --package-path SmartlyCore pruefe Content Assets/Bilder
+
+      - name: Xcode-Projekt erzeugen
+        run: |
+          brew install xcodegen
+          xcodegen generate
+
+      - name: App bauen (ohne Signatur)
+        run: |
+          set -o pipefail
+          xcodebuild -project Smartly.xcodeproj -scheme Smartly -configuration Release \
+            -sdk iphoneos -destination 'generic/platform=iOS' -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" \
+            build | tee build.log | grep -E "error:|warning: .*App/|BUILD"
+
+      - name: Als IPA verpacken
+        run: |
+          mkdir Payload
+          cp -R build/Build/Products/Release-iphoneos/Smartly.app Payload/
+          zip -qry Smartly.ipa Payload
+
+      - name: Als Release ablegen
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "build-${{ github.run_number }}" Smartly.ipa --title "Smartly ${{ github.run_number }}" --notes "Unsignierte IPA"

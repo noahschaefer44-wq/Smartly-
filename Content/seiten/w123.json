@@ -1,0 +1,26 @@
+{
+ "id": "w123",
+ "stand": "2026-12-25",
+ "modelle": [
+  "W123"
+ ],
+ "aufbau": [
+  {
+   "titel": "Länge",
+   "text": "4,725 m"
+  },
+  {
+   "titel": "Breite",
+   "text": "1,786 m"
+  },
+  {
+   "titel": "Höhe",
+   "text": "1,438 m"
+  },
+  {
+   "titel": "Radstand",
+   "text": "2,795 m"
+  }
+ ],
+ "quellen": []
+}

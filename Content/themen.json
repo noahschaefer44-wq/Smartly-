@@ -1,0 +1,5150 @@
+[
+ {
+  "id": "autos",
+  "titel": "Autos",
+  "slimely": "technik",
+  "kurse": [
+   {
+    "id": "mercedes",
+    "titel": "Mercedes",
+    "themen": [
+     {
+      "id": "mercedes",
+      "titel": "Mercedes-Benz",
+      "typ": "marke",
+      "wiki": "Mercedes-Benz",
+      "kurz": "Carl Benz meldete 1886 den ersten Wagen mit Benzinmotor zum Patent an. 1926 schlossen sich seine Firma und die von Gottlieb Daimler zur Daimler-Benz AG zusammen.",
+      "frage": "Nach wem ist Mercedes benannt?",
+      "antworten": [
+       "Nach der Tochter eines Händlers",
+       "Nach der Frau von Carl Benz",
+       "Nach einem spanischen Rennfahrer"
+      ],
+      "unbekannt": "Der Name kommt von einem Mädchen: Mercédès Jellinek war die Tochter eines wichtigen Autohändlers."
+     },
+     {
+      "id": "a-klasse",
+      "titel": "A-Klasse",
+      "typ": "auto",
+      "wiki": "Mercedes-Benz A-Klasse",
+      "kurz": "Die A-Klasse ist seit 1997 der kompakte Mercedes. Sie startete kurz und hoch mit doppeltem Boden und wurde 2012 zum flachen Kompaktwagen. Berühmt wurde sie, weil sie beim Elchtest umkippte.",
+      "frage": "Warum wurde die erste A-Klasse berühmt?",
+      "antworten": [
+       "Sie kippte beim Elchtest um",
+       "Sie fuhr als erstes Auto elektrisch",
+       "Sie gewann eine Rallye in Schweden"
+      ],
+      "unbekannt": "Vom A 38 AMG mit zwei Motoren gab es nur vier Stück."
+     },
+     {
+      "id": "cla",
+      "titel": "CLA",
+      "typ": "auto",
+      "wiki": "Mercedes-Benz CLA",
+      "kurz": "Der CLA kam 2013 als viertüriges Coupé auf Technik der A-Klasse. Er sieht aus wie ein geschrumpfter CLS.",
+      "frage": "Auf welchem Auto baute der erste CLA auf?",
+      "antworten": [
+       "A-Klasse",
+       "S-Klasse",
+       "E-Klasse"
+      ]
+     },
+     {
+      "id": "c-klasse",
+      "titel": "C-Klasse",
+      "typ": "auto",
+      "wiki": "Mercedes-Benz C-Klasse",
+      "kurz": "Die C-Klasse löste 1993 den Mercedes 190 ab. Sie liegt zwischen A-Klasse und E-Klasse.",
+      "frage": "Welches Modell war der Vorgänger der C-Klasse?",
+      "antworten": [
+       "Der Mercedes 190",
+       "Der Mercedes 600",
+       "Der Mercedes W123"
+      ],
+      "unbekannt": "Der 190er davor hieß bei vielen „Baby-Benz“."
+     },
+     {
+      "id": "e-klasse",
+      "titel": "E-Klasse",
+      "typ": "auto",
+      "wiki": "Mercedes-Benz E-Klasse",
+      "kurz": "Die E-Klasse ist die obere Mittelklasse von Mercedes, seit Jahrzehnten auch als Taxi bekannt. Den Namen E-Klasse trägt sie offiziell seit 1993.",
+      "frage": "Wofür stand das E ursprünglich?",
+      "antworten": [
+       "Einspritzung",
+       "Exklusiv",
+       "Europa"
+      ],
+      "unbekannt": "Das E stand früher hinter der Zahl und bedeutete Einspritzmotor."
+     },
+     {
+      "id": "w123",
+      "titel": "W123",
+      "typ": "auto",
+      "wiki": "Mercedes-Benz Baureihe 123",
+      "kurz": "Der W123 wurde von 1975 bis 1986 rund 2,7 Millionen Mal gebaut. Er gilt als einer der haltbarsten Mercedes überhaupt.",
+      "frage": "Wofür ist der W123 vor allem bekannt?",
+      "antworten": [
+       "Haltbarkeit",
+       "Renntempo",
+       "Leichtbau aus Aluminium"
+      ],
+      "unbekannt": "Ein griechischer Taxifahrer brachte seinen Mercedes 240 D auf 4,6 Millionen Kilometer. Das war allerdings der Vorgänger W115."
+     },
+     {
+      "id": "s-klasse",
+      "titel": "S-Klasse",
+      "typ": "auto",
+      "wiki": "Mercedes-Benz S-Klasse",
+      "kurz": "Die S-Klasse ist das Spitzenmodell von Mercedes. Viele Techniken kamen hier zuerst in Serie, 1978 zum Beispiel das elektronische ABS.",
+      "frage": "Welche Technik kam 1978 zuerst in der S-Klasse?",
+      "antworten": [
+       "Elektronisches ABS",
+       "Der Sicherheitsgurt",
+       "Der Katalysator"
+      ],
+      "unbekannt": "S steht für Sonderklasse."
+     },
+     {
+      "id": "g-klasse",
+      "titel": "G-Klasse",
+      "typ": "auto",
+      "wiki": "Mercedes-Benz G-Klasse",
+      "kurz": "Die G-Klasse kam 1979 als robuster Geländewagen. Gebaut wird sie bei Magna Steyr im österreichischen Graz.",
+      "frage": "Wo wird die G-Klasse gebaut?",
+      "antworten": [
+       "Graz",
+       "Stuttgart",
+       "Bremen"
+      ],
+      "unbekannt": "Ein Umbau mit Glasaufbau diente Papst Johannes Paul II. als Papamobil."
+     },
+     {
+      "id": "300sl",
+      "titel": "300 SL Flügeltürer",
+      "typ": "auto",
+      "wiki": "Mercedes-Benz 300 SL",
+      "kurz": "Der 300 SL von 1954 hatte Türen, die nach oben aufgehen. Sein Gitterrohrrahmen reichte so hoch, dass normale Türen nicht passten.",
+      "frage": "Warum hat der 300 SL Flügeltüren?",
+      "antworten": [
+       "Der Rahmen war seitlich zu hoch",
+       "Reine Werbung",
+       "Wegen enger Garagen"
+      ],
+      "unbekannt": "Er war der erste Seriensportwagen mit Viertaktmotor und Benzin-Direkteinspritzung."
+     },
+     {
+      "id": "amg",
+      "titel": "AMG",
+      "typ": "marke",
+      "wiki": "Mercedes-AMG",
+      "kurz": "AMG wurde 1967 von Hans Werner Aufrecht und Erhard Melcher gegründet. Heute ist es die Sportmarke von Mercedes.",
+      "frage": "Wofür steht das G in AMG?",
+      "antworten": [
+       "Großaspach",
+       "Geschwindigkeit",
+       "Getriebe"
+      ],
+      "unbekannt": "A und M stehen für die Gründer, G für Großaspach, den Geburtsort von Aufrecht."
+     }
+    ]
+   },
+   {
+    "id": "bmw",
+    "titel": "BMW",
+    "themen": [
+     {
+      "id": "bmw",
+      "titel": "BMW",
+      "typ": "marke",
+      "wiki": "BMW",
+      "kurz": "BMW begann in München mit Flugmotoren und baute ab 1923 Motorräder. Autos kamen erst 1928 dazu, mit dem Kauf des Fahrzeugwerks Eisenach.",
+      "frage": "Was zeigt das blau-weiße Feld im BMW-Logo?",
+      "antworten": [
+       "Die bayerischen Farben",
+       "Einen Propeller",
+       "Zwei Kolben von oben"
+      ],
+      "unbekannt": "Das Logo zeigt die bayerischen Landesfarben. Die Geschichte vom drehenden Propeller kam erst durch spätere Werbung auf."
+     },
+     {
+      "id": "bmw-3er",
+      "titel": "BMW 3er",
+      "typ": "auto",
+      "wiki": "BMW 3er",
+      "kurz": "Der 3er kam 1975 als Nachfolger der 02er-Reihe. Er wurde zum meistverkauften BMW und zum Maßstab für sportliche Mittelklasse.",
+      "frage": "Seit wann gibt es den BMW 3er?",
+      "antworten": [
+       "1975",
+       "1955",
+       "1995"
+      ]
+     },
+     {
+      "id": "bmw-m",
+      "titel": "BMW M",
+      "typ": "marke",
+      "wiki": "BMW M GmbH",
+      "kurz": "Die BMW M GmbH entstand 1972 als Motorsport-Tochter. Ihr erstes eigenständiges Auto war der M1 von 1978.",
+      "frage": "Welcher Hersteller sollte den BMW M1 bauen?",
+      "antworten": [
+       "Lamborghini",
+       "Porsche",
+       "Lotus"
+      ],
+      "unbekannt": "Den M1 sollte ursprünglich Lamborghini bauen, bis die Firma in Geldnot geriet."
+     },
+     {
+      "id": "isetta",
+      "titel": "BMW Isetta",
+      "typ": "auto",
+      "wiki": "BMW Isetta",
+      "kurz": "Die Isetta war ab 1955 ein winziges Rollermobil mit einer einzigen Tür vorne. Sie half BMW durch eine schwere Zeit.",
+      "frage": "Wo steigt man in die Isetta ein?",
+      "antworten": [
+       "Vorne",
+       "Hinten",
+       "Durch das Dach"
+      ],
+      "unbekannt": "Ein Umbau diente dazu, Menschen versteckt aus der DDR in den Westen zu bringen."
+     }
+    ]
+   },
+   {
+    "id": "audi",
+    "titel": "Audi",
+    "themen": [
+     {
+      "id": "audi",
+      "titel": "Audi",
+      "typ": "marke",
+      "wiki": "Audi",
+      "kurz": "August Horch durfte nach einem Streit seinen eigenen Namen nicht mehr nutzen. Also übersetzte er ihn ins Lateinische: horch heißt audi.",
+      "frage": "Was bedeutet Audi?",
+      "antworten": [
+       "Horch!",
+       "Schnell",
+       "Vier Ringe"
+      ],
+      "unbekannt": "Die vier Ringe stehen für Audi, DKW, Horch und Wanderer."
+     },
+     {
+      "id": "audi-a3",
+      "titel": "Audi A3",
+      "typ": "auto",
+      "wiki": "Audi A3",
+      "kurz": "Der A3 kam 1996 und machte die Kompaktklasse edler. Er teilt sich die Technik mit dem VW Golf.",
+      "frage": "Mit welchem Auto teilt sich der A3 die Technik?",
+      "antworten": [
+       "VW Golf",
+       "BMW 1er",
+       "Opel Corsa"
+      ]
+     },
+     {
+      "id": "quattro",
+      "titel": "Audi quattro",
+      "typ": "auto",
+      "wiki": "Audi quattro",
+      "kurz": "Der Ur-quattro von 1980 brachte Allradantrieb in ein sportliches Serienauto. Damit gewann Audi mehrere Titel in der Rallye-Weltmeisterschaft.",
+      "frage": "Was machte den Ur-quattro besonders?",
+      "antworten": [
+       "Allradantrieb im Sportcoupé",
+       "Der erste Dieselmotor",
+       "Vier Türen"
+      ],
+      "unbekannt": "Ein Audi fuhr 1986 für einen Werbespot die Skischanze im finnischen Kaipola hinauf."
+     }
+    ]
+   },
+   {
+    "id": "vw",
+    "titel": "Volkswagen",
+    "themen": [
+     {
+      "id": "vw",
+      "titel": "Volkswagen",
+      "typ": "marke",
+      "wiki": "Volkswagen AG",
+      "kurz": "Das Werk wurde 1938 von den Nationalsozialisten gegründet, die Stadt dazu heißt seit 1945 Wolfsburg. Erst nach dem Krieg wurde unter britischer Aufsicht der Käfer in großer Zahl gebaut.",
+      "frage": "Unter wessen Aufsicht lief die Käfer-Produktion nach 1945 an?",
+      "antworten": [
+       "Der Briten",
+       "Der Amerikaner",
+       "Der Franzosen"
+      ],
+      "unbekannt": "VW verkauft seit den 1970ern auch Currywurst aus eigener Herstellung."
+     },
+     {
+      "id": "kaefer",
+      "titel": "VW Käfer",
+      "typ": "auto",
+      "wiki": "VW Käfer",
+      "kurz": "Der Käfer wurde über 21 Millionen Mal gebaut und war lange das meistverkaufte Auto der Welt. Der letzte lief 2003 in Mexiko vom Band.",
+      "frage": "Wo sitzt der Motor beim Käfer?",
+      "antworten": [
+       "Hinten",
+       "Vorne",
+       "In der Mitte"
+      ],
+      "unbekannt": "Der Motor sitzt hinten und wird nur mit Luft gekühlt."
+     },
+     {
+      "id": "golf",
+      "titel": "VW Golf",
+      "typ": "auto",
+      "wiki": "VW Golf",
+      "kurz": "Der Golf löste 1974 den Käfer als wichtigstes Auto von VW ab. Die eckige Form der ersten Generation zeichnete Giorgio Giugiaro.",
+      "frage": "Wer entwarf den ersten Golf?",
+      "antworten": [
+       "Giorgio Giugiaro",
+       "Ferdinand Porsche",
+       "Ettore Bugatti"
+      ],
+      "unbekannt": "Der GTI entstand als heimliches Projekt weniger Mitarbeiter."
+     },
+     {
+      "id": "bulli",
+      "titel": "VW Bulli",
+      "typ": "auto",
+      "wiki": "VW Bus",
+      "kurz": "Der VW-Bus wird seit 1950 gebaut. Die Idee geht auf eine Skizze des Niederländers Ben Pon von 1947 zurück.",
+      "frage": "Von wem stammt die Skizze zum VW-Bus?",
+      "antworten": [
+       "Ben Pon",
+       "Carl Benz",
+       "Henry Ford"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "porsche",
+    "titel": "Porsche",
+    "themen": [
+     {
+      "id": "porsche",
+      "titel": "Porsche",
+      "typ": "marke",
+      "wiki": "Porsche",
+      "kurz": "Der Sportwagen Porsche 356 entstand 1948 im österreichischen Gmünd. Später zog die Firma nach Stuttgart-Zuffenhausen.",
+      "frage": "Wo entstand der erste Porsche 356?",
+      "antworten": [
+       "Gmünd in Kärnten",
+       "Stuttgart",
+       "Leipzig"
+      ],
+      "unbekannt": "Ferdinand Porsche baute schon um 1900 Autos mit Elektromotoren in den Radnaben."
+     },
+     {
+      "id": "911",
+      "titel": "Porsche 911",
+      "typ": "auto",
+      "wiki": "Porsche 911",
+      "kurz": "Der 911 wurde 1963 vorgestellt und hat seinen Motor bis heute hinter der Hinterachse. Die Form blieb über alle Generationen erkennbar.",
+      "frage": "Wie sollte der 911 zuerst heißen?",
+      "antworten": [
+       "901",
+       "356 B",
+       "Carrera"
+      ],
+      "unbekannt": "Er sollte 901 heißen. Peugeot hatte aber die Rechte an dreistelligen Zahlen mit einer Null in der Mitte."
+     }
+    ]
+   },
+   {
+    "id": "legenden",
+    "titel": "Legenden und Kultautos",
+    "themen": [
+     {
+      "id": "ferrari",
+      "titel": "Ferrari",
+      "typ": "marke",
+      "wiki": "Ferrari",
+      "kurz": "Enzo Ferrari leitete zuerst Rennwagen von Alfa Romeo und baute ab 1947 Autos unter eigenem Namen. Straßenautos verkaufte er vor allem, um den Rennsport zu bezahlen.",
+      "frage": "Woher kommt das Pferd im Ferrari-Logo?",
+      "antworten": [
+       "Von einem Kampfflieger",
+       "Vom Wappen Roms",
+       "Von einem Rennpferd Enzos"
+      ],
+      "unbekannt": "Das springende Pferd stammt vom Jagdflugzeug des Fliegers Francesco Baracca."
+     },
+     {
+      "id": "lamborghini",
+      "titel": "Lamborghini",
+      "typ": "marke",
+      "wiki": "Lamborghini",
+      "kurz": "Ferruccio Lamborghini baute zuerst Traktoren. 1963 gründete er eine Sportwagenfirma, der Erzählung nach aus Ärger über seinen Ferrari.",
+      "frage": "Was baute Lamborghini zuerst?",
+      "antworten": [
+       "Traktoren",
+       "Flugzeuge",
+       "Motorräder"
+      ],
+      "unbekannt": "Viele Modelle sind nach Kampfstieren benannt, weil er Stier im Sternzeichen war."
+     },
+     {
+      "id": "ente",
+      "titel": "Citroën 2CV",
+      "typ": "auto",
+      "wiki": "Citroën 2CV",
+      "kurz": "Die Ente kam 1948 als einfaches Auto für das Land. Eine Vorgabe lautete, sie müsse einen Korb Eier über einen Acker fahren können, ohne dass eines zerbricht.",
+      "frage": "Was musste die Ente heil über den Acker bringen?",
+      "antworten": [
+       "Eier",
+       "Milchkannen",
+       "Weinflaschen"
+      ]
+     },
+     {
+      "id": "model-t",
+      "titel": "Ford Modell T",
+      "typ": "auto",
+      "wiki": "Ford Modell T",
+      "kurz": "Das Modell T machte ab 1908 das Auto für viele bezahlbar. Ab 1913 baute Ford es am Fließband.",
+      "frage": "Was machte das Modell T so günstig?",
+      "antworten": [
+       "Fließbandfertigung",
+       "Billiges Holz",
+       "Staatliche Hilfen"
+      ],
+      "unbekannt": "Einige Jahre lang gab es ihn nur in Schwarz."
+     },
+     {
+      "id": "trabant",
+      "titel": "Trabant",
+      "typ": "auto",
+      "wiki": "Trabant (Pkw)",
+      "kurz": "Der Trabant war das bekannteste Auto der DDR und wurde in Zwickau gebaut. Seine Außenteile bestanden aus Duroplast, einem mit Baumwolle verstärkten Kunststoff.",
+      "frage": "Woraus bestand die Außenhaut des Trabant?",
+      "antworten": [
+       "Duroplast",
+       "Pappe",
+       "Aluminium"
+      ],
+      "unbekannt": "Auf einen Neuwagen wartete man oft über zehn Jahre."
+     },
+     {
+      "id": "mini",
+      "titel": "Mini",
+      "typ": "auto",
+      "wiki": "Mini (Auto)",
+      "kurz": "Der Mini kam 1959, auch als Antwort auf teures Benzin nach der Suezkrise. Konstrukteur Alec Issigonis stellte den Motor quer und gewann so viel Platz.",
+      "frage": "Was war der Platztrick beim Mini?",
+      "antworten": [
+       "Quer eingebauter Motor",
+       "Nur drei Räder",
+       "Motor im Kofferraum"
+      ]
+     },
+     {
+      "id": "tesla-auto",
+      "titel": "Tesla",
+      "typ": "marke",
+      "wiki": "Tesla, Inc.",
+      "kurz": "Tesla wurde 2003 von Martin Eberhard und Marc Tarpenning gegründet. Elon Musk stieg 2004 als Geldgeber ein.",
+      "frage": "Wer gründete Tesla?",
+      "antworten": [
+       "Eberhard und Tarpenning",
+       "Elon Musk allein",
+       "Nikola Tesla"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "autotechnik",
+    "titel": "Autotechnik",
+    "themen": [
+     {
+      "id": "motor",
+      "titel": "Wie ein Motor läuft",
+      "typ": "technik",
+      "wiki": "Viertaktmotor",
+      "kurz": "Ein Viertakter saugt an, verdichtet, zündet und stößt aus. Nur einer der vier Takte liefert Kraft, den Rest überbrückt das Schwungrad.",
+      "frage": "Welcher Takt liefert Kraft?",
+      "antworten": [
+       "Arbeiten",
+       "Ansaugen",
+       "Ausstoßen"
+      ],
+      "werkzeug": "motor"
+     },
+     {
+      "id": "elchtest",
+      "titel": "Elchtest",
+      "typ": "ereignis",
+      "wiki": "Elchtest",
+      "kurz": "Beim Elchtest weicht ein Auto ohne Bremsen schnell aus und lenkt wieder zurück. 1997 kippte dabei die neue A-Klasse in Schweden um.",
+      "frage": "Was wird beim Elchtest geprüft?",
+      "antworten": [
+       "Plötzliches Ausweichen",
+       "Aufprall auf ein Tier",
+       "Bremsen auf Eis"
+      ],
+      "unbekannt": "Mercedes warb danach selbst mit einem Plüschelch."
+     },
+     {
+      "id": "esp",
+      "titel": "ESP",
+      "typ": "technik",
+      "wiki": "Fahrdynamikregelung",
+      "kurz": "ESP bremst einzelne Räder ab, wenn das Auto schleudert. Es kam 1995 zuerst in der S-Klasse in Serie und ist heute in der EU bei neuen Autos Pflicht.",
+      "frage": "Was macht ESP beim Schleudern?",
+      "antworten": [
+       "Einzelne Räder bremsen",
+       "Das Lenkrad sperren",
+       "Mehr Gas geben"
+      ]
+     },
+     {
+      "id": "elektroauto",
+      "titel": "Elektroauto",
+      "typ": "technik",
+      "wiki": "Elektroauto",
+      "kurz": "Ein Elektroauto hat statt Tank und Verbrenner einen Akku und einen E-Motor. Um 1900 fuhren in den USA mehr Elektroautos als Benziner.",
+      "frage": "Was trieb das erste Straßenauto über 100 km/h an?",
+      "antworten": [
+       "Strom",
+       "Benzin",
+       "Dampf"
+      ],
+      "unbekannt": "Das erste Straßenauto über 100 km/h war 1899 elektrisch und hieß La Jamais Contente."
+     },
+     {
+      "id": "turbolader",
+      "titel": "Turbolader",
+      "typ": "technik",
+      "wiki": "Turbolader",
+      "kurz": "Ein Turbolader nutzt die Abgase, um mehr Luft in den Motor zu drücken. Mehr Luft bedeutet mehr Kraft aus gleichem Hubraum.",
+      "frage": "Was treibt den Turbolader an?",
+      "antworten": [
+       "Abgase",
+       "Der Fahrtwind",
+       "Die Batterie"
+      ],
+      "unbekannt": "Erfunden hat ihn der Schweizer Alfred Büchi, Patent 1905."
+     },
+     {
+      "id": "diesel",
+      "titel": "Dieselmotor",
+      "typ": "technik",
+      "wiki": "Dieselmotor",
+      "kurz": "Beim Diesel entzündet sich der Kraftstoff von selbst in stark verdichteter, heißer Luft. Eine Zündkerze braucht er nicht.",
+      "frage": "Was fehlt dem Dieselmotor?",
+      "antworten": [
+       "Die Zündkerze",
+       "Der Kolben",
+       "Das Auslassventil"
+      ],
+      "unbekannt": "Rudolf Diesel verschwand 1913 nachts von einem Schiff im Ärmelkanal. Sein Tod ist nie ganz geklärt worden."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "technik",
+  "titel": "Technik und Wissenschaft",
+  "slimely": "ki",
+  "kurse": [
+   {
+    "id": "maschinen",
+    "titel": "Maschinen",
+    "themen": [
+     {
+      "id": "flugzeug",
+      "titel": "Warum Flugzeuge fliegen",
+      "typ": "technik",
+      "wiki": "Flugzeug",
+      "kurz": "Der Flügel lenkt Luft nach unten ab und wird dafür nach oben gedrückt. Über dem Flügel strömt die Luft schneller und der Druck ist dort kleiner.",
+      "frage": "Was passiert mit der Luft am Flügel?",
+      "antworten": [
+       "Sie wird nach unten abgelenkt",
+       "Sie wird gestoppt",
+       "Sie wird erhitzt"
+      ],
+      "unbekannt": "Dass die Luft oben und unten gleichzeitig ankommen muss, ist ein verbreiteter Irrtum."
+     },
+     {
+      "id": "gebrueder-wright",
+      "titel": "Brüder Wright",
+      "typ": "person",
+      "wiki": "Brüder Wright",
+      "kurz": "Orville und Wilbur Wright gelang 1903 in North Carolina ein gesteuerter Motorflug. Der erste dauerte nur 12 Sekunden.",
+      "frage": "Welchen Beruf hatten die Brüder Wright?",
+      "antworten": [
+       "Fahrradhändler",
+       "Ärzte",
+       "Lokführer"
+      ],
+      "unbekannt": "Sie waren eigentlich Fahrradhändler."
+     },
+     {
+      "id": "uhrwerk",
+      "titel": "Uhrwerke",
+      "typ": "technik",
+      "wiki": "Uhrwerk",
+      "kurz": "In einer mechanischen Uhr gibt eine Feder Kraft ab, die Hemmung teilt sie in gleiche Schritte. Daher kommt das Ticken.",
+      "frage": "Woher kommt das Ticken?",
+      "antworten": [
+       "Von der Hemmung",
+       "Vom Glas",
+       "Von der Batterie"
+      ],
+      "unbekannt": "Ein Quarz in der Armbanduhr schwingt 32.768 Mal pro Sekunde."
+     },
+     {
+      "id": "dampfmaschine",
+      "titel": "Dampfmaschine",
+      "typ": "technik",
+      "wiki": "Dampfmaschine",
+      "kurz": "James Watt erfand die Dampfmaschine nicht, machte sie aber ab 1769 viel sparsamer. Sie trieb die Industrialisierung an.",
+      "frage": "Was tat James Watt?",
+      "antworten": [
+       "Er verbesserte die Dampfmaschine",
+       "Er erfand das Rad",
+       "Er baute das erste Auto"
+      ],
+      "unbekannt": "Die Einheit Pferdestärke geht auf Watt zurück."
+     },
+     {
+      "id": "buchdruck",
+      "titel": "Buchdruck",
+      "typ": "erfindung",
+      "wiki": "Buchdruck",
+      "kurz": "Johannes Gutenberg druckte um 1450 in Mainz mit beweglichen Metallbuchstaben. Bücher wurden dadurch viel billiger und Ideen verbreiteten sich schneller.",
+      "frage": "Was war neu an Gutenbergs Druck in Europa?",
+      "antworten": [
+       "Bewegliche Metalllettern",
+       "Papier",
+       "Farbe"
+      ],
+      "unbekannt": "In Korea wurde schon früher mit Metalllettern gedruckt, das Buch Jikji stammt von 1377."
+     },
+     {
+      "id": "rakete",
+      "titel": "Raketen",
+      "typ": "technik",
+      "wiki": "Rakete",
+      "kurz": "Eine Rakete stößt Gas nach hinten aus und wird dadurch nach vorne gedrückt. Sie braucht keine Luft und funktioniert deshalb auch im All.",
+      "frage": "Warum fliegt eine Rakete auch im All?",
+      "antworten": [
+       "Sie stößt eigene Masse aus",
+       "Sie drückt sich von der Luft ab",
+       "Sie hat Flügel"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "digital",
+    "titel": "Computer und KI",
+    "themen": [
+     {
+      "id": "computer",
+      "titel": "Der erste Computer",
+      "typ": "erfindung",
+      "wiki": "Zuse Z3",
+      "kurz": "Konrad Zuse stellte 1941 in Berlin die Z3 vor. Sie gilt als erster funktionsfähiger, programmgesteuerter Digitalrechner der Welt.",
+      "frage": "Wer baute die Z3?",
+      "antworten": [
+       "Konrad Zuse",
+       "Alan Turing",
+       "Bill Gates"
+      ],
+      "unbekannt": "Das Original wurde 1943 bei einem Bombenangriff zerstört."
+     },
+     {
+      "id": "prozessor",
+      "titel": "Was ein Prozessor macht",
+      "typ": "technik",
+      "wiki": "Prozessor",
+      "kurz": "Ein Prozessor führt winzige Rechenschritte aus, Milliarden pro Sekunde. Gebaut ist er aus Transistoren, also Schaltern, die nur an oder aus kennen.",
+      "frage": "Woraus besteht ein Prozessor vor allem?",
+      "antworten": [
+       "Transistoren",
+       "Magneten",
+       "Spulen"
+      ]
+     },
+     {
+      "id": "ki",
+      "titel": "Wie KI Text schreibt",
+      "typ": "technik",
+      "wiki": "Large Language Model",
+      "kurz": "Ein Sprachmodell sagt Schritt für Schritt voraus, welches Wortstück als Nächstes passt. Es schlägt nichts nach und kann deshalb überzeugend klingen und trotzdem falschliegen.",
+      "frage": "Was macht ein Sprachmodell im Kern?",
+      "antworten": [
+       "Das nächste Wortstück vorhersagen",
+       "Im Lexikon nachschlagen",
+       "Menschen fragen"
+      ]
+     },
+     {
+      "id": "turing",
+      "titel": "Alan Turing",
+      "typ": "person",
+      "wiki": "Alan Turing",
+      "kurz": "Alan Turing beschrieb 1936 das Modell eines allgemeinen Rechners. Im Krieg half er in Bletchley Park, die deutsche Enigma zu knacken.",
+      "frage": "Welche Maschine half Turing zu knacken?",
+      "antworten": [
+       "Enigma",
+       "Z3",
+       "Colossus"
+      ],
+      "unbekannt": "1952 wurde er wegen Homosexualität verurteilt. Erst 2013 begnadigte ihn die Königin."
+     },
+     {
+      "id": "internet",
+      "titel": "Internet",
+      "typ": "erfindung",
+      "wiki": "Internet",
+      "kurz": "Das Internet ging aus dem ARPANET von 1969 hervor. Das World Wide Web kam erst um 1990 dazu, erfunden von Tim Berners-Lee am CERN.",
+      "frage": "Was erfand Tim Berners-Lee?",
+      "antworten": [
+       "Das World Wide Web",
+       "Die E-Mail",
+       "Das ARPANET"
+      ],
+      "unbekannt": "Die erste Nachricht sollte „login“ heißen. Nach zwei Buchstaben stürzte das System ab."
+     },
+     {
+      "id": "bitcoin",
+      "titel": "Bitcoin",
+      "typ": "konzept",
+      "wiki": "Bitcoin",
+      "kurz": "Bitcoin ist digitales Geld ohne Bank, das seit 2009 läuft. Alle Zahlungen stehen in einer öffentlichen Kette, der Blockchain.",
+      "frage": "Wer erfand Bitcoin?",
+      "antworten": [
+       "Jemand unter dem Namen Satoshi Nakamoto",
+       "Die Europäische Zentralbank",
+       "Mark Zuckerberg"
+      ],
+      "unbekannt": "Wer hinter dem Namen Satoshi Nakamoto steckt, ist bis heute nicht bewiesen."
+     }
+    ]
+   },
+   {
+    "id": "natur",
+    "titel": "Natur und Weltall",
+    "themen": [
+     {
+      "id": "strom",
+      "titel": "Strom bis zur Steckdose",
+      "typ": "technik",
+      "wiki": "Stromnetz",
+      "kurz": "Kraftwerke speisen Strom ein, Transformatoren erhöhen die Spannung für weite Strecken und senken sie wieder. Zu Hause kommen 230 Volt an.",
+      "frage": "Warum wird Strom mit hoher Spannung übertragen?",
+      "antworten": [
+       "Es geht weniger verloren",
+       "Er ist dann schneller",
+       "Er ist dann sicherer"
+      ],
+      "unbekannt": "Das europäische Netz läuft überall im gleichen Takt von 50 Hertz."
+     },
+     {
+      "id": "teslavs",
+      "titel": "Edison gegen Tesla",
+      "typ": "ereignis",
+      "wiki": "Stromkrieg",
+      "kurz": "Im Stromkrieg um 1890 warb Edison für Gleichstrom, Westinghouse mit Patenten von Nikola Tesla für Wechselstrom. Der Wechselstrom setzte sich durch.",
+      "frage": "Welche Stromart gewann den Stromkrieg?",
+      "antworten": [
+       "Wechselstrom",
+       "Gleichstrom",
+       "Keine von beiden"
+      ]
+     },
+     {
+      "id": "einstein",
+      "titel": "Albert Einstein",
+      "typ": "person",
+      "wiki": "Albert Einstein",
+      "kurz": "Albert Einstein wurde 1879 in Ulm geboren und veröffentlichte 1905 die spezielle Relativitätstheorie. Den Nobelpreis bekam er aber für den Photoeffekt.",
+      "frage": "Wofür bekam Einstein den Nobelpreis?",
+      "antworten": [
+       "Den Photoeffekt",
+       "Die Relativitätstheorie",
+       "Die Atombombe"
+      ],
+      "unbekannt": "1952 wurde ihm das Amt des israelischen Präsidenten angeboten. Er lehnte ab."
+     },
+     {
+      "id": "atomkraft",
+      "titel": "Kernspaltung",
+      "typ": "technik",
+      "wiki": "Kernspaltung",
+      "kurz": "Otto Hahn und Fritz Straßmann entdeckten 1938 in Berlin die Kernspaltung. Lise Meitner und Otto Frisch erklärten sie kurz darauf physikalisch.",
+      "frage": "Wer lieferte die physikalische Erklärung?",
+      "antworten": [
+       "Lise Meitner und Otto Frisch",
+       "Marie Curie",
+       "Werner Heisenberg"
+      ],
+      "unbekannt": "Den Nobelpreis bekam nur Hahn."
+     },
+     {
+      "id": "mond",
+      "titel": "Mondlandung",
+      "typ": "ereignis",
+      "wiki": "Apollo 11",
+      "kurz": "Am 20. Juli 1969 landeten Neil Armstrong und Buzz Aldrin mit Apollo 11 auf dem Mond. Michael Collins blieb in der Umlaufbahn.",
+      "frage": "Wer blieb in der Umlaufbahn?",
+      "antworten": [
+       "Michael Collins",
+       "Buzz Aldrin",
+       "Juri Gagarin"
+      ],
+      "unbekannt": "Insgesamt standen zwölf Menschen auf dem Mond, der letzte 1972."
+     },
+     {
+      "id": "evolution",
+      "titel": "Darwin und die Evolution",
+      "typ": "person",
+      "wiki": "Charles Darwin",
+      "kurz": "Charles Darwin erklärte 1859, wie Arten durch natürliche Auslese entstehen. Die Idee reifte auf seiner Reise mit der Beagle.",
+      "frage": "Wie hieß Darwins Schiff?",
+      "antworten": [
+       "Beagle",
+       "Endeavour",
+       "Victory"
+      ],
+      "unbekannt": "Alfred Russel Wallace kam unabhängig auf fast dieselbe Idee."
+     },
+     {
+      "id": "curie",
+      "titel": "Marie Curie",
+      "typ": "person",
+      "wiki": "Marie Curie",
+      "kurz": "Marie Curie erforschte die Radioaktivität und entdeckte Polonium und Radium. Sie bekam 1903 und 1911 Nobelpreise in zwei verschiedenen Fächern.",
+      "frage": "Nach welchem Land ist Polonium benannt?",
+      "antworten": [
+       "Polen",
+       "Portugal",
+       "Panama"
+      ],
+      "unbekannt": "Polonium benannte sie nach ihrer Heimat Polen."
+     }
+    ]
+   },
+   {
+    "id": "medizin",
+    "titel": "Medizin",
+    "themen": [
+     {
+      "id": "penicillin",
+      "titel": "Penicillin",
+      "typ": "erfindung",
+      "wiki": "Penicilline",
+      "kurz": "Alexander Fleming bemerkte 1928, dass ein Schimmelpilz Bakterien tötet. Daraus wurde eines der ersten Antibiotika.",
+      "frage": "Was brachte Fleming auf Penicillin?",
+      "antworten": [
+       "Schimmel in einer Schale",
+       "Ein Traum",
+       "Ein Pflanzengift"
+      ],
+      "unbekannt": "Er entdeckte es in einer Schale, die über die Ferien liegen geblieben war."
+     },
+     {
+      "id": "roentgen",
+      "titel": "Röntgenstrahlen",
+      "typ": "erfindung",
+      "wiki": "Röntgenstrahlung",
+      "kurz": "Wilhelm Conrad Röntgen entdeckte 1895 in Würzburg Strahlen, die durch Haut dringen. 1901 bekam er den ersten Nobelpreis für Physik.",
+      "frage": "Wo entdeckte Röntgen die Strahlen?",
+      "antworten": [
+       "Würzburg",
+       "Berlin",
+       "Wien"
+      ],
+      "unbekannt": "Er verzichtete auf ein Patent. Eines der ersten Bilder zeigt die Hand seiner Frau."
+     },
+     {
+      "id": "impfung",
+      "titel": "Impfung",
+      "typ": "erfindung",
+      "wiki": "Impfung",
+      "kurz": "Edward Jenner schützte 1796 einen Jungen mit Kuhpocken vor den Pocken. Seit 1980 gelten die Pocken als ausgerottet.",
+      "frage": "Welche Krankheit wurde durch Impfen ausgerottet?",
+      "antworten": [
+       "Pocken",
+       "Grippe",
+       "Masern"
+      ],
+      "unbekannt": "Das Wort Vakzin kommt vom lateinischen Wort für Kuh."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "geld",
+  "titel": "Geld und Erfolg",
+  "slimely": "geld",
+  "kurse": [
+   {
+    "id": "grundlagen-geld",
+    "titel": "Geld verstehen",
+    "themen": [
+     {
+      "id": "zinseszins",
+      "titel": "Zinseszins",
+      "typ": "konzept",
+      "wiki": "Zinseszins",
+      "kurz": "Beim Zinseszins bringen auch die Zinsen wieder Zinsen. Bei 7 Prozent im Jahr verdoppelt sich Geld in ungefähr zehn Jahren.",
+      "frage": "Wie lange dauert die Verdopplung bei 7 Prozent ungefähr?",
+      "antworten": [
+       "10 Jahre",
+       "3 Jahre",
+       "25 Jahre"
+      ],
+      "unbekannt": "Faustregel: 72 geteilt durch den Zinssatz ergibt etwa die Jahre bis zur Verdopplung.",
+      "werkzeug": "zinseszins"
+     },
+     {
+      "id": "inflation",
+      "titel": "Inflation",
+      "typ": "konzept",
+      "wiki": "Inflation",
+      "kurz": "Inflation heißt, dass Preise im Schnitt steigen und Geld weniger wert wird. Die Europäische Zentralbank strebt mittelfristig 2 Prozent an.",
+      "frage": "Welche Rate strebt die EZB an?",
+      "antworten": [
+       "2 Prozent",
+       "0 Prozent",
+       "5 Prozent"
+      ]
+     },
+     {
+      "id": "hyperinflation",
+      "titel": "Hyperinflation 1923",
+      "typ": "ereignis",
+      "wiki": "Deutsche Inflation 1914 bis 1923",
+      "kurz": "1923 verlor die Mark in Deutschland praktisch ihren ganzen Wert. Beendet wurde das mit der Rentenmark im November 1923.",
+      "frage": "Was beendete die Hyperinflation?",
+      "antworten": [
+       "Die Rentenmark",
+       "Die D-Mark",
+       "Der Euro"
+      ],
+      "unbekannt": "Ein US-Dollar kostete am Ende 4,2 Billionen Mark."
+     },
+     {
+      "id": "zentralbank",
+      "titel": "Zentralbanken",
+      "typ": "konzept",
+      "wiki": "Zentralbank",
+      "kurz": "Eine Zentralbank steuert mit dem Leitzins, wie teuer Geld ist. Die EZB sitzt in Frankfurt am Main.",
+      "frage": "Womit steuert eine Zentralbank vor allem?",
+      "antworten": [
+       "Leitzins",
+       "Steuern",
+       "Preisschildern"
+      ],
+      "unbekannt": "Die schwedische Reichsbank von 1668 gilt als älteste noch bestehende Zentralbank."
+     },
+     {
+      "id": "steuern",
+      "titel": "Steuern",
+      "typ": "konzept",
+      "wiki": "Einkommensteuer (Deutschland)",
+      "kurz": "In Deutschland steigt der Steuersatz mit dem Einkommen, das nennt sich Progression. Der höhere Satz gilt nur für den Teil über der jeweiligen Grenze.",
+      "frage": "Wofür wurde die Sektsteuer eingeführt?",
+      "antworten": [
+       "Die Kriegsflotte",
+       "Den Weinbau",
+       "Krankenhäuser"
+      ],
+      "unbekannt": "Die Sektsteuer von 1902 sollte einmal die Flotte des Kaisers bezahlen. Es gibt sie noch."
+     }
+    ]
+   },
+   {
+    "id": "anlegen",
+    "titel": "Anlegen und Immobilien",
+    "themen": [
+     {
+      "id": "aktien",
+      "titel": "Aktien",
+      "typ": "konzept",
+      "wiki": "Aktie",
+      "kurz": "Eine Aktie ist ein kleiner Anteil an einer Firma. Man verdient an Dividenden und steigenden Kursen, kann aber auch alles verlieren.",
+      "frage": "Was ist eine Aktie?",
+      "antworten": [
+       "Ein Anteil an einer Firma",
+       "Ein Kredit an den Staat",
+       "Eine Versicherung"
+      ],
+      "unbekannt": "Die Niederländische Ostindien-Kompanie von 1602 gilt als erste Aktiengesellschaft im heutigen Sinn."
+     },
+     {
+      "id": "etf",
+      "titel": "ETFs",
+      "typ": "konzept",
+      "wiki": "Exchange-traded fund",
+      "kurz": "Ein ETF ist ein Fonds, der an der Börse gehandelt wird und meist einen Index nachbildet. So kauft man viele Firmen auf einmal zu niedrigen Kosten.",
+      "frage": "Was bildet ein ETF meistens nach?",
+      "antworten": [
+       "Einen Index",
+       "Eine einzelne Firma",
+       "Den Goldpreis"
+      ]
+     },
+     {
+      "id": "immobilienrendite",
+      "titel": "Immobilienrendite",
+      "typ": "konzept",
+      "wiki": "Mietrendite",
+      "kurz": "Die Bruttomietrendite ist die Jahreskaltmiete geteilt durch den Kaufpreis. Netto zieht man Kosten wie Verwaltung und Kaufnebenkosten mit ab.",
+      "frage": "9.000 Euro Jahresmiete, 300.000 Euro Kaufpreis: Wie hoch ist die Bruttorendite?",
+      "antworten": [
+       "3 Prozent",
+       "9 Prozent",
+       "30 Prozent"
+      ],
+      "werkzeug": "rendite"
+     },
+     {
+      "id": "boersencrash",
+      "titel": "Börsencrash 1929",
+      "typ": "ereignis",
+      "wiki": "Börsenkrach 1929",
+      "kurz": "Im Oktober 1929 brachen an der New Yorker Börse die Kurse ein. Darauf folgte die Weltwirtschaftskrise.",
+      "frage": "Welcher Wochentag war es in New York?",
+      "antworten": [
+       "Donnerstag",
+       "Freitag",
+       "Montag"
+      ],
+      "unbekannt": "Der Schwarze Freitag war in New York ein Donnerstag. In Europa war es wegen der Uhrzeit schon Freitag."
+     },
+     {
+      "id": "tulpen",
+      "titel": "Tulpenmanie",
+      "typ": "ereignis",
+      "wiki": "Tulpenmanie",
+      "kurz": "In den Niederlanden stiegen die Preise für Tulpenzwiebeln bis Februar 1637 extrem und fielen dann schlagartig. Sie gilt als frühe Spekulationsblase.",
+      "frage": "Womit wurde in der Tulpenmanie gehandelt?",
+      "antworten": [
+       "Blumenzwiebeln",
+       "Gemälden",
+       "Gewürzen"
+      ],
+      "unbekannt": "Wie schlimm die Folgen wirklich waren, ist unter Historikern umstritten."
+     },
+     {
+      "id": "finanzkrise",
+      "titel": "Finanzkrise 2008",
+      "typ": "ereignis",
+      "wiki": "Weltfinanzkrise 2007–2008",
+      "kurz": "Faule Immobilienkredite in den USA brachten weltweit Banken ins Wanken. Am 15. September 2008 meldete Lehman Brothers Insolvenz an.",
+      "frage": "Welche Bank ging im September 2008 pleite?",
+      "antworten": [
+       "Lehman Brothers",
+       "Goldman Sachs",
+       "Deutsche Bank"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "buecher-geld",
+    "titel": "Erfolgsbücher im Check",
+    "themen": [
+     {
+      "id": "psychologie-geld",
+      "titel": "Psychologie des Geldes",
+      "typ": "buch",
+      "wiki": "en:The Psychology of Money",
+      "kurz": "Morgan Housel zeigt in kurzen Geschichten, dass Verhalten beim Geld wichtiger ist als Fachwissen. Sein Rat: genug haben, Zeit wirken lassen, Fehler einplanen.",
+      "frage": "Was ist laut Housel am wichtigsten?",
+      "antworten": [
+       "Das eigene Verhalten",
+       "Ein Studium",
+       "Schnelles Handeln"
+      ]
+     },
+     {
+      "id": "denke-nach",
+      "titel": "Denke nach und werde reich",
+      "typ": "buch",
+      "wiki": "Napoleon Hill",
+      "kurz": "Napoleon Hill veröffentlichte das Buch 1937. Kern ist, dass klare Ziele und fester Glaube zum Reichtum führen.",
+      "frage": "Was ist an Hills Geschichte fraglich?",
+      "antworten": [
+       "Das Treffen mit Carnegie",
+       "Dass er Amerikaner war",
+       "Das Erscheinen 1937"
+      ],
+      "unbekannt": "Dass er von Andrew Carnegie den Auftrag dazu bekam, ist außer durch ihn selbst nicht belegt."
+     },
+     {
+      "id": "babylon",
+      "titel": "Der reichste Mann von Babylon",
+      "typ": "buch",
+      "wiki": "en:The Richest Man in Babylon",
+      "kurz": "George Clason packte Sparregeln in Geschichten aus dem alten Babylon. Bekannteste Regel: Behalte mindestens ein Zehntel von allem, was du verdienst.",
+      "frage": "Welchen Teil soll man behalten?",
+      "antworten": [
+       "Ein Zehntel",
+       "Die Hälfte",
+       "Ein Hundertstel"
+      ],
+      "unbekannt": "Die Texte erschienen ab 1926 als Broschüren, die Banken und Versicherungen verteilten."
+     },
+     {
+      "id": "rich-dad",
+      "titel": "Rich Dad Poor Dad",
+      "typ": "buch",
+      "wiki": "Robert Kiyosaki",
+      "kurz": "Robert Kiyosaki vergleicht zwei Vaterfiguren und wirbt dafür, Vermögenswerte statt Verpflichtungen zu kaufen. Kritiker bemängeln fehlende konkrete und teils fragwürdige Ratschläge.",
+      "frage": "Was soll man laut Kiyosaki kaufen?",
+      "antworten": [
+       "Vermögenswerte",
+       "Ein großes Auto",
+       "Lebensversicherungen"
+      ],
+      "unbekannt": "Ob es den reichen Vater wirklich gab, ist umstritten."
+     },
+     {
+      "id": "atomic-habits",
+      "titel": "Die 1%-Methode",
+      "typ": "buch",
+      "wiki": "en:Atomic Habits",
+      "kurz": "James Clear erklärt, wie kleine Gewohnheiten auf Dauer viel ausmachen. Man soll gute Gewohnheiten offensichtlich, attraktiv, einfach und befriedigend machen.",
+      "frage": "Worum geht es in der 1%-Methode?",
+      "antworten": [
+       "Kleine Gewohnheiten",
+       "Aktienkauf",
+       "Verhandeln"
+      ]
+     },
+     {
+      "id": "carnegie",
+      "titel": "Wie man Freunde gewinnt",
+      "typ": "buch",
+      "wiki": "Dale Carnegie",
+      "kurz": "Dale Carnegie veröffentlichte den Klassiker 1936. Seine Tipps: ehrlich interessiert sein, zuhören, den Namen des anderen benutzen, nicht kritisieren.",
+      "frage": "Was rät Carnegie zum Beispiel?",
+      "antworten": [
+       "Gut zuhören",
+       "Oft widersprechen",
+       "Viel von sich reden"
+      ],
+      "unbekannt": "Er schrieb sich ursprünglich Carnagey und war nicht mit dem Stahlkönig verwandt."
+     },
+     {
+      "id": "sieben-wege",
+      "titel": "Die 7 Wege zur Effektivität",
+      "typ": "buch",
+      "wiki": "Stephen R. Covey",
+      "kurz": "Stephen Covey setzt 1989 auf Charakter statt Tricks. Zu den Wegen gehören: selbst aktiv werden, vom Ende her denken und das Wichtigste zuerst tun.",
+      "frage": "Was kommt laut Covey zuerst?",
+      "antworten": [
+       "Das Wichtigste",
+       "Das Dringendste",
+       "Das Einfachste"
+      ]
+     },
+     {
+      "id": "kahneman",
+      "titel": "Schnelles Denken, langsames Denken",
+      "typ": "buch",
+      "wiki": "Schnelles Denken, langsames Denken",
+      "kurz": "Daniel Kahneman unterscheidet ein schnelles, automatisches und ein langsames, anstrengendes Denken. Viele Fehler entstehen, weil das schnelle zu früh antwortet.",
+      "frage": "Welches Denken ist anstrengend?",
+      "antworten": [
+       "System 2",
+       "System 1",
+       "Beide gleich"
+      ],
+      "unbekannt": "Einige Studien im Buch, vor allem zum Priming, ließen sich später nicht wiederholen."
+     }
+    ]
+   },
+   {
+    "id": "karriere",
+    "titel": "Leute und Karriere",
+    "themen": [
+     {
+      "id": "fugger",
+      "titel": "Jakob Fugger",
+      "typ": "person",
+      "wiki": "Jakob Fugger",
+      "kurz": "Jakob Fugger aus Augsburg war um 1500 einer der reichsten Männer Europas. Er finanzierte 1519 die Wahl von Karl V. zum König.",
+      "frage": "Wessen Wahl finanzierte Fugger?",
+      "antworten": [
+       "Die von Karl V.",
+       "Die von Napoleon",
+       "Die von Luther"
+      ],
+      "unbekannt": "Er mahnte Karl V. später in einem Brief ganz offen an seine Schulden."
+     },
+     {
+      "id": "rockefeller",
+      "titel": "John D. Rockefeller",
+      "typ": "person",
+      "wiki": "John D. Rockefeller",
+      "kurz": "John D. Rockefeller machte mit Standard Oil ein Vermögen. 1911 wurde der Konzern vom obersten Gericht der USA zerschlagen.",
+      "frage": "Womit wurde Rockefeller reich?",
+      "antworten": [
+       "Erdöl",
+       "Stahl",
+       "Eisenbahnen"
+      ],
+      "unbekannt": "Durch die Zerschlagung wurde er noch reicher, weil die Teile zusammen mehr wert waren."
+     },
+     {
+      "id": "buffett",
+      "titel": "Warren Buffett",
+      "typ": "person",
+      "wiki": "Warren Buffett",
+      "kurz": "Warren Buffett machte aus der Textilfirma Berkshire Hathaway eine riesige Beteiligungsgesellschaft. Er kauft Firmen, die er versteht, und hält sie lange.",
+      "frage": "In welcher Stadt lebt Buffett?",
+      "antworten": [
+       "Omaha",
+       "New York",
+       "Miami"
+      ],
+      "unbekannt": "Er wohnt noch in dem Haus in Omaha, das er 1958 kaufte."
+     },
+     {
+      "id": "aldi",
+      "titel": "Die Brüder Albrecht",
+      "typ": "person",
+      "wiki": "Aldi",
+      "kurz": "Karl und Theo Albrecht machten aus dem Laden ihrer Mutter in Essen den Discounter Aldi. Um 1961 teilten sie die Firma in Nord und Süd.",
+      "frage": "Worüber sollen die Brüder gestritten haben?",
+      "antworten": [
+       "Zigaretten im Sortiment",
+       "Den Firmennamen",
+       "Öffnungszeiten"
+      ],
+      "unbekannt": "Der Streitpunkt soll gewesen sein, ob man Zigaretten verkauft."
+     },
+     {
+      "id": "verhandeln",
+      "titel": "Verhandeln",
+      "typ": "konzept",
+      "wiki": "Harvard-Konzept",
+      "kurz": "Das Harvard-Konzept trennt Menschen und Probleme und fragt nach Interessen statt Positionen. Wichtig ist, vorher die beste Alternative zu kennen, falls man sich nicht einigt.",
+      "frage": "Worauf achtet das Harvard-Konzept?",
+      "antworten": [
+       "Interessen",
+       "Lautstärke",
+       "Alter"
+      ],
+      "unbekannt": "Wer zuerst eine Zahl nennt, setzt oft einen Anker, an dem sich alles orientiert."
+     },
+     {
+      "id": "rhetorik",
+      "titel": "Rhetorik",
+      "typ": "konzept",
+      "wiki": "Rhetorik",
+      "kurz": "Aristoteles nannte drei Mittel zum Überzeugen: Ethos, Pathos und Logos. Also Glaubwürdigkeit, Gefühl und Argument.",
+      "frage": "Was bedeutet Pathos?",
+      "antworten": [
+       "Gefühl",
+       "Beweis",
+       "Glaubwürdigkeit"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "warnungen",
+    "titel": "Vorsicht, Falle",
+    "themen": [
+     {
+      "id": "schneeball",
+      "titel": "Schneeballsysteme",
+      "typ": "konzept",
+      "wiki": "Schneeballsystem",
+      "kurz": "Beim Schneeballsystem kommt das Geld für die alten Mitglieder von den neuen. Sobald nicht mehr genug nachkommen, bricht alles zusammen. In Deutschland ist das verboten.",
+      "frage": "Woher kommt das Geld im Schneeballsystem?",
+      "antworten": [
+       "Von neuen Mitgliedern",
+       "Vom Staat",
+       "Aus echten Gewinnen"
+      ],
+      "unbekannt": "Charles Ponzi versprach 1920 in Boston 50 Prozent Gewinn in 45 Tagen.",
+      "werkzeug": "schneeball"
+     },
+     {
+      "id": "krypto-betrug",
+      "titel": "Krypto-Betrug",
+      "typ": "krimi",
+      "wiki": "OneCoin",
+      "kurz": "OneCoin warb ab 2014 mit einer Kryptowährung, die es technisch nie richtig gab. Der Schaden wird auf rund vier Milliarden Dollar geschätzt.",
+      "frage": "Was war an OneCoin falsch?",
+      "antworten": [
+       "Es gab keine echte Blockchain",
+       "Es war zu billig",
+       "Es war nur für Banken"
+      ],
+      "unbekannt": "Gründerin Ruja Ignatova ist seit Oktober 2017 verschwunden."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "natur",
+  "titel": "Natur, Körper, Weltall",
+  "slimely": "natur",
+  "kurse": [
+   {
+    "id": "koerper",
+    "titel": "Der Mensch",
+    "themen": [
+     {
+      "id": "herz",
+      "titel": "Herz",
+      "typ": "technik",
+      "wiki": "Herz",
+      "kurz": "Das Herz schlägt rund 100.000 Mal am Tag. Die rechte Hälfte pumpt Blut in die Lunge, die linke in den ganzen Körper.",
+      "frage": "Wohin pumpt die rechte Herzhälfte?",
+      "antworten": [
+       "In die Lunge",
+       "Ins Gehirn",
+       "In die Beine"
+      ],
+      "unbekannt": "Es hat einen eigenen Taktgeber und kann auch außerhalb des Körpers kurz weiterschlagen."
+     },
+     {
+      "id": "gehirn",
+      "titel": "Gehirn",
+      "typ": "technik",
+      "wiki": "Gehirn",
+      "kurz": "Das Gehirn macht etwa 2 Prozent des Gewichts aus, verbraucht aber rund 20 Prozent der Energie. Es besteht aus Milliarden vernetzter Nervenzellen.",
+      "frage": "Wie viel Energie braucht das Gehirn?",
+      "antworten": [
+       "Rund 20 Prozent",
+       "Rund 2 Prozent",
+       "Rund 80 Prozent"
+      ],
+      "unbekannt": "Dass wir nur 10 Prozent des Gehirns nutzen, ist ein Mythos."
+     },
+     {
+      "id": "schlaf",
+      "titel": "Schlaf",
+      "typ": "konzept",
+      "wiki": "Schlaf",
+      "kurz": "Im Schlaf wechseln sich Leicht-, Tief- und Traumschlaf in Runden von etwa 90 Minuten ab. Dabei festigt das Gehirn, was man gelernt hat.",
+      "frage": "Was passiert im Schlaf mit Gelerntem?",
+      "antworten": [
+       "Es wird gefestigt",
+       "Es wird gelöscht",
+       "Nichts"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "erde",
+    "titel": "Erde und Tiere",
+    "themen": [
+     {
+      "id": "vulkane",
+      "titel": "Vulkane",
+      "typ": "technik",
+      "wiki": "Vulkan",
+      "kurz": "Vulkane entstehen meist dort, wo sich Erdplatten treffen oder trennen. 79 nach Christus begrub der Vesuv Pompeji unter Asche.",
+      "frage": "Welche Stadt begrub der Vesuv?",
+      "antworten": [
+       "Pompeji",
+       "Rom",
+       "Troja"
+      ],
+      "unbekannt": "In der Asche blieben Hohlräume von Körpern. Mit Gips ausgegossen zeigen sie die Menschen in ihrem letzten Moment."
+     },
+     {
+      "id": "dinosaurier",
+      "titel": "Dinosaurier",
+      "typ": "technik",
+      "wiki": "Dinosaurier",
+      "kurz": "Dinosaurier starben vor rund 66 Millionen Jahren aus, vermutlich durch einen Asteroideneinschlag in Mexiko. Vögel sind ihre lebenden Nachfahren.",
+      "frage": "Welche Tiere stammen von Dinosauriern ab?",
+      "antworten": [
+       "Vögel",
+       "Krokodile",
+       "Haie"
+      ],
+      "unbekannt": "Der Tyrannosaurus lebte zeitlich näher an uns als am Stegosaurus."
+     },
+     {
+      "id": "wale",
+      "titel": "Wale",
+      "typ": "technik",
+      "wiki": "Blauwal",
+      "kurz": "Der Blauwal ist das größte Tier, das je gelebt hat, bis über 30 Meter lang. Wale sind Säugetiere und atmen Luft.",
+      "frage": "Was sind Wale?",
+      "antworten": [
+       "Säugetiere",
+       "Fische",
+       "Reptilien"
+      ],
+      "unbekannt": "Ihre Vorfahren liefen auf vier Beinen an Land."
+     },
+     {
+      "id": "wetter",
+      "titel": "Wetter",
+      "typ": "technik",
+      "wiki": "Gewitter",
+      "kurz": "Wetter entsteht, weil die Sonne die Erde ungleich erwärmt und Luft in Bewegung kommt. In Gewittern lädt sich die Wolke auf, bis es blitzt.",
+      "frage": "Donner kommt 6 Sekunden nach dem Blitz. Wie weit ist das Gewitter weg?",
+      "antworten": [
+       "2 Kilometer",
+       "6 Kilometer",
+       "18 Kilometer"
+      ],
+      "unbekannt": "Zählt man die Sekunden zwischen Blitz und Donner und teilt durch drei, hat man die Entfernung in Kilometern."
+     }
+    ]
+   },
+   {
+    "id": "weltall",
+    "titel": "Weltall",
+    "themen": [
+     {
+      "id": "sonnensystem",
+      "titel": "Sonnensystem",
+      "typ": "technik",
+      "wiki": "Sonnensystem",
+      "kurz": "Um die Sonne kreisen acht Planeten, von Merkur bis Neptun. Pluto gilt seit 2006 als Zwergplanet.",
+      "frage": "Was ist Pluto seit 2006?",
+      "antworten": [
+       "Ein Zwergplanet",
+       "Ein Mond",
+       "Ein Komet"
+      ],
+      "unbekannt": "Auf der Venus dauert ein Tag länger als ein Jahr."
+     },
+     {
+      "id": "schwarze-loecher",
+      "titel": "Schwarze Löcher",
+      "typ": "technik",
+      "wiki": "Schwarzes Loch",
+      "kurz": "Ein Schwarzes Loch hat so viel Masse auf so kleinem Raum, dass nicht einmal Licht entkommt. Das erste Bild davon wurde 2019 gezeigt.",
+      "frage": "Was kann einem Schwarzen Loch nicht entkommen?",
+      "antworten": [
+       "Licht",
+       "Nur Planeten",
+       "Nur Sterne"
+      ]
+     },
+     {
+      "id": "urknall",
+      "titel": "Urknall",
+      "typ": "technik",
+      "wiki": "Urknall",
+      "kurz": "Das Universum begann vor rund 13,8 Milliarden Jahren und dehnt sich seitdem aus. Ein Beleg ist die Hintergrundstrahlung, die von überall kommt.",
+      "frage": "Wie alt ist das Universum ungefähr?",
+      "antworten": [
+       "13,8 Milliarden Jahre",
+       "4,5 Milliarden Jahre",
+       "100 Millionen Jahre"
+      ],
+      "unbekannt": "Die Theorie geht auf den Priester Georges Lemaître zurück."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "spiele",
+  "titel": "Schach, Spiele, Sport",
+  "slimely": "s03",
+  "kurse": [
+   {
+    "id": "schach",
+    "titel": "Schach",
+    "themen": [
+     {
+      "id": "schach-regeln",
+      "titel": "Schach: die Regeln",
+      "typ": "spiel",
+      "wiki": "Schach",
+      "kurz": "Schach spielt man auf 64 Feldern mit je 16 Figuren. Gewonnen hat, wer den gegnerischen König so angreift, dass er nicht mehr entkommt: Schachmatt.",
+      "frage": "Wie viele Felder hat ein Schachbrett?",
+      "antworten": [
+       "64",
+       "81",
+       "100"
+      ],
+      "unbekannt": "Das Wort Schachmatt geht auf das Persische zurück."
+     },
+     {
+      "id": "schach-eroeffnungen",
+      "titel": "Schach: Eröffnungen",
+      "typ": "spiel",
+      "wiki": "Schacheröffnung",
+      "kurz": "In der Eröffnung geht es um drei Dinge: Zentrum besetzen, Figuren entwickeln, König sichern. Klassiker sind Italienisch, Spanisch, Sizilianisch und Damengambit.",
+      "frage": "Was gehört nicht zu den Zielen der Eröffnung?",
+      "antworten": [
+       "Sofort alle Bauern tauschen",
+       "Das Zentrum besetzen",
+       "Den König sichern"
+      ],
+      "werkzeug": "schach"
+     },
+     {
+      "id": "opernpartie",
+      "titel": "Die Opernpartie",
+      "typ": "spiel",
+      "wiki": "Opernpartie",
+      "kurz": "Paul Morphy gewann 1858 in der Pariser Oper gegen zwei Adlige, die sich berieten. Am Ende opferte er sogar die Dame und setzte im 17. Zug matt.",
+      "frage": "Was opferte Morphy am Schluss?",
+      "antworten": [
+       "Die Dame",
+       "Den König",
+       "Alle Bauern"
+      ],
+      "unbekannt": "Morphy hörte kurz darauf fast ganz mit Schach auf.",
+      "werkzeug": "schach"
+     },
+     {
+      "id": "kasparov",
+      "titel": "Kasparow gegen Deep Blue",
+      "typ": "ereignis",
+      "wiki": "Deep Blue",
+      "kurz": "1997 verlor Weltmeister Garri Kasparow einen Wettkampf gegen den IBM-Computer Deep Blue. Es war das erste Mal, dass ein amtierender Weltmeister so gegen eine Maschine verlor.",
+      "frage": "Wer baute Deep Blue?",
+      "antworten": [
+       "IBM",
+       "Apple",
+       "Google"
+      ]
+     },
+     {
+      "id": "fischer",
+      "titel": "Bobby Fischer",
+      "typ": "person",
+      "wiki": "Bobby Fischer",
+      "kurz": "Bobby Fischer gewann 1972 in Reykjavík gegen Boris Spasski den Weltmeistertitel. Mitten im Kalten Krieg wurde das Match zur Weltsensation.",
+      "frage": "Wo fand das Match 1972 statt?",
+      "antworten": [
+       "Reykjavík",
+       "Moskau",
+       "New York"
+      ],
+      "unbekannt": "Die zweite Partie verlor er, weil er gar nicht erst erschien."
+     }
+    ]
+   },
+   {
+    "id": "karten",
+    "titel": "Karten und Brettspiele",
+    "themen": [
+     {
+      "id": "poker",
+      "titel": "Poker",
+      "typ": "spiel",
+      "wiki": "Texas Hold’em",
+      "kurz": "Beim Texas Hold’em bekommt jeder zwei verdeckte Karten, fünf liegen offen in der Mitte. Es zählt die beste Hand aus fünf Karten oder wer als Letzter nicht aussteigt.",
+      "frage": "Wie viele verdeckte Karten hat man beim Hold’em?",
+      "antworten": [
+       "Zwei",
+       "Fünf",
+       "Sieben"
+      ],
+      "unbekannt": "Einen Royal Flush gibt es bei fünf zufälligen Karten nur in 1 von 649.740 Fällen."
+     },
+     {
+      "id": "skat",
+      "titel": "Skat",
+      "typ": "spiel",
+      "wiki": "Skat",
+      "kurz": "Skat entstand um 1810 bis 1820 in Altenburg in Thüringen. Drei Leute spielen mit 32 Karten, einer tritt allein gegen zwei an.",
+      "frage": "Wo entstand Skat?",
+      "antworten": [
+       "Altenburg",
+       "München",
+       "Köln"
+      ]
+     },
+     {
+      "id": "schafkopf",
+      "titel": "Schafkopf",
+      "typ": "spiel",
+      "wiki": "Schafkopf",
+      "kurz": "Schafkopf ist das bayerische Kartenspiel für vier Leute. Beim Sauspiel sucht man sich über ein Ass einen Partner, der sich erst im Spiel zeigt.",
+      "frage": "Was ruft man beim Sauspiel?",
+      "antworten": [
+       "Ein Ass",
+       "Einen König",
+       "Einen Namen"
+      ]
+     },
+     {
+      "id": "blackjack",
+      "titel": "Blackjack",
+      "typ": "spiel",
+      "wiki": "Black Jack",
+      "kurz": "Beim Blackjack will man näher an 21 Punkte als der Croupier, ohne darüber zu kommen. Mit guter Grundstrategie ist der Vorteil der Bank klein, aber er bleibt.",
+      "frage": "Welche Punktzahl ist das Ziel?",
+      "antworten": [
+       "21",
+       "17",
+       "31"
+      ]
+     },
+     {
+      "id": "go",
+      "titel": "Go",
+      "typ": "spiel",
+      "wiki": "Go (Spiel)",
+      "kurz": "Go kommt aus China und ist über 2.500 Jahre alt. Zwei Leute umzingeln mit schwarzen und weißen Steinen Gebiete auf 19 mal 19 Linien.",
+      "frage": "Was will man beim Go gewinnen?",
+      "antworten": [
+       "Gebiet",
+       "Den König",
+       "Punkte durch Würfeln"
+      ],
+      "unbekannt": "2016 schlug das Programm AlphaGo den Spitzenspieler Lee Sedol mit 4 zu 1."
+     },
+     {
+      "id": "backgammon",
+      "titel": "Backgammon",
+      "typ": "spiel",
+      "wiki": "Backgammon",
+      "kurz": "Backgammon verbindet Würfelglück mit Taktik. Wer alle 15 Steine zuerst aus dem Brett trägt, gewinnt.",
+      "frage": "Wie viele Steine hat jeder?",
+      "antworten": [
+       "15",
+       "12",
+       "20"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "casino",
+    "titel": "Casino und Zufall",
+    "themen": [
+     {
+      "id": "roulette",
+      "titel": "Roulette",
+      "typ": "spiel",
+      "wiki": "Roulette",
+      "kurz": "Beim europäischen Roulette gibt es die Zahlen 0 bis 36. Wegen der Null verliert man auf Dauer im Schnitt 2,7 Prozent des Einsatzes.",
+      "frage": "Warum gewinnt die Bank auf Dauer?",
+      "antworten": [
+       "Wegen der Null",
+       "Wegen Tricks",
+       "Wegen der Farbe Rot"
+      ],
+      "unbekannt": "Alle Zahlen zusammengezählt ergeben 666.",
+      "werkzeug": "roulette"
+     },
+     {
+      "id": "gluecksspiel",
+      "titel": "Der Spielerfehlschluss",
+      "typ": "konzept",
+      "wiki": "Spielerfehlschluss",
+      "kurz": "Nach zehnmal Rot ist Schwarz nicht fällig, denn die Kugel hat kein Gedächtnis. Diesen Denkfehler nennt man Spielerfehlschluss.",
+      "frage": "Wie hoch ist die Chance auf Rot nach zehnmal Rot?",
+      "antworten": [
+       "Genauso hoch wie immer",
+       "Viel kleiner",
+       "Viel größer"
+      ],
+      "unbekannt": "1913 fiel in Monte Carlo 26 Mal hintereinander Schwarz. Viele verloren dabei ein Vermögen auf Rot.",
+      "werkzeug": "roulette"
+     },
+     {
+      "id": "ziegenproblem",
+      "titel": "Das Ziegenproblem",
+      "typ": "konzept",
+      "wiki": "Ziegenproblem",
+      "kurz": "Hinter einem von drei Toren steht ein Auto. Öffnet der Moderator nach deiner Wahl ein Ziegentor, solltest du wechseln: Das gewinnt in zwei von drei Fällen.",
+      "frage": "Wie oft gewinnt Wechseln?",
+      "antworten": [
+       "In 2 von 3 Fällen",
+       "In der Hälfte",
+       "In 1 von 3 Fällen"
+      ],
+      "unbekannt": "Als Marilyn vos Savant das 1990 erklärte, widersprachen ihr Tausende Leser, auch Mathematiker.",
+      "werkzeug": "ziegen"
+     }
+    ]
+   },
+   {
+    "id": "sport",
+    "titel": "Sport zum Mitreden",
+    "themen": [
+     {
+      "id": "formel1",
+      "titel": "Formel 1",
+      "typ": "sport",
+      "wiki": "Formel 1",
+      "kurz": "Die Formel-1-Weltmeisterschaft gibt es seit 1950, das erste Rennen lief in Silverstone. Formel bezeichnet das Regelwerk, an das sich alle halten müssen.",
+      "frage": "Was bedeutet Formel?",
+      "antworten": [
+       "Das Regelwerk",
+       "Die Rechenart der Punkte",
+       "Den Treibstoff"
+      ]
+     },
+     {
+      "id": "schumacher",
+      "titel": "Michael Schumacher",
+      "typ": "person",
+      "wiki": "Michael Schumacher",
+      "kurz": "Michael Schumacher wurde siebenmal Formel-1-Weltmeister, fünfmal davon mit Ferrari. Seine Karriere begann auf der Kartbahn in Kerpen.",
+      "frage": "Wie oft wurde Schumacher Weltmeister?",
+      "antworten": [
+       "Siebenmal",
+       "Fünfmal",
+       "Neunmal"
+      ]
+     },
+     {
+      "id": "haekkinen",
+      "titel": "Mika Häkkinen",
+      "typ": "person",
+      "wiki": "Mika Häkkinen",
+      "kurz": "Der Finne Mika Häkkinen wurde 1998 und 1999 mit McLaren-Mercedes Weltmeister. Er galt als härtester Gegner von Michael Schumacher.",
+      "frage": "Mit welchem Team wurde Häkkinen Weltmeister?",
+      "antworten": [
+       "McLaren-Mercedes",
+       "Ferrari",
+       "Williams"
+      ],
+      "unbekannt": "Er bekam einen der vier A 38 AMG mit zwei Motoren."
+     },
+     {
+      "id": "fussball-wm",
+      "titel": "Das Wunder von Bern",
+      "typ": "ereignis",
+      "wiki": "Wunder von Bern",
+      "kurz": "1954 gewann Deutschland das WM-Finale in Bern mit 3:2 gegen das favorisierte Ungarn. Zuvor hatte Ungarn das Vorrundenspiel mit 8:3 gewonnen.",
+      "frage": "Gegen wen gewann Deutschland 1954?",
+      "antworten": [
+       "Ungarn",
+       "Brasilien",
+       "Uruguay"
+      ],
+      "unbekannt": "Die deutschen Schuhe hatten neuartige Schraubstollen, passend zum Regen."
+     },
+     {
+      "id": "olympia",
+      "titel": "Olympische Spiele",
+      "typ": "sport",
+      "wiki": "Olympische Spiele",
+      "kurz": "Die antiken Spiele fanden in Olympia statt, der Überlieferung nach seit 776 vor Christus. Die ersten Spiele der Neuzeit gab es 1896 in Athen.",
+      "frage": "Wofür gab es früher auch Medaillen?",
+      "antworten": [
+       "Kunst",
+       "Kochen",
+       "Schach"
+      ],
+      "unbekannt": "Von 1912 bis 1948 gab es auch Medaillen für Kunst, zum Beispiel für Musik und Malerei."
+     },
+     {
+      "id": "tennis",
+      "titel": "Tennis",
+      "typ": "sport",
+      "wiki": "Tennis",
+      "kurz": "Beim Tennis zählt man 15, 30, 40, Spiel. Die vier größten Turniere sind Melbourne, Paris, Wimbledon und New York.",
+      "frage": "Was kommt beim Zählen nach 30?",
+      "antworten": [
+       "40",
+       "45",
+       "50"
+      ],
+      "unbekannt": "Das längste Match dauerte 2010 in Wimbledon über 11 Stunden: Isner gegen Mahut."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kunst",
+  "titel": "Literatur, Musik, Kunst",
+  "slimely": "kunst",
+  "kurse": [
+   {
+    "id": "autoren",
+    "titel": "Autoren und Werke",
+    "themen": [
+     {
+      "id": "goethe",
+      "titel": "Johann Wolfgang von Goethe",
+      "typ": "person",
+      "wiki": "Johann Wolfgang von Goethe",
+      "kurz": "Goethe wurde 1749 in Frankfurt geboren und machte Weimar zum Zentrum der deutschen Klassik. Mit den Leiden des jungen Werthers wurde er mit 25 berühmt.",
+      "frage": "In welcher Stadt wurde Goethe geboren?",
+      "antworten": [
+       "Frankfurt",
+       "Weimar",
+       "Leipzig"
+      ],
+      "unbekannt": "Er forschte auch und schrieb eine eigene Farbenlehre gegen Newton."
+     },
+     {
+      "id": "faust",
+      "titel": "Faust",
+      "typ": "buch",
+      "wiki": "Faust. Eine Tragödie.",
+      "kurz": "Der Gelehrte Faust schließt einen Pakt mit dem Teufel Mephisto. Dabei zerstört er das Leben der jungen Margarete, genannt Gretchen.",
+      "frage": "Worum geht es bei der Gretchenfrage?",
+      "antworten": [
+       "Religion",
+       "Geld",
+       "Liebe"
+      ],
+      "unbekannt": "Die Gretchenfrage meint im Stück die Frage nach der Religion."
+     },
+     {
+      "id": "schiller",
+      "titel": "Friedrich Schiller",
+      "typ": "person",
+      "wiki": "Friedrich Schiller",
+      "kurz": "Schiller schrieb Dramen wie Die Räuber und Wilhelm Tell. Seine Ode An die Freude vertonte Beethoven in der neunten Sinfonie.",
+      "frage": "Welches Gedicht Schillers vertonte Beethoven?",
+      "antworten": [
+       "An die Freude",
+       "Die Glocke",
+       "Der Handschuh"
+      ],
+      "unbekannt": "Er floh 1782 aus Stuttgart, weil ihm sein Herzog das Schreiben verbot."
+     },
+     {
+      "id": "kafka",
+      "titel": "Franz Kafka",
+      "typ": "person",
+      "wiki": "Franz Kafka",
+      "kurz": "Franz Kafka arbeitete in Prag bei einer Unfallversicherung und schrieb nachts. In der Verwandlung wacht Gregor Samsa als Ungeziefer auf.",
+      "frage": "Wer rettete Kafkas Werke?",
+      "antworten": [
+       "Max Brod",
+       "Sein Vater",
+       "Thomas Mann"
+      ],
+      "unbekannt": "Er wollte seine Manuskripte verbrennen lassen. Sein Freund Max Brod veröffentlichte sie trotzdem."
+     },
+     {
+      "id": "thomas-mann",
+      "titel": "Thomas Mann",
+      "typ": "person",
+      "wiki": "Thomas Mann",
+      "kurz": "Thomas Mann beschrieb in den Buddenbrooks den Niedergang einer Lübecker Kaufmannsfamilie. Dafür bekam er 1929 den Nobelpreis.",
+      "frage": "Für welches Buch bekam er den Nobelpreis?",
+      "antworten": [
+       "Buddenbrooks",
+       "Der Zauberberg",
+       "Tod in Venedig"
+      ]
+     },
+     {
+      "id": "shakespeare",
+      "titel": "William Shakespeare",
+      "typ": "person",
+      "wiki": "William Shakespeare",
+      "kurz": "Shakespeare schrieb um 1600 Stücke wie Hamlet, Macbeth und Romeo und Julia. Viele englische Redewendungen gehen auf ihn zurück.",
+      "frage": "Was vererbte er seiner Frau ausdrücklich?",
+      "antworten": [
+       "Das zweitbeste Bett",
+       "Sein Theater",
+       "Einen Ring"
+      ],
+      "unbekannt": "In seinem Testament hinterließ er seiner Frau ausdrücklich das zweitbeste Bett."
+     },
+     {
+      "id": "odyssee",
+      "titel": "Die Odyssee",
+      "typ": "buch",
+      "wiki": "Odyssee",
+      "kurz": "Odysseus braucht nach dem Trojanischen Krieg zehn Jahre bis nach Hause. Unterwegs trifft er den Zyklopen Polyphem, die Zauberin Kirke und die Sirenen.",
+      "frage": "Welchen Namen nennt Odysseus dem Zyklopen?",
+      "antworten": [
+       "Niemand",
+       "Achill",
+       "Hektor"
+      ],
+      "unbekannt": "Dem Zyklopen sagt er, er heiße Niemand. Deshalb hilft diesem keiner."
+     },
+     {
+      "id": "dostojewski",
+      "titel": "Schuld und Sühne",
+      "typ": "buch",
+      "wiki": "Schuld und Sühne",
+      "kurz": "Dostojewski erzählt 1866 vom Studenten Raskolnikow, der eine Pfandleiherin ermordet und an seinem Gewissen zerbricht. Neuere Übersetzungen heißen Verbrechen und Strafe.",
+      "frage": "Wen ermordet Raskolnikow?",
+      "antworten": [
+       "Eine Pfandleiherin",
+       "Seinen Vater",
+       "Einen Richter"
+      ],
+      "unbekannt": "Dostojewski stand 1849 selbst vor einem Erschießungskommando und wurde im letzten Moment begnadigt."
+     },
+     {
+      "id": "orwell",
+      "titel": "1984",
+      "typ": "buch",
+      "wiki": "1984 (Roman)",
+      "kurz": "George Orwell beschreibt einen Staat, der alles überwacht und sogar die Sprache umbaut. Der Große Bruder sieht dich.",
+      "frage": "Wie heißt der Führer in 1984?",
+      "antworten": [
+       "Der Große Bruder",
+       "Der Kanzler",
+       "Napoleon"
+      ],
+      "unbekannt": "Orwell hieß eigentlich Eric Arthur Blair."
+     }
+    ]
+   },
+   {
+    "id": "denken",
+    "titel": "Denken und Sagen",
+    "themen": [
+     {
+      "id": "sokrates",
+      "titel": "Sokrates",
+      "typ": "person",
+      "wiki": "Sokrates",
+      "kurz": "Sokrates stellte Fragen, bis Leute merkten, dass sie weniger wissen als gedacht. 399 vor Christus wurde er in Athen zum Tod durch den Schierlingsbecher verurteilt.",
+      "frage": "Woher kennen wir Sokrates vor allem?",
+      "antworten": [
+       "Von Platon",
+       "Aus seinen Büchern",
+       "Von Homer"
+      ],
+      "unbekannt": "Er hat selbst nichts aufgeschrieben. Wir kennen ihn vor allem durch Platon."
+     },
+     {
+      "id": "stoiker",
+      "titel": "Stoiker",
+      "typ": "konzept",
+      "wiki": "Stoa",
+      "kurz": "Stoiker unterscheiden zwischen dem, was in unserer Macht steht, und dem, was nicht. Bekannt sind Seneca, Epiktet und Kaiser Mark Aurel.",
+      "frage": "Welcher Kaiser war Stoiker?",
+      "antworten": [
+       "Mark Aurel",
+       "Nero",
+       "Augustus"
+      ],
+      "unbekannt": "Epiktet war Sklave, Mark Aurel Kaiser. Beide lehrten fast dasselbe."
+     },
+     {
+      "id": "kant",
+      "titel": "Immanuel Kant",
+      "typ": "person",
+      "wiki": "Immanuel Kant",
+      "kurz": "Kant forderte, den eigenen Verstand zu benutzen: Sapere aude. Sein kategorischer Imperativ verlangt, nur so zu handeln, dass es allgemeines Gesetz sein könnte.",
+      "frage": "In welcher Stadt lebte Kant?",
+      "antworten": [
+       "Königsberg",
+       "Wien",
+       "Jena"
+      ],
+      "unbekannt": "Er verließ die Gegend um Königsberg sein Leben lang nicht."
+     },
+     {
+      "id": "nietzsche",
+      "titel": "Friedrich Nietzsche",
+      "typ": "person",
+      "wiki": "Friedrich Nietzsche",
+      "kurz": "Nietzsche schrieb „Gott ist tot“ und meinte damit, dass der Glaube seine Kraft als Fundament verliert. Bekannt ist auch Also sprach Zarathustra.",
+      "frage": "Wer verfälschte seinen Nachlass?",
+      "antworten": [
+       "Seine Schwester",
+       "Richard Wagner",
+       "Ein Verleger"
+      ],
+      "unbekannt": "Seine Schwester bearbeitete seinen Nachlass und rückte ihn in die Nähe der Nationalisten."
+     },
+     {
+      "id": "griechische-goetter",
+      "titel": "Griechische Götter",
+      "typ": "mythos",
+      "wiki": "Griechische Mythologie",
+      "kurz": "Zeus herrscht auf dem Olymp, Poseidon über das Meer, Hades über die Unterwelt. Die Römer übernahmen fast alle und gaben ihnen neue Namen.",
+      "frage": "Wie heißt Zeus bei den Römern?",
+      "antworten": [
+       "Jupiter",
+       "Mars",
+       "Neptun"
+      ],
+      "unbekannt": "Hades zählt meist nicht zu den zwölf Olympiern, weil er unten wohnt."
+     },
+     {
+      "id": "nordische-goetter",
+      "titel": "Nordische Götter",
+      "typ": "mythos",
+      "wiki": "Nordische Mythologie",
+      "kurz": "Odin opferte ein Auge für Weisheit, Thor kämpft mit dem Hammer Mjölnir. Am Ende steht der Weltuntergang Ragnarök.",
+      "frage": "Nach wem ist der Donnerstag benannt?",
+      "antworten": [
+       "Donar oder Thor",
+       "Odin",
+       "Loki"
+      ],
+      "unbekannt": "Der Donnerstag heißt nach Donar, der deutschen Form von Thor."
+     },
+     {
+      "id": "nibelungen",
+      "titel": "Nibelungensage",
+      "typ": "mythos",
+      "wiki": "Nibelungenlied",
+      "kurz": "Siegfried badet im Blut des Drachen und wird unverwundbar, bis auf eine Stelle am Rücken. Dort trifft ihn Hagen mit dem Speer.",
+      "frage": "Was schützte Siegfrieds Rücken nicht?",
+      "antworten": [
+       "Ein Lindenblatt lag darauf",
+       "Eine Narbe",
+       "Ein Fluch"
+      ],
+      "unbekannt": "Dort lag beim Baden ein Lindenblatt."
+     },
+     {
+      "id": "redewendungen",
+      "titel": "Woher Redewendungen kommen",
+      "typ": "sprache",
+      "wiki": "Redewendung",
+      "kurz": "Hinter vielen Sprüchen steckt altes Handwerk oder Mittelalter. Wer etwas auf dem Kerbholz hat, stand früher mit Schulden auf einem Holzstab.",
+      "frage": "Was zeigte ein Kerbholz an?",
+      "antworten": [
+       "Schulden",
+       "Das Alter",
+       "Die Größe"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "musik",
+    "titel": "Klassische Musik",
+    "themen": [
+     {
+      "id": "bach",
+      "titel": "Johann Sebastian Bach",
+      "typ": "musik",
+      "wiki": "Johann Sebastian Bach",
+      "kurz": "Bach war ab 1723 Thomaskantor in Leipzig und schrieb Musik für fast jeden Sonntag. Berühmt wurde er für die breite Masse erst lange nach seinem Tod.",
+      "frage": "Wo war Bach Thomaskantor?",
+      "antworten": [
+       "Leipzig",
+       "Wien",
+       "Salzburg"
+      ],
+      "unbekannt": "Er lief als junger Mann rund 400 Kilometer nach Lübeck, um Dietrich Buxtehude zu hören."
+     },
+     {
+      "id": "mozart",
+      "titel": "Wolfgang Amadeus Mozart",
+      "typ": "musik",
+      "wiki": "Wolfgang Amadeus Mozart",
+      "kurz": "Mozart wurde 1756 in Salzburg geboren und tourte schon als Kind durch Europa. Er starb mit 35 und hinterließ über 600 Werke.",
+      "frage": "Aus welcher Stadt kam Mozarts Vater?",
+      "antworten": [
+       "Augsburg",
+       "Wien",
+       "Prag"
+      ],
+      "unbekannt": "Sein Vater Leopold stammte aus Augsburg."
+     },
+     {
+      "id": "beethoven",
+      "titel": "Ludwig van Beethoven",
+      "typ": "musik",
+      "wiki": "Ludwig van Beethoven",
+      "kurz": "Beethoven wurde 1770 in Bonn getauft und lebte später in Wien. Er verlor nach und nach sein Gehör und schrieb die neunte Sinfonie fast taub.",
+      "frage": "Wem war die dritte Sinfonie zuerst gewidmet?",
+      "antworten": [
+       "Napoleon",
+       "Goethe",
+       "Dem Zaren"
+      ],
+      "unbekannt": "Seine dritte Sinfonie war erst Napoleon gewidmet. Nach dessen Kaiserkrönung strich er den Namen."
+     },
+     {
+      "id": "wagner",
+      "titel": "Richard Wagner",
+      "typ": "musik",
+      "wiki": "Richard Wagner",
+      "kurz": "Wagner schrieb riesige Musikdramen wie den Ring des Nibelungen. Dafür ließ er in Bayreuth ein eigenes Festspielhaus bauen.",
+      "frage": "Wo steht Wagners Festspielhaus?",
+      "antworten": [
+       "Bayreuth",
+       "München",
+       "Dresden"
+      ],
+      "unbekannt": "Er verfasste auch judenfeindliche Schriften. Deshalb ist er bis heute umstritten."
+     },
+     {
+      "id": "oper",
+      "titel": "Oper",
+      "typ": "musik",
+      "wiki": "Oper",
+      "kurz": "Die Oper entstand um 1600 in Italien. Zu den bekanntesten zählen Die Zauberflöte, Carmen und La Traviata.",
+      "frage": "Wer komponierte Carmen?",
+      "antworten": [
+       "Georges Bizet",
+       "Giuseppe Verdi",
+       "Mozart"
+      ],
+      "unbekannt": "Carmen fiel 1875 bei der Premiere eher durch. Bizet starb drei Monate später und erlebte den Erfolg nicht."
+     },
+     {
+      "id": "ode-an-die-freude",
+      "titel": "Ode an die Freude",
+      "typ": "musik",
+      "wiki": "An die Freude",
+      "kurz": "Schiller schrieb das Gedicht 1785, Beethoven vertonte es im Schluss der neunten Sinfonie. Die Melodie ist heute die Europahymne.",
+      "frage": "Was ist die Melodie heute?",
+      "antworten": [
+       "Die Europahymne",
+       "Die deutsche Hymne",
+       "Die Hymne der UNO"
+      ],
+      "unbekannt": "Die Europahymne hat offiziell keinen Text."
+     }
+    ]
+   },
+   {
+    "id": "popmusik",
+    "titel": "Jazz, Rock und Rap",
+    "themen": [
+     {
+      "id": "jazz",
+      "titel": "Jazz",
+      "typ": "musik",
+      "wiki": "Jazz",
+      "kurz": "Jazz entstand um 1900 in New Orleans aus Blues, Ragtime und Marschmusik. Typisch ist die Improvisation.",
+      "frage": "Wo entstand Jazz?",
+      "antworten": [
+       "New Orleans",
+       "New York",
+       "Paris"
+      ]
+     },
+     {
+      "id": "elvis",
+      "titel": "Elvis Presley",
+      "typ": "musik",
+      "wiki": "Elvis Presley",
+      "kurz": "Elvis verband Country mit Rhythm and Blues und wurde ab 1956 zum Weltstar des Rock ’n’ Roll. Seine Hüftbewegungen galten als Skandal.",
+      "frage": "In welchem Land leistete Elvis Wehrdienst?",
+      "antworten": [
+       "Deutschland",
+       "Korea",
+       "Frankreich"
+      ],
+      "unbekannt": "Als Soldat war er von 1958 bis 1960 im hessischen Friedberg stationiert."
+     },
+     {
+      "id": "beatles",
+      "titel": "The Beatles",
+      "typ": "musik",
+      "wiki": "The Beatles",
+      "kurz": "John Lennon, Paul McCartney, George Harrison und Ringo Starr kamen aus Liverpool. In nur rund zehn Jahren änderten sie die Popmusik.",
+      "frage": "In welcher deutschen Stadt spielten die frühen Beatles?",
+      "antworten": [
+       "Hamburg",
+       "Berlin",
+       "München"
+      ],
+      "unbekannt": "Ihr Handwerk lernten sie ab 1960 bei langen Nächten in Hamburg. Zwei Lieder nahmen sie auch auf Deutsch auf."
+     },
+     {
+      "id": "queen",
+      "titel": "Queen",
+      "typ": "musik",
+      "wiki": "Queen (Band)",
+      "kurz": "Queen gründete sich 1970 in London. Bohemian Rhapsody von 1975 mischt Ballade, Oper und Hardrock und hat keinen Refrain.",
+      "frage": "Was hat Bohemian Rhapsody nicht?",
+      "antworten": [
+       "Einen Refrain",
+       "Ein Gitarrensolo",
+       "Einen Opernteil"
+      ],
+      "unbekannt": "Gitarrist Brian May ist promovierter Astrophysiker."
+     },
+     {
+      "id": "michael-jackson",
+      "titel": "Michael Jackson",
+      "typ": "musik",
+      "wiki": "Michael Jackson",
+      "kurz": "Thriller von 1982 gilt als meistverkauftes Album der Welt. Den Moonwalk zeigte Jackson 1983 im Fernsehen.",
+      "frage": "Welches Album gilt als meistverkauft?",
+      "antworten": [
+       "Thriller",
+       "Bad",
+       "Abbey Road"
+      ]
+     },
+     {
+      "id": "hiphop",
+      "titel": "Hip-Hop",
+      "typ": "musik",
+      "wiki": "Hip-Hop (Subkultur)",
+      "kurz": "Hip-Hop entstand in den 1970ern in der New Yorker Bronx. Als Geburtsstunde gilt eine Party von DJ Kool Herc am 11. August 1973.",
+      "frage": "In welchem Stadtteil entstand Hip-Hop?",
+      "antworten": [
+       "Bronx",
+       "Harlem",
+       "Brooklyn"
+      ]
+     },
+     {
+      "id": "deutschrap",
+      "titel": "Deutschrap",
+      "typ": "musik",
+      "wiki": "Deutscher Hip-Hop",
+      "kurz": "Die Fantastischen Vier machten Rap auf Deutsch ab 1992 mit Die da!? bekannt. Advanced Chemistry aus Heidelberg rappte im selben Jahr über Rassismus.",
+      "frage": "Welche Stadt gilt als Wiege mit Advanced Chemistry?",
+      "antworten": [
+       "Heidelberg",
+       "Berlin",
+       "Hamburg"
+      ]
+     },
+     {
+      "id": "techno",
+      "titel": "Techno",
+      "typ": "musik",
+      "wiki": "Techno",
+      "kurz": "Techno entstand Mitte der 1980er in Detroit und wurde nach dem Mauerfall in Berlin riesig. Clubs zogen in leer stehende Gebäude im Osten.",
+      "frage": "Aus welcher Stadt kommt Techno?",
+      "antworten": [
+       "Detroit",
+       "Berlin",
+       "London"
+      ],
+      "unbekannt": "Die Berliner Technokultur steht seit 2024 im bundesweiten Verzeichnis des immateriellen Kulturerbes."
+     }
+    ]
+   },
+   {
+    "id": "bilder",
+    "titel": "Kunst und Bauwerke",
+    "themen": [
+     {
+      "id": "mona-lisa",
+      "titel": "Mona Lisa",
+      "typ": "kunstwerk",
+      "wiki": "Mona Lisa",
+      "kurz": "Leonardo da Vinci malte sie ab etwa 1503. Weltberühmt wurde sie auch, weil sie 1911 aus dem Louvre gestohlen wurde.",
+      "frage": "Worauf ist die Mona Lisa gemalt?",
+      "antworten": [
+       "Holz",
+       "Leinwand",
+       "Papier"
+      ],
+      "unbekannt": "Sie ist auf Pappelholz gemalt, nicht auf Leinwand."
+     },
+     {
+      "id": "leonardo",
+      "titel": "Leonardo da Vinci",
+      "typ": "person",
+      "wiki": "Leonardo da Vinci",
+      "kurz": "Leonardo war Maler, Ingenieur und Forscher und lebte von 1452 bis 1519. Er zeichnete Flugmaschinen, Panzerwagen und den menschlichen Körper.",
+      "frage": "Wie schrieb Leonardo seine Notizen?",
+      "antworten": [
+       "In Spiegelschrift",
+       "Auf Latein",
+       "Mit Geheimtinte"
+      ],
+      "unbekannt": "Er schrieb seine Notizen meist in Spiegelschrift."
+     },
+     {
+      "id": "van-gogh",
+      "titel": "Vincent van Gogh",
+      "typ": "person",
+      "wiki": "Vincent van Gogh",
+      "kurz": "Van Gogh malte erst in seinen letzten rund zehn Jahren und schuf dabei Hunderte Gemälde. Zu Lebzeiten verkaufte er kaum etwas.",
+      "frage": "Wer machte van Gogh bekannt?",
+      "antworten": [
+       "Seine Schwägerin",
+       "Paul Gauguin",
+       "Der Louvre"
+      ],
+      "unbekannt": "Berühmt machte ihn vor allem Johanna, die Witwe seines Bruders Theo."
+     },
+     {
+      "id": "picasso",
+      "titel": "Guernica",
+      "typ": "kunstwerk",
+      "wiki": "Guernica (Bild)",
+      "kurz": "Picasso malte Guernica 1937 nach der Bombardierung der baskischen Stadt durch deutsche und italienische Flugzeuge. Das Bild ist fast acht Meter breit.",
+      "frage": "Was zeigt Guernica?",
+      "antworten": [
+       "Die Folgen eines Bombenangriffs",
+       "Einen Stierkampf",
+       "Eine Hochzeit"
+      ],
+      "unbekannt": "Es durfte erst 1981 nach Spanien, als dort wieder Demokratie herrschte."
+     },
+     {
+      "id": "epochen",
+      "titel": "Epochen der Kunst",
+      "typ": "konzept",
+      "wiki": "Kunststil",
+      "kurz": "Grob gilt: Romanik ist rund und schwer, Gotik spitz und hoch, Renaissance ausgewogen, Barock prunkvoll. Danach kommen Klassizismus, Impressionismus und Moderne.",
+      "frage": "Woran erkennt man Gotik?",
+      "antworten": [
+       "An Spitzbögen",
+       "An Rundbögen",
+       "An Flachdächern"
+      ]
+     },
+     {
+      "id": "bauhaus",
+      "titel": "Bauhaus",
+      "typ": "konzept",
+      "wiki": "Bauhaus",
+      "kurz": "Walter Gropius gründete das Bauhaus 1919 in Weimar. Es verband Kunst und Handwerk und wurde 1933 unter dem Druck der Nationalsozialisten geschlossen.",
+      "frage": "Wer gründete das Bauhaus?",
+      "antworten": [
+       "Walter Gropius",
+       "Le Corbusier",
+       "Albert Speer"
+      ]
+     },
+     {
+      "id": "koelner-dom",
+      "titel": "Kölner Dom",
+      "typ": "bauwerk",
+      "wiki": "Kölner Dom",
+      "kurz": "Der Bau begann 1248, fertig wurde der Dom erst 1880. Dazwischen ruhte die Baustelle rund 300 Jahre.",
+      "frage": "Wann wurde der Dom fertig?",
+      "antworten": [
+       "1880",
+       "1248",
+       "1560"
+      ],
+      "unbekannt": "Von 1880 bis 1884 war er das höchste Gebäude der Welt."
+     },
+     {
+      "id": "neuschwanstein",
+      "titel": "Schloss Neuschwanstein",
+      "typ": "bauwerk",
+      "wiki": "Schloss Neuschwanstein",
+      "kurz": "König Ludwig II. ließ das Schloss ab 1869 bauen. Es sollte wie eine Ritterburg aussehen, hatte aber Zentralheizung und fließendes Wasser.",
+      "frage": "Was hatte Neuschwanstein trotz Ritterlook?",
+      "antworten": [
+       "Zentralheizung",
+       "Einen Burggraben mit Krokodilen",
+       "Einen Bahnhof"
+      ],
+      "unbekannt": "Wenige Wochen nach seinem Tod 1886 durften schon Besucher hinein."
+     },
+     {
+      "id": "eiffelturm",
+      "titel": "Eiffelturm",
+      "typ": "bauwerk",
+      "wiki": "Eiffelturm",
+      "kurz": "Der Turm entstand zur Weltausstellung 1889 in Paris. Er sollte nach 20 Jahren wieder abgebaut werden.",
+      "frage": "Warum blieb der Eiffelturm stehen?",
+      "antworten": [
+       "Als Funkmast",
+       "Als Aussicht für Touristen",
+       "Wegen zu hoher Abrisskosten"
+      ],
+      "unbekannt": "Gerettet hat ihn vor allem sein Nutzen als Funkmast."
+     }
+    ]
+   },
+   {
+    "id": "film",
+    "titel": "Film",
+    "themen": [
+     {
+      "id": "der-pate",
+      "titel": "Der Pate",
+      "typ": "film",
+      "wiki": "Der Pate (Film)",
+      "kurz": "Francis Ford Coppola erzählt 1972 vom Aufstieg der Mafiafamilie Corleone. Der Film gewann drei Oscars, auch als bester Film.",
+      "frage": "Wer spielte Vito Corleone?",
+      "antworten": [
+       "Marlon Brando",
+       "Al Pacino",
+       "Robert De Niro"
+      ],
+      "unbekannt": "Marlon Brando lehnte seinen Oscar ab, aus Protest gegen den Umgang Hollywoods mit den Ureinwohnern."
+     },
+     {
+      "id": "hitchcock",
+      "titel": "Psycho",
+      "typ": "film",
+      "wiki": "Psycho (1960)",
+      "kurz": "Alfred Hitchcock ließ 1960 die Hauptfigur schon früh sterben. Die kurze Duschszene brauchte eine ganze Woche Dreh.",
+      "frage": "Woraus war das Blut in der Duschszene?",
+      "antworten": [
+       "Schokoladensirup",
+       "Tomatensaft",
+       "Farbe"
+      ],
+      "unbekannt": "Das Blut war Schokoladensirup."
+     },
+     {
+      "id": "metropolis",
+      "titel": "Metropolis",
+      "typ": "film",
+      "wiki": "Metropolis (Film)",
+      "kurz": "Fritz Lang drehte 1925 und 1926 in Babelsberg eine Stadt der Zukunft. Der Film war sehr teuer und an der Kasse zuerst ein Flop.",
+      "frage": "Wo tauchten verlorene Szenen auf?",
+      "antworten": [
+       "Buenos Aires",
+       "Moskau",
+       "Berlin"
+      ],
+      "unbekannt": "Verlorene Szenen tauchten 2008 in Buenos Aires wieder auf."
+     },
+     {
+      "id": "titanic-film",
+      "titel": "Titanic",
+      "typ": "film",
+      "wiki": "Titanic (1997)",
+      "kurz": "James Cameron drehte 1997 die Liebesgeschichte auf dem sinkenden Schiff. Der Film gewann elf Oscars.",
+      "frage": "Wie viele Oscars bekam Titanic?",
+      "antworten": [
+       "Elf",
+       "Sieben",
+       "Drei"
+      ],
+      "unbekannt": "Die Hände, die Rose zeichnen, sind die von Cameron."
+     },
+     {
+      "id": "oscars",
+      "titel": "Oscars",
+      "typ": "konzept",
+      "wiki": "Oscar",
+      "kurz": "Der Oscar wird seit 1929 verliehen. Die Preisfigur heißt offiziell Academy Award of Merit.",
+      "frage": "Wie lang war die erste Verleihung?",
+      "antworten": [
+       "Etwa 15 Minuten",
+       "3 Stunden",
+       "Einen Tag"
+      ],
+      "unbekannt": "Die erste Verleihung dauerte nur rund 15 Minuten."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kultur",
+  "titel": "Kultur und Benehmen",
+  "slimely": "menschen",
+  "kurse": [
+   {
+    "id": "religionen",
+    "titel": "Weltreligionen",
+    "themen": [
+     {
+      "id": "christentum",
+      "titel": "Christentum",
+      "typ": "religion",
+      "wiki": "Christentum",
+      "kurz": "Christen glauben, dass Jesus Gottes Sohn ist und auferstanden ist. Mit über zwei Milliarden Menschen ist es die größte Religion.",
+      "frage": "An wen glauben Christen als Sohn Gottes?",
+      "antworten": [
+       "Jesus",
+       "Mose",
+       "Abraham"
+      ]
+     },
+     {
+      "id": "islam",
+      "titel": "Islam",
+      "typ": "religion",
+      "wiki": "Islam",
+      "kurz": "Muslime glauben an einen Gott und an Mohammed als seinen letzten Propheten. Die fünf Säulen sind Bekenntnis, Gebet, Almosen, Fasten und Pilgerfahrt.",
+      "frage": "Was gehört zu den fünf Säulen?",
+      "antworten": [
+       "Fasten",
+       "Taufe",
+       "Beichte"
+      ],
+      "unbekannt": "Jesus gilt im Islam als wichtiger Prophet und heißt dort Isa."
+     },
+     {
+      "id": "judentum",
+      "titel": "Judentum",
+      "typ": "religion",
+      "wiki": "Judentum",
+      "kurz": "Das Judentum ist die älteste der drei abrahamitischen Religionen. Wichtigster Text ist die Tora, der Ruhetag ist der Schabbat.",
+      "frage": "Wann beginnt der Schabbat?",
+      "antworten": [
+       "Freitagabend",
+       "Samstagmittag",
+       "Sonntagmorgen"
+      ],
+      "unbekannt": "Der Schabbat beginnt am Freitagabend."
+     },
+     {
+      "id": "buddhismus",
+      "titel": "Buddhismus",
+      "typ": "religion",
+      "wiki": "Buddhismus",
+      "kurz": "Der Buddhismus geht auf Siddhartha Gautama in Nordindien zurück. Ziel ist, durch rechtes Handeln und Einsicht das Leiden zu überwinden.",
+      "frage": "Was will der Buddhismus überwinden?",
+      "antworten": [
+       "Das Leiden",
+       "Die Götter",
+       "Den Schlaf"
+      ]
+     },
+     {
+      "id": "hinduismus",
+      "titel": "Hinduismus",
+      "typ": "religion",
+      "wiki": "Hinduismus",
+      "kurz": "Der Hinduismus hat keinen einzelnen Gründer und umfasst viele Richtungen. Verbreitet sind der Glaube an Karma und Wiedergeburt.",
+      "frage": "Was heißt Karma wörtlich?",
+      "antworten": [
+       "Tat",
+       "Glück",
+       "Strafe"
+      ],
+      "unbekannt": "Karma bedeutet wörtlich Tat."
+     }
+    ]
+   },
+   {
+    "id": "braeuche",
+    "titel": "Bräuche",
+    "themen": [
+     {
+      "id": "weihnachten",
+      "titel": "Weihnachten",
+      "typ": "brauch",
+      "wiki": "Weihnachten",
+      "kurz": "Weihnachten feiert die Geburt Jesu. Der geschmückte Baum verbreitete sich vom deutschsprachigen Raum aus in die Welt.",
+      "frage": "Was steht nicht in der Bibel?",
+      "antworten": [
+       "Das Geburtsdatum",
+       "Der Ort Bethlehem",
+       "Die Hirten"
+      ],
+      "unbekannt": "Das genaue Geburtsdatum steht nirgends in der Bibel."
+     },
+     {
+      "id": "oktoberfest",
+      "titel": "Oktoberfest",
+      "typ": "brauch",
+      "wiki": "Oktoberfest",
+      "kurz": "Das Oktoberfest geht auf die Hochzeit von Kronprinz Ludwig und Therese im Oktober 1810 zurück. Höhepunkt war damals ein Pferderennen.",
+      "frage": "Was war 1810 der Höhepunkt?",
+      "antworten": [
+       "Ein Pferderennen",
+       "Ein Bieranstich",
+       "Ein Feuerwerk"
+      ],
+      "unbekannt": "Es beginnt inzwischen schon im September, weil das Wetter besser ist."
+     },
+     {
+      "id": "feiertage",
+      "titel": "Deutsche Feiertage",
+      "typ": "brauch",
+      "wiki": "Gesetzliche Feiertage in Deutschland",
+      "kurz": "Bundesweit gibt es neun gesetzliche Feiertage. Die meisten regeln die Bundesländer selbst, nur der 3. Oktober ist Bundesrecht.",
+      "frage": "Welche Stadt hat einen eigenen Feiertag?",
+      "antworten": [
+       "Augsburg",
+       "Köln",
+       "Dresden"
+      ],
+      "unbekannt": "Augsburg hat mit dem Friedensfest am 8. August einen eigenen gesetzlichen Feiertag."
+     }
+    ]
+   },
+   {
+    "id": "benehmen",
+    "titel": "Benehmen und Stil",
+    "themen": [
+     {
+      "id": "tischmanieren",
+      "titel": "Tischmanieren",
+      "typ": "benehmen",
+      "wiki": "Tischsitte",
+      "kurz": "Besteck benutzt man von außen nach innen. Liegen Messer und Gabel nebeneinander auf dem Teller, heißt das: fertig.",
+      "frage": "In welcher Reihenfolge nimmt man das Besteck?",
+      "antworten": [
+       "Von außen nach innen",
+       "Von innen nach außen",
+       "Egal"
+      ]
+     },
+     {
+      "id": "dresscode",
+      "titel": "Dresscodes und Anzug",
+      "typ": "benehmen",
+      "wiki": "Kleiderordnung",
+      "kurz": "Black Tie heißt Smoking, White Tie heißt Frack. Beim Sakko mit zwei oder drei Knöpfen bleibt der unterste immer offen.",
+      "frage": "Was trägt man bei Black Tie?",
+      "antworten": [
+       "Smoking",
+       "Frack",
+       "Schwarze Jeans"
+      ],
+      "unbekannt": "Das mit dem Knopf soll auf den fülligen König Eduard VII. zurückgehen."
+     },
+     {
+      "id": "begruessen",
+      "titel": "Begrüßen in aller Welt",
+      "typ": "benehmen",
+      "wiki": "Gruß",
+      "kurz": "In Japan verbeugt man sich, in Frankreich gibt es Wangenküsse, in Thailand legt man beim Wai die Hände zusammen. Eine Visitenkarte nimmt man in Japan mit beiden Händen.",
+      "frage": "Wie nimmt man in Japan eine Visitenkarte?",
+      "antworten": [
+       "Mit beiden Händen",
+       "Mit der linken Hand",
+       "Gar nicht"
+      ]
+     },
+     {
+      "id": "mode",
+      "titel": "Modegeschichte",
+      "typ": "benehmen",
+      "wiki": "Jeans",
+      "kurz": "Levi Strauss aus dem fränkischen Buttenheim und der Schneider Jacob Davis ließen sich 1873 Hosen mit Nieten patentieren. Daraus wurde die Jeans.",
+      "frage": "Aus welcher Region stammte Levi Strauss?",
+      "antworten": [
+       "Franken",
+       "Texas",
+       "Sachsen"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "essen",
+    "titel": "Essen und Trinken der Welt",
+    "themen": [
+     {
+      "id": "kaffee",
+      "titel": "Kaffee",
+      "typ": "genuss",
+      "wiki": "Kaffee",
+      "kurz": "Kaffee stammt aus Äthiopien und wurde über den Jemen bekannt. Heute kommt die größte Menge aus Brasilien.",
+      "frage": "Woher stammt der Kaffee?",
+      "antworten": [
+       "Äthiopien",
+       "Brasilien",
+       "Italien"
+      ],
+      "unbekannt": "Friedrich der Große ließ Kaffeeriecher umherziehen, die verbotenes Rösten aufspüren sollten."
+     },
+     {
+      "id": "tee",
+      "titel": "Tee",
+      "typ": "genuss",
+      "wiki": "Tee",
+      "kurz": "Schwarzer, grüner und weißer Tee kommen von derselben Pflanze, der Unterschied liegt in der Verarbeitung. Tee stammt aus China.",
+      "frage": "Was unterscheidet grünen und schwarzen Tee?",
+      "antworten": [
+       "Die Verarbeitung",
+       "Die Pflanze",
+       "Die Farbe der Tasse"
+      ],
+      "unbekannt": "Die Ostfriesen trinken pro Kopf rund 300 Liter im Jahr."
+     },
+     {
+      "id": "kaese",
+      "titel": "Käse",
+      "typ": "genuss",
+      "wiki": "Käse",
+      "kurz": "Für die meisten Käse wird Milch mit Lab dickgelegt, gepresst und gereift. Die Löcher im Emmentaler entstehen durch Gas.",
+      "frage": "Woher kommen die Löcher im Käse?",
+      "antworten": [
+       "Von Gas",
+       "Von Mäusen",
+       "Vom Bohren"
+      ],
+      "unbekannt": "Winzige Heuteilchen in der Milch helfen dabei, dass sich Löcher bilden."
+     },
+     {
+      "id": "gewuerze",
+      "titel": "Gewürze",
+      "typ": "genuss",
+      "wiki": "Gewürz",
+      "kurz": "Pfeffer, Zimt und Muskat waren im Mittelalter sehr wertvoll und lockten Seefahrer nach Asien. Safran ist bis heute das teuerste Gewürz.",
+      "frage": "Welches Gewürz ist am teuersten?",
+      "antworten": [
+       "Safran",
+       "Pfeffer",
+       "Zimt"
+      ],
+      "unbekannt": "Die Niederländer tauschten 1667 Manhattan gegen eine kleine Muskatinsel."
+     },
+     {
+      "id": "japan-kueche",
+      "titel": "Sushi und Japan",
+      "typ": "genuss",
+      "wiki": "Sushi",
+      "kurz": "Sushi meint eigentlich den gesäuerten Reis, nicht den rohen Fisch. Roher Fisch ohne Reis heißt Sashimi.",
+      "frage": "Was macht Sushi zu Sushi?",
+      "antworten": [
+       "Der gesäuerte Reis",
+       "Der rohe Fisch",
+       "Die Algen"
+      ],
+      "unbekannt": "Der erste Vorläufer diente dazu, Fisch in Reis haltbar zu machen."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "deutschland",
+  "titel": "Deutschland",
+  "slimely": "geschichte",
+  "kurse": [
+   {
+    "id": "de-geschichte",
+    "titel": "Deutsche Geschichte",
+    "themen": [
+     {
+      "id": "luther",
+      "titel": "Martin Luther",
+      "typ": "person",
+      "wiki": "Martin Luther",
+      "kurz": "Luther kritisierte 1517 mit 95 Thesen den Ablasshandel der Kirche. Daraus wurde die Reformation.",
+      "frage": "Was kritisierte Luther 1517?",
+      "antworten": [
+       "Den Ablasshandel",
+       "Die Steuern des Kaisers",
+       "Den Buchdruck"
+      ],
+      "unbekannt": "Auf der Wartburg übersetzte er das Neue Testament in rund elf Wochen."
+     },
+     {
+      "id": "kaiserreich",
+      "titel": "Das Kaiserreich",
+      "typ": "epoche",
+      "wiki": "Deutsches Kaiserreich",
+      "kurz": "1871 wurde im Spiegelsaal von Versailles das Deutsche Reich ausgerufen. Es endete 1918 mit der Abdankung Wilhelms II.",
+      "frage": "Wo wurde das Reich 1871 ausgerufen?",
+      "antworten": [
+       "Versailles",
+       "Berlin",
+       "Frankfurt"
+      ]
+     },
+     {
+      "id": "bismarck",
+      "titel": "Otto von Bismarck",
+      "typ": "person",
+      "wiki": "Otto von Bismarck",
+      "kurz": "Bismarck war der erste Reichskanzler. Er führte ab 1883 die gesetzliche Krankenversicherung ein, auch um die Arbeiter von den Sozialdemokraten wegzuziehen.",
+      "frage": "Was führte Bismarck 1883 ein?",
+      "antworten": [
+       "Die Krankenversicherung",
+       "Das Frauenwahlrecht",
+       "Die D-Mark"
+      ],
+      "unbekannt": "Der Bismarckhering ist nach ihm benannt."
+     },
+     {
+      "id": "weimar",
+      "titel": "Weimarer Republik",
+      "typ": "epoche",
+      "wiki": "Weimarer Republik",
+      "kurz": "Die Weimarer Republik von 1918 bis 1933 war die erste deutsche Demokratie. Sie litt unter Krisen, Gewalt und vielen kurzlebigen Regierungen.",
+      "frage": "Was durften Frauen 1919 erstmals?",
+      "antworten": [
+       "Wählen",
+       "Arbeiten",
+       "Autofahren"
+      ],
+      "unbekannt": "Frauen durften 1919 zum ersten Mal auf nationaler Ebene wählen."
+     },
+     {
+      "id": "ns-zeit",
+      "titel": "Zeit des Nationalsozialismus",
+      "typ": "epoche",
+      "wiki": "Zeit des Nationalsozialismus",
+      "kurz": "1933 wurde Hitler Reichskanzler und baute in Monaten eine Diktatur auf. Sein Regime ermordete rund sechs Millionen Juden und begann den Zweiten Weltkrieg.",
+      "frage": "Wann wurde Hitler Reichskanzler?",
+      "antworten": [
+       "1933",
+       "1923",
+       "1939"
+      ]
+     },
+     {
+      "id": "weisse-rose",
+      "titel": "Die Weiße Rose",
+      "typ": "ereignis",
+      "wiki": "Weiße Rose",
+      "kurz": "Studierende um Hans und Sophie Scholl verteilten in München Flugblätter gegen Hitler. Im Februar 1943 wurden sie verhaftet und hingerichtet.",
+      "frage": "Womit kämpfte die Weiße Rose?",
+      "antworten": [
+       "Mit Flugblättern",
+       "Mit Anschlägen",
+       "Mit Streiks"
+      ],
+      "unbekannt": "Britische Flugzeuge warfen das letzte Flugblatt später massenhaft über Deutschland ab."
+     },
+     {
+      "id": "ddr",
+      "titel": "Die DDR",
+      "typ": "epoche",
+      "wiki": "Deutsche Demokratische Republik",
+      "kurz": "Die DDR bestand von 1949 bis 1990 als sozialistischer Staat unter Führung der SED. Die Staatssicherheit überwachte die eigene Bevölkerung.",
+      "frage": "Wer führte die DDR?",
+      "antworten": [
+       "Die SED",
+       "Die CDU",
+       "Die SPD"
+      ],
+      "unbekannt": "Die Stasi hatte am Ende rund 90.000 hauptamtliche Mitarbeiter."
+     },
+     {
+      "id": "mauer",
+      "titel": "Berliner Mauer",
+      "typ": "ereignis",
+      "wiki": "Berliner Mauer",
+      "kurz": "Die Mauer stand von 1961 bis 1989 und trennte West-Berlin vom Umland. Am 9. November 1989 fiel sie nach einer missglückten Pressekonferenz.",
+      "frage": "Was löste die Öffnung am 9. November aus?",
+      "antworten": [
+       "Eine Pressekonferenz",
+       "Ein Befehl aus Moskau",
+       "Eine Wahl"
+      ],
+      "unbekannt": "Günter Schabowski sagte aus Versehen, die Regelung gelte sofort, unverzüglich."
+     },
+     {
+      "id": "wiedervereinigung",
+      "titel": "Wiedervereinigung",
+      "typ": "ereignis",
+      "wiki": "Deutsche Wiedervereinigung",
+      "kurz": "Am 3. Oktober 1990 trat die DDR der Bundesrepublik bei. Vorher stimmten die vier Siegermächte im Zwei-plus-Vier-Vertrag zu.",
+      "frage": "Wie heißt der Vertrag mit den Siegermächten?",
+      "antworten": [
+       "Zwei-plus-Vier-Vertrag",
+       "Versailler Vertrag",
+       "Élysée-Vertrag"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "de-staat",
+    "titel": "So funktioniert der Staat",
+    "themen": [
+     {
+      "id": "grundgesetz",
+      "titel": "Grundgesetz",
+      "typ": "recht",
+      "wiki": "Grundgesetz für die Bundesrepublik Deutschland",
+      "kurz": "Das Grundgesetz gilt seit dem 23. Mai 1949. Artikel 1 schützt die Menschenwürde und darf nie abgeschafft werden.",
+      "frage": "Was steht in Artikel 1?",
+      "antworten": [
+       "Die Menschenwürde",
+       "Das Wahlrecht",
+       "Die Hauptstadt"
+      ],
+      "unbekannt": "Es war als Übergang gedacht und heißt deshalb nicht Verfassung."
+     },
+     {
+      "id": "bundestag",
+      "titel": "Bundestag",
+      "typ": "staat",
+      "wiki": "Deutscher Bundestag",
+      "kurz": "Der Bundestag wird normalerweise alle vier Jahre gewählt. Er beschließt Gesetze und wählt den Bundeskanzler.",
+      "frage": "Wer wählt den Bundeskanzler?",
+      "antworten": [
+       "Der Bundestag",
+       "Das Volk direkt",
+       "Der Bundesrat"
+      ]
+     },
+     {
+      "id": "bundesrat",
+      "titel": "Bundesrat",
+      "typ": "staat",
+      "wiki": "Bundesrat (Deutschland)",
+      "kurz": "Im Bundesrat sitzen Vertreter der Landesregierungen. Je nach Größe hat ein Land drei bis sechs Stimmen, die es nur einheitlich abgeben darf.",
+      "frage": "Wer sitzt im Bundesrat?",
+      "antworten": [
+       "Vertreter der Landesregierungen",
+       "Direkt gewählte Abgeordnete",
+       "Richter"
+      ]
+     },
+     {
+      "id": "wahlsystem",
+      "titel": "Wahlsystem",
+      "typ": "staat",
+      "wiki": "Bundestagswahlrecht",
+      "kurz": "Bei der Bundestagswahl hat man zwei Stimmen: eine für eine Person im Wahlkreis, eine für eine Partei. Die Zweitstimme entscheidet, wie viele Sitze eine Partei bekommt.",
+      "frage": "Welche Stimme bestimmt die Sitzverteilung?",
+      "antworten": [
+       "Die Zweitstimme",
+       "Die Erststimme",
+       "Beide gleich"
+      ],
+      "unbekannt": "Für den Einzug braucht eine Partei in der Regel 5 Prozent der Zweitstimmen."
+     }
+    ]
+   },
+   {
+    "id": "de-land",
+    "titel": "Land und Leute",
+    "themen": [
+     {
+      "id": "bundeslaender",
+      "titel": "16 Bundesländer",
+      "typ": "ort",
+      "wiki": "Land (Deutschland)",
+      "kurz": "Deutschland hat 16 Länder, davon drei Stadtstaaten: Berlin, Hamburg und Bremen. Bayern ist das größte nach Fläche, Nordrhein-Westfalen nach Einwohnern.",
+      "frage": "Welches Land hat die meisten Einwohner?",
+      "antworten": [
+       "Nordrhein-Westfalen",
+       "Bayern",
+       "Berlin"
+      ],
+      "unbekannt": "Bremen besteht aus zwei getrennten Städten: Bremen und Bremerhaven."
+     },
+     {
+      "id": "fluesse",
+      "titel": "Flüsse und Berge",
+      "typ": "ort",
+      "wiki": "Zugspitze",
+      "kurz": "Der höchste Berg Deutschlands ist die Zugspitze mit 2.962 Metern. Der längste Fluss innerhalb Deutschlands ist der Rhein.",
+      "frage": "Wie heißt der höchste Berg Deutschlands?",
+      "antworten": [
+       "Zugspitze",
+       "Watzmann",
+       "Brocken"
+      ],
+      "unbekannt": "Brigach und Breg bringen die Donau zuweg, lautet ein alter Merkspruch."
+     },
+     {
+      "id": "augsburg",
+      "titel": "Augsburg",
+      "typ": "ort",
+      "wiki": "Augsburg",
+      "kurz": "Augsburg wurde 15 vor Christus als römisches Lager gegründet und ist eine der ältesten Städte Deutschlands. Das historische Wassersystem ist seit 2019 Welterbe.",
+      "frage": "Was ist in Augsburg Welterbe?",
+      "antworten": [
+       "Das Wassersystem",
+       "Der Hauptbahnhof",
+       "Das Stadion"
+      ],
+      "unbekannt": "Rudolf Diesel entwickelte seinen Motor in Augsburg, und Bertolt Brecht wurde dort geboren."
+     },
+     {
+      "id": "fuggerei",
+      "titel": "Fuggerei",
+      "typ": "bauwerk",
+      "wiki": "Fuggerei",
+      "kurz": "Die Fuggerei in Augsburg wurde 1521 gestiftet und gilt als älteste bestehende Sozialsiedlung der Welt. Die Jahreskaltmiete beträgt bis heute 88 Cent.",
+      "frage": "Wie hoch ist die Kaltmiete im Jahr?",
+      "antworten": [
+       "88 Cent",
+       "88 Euro",
+       "880 Euro"
+      ],
+      "unbekannt": "Die Bewohner sollen dafür täglich drei Gebete sprechen. Auch Mozarts Urgroßvater lebte dort."
+     },
+     {
+      "id": "ludwig2",
+      "titel": "König Ludwig II.",
+      "typ": "person",
+      "wiki": "Ludwig II. (Bayern)",
+      "kurz": "Ludwig II. war Märchenkönig, Schlossbauer und Förderer Wagners. 1886 wurde er entmündigt und starb kurz darauf im Starnberger See.",
+      "frage": "Wo starb Ludwig II.?",
+      "antworten": [
+       "Im Starnberger See",
+       "In Neuschwanstein",
+       "In Venedig"
+      ],
+      "unbekannt": "Mit ihm starb der Arzt, der das Gutachten geschrieben hatte. Der Hergang ist ungeklärt."
+     },
+     {
+      "id": "dialekte",
+      "titel": "Dialekte",
+      "typ": "sprache",
+      "wiki": "Deutsche Dialekte",
+      "kurz": "Grob teilt man in Niederdeutsch im Norden, Mitteldeutsch und Oberdeutsch im Süden. Hochdeutsch meint eigentlich die Dialekte der höher gelegenen Gebiete.",
+      "frage": "Was meinte Hochdeutsch ursprünglich?",
+      "antworten": [
+       "Die höher gelegenen Gebiete",
+       "Die feine Gesellschaft",
+       "Die Sprache des Königs"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "de-recht",
+    "titel": "Recht im Alltag",
+    "themen": [
+     {
+      "id": "mietrecht",
+      "titel": "Mietrecht",
+      "typ": "recht",
+      "wiki": "Mietrecht (Deutschland)",
+      "kurz": "Mietrecht steht im Bürgerlichen Gesetzbuch ab Paragraf 535. Die Kaution darf bei Wohnraum höchstens drei Nettokaltmieten betragen.",
+      "frage": "Wie hoch darf die Kaution höchstens sein?",
+      "antworten": [
+       "Drei Nettokaltmieten",
+       "Eine Warmmiete",
+       "Sechs Kaltmieten"
+      ],
+      "unbekannt": "Mieter dürfen die Kaution in drei gleichen Monatsraten zahlen."
+     },
+     {
+      "id": "vertraege",
+      "titel": "Verträge",
+      "typ": "recht",
+      "wiki": "Vertrag",
+      "kurz": "Ein Vertrag entsteht durch zwei übereinstimmende Erklärungen: Angebot und Annahme. Meist reicht mündlich, beim Grundstückskauf braucht es aber einen Notar.",
+      "frage": "Wofür braucht man einen Notar?",
+      "antworten": [
+       "Für den Grundstückskauf",
+       "Für den Mietvertrag",
+       "Für den Handyvertrag"
+      ],
+      "unbekannt": "Schon das Brötchen beim Bäcker ist ein Kaufvertrag."
+     },
+     {
+      "id": "ausbildung",
+      "titel": "Ausbildung und Arbeit",
+      "typ": "recht",
+      "wiki": "Berufsbildungsgesetz (Deutschland)",
+      "kurz": "Die Ausbildung regelt vor allem das Berufsbildungsgesetz. Die Probezeit dauert mindestens einen und höchstens vier Monate.",
+      "frage": "Wie lange darf die Probezeit in der Ausbildung höchstens sein?",
+      "antworten": [
+       "Vier Monate",
+       "Sechs Monate",
+       "Ein Jahr"
+      ]
+     },
+     {
+      "id": "eigentum",
+      "titel": "Eigentum und Besitz",
+      "typ": "recht",
+      "wiki": "Besitz (Deutschland)",
+      "kurz": "Eigentümer ist, wem die Sache rechtlich gehört. Besitzer ist, wer sie gerade tatsächlich hat, zum Beispiel der Mieter.",
+      "frage": "Was ist ein Mieter?",
+      "antworten": [
+       "Besitzer",
+       "Eigentümer",
+       "Beides"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "europa",
+  "titel": "Europa und die Welt",
+  "slimely": "menschen",
+  "kurse": [
+   {
+    "id": "eu",
+    "titel": "Die EU",
+    "themen": [
+     {
+      "id": "europa",
+      "titel": "So tickt die EU",
+      "typ": "staat",
+      "wiki": "Europäische Union",
+      "kurz": "Die EU ist ein Verbund aus 27 Staaten mit gemeinsamem Markt. Die Kommission schlägt Gesetze vor, Parlament und Rat beschließen sie.",
+      "frage": "Wer schlägt EU-Gesetze vor?",
+      "antworten": [
+       "Die Kommission",
+       "Der Gerichtshof",
+       "Die NATO"
+      ],
+      "werkzeug": "europakarte"
+     },
+     {
+      "id": "binnenmarkt",
+      "titel": "Binnenmarkt",
+      "typ": "konzept",
+      "wiki": "Europäischer Binnenmarkt",
+      "kurz": "Im Binnenmarkt dürfen Waren, Menschen, Dienstleistungen und Kapital frei über Grenzen. Er startete 1993.",
+      "frage": "Seit wann gibt es den Binnenmarkt?",
+      "antworten": [
+       "1993",
+       "1957",
+       "2002"
+      ]
+     },
+     {
+      "id": "euro",
+      "titel": "Der Euro",
+      "typ": "konzept",
+      "wiki": "Euro",
+      "kurz": "Der Euro kam 1999 als Buchgeld und 2002 als Bargeld. Die Brücken auf den Scheinen gab es nicht wirklich, damit sich kein Land benachteiligt fühlt.",
+      "frage": "Was ist auf den Euroscheinen zu sehen?",
+      "antworten": [
+       "Erfundene Brücken",
+       "Echte Bauwerke",
+       "Politiker"
+      ],
+      "unbekannt": "Die niederländische Stadt Spijkenisse hat die Brücken später einfach nachgebaut."
+     },
+     {
+      "id": "schengen",
+      "titel": "Schengen",
+      "typ": "konzept",
+      "wiki": "Schengener Abkommen",
+      "kurz": "Im Schengen-Raum gibt es normalerweise keine Passkontrollen an den Binnengrenzen. Unterschrieben wurde 1985 im Ort Schengen in Luxemburg.",
+      "frage": "Wo liegt Schengen?",
+      "antworten": [
+       "Luxemburg",
+       "Belgien",
+       "Niederlande"
+      ],
+      "unbekannt": "Unterschrieben wurde auf einem Schiff auf der Mosel."
+     },
+     {
+      "id": "buendnisse",
+      "titel": "NATO, UNO, G7, BRICS",
+      "typ": "konzept",
+      "wiki": "NATO",
+      "kurz": "Die NATO ist ein Verteidigungsbündnis von 1949, die UNO die Weltorganisation von 1945. G7 und BRICS sind Gesprächsrunden großer Staaten.",
+      "frage": "Wann wurde der NATO-Bündnisfall ausgerufen?",
+      "antworten": [
+       "Nach dem 11. September 2001",
+       "Beim Mauerbau",
+       "Im Kosovokrieg"
+      ],
+      "unbekannt": "Den Bündnisfall nach Artikel 5 gab es bisher nur einmal, nach dem 11. September 2001."
+     }
+    ]
+   },
+   {
+    "id": "laender",
+    "titel": "Länder",
+    "themen": [
+     {
+      "id": "frankreich",
+      "titel": "Frankreich",
+      "typ": "land",
+      "wiki": "Frankreich",
+      "kurz": "Frankreich ist flächenmäßig das größte Land der EU. Hauptstadt ist Paris, Nationalfeiertag der 14. Juli.",
+      "frage": "Mit welchem Land hat Frankreich die längste Grenze?",
+      "antworten": [
+       "Brasilien",
+       "Spanien",
+       "Deutschland"
+      ],
+      "unbekannt": "Die längste Landgrenze Frankreichs verläuft zu Brasilien, wegen Französisch-Guayana."
+     },
+     {
+      "id": "italien",
+      "titel": "Italien",
+      "typ": "land",
+      "wiki": "Italien",
+      "kurz": "Italien ist erst seit 1861 ein einheitlicher Staat. Mitten darin liegen zwei eigene Länder: San Marino und die Vatikanstadt.",
+      "frage": "Welche zwei Staaten liegen in Italien?",
+      "antworten": [
+       "San Marino und Vatikanstadt",
+       "Monaco und Malta",
+       "Andorra und San Marino"
+      ]
+     },
+     {
+      "id": "grossbritannien",
+      "titel": "Vereinigtes Königreich",
+      "typ": "land",
+      "wiki": "Vereinigtes Königreich",
+      "kurz": "Zum Vereinigten Königreich gehören England, Schottland, Wales und Nordirland. 2020 trat es aus der EU aus.",
+      "frage": "Welches Land gehört nicht dazu?",
+      "antworten": [
+       "Irland",
+       "Wales",
+       "Schottland"
+      ],
+      "unbekannt": "Es gibt keine Verfassung in einem einzigen Dokument."
+     },
+     {
+      "id": "schweden",
+      "titel": "Schweden",
+      "typ": "land",
+      "wiki": "Schweden",
+      "kurz": "Schweden ist ein großes, dünn besiedeltes Königreich im Norden mit Hauptstadt Stockholm. Seit 2024 ist es in der NATO.",
+      "frage": "Was stellte Schweden 1967 um?",
+      "antworten": [
+       "Auf Rechtsverkehr",
+       "Auf den Euro",
+       "Auf eine Republik"
+      ],
+      "unbekannt": "1967 stellte das ganze Land an einem Tag von Links- auf Rechtsverkehr um."
+     },
+     {
+      "id": "ungarn",
+      "titel": "Ungarn",
+      "typ": "land",
+      "wiki": "Ungarn",
+      "kurz": "Ungarn liegt im Donauraum, Hauptstadt ist Budapest. Ungarisch ist nicht mit den Nachbarsprachen verwandt, sondern mit Finnisch und Estnisch.",
+      "frage": "Mit welcher Sprache ist Ungarisch verwandt?",
+      "antworten": [
+       "Finnisch",
+       "Rumänisch",
+       "Deutsch"
+      ],
+      "unbekannt": "Der Zauberwürfel stammt vom Ungarn Ernő Rubik."
+     },
+     {
+      "id": "finnland",
+      "titel": "Finnland",
+      "typ": "land",
+      "wiki": "Finnland",
+      "kurz": "Finnland hat rund 5,6 Millionen Einwohner und sehr viele Saunen und Seen. Seit 2023 gehört es zur NATO.",
+      "frage": "Seit wann ist Finnland in der NATO?",
+      "antworten": [
+       "2023",
+       "1949",
+       "1995"
+      ]
+     },
+     {
+      "id": "polen",
+      "titel": "Polen",
+      "typ": "land",
+      "wiki": "Polen",
+      "kurz": "Polen verschwand 1795 für 123 Jahre von der Landkarte, aufgeteilt zwischen Preußen, Russland und Österreich. Seit 2004 ist es in der EU.",
+      "frage": "Wer teilte Polen auf?",
+      "antworten": [
+       "Preußen, Russland, Österreich",
+       "Frankreich und England",
+       "Schweden und Dänemark"
+      ]
+     },
+     {
+      "id": "japan",
+      "titel": "Japan",
+      "typ": "land",
+      "wiki": "Japan",
+      "kurz": "Japan besteht aus Tausenden Inseln und schottete sich bis Mitte des 19. Jahrhunderts über 200 Jahre stark ab. Hauptstadt ist Tokio.",
+      "frage": "Was tat Japan über 200 Jahre lang?",
+      "antworten": [
+       "Es schottete sich ab",
+       "Es eroberte China",
+       "Es hatte keinen Kaiser"
+      ]
+     },
+     {
+      "id": "arabische-welt",
+      "titel": "Arabische Welt",
+      "typ": "land",
+      "wiki": "Arabische Welt",
+      "kurz": "22 Staaten gehören zur Arabischen Liga, von Marokko bis Oman. Arabisch wird von rechts nach links geschrieben.",
+      "frage": "Welches Wort kommt aus dem Arabischen?",
+      "antworten": [
+       "Algebra",
+       "Fenster",
+       "Demokratie"
+      ],
+      "unbekannt": "Algebra, Alkohol und Zucker sind Wörter, die über das Arabische kamen."
+     }
+    ]
+   },
+   {
+    "id": "eu-geschichte",
+    "titel": "Europäische Geschichte",
+    "themen": [
+     {
+      "id": "rom",
+      "titel": "Römisches Reich",
+      "typ": "epoche",
+      "wiki": "Römisches Reich",
+      "kurz": "Rom wuchs vom Stadtstaat zum Reich rund um das Mittelmeer, am größten war es 117 nach Christus unter Trajan. Das Westreich endete 476, das Ostreich erst 1453.",
+      "frage": "Unter welchem Kaiser war Rom am größten?",
+      "antworten": [
+       "Trajan",
+       "Nero",
+       "Cäsar"
+      ]
+     },
+     {
+      "id": "caesar",
+      "titel": "Julius Cäsar",
+      "typ": "person",
+      "wiki": "Gaius Iulius Caesar",
+      "kurz": "Cäsar eroberte Gallien und machte sich zum Diktator auf Lebenszeit. An den Iden des März 44 vor Christus wurde er ermordet.",
+      "frage": "Was war Cäsar nie?",
+      "antworten": [
+       "Kaiser",
+       "Feldherr",
+       "Diktator"
+      ],
+      "unbekannt": "Er war nie Kaiser, aber das Wort Kaiser kommt von seinem Namen."
+     },
+     {
+      "id": "wikinger",
+      "titel": "Wikinger",
+      "typ": "epoche",
+      "wiki": "Wikinger",
+      "kurz": "Wikinger waren vom 8. bis 11. Jahrhundert Händler, Siedler und Räuber aus Skandinavien. Um das Jahr 1000 erreichten sie Nordamerika.",
+      "frage": "Woher kommt das Bild vom Hörnerhelm?",
+      "antworten": [
+       "Aus Opernkostümen",
+       "Aus Gräbern",
+       "Aus Runentexten"
+      ],
+      "unbekannt": "Helme mit Hörnern trugen sie nicht. Die stammen aus Opernkostümen des 19. Jahrhunderts."
+     },
+     {
+      "id": "kreuzzuege",
+      "titel": "Kreuzzüge",
+      "typ": "krieg",
+      "wiki": "Kreuzzug",
+      "kurz": "Papst Urban II. rief 1095 zum ersten Kreuzzug auf, 1099 eroberten die Kreuzfahrer Jerusalem. 1187 nahm Saladin die Stadt zurück.",
+      "frage": "Welche Stadt plünderte der vierte Kreuzzug?",
+      "antworten": [
+       "Konstantinopel",
+       "Jerusalem",
+       "Rom"
+      ],
+      "unbekannt": "Der vierte Kreuzzug plünderte 1204 nicht Jerusalem, sondern das christliche Konstantinopel."
+     },
+     {
+      "id": "franz-revolution",
+      "titel": "Französische Revolution",
+      "typ": "ereignis",
+      "wiki": "Französische Revolution",
+      "kurz": "1789 stürmten Pariser die Bastille, bald darauf erklärte man die Menschenrechte. 1793 wurde König Ludwig XVI. hingerichtet, es folgte eine Zeit des Terrors.",
+      "frage": "Wie viele Gefangene saßen in der Bastille?",
+      "antworten": [
+       "Sieben",
+       "Siebzig",
+       "Siebenhundert"
+      ],
+      "unbekannt": "In der Bastille saßen beim Sturm nur sieben Gefangene."
+     },
+     {
+      "id": "napoleon",
+      "titel": "Napoleon",
+      "typ": "person",
+      "wiki": "Napoleon Bonaparte",
+      "kurz": "Napoleon krönte sich 1804 zum Kaiser und beherrschte bald halb Europa. Der Russlandfeldzug 1812 scheiterte, 1815 verlor er bei Waterloo endgültig.",
+      "frage": "Wo verlor Napoleon endgültig?",
+      "antworten": [
+       "Waterloo",
+       "Austerlitz",
+       "Leipzig"
+      ],
+      "unbekannt": "Er war mit etwa 1,68 Metern nicht klein für seine Zeit."
+     },
+     {
+      "id": "weltkrieg1",
+      "titel": "Erster Weltkrieg",
+      "typ": "krieg",
+      "wiki": "Erster Weltkrieg",
+      "kurz": "Nach dem Attentat von Sarajevo 1914 zogen die Bündnisse einander in den Krieg. Er endete 1918 mit rund 17 Millionen Toten.",
+      "frage": "Womit begann die Krise 1914?",
+      "antworten": [
+       "Attentat von Sarajevo",
+       "Sturm auf die Bastille",
+       "Überfall auf Polen"
+      ],
+      "unbekannt": "An Weihnachten 1914 trafen sich Soldaten beider Seiten zwischen den Gräben und sangen zusammen."
+     },
+     {
+      "id": "weltkrieg2",
+      "titel": "Zweiter Weltkrieg",
+      "typ": "krieg",
+      "wiki": "Zweiter Weltkrieg",
+      "kurz": "Am 1. September 1939 überfiel Deutschland Polen. Der Krieg endete in Europa am 8. Mai 1945, in Asien am 2. September. Über 60 Millionen Menschen starben.",
+      "frage": "Womit begann der Krieg in Europa?",
+      "antworten": [
+       "Überfall auf Polen",
+       "Angriff auf Pearl Harbor",
+       "Landung in der Normandie"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "politik",
+  "titel": "Politik und Konflikte",
+  "slimely": "reden",
+  "kurse": [
+   {
+    "id": "grundlagen-politik",
+    "titel": "Grundlagen",
+    "themen": [
+     {
+      "id": "links-rechts",
+      "titel": "Links und rechts",
+      "typ": "konzept",
+      "wiki": "Politisches Spektrum",
+      "kurz": "Die Begriffe stammen aus der französischen Nationalversammlung von 1789, wo die Lager links und rechts saßen. Links steht grob für mehr Gleichheit, rechts für mehr Ordnung und Tradition.",
+      "frage": "Woher kommen links und rechts?",
+      "antworten": [
+       "Von der Sitzordnung 1789",
+       "Von Parteifarben",
+       "Aus der Bibel"
+      ],
+      "unbekannt": "Viele Fragen passen nicht auf eine einzige Linie. Deshalb nutzen manche zwei Achsen."
+     },
+     {
+      "id": "liberal-konservativ",
+      "titel": "Liberal und konservativ",
+      "typ": "konzept",
+      "wiki": "Liberalismus",
+      "kurz": "Liberale betonen die Freiheit des Einzelnen, Konservative das Bewahren von Bewährtem. In den USA bedeutet liberal eher links.",
+      "frage": "Was heißt liberal in den USA meist?",
+      "antworten": [
+       "Eher links",
+       "Eher rechts",
+       "Unpolitisch"
+      ]
+     },
+     {
+      "id": "kapitalismus",
+      "titel": "Kapitalismus und Sozialismus",
+      "typ": "konzept",
+      "wiki": "Kapitalismus",
+      "kurz": "Im Kapitalismus gehören Firmen Privatleuten und der Markt bestimmt Preise. Im Sozialismus sollen wichtige Betriebe der Gemeinschaft gehören. Viele Länder mischen beides.",
+      "frage": "Wer bestimmt im Kapitalismus vor allem die Preise?",
+      "antworten": [
+       "Angebot und Nachfrage",
+       "Das Parlament",
+       "Die Gewerkschaften"
+      ]
+     },
+     {
+      "id": "marx",
+      "titel": "Karl Marx",
+      "typ": "person",
+      "wiki": "Karl Marx",
+      "kurz": "Karl Marx wurde 1818 in Trier geboren und sah Geschichte als Kampf der Klassen. 1848 veröffentlichte er mit Friedrich Engels das Kommunistische Manifest.",
+      "frage": "Wer unterstützte Marx mit Geld?",
+      "antworten": [
+       "Friedrich Engels",
+       "Der Zar",
+       "Otto von Bismarck"
+      ],
+      "unbekannt": "Er lebte lange von Geld seines Freundes Engels, dessen Familie Fabriken besaß."
+     },
+     {
+      "id": "demokratie",
+      "titel": "Demokratie und Autokratie",
+      "typ": "konzept",
+      "wiki": "Demokratie",
+      "kurz": "In einer Demokratie wählt das Volk frei und kann Regierungen abwählen, Gerichte und Presse sind unabhängig. In einer Autokratie hat eine Person oder Gruppe die Macht ohne echte Kontrolle.",
+      "frage": "Was gehört zur Demokratie?",
+      "antworten": [
+       "Abwählbare Regierungen",
+       "Eine Einheitspartei",
+       "Ein König"
+      ],
+      "unbekannt": "Im alten Athen durften Frauen, Sklaven und Zugezogene nicht abstimmen."
+     },
+     {
+      "id": "fehlschluesse",
+      "titel": "Diskutieren und Fehlschlüsse",
+      "typ": "konzept",
+      "wiki": "Strohmann-Argument",
+      "kurz": "Beim Strohmann verdreht man die Aussage des anderen und greift dann die verdrehte Fassung an. Beim Ad hominem greift man die Person statt des Arguments an.",
+      "frage": "Was macht man beim Strohmann?",
+      "antworten": [
+       "Die Aussage verdrehen",
+       "Eine Quelle nennen",
+       "Schweigen"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "streitfragen",
+    "titel": "Streitfragen",
+    "themen": [
+     {
+      "id": "migration",
+      "titel": "Migration",
+      "typ": "debatte",
+      "wiki": "Migration (Soziologie)",
+      "kurz": "Menschen ziehen aus vielen Gründen um: Arbeit, Familie, Krieg oder Verfolgung. Seit dem 12. Juni 2026 gelten in der EU neue gemeinsame Asylregeln.",
+      "frage": "Seit wann gelten die neuen EU-Asylregeln?",
+      "antworten": [
+       "Juni 2026",
+       "2015",
+       "1990"
+      ],
+      "unbekannt": "Zwischen 1820 und 1920 wanderten über fünf Millionen Deutsche in die USA aus."
+     },
+     {
+      "id": "tempolimit",
+      "titel": "Tempolimit",
+      "typ": "debatte",
+      "wiki": "Zulässige Höchstgeschwindigkeit im Straßenverkehr (Deutschland)",
+      "kurz": "Auf deutschen Autobahnen gilt eine Richtgeschwindigkeit von 130, aber kein allgemeines Limit. Befürworter nennen Sicherheit und Klima, Gegner Freiheit und geringen Nutzen.",
+      "frage": "Was gilt ohne Schild auf der Autobahn?",
+      "antworten": [
+       "Richtgeschwindigkeit 130",
+       "Höchstens 130",
+       "Mindestens 130"
+      ]
+     },
+     {
+      "id": "rente",
+      "titel": "Rente",
+      "typ": "debatte",
+      "wiki": "Gesetzliche Rentenversicherung (Deutschland)",
+      "kurz": "Bei der gesetzlichen Rente zahlen die Arbeitenden für die heutigen Rentner. Eine Kommission schlug im Juni 2026 vor, das Rentenalter an die Lebenserwartung zu koppeln.",
+      "frage": "Woran soll das Rentenalter laut Kommission gekoppelt werden?",
+      "antworten": [
+       "Lebenserwartung",
+       "Inflation",
+       "Kinderzahl"
+      ]
+     },
+     {
+      "id": "wehrpflicht",
+      "titel": "Wehrpflicht",
+      "typ": "debatte",
+      "wiki": "Wehrpflicht in Deutschland",
+      "kurz": "Die Pflicht zum Wehrdienst ist seit 2011 ausgesetzt. Seit Januar 2026 gilt ein neues Gesetz: Der Dienst bleibt freiwillig, 18-jährige Männer müssen aber einen Fragebogen beantworten.",
+      "frage": "Was gilt seit 2026?",
+      "antworten": [
+       "Freiwilliger Dienst mit Fragebogen",
+       "Volle Wehrpflicht",
+       "Die Bundeswehr ist abgeschafft"
+      ]
+     },
+     {
+      "id": "verbrenner",
+      "titel": "Verbrenner-Aus",
+      "typ": "debatte",
+      "wiki": "Verbrennungsmotor",
+      "kurz": "In der EU sollen Neuwagen ab 2035 kein CO2 mehr ausstoßen. Über eine Lockerung verhandeln Parlament und Mitgliedstaaten, Stand Dezember 2026.",
+      "frage": "Wen betrifft die Regel für 2035?",
+      "antworten": [
+       "Nur Neuwagen",
+       "Alle Autos",
+       "Nur Lastwagen"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "konflikte",
+    "titel": "Kriege und Konflikte",
+    "themen": [
+     {
+      "id": "kalter-krieg",
+      "titel": "Kalter Krieg",
+      "typ": "krieg",
+      "wiki": "Kalter Krieg",
+      "kurz": "Von etwa 1947 bis 1991 standen sich die USA und die Sowjetunion mit ihren Bündnissen gegenüber. Direkt gegeneinander kämpften sie nicht, dafür gab es Stellvertreterkriege.",
+      "frage": "Wer stand sich gegenüber?",
+      "antworten": [
+       "USA und Sowjetunion",
+       "China und Japan",
+       "England und Frankreich"
+      ]
+     },
+     {
+      "id": "kubakrise",
+      "titel": "Kubakrise",
+      "typ": "ereignis",
+      "wiki": "Kubakrise",
+      "kurz": "Im Oktober 1962 stationierte die Sowjetunion Atomraketen auf Kuba. 13 Tage stand die Welt am Rand eines Atomkriegs, dann zog Moskau die Raketen ab.",
+      "frage": "Was gaben die USA heimlich nach?",
+      "antworten": [
+       "Raketen in der Türkei",
+       "Den Panamakanal",
+       "Westberlin"
+      ],
+      "unbekannt": "Die USA zogen dafür später heimlich Raketen aus der Türkei ab."
+     },
+     {
+      "id": "vietnam",
+      "titel": "Vietnamkrieg",
+      "typ": "krieg",
+      "wiki": "Vietnamkrieg",
+      "kurz": "Die USA kämpften auf der Seite Südvietnams gegen den kommunistischen Norden. 1973 zogen sie ab, 1975 fiel Saigon und das Land wurde vereinigt.",
+      "frage": "Wann fiel Saigon?",
+      "antworten": [
+       "1975",
+       "1965",
+       "1985"
+      ]
+     },
+     {
+      "id": "korea",
+      "titel": "Koreakrieg",
+      "typ": "krieg",
+      "wiki": "Koreakrieg",
+      "kurz": "1950 griff Nordkorea den Süden an, die USA und China griffen ein. Seit 1953 gilt ein Waffenstillstand, einen Friedensvertrag gibt es bis heute nicht.",
+      "frage": "Was fehlt bis heute?",
+      "antworten": [
+       "Ein Friedensvertrag",
+       "Ein Waffenstillstand",
+       "Eine Grenze"
+      ]
+     },
+     {
+      "id": "afghanistan",
+      "titel": "Afghanistan",
+      "typ": "krieg",
+      "wiki": "Krieg in Afghanistan 2001–2021",
+      "kurz": "Nach dem 11. September 2001 stürzten die USA mit Verbündeten die Taliban. 2021 zogen die westlichen Truppen ab und die Taliban übernahmen wieder die Macht.",
+      "frage": "Wann übernahmen die Taliban wieder die Macht?",
+      "antworten": [
+       "2021",
+       "2011",
+       "2001"
+      ]
+     },
+     {
+      "id": "irak",
+      "titel": "Irakkrieg",
+      "typ": "krieg",
+      "wiki": "Irakkrieg",
+      "kurz": "2003 marschierten die USA mit Verbündeten im Irak ein und stürzten Saddam Hussein. Die als Grund genannten Massenvernichtungswaffen wurden nie gefunden.",
+      "frage": "Was wurde im Irak nie gefunden?",
+      "antworten": [
+       "Massenvernichtungswaffen",
+       "Erdöl",
+       "Saddam Hussein"
+      ]
+     },
+     {
+      "id": "jugoslawien",
+      "titel": "Zerfall Jugoslawiens",
+      "typ": "krieg",
+      "wiki": "Jugoslawienkriege",
+      "kurz": "Ab 1991 zerfiel Jugoslawien in mehreren Kriegen. In Srebrenica ermordeten bosnisch-serbische Truppen 1995 rund 8.000 Bosniaken, Gerichte stuften das als Völkermord ein.",
+      "frage": "Wie stuften Gerichte Srebrenica ein?",
+      "antworten": [
+       "Als Völkermord",
+       "Als Unfall",
+       "Als Gefecht"
+      ]
+     },
+     {
+      "id": "ukraine",
+      "titel": "Ukraine und Russland",
+      "typ": "krieg",
+      "wiki": "Russischer Überfall auf die Ukraine seit 2022",
+      "kurz": "2014 besetzte Russland die Krim, seit dem 24. Februar 2022 führt es einen großen Angriffskrieg gegen die Ukraine. Russland begründet das mit seiner Sicherheit, die UN-Vollversammlung verurteilte den Angriff.",
+      "frage": "Wann begann der große Angriff?",
+      "antworten": [
+       "Februar 2022",
+       "März 2014",
+       "August 1991"
+      ],
+      "unbekannt": "Die Seite zeigt nur den Hintergrund. Für den aktuellen Stand gehören Nachrichten dazu."
+     },
+     {
+      "id": "israel-gaza",
+      "titel": "Israel und Gaza",
+      "typ": "krieg",
+      "wiki": "Nahostkonflikt",
+      "kurz": "Juden und Palästinenser beanspruchen dasselbe Land, seit 1948 gab es viele Kriege. Am 7. Oktober 2023 griff die Hamas Israel an und tötete rund 1.200 Menschen, darauf folgte der Krieg in Gaza mit Zehntausenden Toten.",
+      "frage": "Wann wurde Israel gegründet?",
+      "antworten": [
+       "1948",
+       "1918",
+       "1967"
+      ],
+      "unbekannt": "Die Seite zeigt nur den Hintergrund. Für den aktuellen Stand gehören Nachrichten dazu."
+     }
+    ]
+   },
+   {
+    "id": "macht",
+    "titel": "Strategen und Geheimdienste",
+    "themen": [
+     {
+      "id": "sunzi",
+      "titel": "Sunzi: Die Kunst des Krieges",
+      "typ": "buch",
+      "wiki": "Die Kunst des Krieges (Sunzi)",
+      "kurz": "Das chinesische Buch ist rund 2.500 Jahre alt und rät, möglichst ohne Kampf zu gewinnen. Heute lesen es auch Manager und Trainer.",
+      "frage": "Was ist für Sunzi der beste Sieg?",
+      "antworten": [
+       "Einer ohne Kampf",
+       "Einer mit vielen Gefangenen",
+       "Einer in der Nacht"
+      ]
+     },
+     {
+      "id": "hannibal",
+      "titel": "Hannibal",
+      "typ": "person",
+      "wiki": "Hannibal",
+      "kurz": "Hannibal zog 218 vor Christus mit Elefanten über die Alpen gegen Rom. Bei Cannae schlug er ein größeres römisches Heer durch Umzingelung.",
+      "frage": "Womit überquerte er die Alpen?",
+      "antworten": [
+       "Mit Elefanten",
+       "Mit Schiffen",
+       "Mit Kamelen"
+      ]
+     },
+     {
+      "id": "geheimdienste",
+      "titel": "Geheimdienste",
+      "typ": "konzept",
+      "wiki": "Nachrichtendienst",
+      "kurz": "Die CIA arbeitet für die USA, der Mossad für Israel, der BND für Deutschland im Ausland. Der KGB war der Dienst der Sowjetunion.",
+      "frage": "Für welches Land arbeitet der Mossad?",
+      "antworten": [
+       "Israel",
+       "Iran",
+       "USA"
+      ],
+      "unbekannt": "Die CIA setzte in den 1960ern eine Katze als Abhörgerät ein. Das Projekt hieß Acoustic Kitty."
+     },
+     {
+      "id": "cambridge-five",
+      "titel": "Die Cambridge Five",
+      "typ": "ereignis",
+      "wiki": "Cambridge Five",
+      "kurz": "Fünf Briten aus gutem Haus spionierten jahrzehntelang für die Sowjetunion. Der bekannteste, Kim Philby, floh 1963 nach Moskau.",
+      "frage": "Für wen spionierten die Cambridge Five?",
+      "antworten": [
+       "Die Sowjetunion",
+       "Deutschland",
+       "Die USA"
+      ],
+      "unbekannt": "Philby leitete zeitweise ausgerechnet die britische Abwehr gegen sowjetische Spione."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mythen",
+  "titel": "Verschwörungen und Rätsel",
+  "slimely": "weltall",
+  "kurse": [
+   {
+    "id": "theorien",
+    "titel": "Theorien im Check",
+    "themen": [
+     {
+      "id": "mondluege",
+      "titel": "War die Mondlandung gefälscht?",
+      "typ": "theorie",
+      "wiki": "Verschwörungstheorien zur Mondlandung",
+      "kurz": "Behauptet wird, die Landung sei im Studio gedreht. Dagegen sprechen 382 Kilo Mondgestein, Spiegel auf dem Mond und Fotos der Landeplätze aus der Umlaufbahn.",
+      "frage": "Was spricht für die echte Landung?",
+      "antworten": [
+       "Spiegel auf dem Mond",
+       "Die wehende Fahne",
+       "Fehlende Sterne"
+      ],
+      "unbekannt": "Auch die Sowjetunion verfolgte die Flüge mit und widersprach nie."
+     },
+     {
+      "id": "jfk",
+      "titel": "Attentat auf John F. Kennedy",
+      "typ": "ereignis",
+      "wiki": "Attentat auf John F. Kennedy",
+      "kurz": "Präsident Kennedy wurde am 22. November 1963 in Dallas erschossen. Eine Kommission nannte Lee Harvey Oswald als Einzeltäter, viele Amerikaner zweifeln daran.",
+      "frage": "In welcher Stadt geschah das Attentat?",
+      "antworten": [
+       "Dallas",
+       "Washington",
+       "New York"
+      ],
+      "unbekannt": "Oswald wurde zwei Tage später vor laufenden Kameras erschossen. Das heizte die Theorien an."
+     },
+     {
+      "id": "area51",
+      "titel": "Area 51",
+      "typ": "theorie",
+      "wiki": "Area 51",
+      "kurz": "Area 51 ist ein Testgelände der US-Luftwaffe in Nevada. Hier flog das geheime Spionageflugzeug U-2, das viele für ein UFO hielten.",
+      "frage": "Was wurde in Area 51 getestet?",
+      "antworten": [
+       "Spionageflugzeuge",
+       "Raumschiffe",
+       "Autos"
+      ],
+      "unbekannt": "Die CIA gab die Existenz erst 2013 offiziell zu."
+     },
+     {
+      "id": "elfter-september",
+      "titel": "11. September",
+      "typ": "theorie",
+      "wiki": "Terroranschläge am 11. September 2001",
+      "kurz": "Al-Qaida entführte 2001 vier Flugzeuge, fast 3.000 Menschen starben. Theorien behaupten eine Sprengung der Türme, Untersuchungen erklären den Einsturz mit Aufprall und Feuer.",
+      "frage": "Warum stürzten die Türme laut Untersuchung ein?",
+      "antworten": [
+       "Aufprall und Feuer",
+       "Sprengstoff",
+       "Ein Erdbeben"
+      ],
+      "unbekannt": "Stahl muss nicht schmelzen. Er verliert schon bei etwa 600 Grad rund die Hälfte seiner Festigkeit."
+     },
+     {
+      "id": "flache-erde",
+      "titel": "Flache Erde",
+      "typ": "theorie",
+      "wiki": "Flache Erde",
+      "kurz": "Schon die alten Griechen wussten, dass die Erde rund ist. Eratosthenes berechnete ihren Umfang vor über 2.200 Jahren mit Schatten.",
+      "frage": "Womit maß Eratosthenes die Erde?",
+      "antworten": [
+       "Mit Schatten",
+       "Mit einem Schiff",
+       "Mit einem Ballon"
+      ],
+      "unbekannt": "Dass man im Mittelalter allgemein an eine Scheibe glaubte, ist selbst ein Mythos."
+     },
+     {
+      "id": "phantomzeit",
+      "titel": "Phantomzeit",
+      "typ": "theorie",
+      "wiki": "Erfundenes Mittelalter",
+      "kurz": "Heribert Illig behauptete, fast 300 Jahre des Mittelalters seien erfunden und Karl der Große habe nie gelebt. Baumringe und überlieferte Sonnenfinsternisse widerlegen das.",
+      "frage": "Was widerlegt die Phantomzeit?",
+      "antworten": [
+       "Baumringe",
+       "Alte Münzen fehlen",
+       "Karls Tagebuch"
+      ]
+     },
+     {
+      "id": "bielefeld",
+      "titel": "Bielefeld gibt es nicht",
+      "typ": "theorie",
+      "wiki": "Bielefeldverschwörung",
+      "kurz": "Der Informatikstudent Achim Held veröffentlichte 1994 den Witz, dass es Bielefeld nicht gibt. Er parodiert, wie sich Verschwörungstheorien selbst absichern.",
+      "frage": "Was war die Bielefeldverschwörung am Anfang?",
+      "antworten": [
+       "Ein Witz",
+       "Ein Behördenfehler",
+       "Ein Buch"
+      ],
+      "unbekannt": "Die Stadt bot 2019 eine Million Euro für einen Beweis, dass es sie nicht gibt."
+     },
+     {
+      "id": "voegel",
+      "titel": "Vögel sind nicht echt",
+      "typ": "theorie",
+      "wiki": "Birds Aren’t Real",
+      "kurz": "Peter McIndoe behauptete ab 2017 zum Spaß, Vögel seien Drohnen der US-Regierung. Die Bewegung macht sich über echte Verschwörungstheorien lustig.",
+      "frage": "Was ist Birds Aren’t Real?",
+      "antworten": [
+       "Satire",
+       "Eine Sekte",
+       "Ein Forschungsprojekt"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "skandale",
+    "titel": "Echte Skandale",
+    "themen": [
+     {
+      "id": "watergate",
+      "titel": "Watergate",
+      "typ": "ereignis",
+      "wiki": "Watergate-Affäre",
+      "kurz": "1972 wurden Einbrecher in der Zentrale der Demokraten im Watergate-Gebäude ertappt. Die Spur führte ins Weiße Haus, Präsident Nixon trat 1974 zurück.",
+      "frage": "Welcher Präsident trat zurück?",
+      "antworten": [
+       "Richard Nixon",
+       "John F. Kennedy",
+       "Ronald Reagan"
+      ],
+      "unbekannt": "Der Informant Deep Throat gab sich erst 2005 zu erkennen: Mark Felt, damals Vizechef des FBI."
+     },
+     {
+      "id": "mkultra",
+      "titel": "MKUltra",
+      "typ": "ereignis",
+      "wiki": "MKULTRA",
+      "kurz": "Die CIA testete ab 1953 Drogen wie LSD zur Bewusstseinskontrolle, teils an ahnungslosen Menschen. 1975 kam das Programm an die Öffentlichkeit.",
+      "frage": "Welche Droge testete die CIA?",
+      "antworten": [
+       "LSD",
+       "Koffein",
+       "Aspirin"
+      ],
+      "unbekannt": "1973 ließ der CIA-Chef die meisten Akten vernichten."
+     },
+     {
+      "id": "nsa",
+      "titel": "NSA und Snowden",
+      "typ": "ereignis",
+      "wiki": "Globale Überwachungs- und Spionageaffäre",
+      "kurz": "Edward Snowden veröffentlichte 2013 Beweise für weltweite Überwachung durch die NSA. Sogar das Handy von Kanzlerin Merkel war betroffen.",
+      "frage": "Wer deckte die NSA-Überwachung auf?",
+      "antworten": [
+       "Edward Snowden",
+       "Julian Assange",
+       "Mark Felt"
+      ]
+     },
+     {
+      "id": "tabakluege",
+      "titel": "Die Tabaklüge",
+      "typ": "ereignis",
+      "wiki": "Tabakindustrie",
+      "kurz": "Tabakkonzerne wussten intern früh, dass Rauchen Krebs verursacht, und säten öffentlich Zweifel. 1998 verpflichteten sie sich in den USA zu Zahlungen von über 200 Milliarden Dollar.",
+      "frage": "Was taten die Konzerne öffentlich?",
+      "antworten": [
+       "Zweifel säen",
+       "Warnen",
+       "Den Verkauf stoppen"
+      ],
+      "unbekannt": "In einem internen Papier von 1969 steht, Zweifel sei ihr Produkt."
+     }
+    ]
+   },
+   {
+    "id": "raetsel",
+    "titel": "Ungelöste Rätsel",
+    "themen": [
+     {
+      "id": "voynich",
+      "titel": "Voynich-Manuskript",
+      "typ": "raetsel",
+      "wiki": "Voynich-Manuskript",
+      "kurz": "Das Buch aus dem 15. Jahrhundert ist in einer unbekannten Schrift geschrieben. Bis heute konnte es niemand überzeugend entziffern.",
+      "frage": "Was macht das Manuskript besonders?",
+      "antworten": [
+       "Eine unbekannte Schrift",
+       "Es ist aus Gold",
+       "Es ist das älteste Buch"
+      ],
+      "unbekannt": "Es zeigt Pflanzen, die niemand sicher bestimmen kann."
+     },
+     {
+      "id": "atlantis",
+      "titel": "Atlantis",
+      "typ": "raetsel",
+      "wiki": "Atlantis",
+      "kurz": "Die einzige alte Quelle für Atlantis ist Platon, um 360 vor Christus. Die meisten Fachleute halten die Insel für eine erfundene Lehrgeschichte.",
+      "frage": "Wer erzählte zuerst von Atlantis?",
+      "antworten": [
+       "Platon",
+       "Homer",
+       "Kolumbus"
+      ]
+     },
+     {
+      "id": "bermuda",
+      "titel": "Bermudadreieck",
+      "typ": "raetsel",
+      "wiki": "Bermudadreieck",
+      "kurz": "Zwischen Florida, Bermuda und Puerto Rico sollen besonders viele Schiffe verschwinden. Statistisch ist das Gebiet nicht gefährlicher als andere viel befahrene Meere.",
+      "frage": "Ist das Gebiet gefährlicher als andere?",
+      "antworten": [
+       "Nein",
+       "Ja, zehnmal",
+       "Nur im Winter"
+      ],
+      "unbekannt": "Den Namen gab es erst 1964, durch einen Zeitschriftenartikel."
+     },
+     {
+      "id": "djatlow",
+      "titel": "Djatlow-Pass",
+      "typ": "raetsel",
+      "wiki": "Unglück am Djatlow-Pass",
+      "kurz": "1959 starben neun Skiwanderer im Ural, nachdem sie ihr Zelt von innen aufgeschnitten hatten. Forscher zeigten 2021, dass eine kleine Lawine viele Spuren erklären kann.",
+      "frage": "Von wo wurde das Zelt aufgeschnitten?",
+      "antworten": [
+       "Von innen",
+       "Von außen",
+       "Gar nicht"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "denken-falsch",
+    "titel": "Warum man darauf hereinfällt",
+    "themen": [
+     {
+      "id": "propaganda",
+      "titel": "Propaganda",
+      "typ": "konzept",
+      "wiki": "Propaganda",
+      "kurz": "Propaganda wiederholt einfache Botschaften, spricht Gefühle an und braucht einen Gegner. Edward Bernays machte daraus in den USA die moderne PR.",
+      "frage": "Was gehört zu Propaganda?",
+      "antworten": [
+       "Wiederholung",
+       "Quellenangaben",
+       "Zweifel zulassen"
+      ],
+      "unbekannt": "Bernays war der Neffe von Sigmund Freud."
+     },
+     {
+      "id": "denkfehler",
+      "titel": "Denkfehler",
+      "typ": "konzept",
+      "wiki": "Bestätigungsfehler",
+      "kurz": "Beim Bestätigungsfehler sucht man nur, was die eigene Meinung stützt. Deshalb hilft die Frage: Was müsste ich sehen, um meine Meinung zu ändern?",
+      "frage": "Was tut man beim Bestätigungsfehler?",
+      "antworten": [
+       "Nur Passendes suchen",
+       "Zu viel zweifeln",
+       "Alles vergessen"
+      ]
+     },
+     {
+      "id": "sekten",
+      "titel": "Sekten und Manipulation",
+      "typ": "konzept",
+      "wiki": "Peoples Temple",
+      "kurz": "Gruppen wie der Peoples Temple zogen Menschen mit Gemeinschaft an und isolierten sie dann. In Jonestown starben 1978 über 900 Mitglieder.",
+      "frage": "Was ist ein typisches Warnzeichen?",
+      "antworten": [
+       "Isolation von Freunden",
+       "Offene Kritik",
+       "Freier Austritt"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "krimi",
+  "titel": "Kriminalfälle",
+  "slimely": "s02",
+  "kurse": [
+   {
+    "id": "coups",
+    "titel": "Große Coups",
+    "themen": [
+     {
+      "id": "kunstdiebstahl",
+      "titel": "Die großen Kunstdiebe",
+      "typ": "krimi",
+      "wiki": "Kunstdiebstahl",
+      "kurz": "1911 trug Vincenzo Peruggia die Mona Lisa einfach aus dem Louvre. 1990 raubten Täter in Boston 13 Werke aus dem Gardner-Museum, sie fehlen bis heute.",
+      "frage": "Wer stahl 1911 die Mona Lisa?",
+      "antworten": [
+       "Vincenzo Peruggia",
+       "Pablo Picasso",
+       "Arsène Lupin"
+      ]
+     },
+     {
+      "id": "gruenes-gewoelbe",
+      "titel": "Grünes Gewölbe",
+      "typ": "krimi",
+      "wiki": "Juwelendiebstahl im Grünen Gewölbe",
+      "kurz": "2019 stahlen Täter in Dresden Juwelen im Versicherungswert von über 113 Millionen Euro. Fünf Männer aus dem Remmo-Clan wurden 2023 verurteilt, ein Großteil der Beute kam zurück.",
+      "frage": "In welcher Stadt liegt das Grüne Gewölbe?",
+      "antworten": [
+       "Dresden",
+       "Berlin",
+       "Wien"
+      ]
+     },
+     {
+      "id": "goldmuenze",
+      "titel": "Die Goldmünze aus Berlin",
+      "typ": "krimi",
+      "wiki": "Big Maple Leaf",
+      "kurz": "2017 verschwand aus dem Bode-Museum die 100 Kilo schwere Goldmünze Big Maple Leaf. Die Täter fuhren sie mit einer Schubkarre über die Bahngleise.",
+      "frage": "Womit transportierten die Täter die Münze?",
+      "antworten": [
+       "Mit einer Schubkarre",
+       "Mit einem Hubschrauber",
+       "Mit einem Boot"
+      ],
+      "unbekannt": "Die Münze wurde nie gefunden und vermutlich eingeschmolzen."
+     },
+     {
+      "id": "postzugraub",
+      "titel": "Der große Postzugraub",
+      "typ": "krimi",
+      "wiki": "Postzugraub",
+      "kurz": "1963 stoppte eine Bande in England einen Postzug mit einem manipulierten Signal. Sie erbeutete rund 2,6 Millionen Pfund.",
+      "frage": "Was verriet die Bande?",
+      "antworten": [
+       "Fingerabdrücke",
+       "Ein Tagebuch",
+       "Ein Foto"
+      ],
+      "unbekannt": "Überführt wurden viele durch Fingerabdrücke im Versteck, auch auf einem Monopoly-Spiel."
+     },
+     {
+      "id": "db-cooper",
+      "titel": "D. B. Cooper",
+      "typ": "krimi",
+      "wiki": "D. B. Cooper",
+      "kurz": "1971 entführte ein Mann in den USA ein Flugzeug, bekam 200.000 Dollar und sprang mit dem Fallschirm ab. Er wurde nie identifiziert.",
+      "frage": "Wie verschwand D. B. Cooper?",
+      "antworten": [
+       "Mit dem Fallschirm",
+       "Mit einem Boot",
+       "Zu Fuß durch den Zoll"
+      ],
+      "unbekannt": "Ein Kind fand 1980 am Columbia River 5.800 Dollar aus der Beute."
+     }
+    ]
+   },
+   {
+    "id": "betrueger",
+    "titel": "Betrüger",
+    "themen": [
+     {
+      "id": "wirecard",
+      "titel": "Wirecard",
+      "typ": "krimi",
+      "wiki": "Wirecard",
+      "kurz": "Der DAX-Konzern Wirecard meldete 2020 Insolvenz an, weil 1,9 Milliarden Euro auf Konten nicht existierten. Vorstand Jan Marsalek floh.",
+      "frage": "Wie viel Geld fehlte?",
+      "antworten": [
+       "1,9 Milliarden Euro",
+       "19 Millionen Euro",
+       "190 Millionen Euro"
+      ],
+      "unbekannt": "Die Finanzaufsicht zeigte zuerst die Journalisten an, die den Betrug aufdeckten."
+     },
+     {
+      "id": "madoff",
+      "titel": "Bernie Madoff",
+      "typ": "krimi",
+      "wiki": "Bernard L. Madoff",
+      "kurz": "Bernie Madoff betrieb jahrzehntelang ein Schneeballsystem mit rund 65 Milliarden Dollar auf dem Papier. 2009 bekam er 150 Jahre Haft.",
+      "frage": "Wie hoch war Madoffs Strafe?",
+      "antworten": [
+       "150 Jahre",
+       "15 Jahre",
+       "5 Jahre"
+      ],
+      "unbekannt": "Der Analyst Harry Markopolos hatte die Aufsicht jahrelang vergeblich gewarnt."
+     },
+     {
+      "id": "hitler-tagebuecher",
+      "titel": "Hitler-Tagebücher",
+      "typ": "krimi",
+      "wiki": "Hitler-Tagebücher",
+      "kurz": "1983 veröffentlichte der Stern angebliche Tagebücher Hitlers. Geschrieben hatte sie der Fälscher Konrad Kujau, der Stern zahlte 9,3 Millionen Mark.",
+      "frage": "Was stand falsch auf dem Einband?",
+      "antworten": [
+       "FH statt AH",
+       "Das Jahr",
+       "Der Ort"
+      ],
+      "unbekannt": "Auf den Einbänden stand FH statt AH, weil Kujau die Buchstaben verwechselt hatte."
+     },
+     {
+      "id": "beltracchi",
+      "titel": "Der Kunstfälscher Beltracchi",
+      "typ": "krimi",
+      "wiki": "Wolfgang Beltracchi",
+      "kurz": "Wolfgang Beltracchi malte Bilder, die berühmte Künstler hätten malen können, und verkaufte sie als echt. 2011 wurde er zu sechs Jahren Haft verurteilt.",
+      "frage": "Was verriet Beltracchi?",
+      "antworten": [
+       "Die Farbe Titanweiß",
+       "Ein Rechtschreibfehler",
+       "Seine Unterschrift"
+      ],
+      "unbekannt": "Aufgeflogen ist er durch Titanweiß, das es zur Zeit des angeblichen Malers noch nicht gab."
+     },
+     {
+      "id": "koepenick",
+      "titel": "Hauptmann von Köpenick",
+      "typ": "krimi",
+      "wiki": "Hauptmann von Köpenick",
+      "kurz": "1906 zog sich der Schuster Wilhelm Voigt eine Uniform an, befahl Soldaten mitzukommen und nahm die Stadtkasse von Köpenick mit. Halb Deutschland lachte.",
+      "frage": "Welchen Beruf hatte Wilhelm Voigt?",
+      "antworten": [
+       "Schuster",
+       "Hauptmann",
+       "Bäcker"
+      ],
+      "unbekannt": "Kaiser Wilhelm II. begnadigte ihn 1908."
+     }
+    ]
+   },
+   {
+    "id": "deutsche-faelle",
+    "titel": "Fälle aus Deutschland",
+    "themen": [
+     {
+      "id": "dagobert",
+      "titel": "Dagobert",
+      "typ": "krimi",
+      "wiki": "Arno Funke",
+      "kurz": "Arno Funke erpresste von 1992 bis 1994 Karstadt und narrte die Polizei mit selbst gebauten Geräten. Gefasst wurde er in einer Berliner Telefonzelle.",
+      "frage": "Wen erpresste Dagobert?",
+      "antworten": [
+       "Karstadt",
+       "Die Deutsche Bank",
+       "Lufthansa"
+      ],
+      "unbekannt": "Eine Geldübergabe lief über eine präparierte Streusandkiste mit Loch zur Kanalisation."
+     },
+     {
+      "id": "gladbeck",
+      "titel": "Geiselnahme von Gladbeck",
+      "typ": "krimi",
+      "wiki": "Geiselnahme von Gladbeck",
+      "kurz": "Im August 1988 zogen zwei Bankräuber mit Geiseln 54 Stunden durch Deutschland. Journalisten interviewten die Täter live, das gilt bis heute als Versagen der Medien.",
+      "frage": "Wofür wurden die Medien kritisiert?",
+      "antworten": [
+       "Interviews mit den Tätern",
+       "Zu wenig Berichte",
+       "Falsche Namen"
+      ],
+      "unbekannt": "Der Pressekodex verbietet seitdem Interviews mit Tätern während der Tat."
+     },
+     {
+      "id": "raf",
+      "titel": "Rote Armee Fraktion",
+      "typ": "krimi",
+      "wiki": "Rote Armee Fraktion",
+      "kurz": "Die RAF war eine linksextreme Terrorgruppe, die über 30 Menschen ermordete. Höhepunkt war der Deutsche Herbst 1977, 1998 löste sie sich auf.",
+      "frage": "Wie nennt man die Zeit von 1977?",
+      "antworten": [
+       "Deutscher Herbst",
+       "Prager Frühling",
+       "Heißer Sommer"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "ungeloest",
+    "titel": "Ungelöst",
+    "themen": [
+     {
+      "id": "hinterkaifeck",
+      "titel": "Hinterkaifeck",
+      "typ": "krimi",
+      "wiki": "Hinterkaifeck",
+      "kurz": "1922 wurden auf einem Einödhof in Oberbayern sechs Menschen erschlagen. Der Täter wurde nie gefunden.",
+      "frage": "Was geschah nach der Tat auf dem Hof?",
+      "antworten": [
+       "Das Vieh wurde versorgt",
+       "Es brannte",
+       "Er wurde verkauft"
+      ],
+      "unbekannt": "Nach der Tat wurde offenbar noch tagelang das Vieh versorgt."
+     },
+     {
+      "id": "zodiac",
+      "titel": "Der Zodiac-Killer",
+      "typ": "krimi",
+      "wiki": "Zodiac-Killer",
+      "kurz": "In Nordkalifornien tötete ein Unbekannter 1968 und 1969 mindestens fünf Menschen und schickte Briefe mit Geheimschrift an Zeitungen. Er wurde nie überführt.",
+      "frage": "Wann wurde die berühmte Geheimschrift gelöst?",
+      "antworten": [
+       "2020",
+       "1970",
+       "1999"
+      ],
+      "unbekannt": "Eine seiner Geheimschriften knackten drei Hobbyforscher erst 2020."
+     },
+     {
+      "id": "jack-the-ripper",
+      "titel": "Jack the Ripper",
+      "typ": "krimi",
+      "wiki": "Jack the Ripper",
+      "kurz": "1888 ermordete ein Unbekannter im Londoner Stadtteil Whitechapel mindestens fünf Frauen. Es gibt Dutzende Verdächtige, aber keinen Beweis.",
+      "frage": "In welchem Stadtteil geschahen die Morde?",
+      "antworten": [
+       "Whitechapel",
+       "Chelsea",
+       "Soho"
+      ]
+     },
+     {
+      "id": "somerton",
+      "titel": "Der Somerton-Mann",
+      "typ": "krimi",
+      "wiki": "Tamam-Shud-Fall",
+      "kurz": "1948 lag ein unbekannter Toter am Strand von Adelaide, in der Tasche ein Zettel mit Tamám Shud, beendet. 2022 nannte ein Forscher ihn per DNA Carl Webb.",
+      "frage": "Was half bei der möglichen Identifizierung?",
+      "antworten": [
+       "DNA",
+       "Ein Pass",
+       "Ein Zeuge"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "ermittlung",
+    "titel": "So wird ermittelt",
+    "themen": [
+     {
+      "id": "dna",
+      "titel": "DNA als Beweis",
+      "typ": "konzept",
+      "wiki": "Genetischer Fingerabdruck",
+      "kurz": "Alec Jeffreys entdeckte 1984 den genetischen Fingerabdruck. Schon im ersten großen Fall entlastete er zuerst einen Unschuldigen.",
+      "frage": "Was war das Phantom von Heilbronn?",
+      "antworten": [
+       "Verunreinigte Wattestäbchen",
+       "Ein Geist",
+       "Eine Bande"
+      ],
+      "unbekannt": "Das Phantom von Heilbronn war kein Täter, sondern verunreinigte Wattestäbchen."
+     },
+     {
+      "id": "profiling",
+      "titel": "Profiling",
+      "typ": "konzept",
+      "wiki": "Fallanalyse (Kriminalistik)",
+      "kurz": "Fallanalytiker schließen aus Spuren und Verhalten auf den Täter. Es ist Teamarbeit mit Wahrscheinlichkeiten, kein Gedankenlesen wie im Film.",
+      "frage": "Womit arbeitet Profiling?",
+      "antworten": [
+       "Wahrscheinlichkeiten",
+       "Hellsehen",
+       "Lügendetektoren"
+      ]
+     },
+     {
+      "id": "mafia",
+      "titel": "Mafia",
+      "typ": "krimi",
+      "wiki": "Mafia",
+      "kurz": "Die Cosa Nostra stammt aus Sizilien, die ’Ndrangheta aus Kalabrien, die Camorra aus Neapel. 1992 ermordete die Mafia die Richter Falcone und Borsellino.",
+      "frage": "Woher stammt die ’Ndrangheta?",
+      "antworten": [
+       "Kalabrien",
+       "Sizilien",
+       "Neapel"
+      ]
+     },
+     {
+      "id": "cybercrime",
+      "titel": "Cybercrime",
+      "typ": "krimi",
+      "wiki": "WannaCry",
+      "kurz": "2017 verschlüsselte die Schadsoftware WannaCry weltweit Rechner und verlangte Lösegeld. Betroffen waren Krankenhäuser in Großbritannien und Anzeigen der Deutschen Bahn.",
+      "frage": "Was verlangte WannaCry?",
+      "antworten": [
+       "Lösegeld",
+       "Passwörter",
+       "Fotos"
+      ],
+      "unbekannt": "Der Brite Marcus Hutchins stoppte die Welle, indem er eine Internetadresse registrierte."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "genuss",
+  "titel": "Genuss und Kennerwissen",
+  "slimely": "koerper",
+  "kurse": [
+   {
+    "id": "trinken",
+    "titel": "Trinken",
+    "themen": [
+     {
+      "id": "whisky",
+      "titel": "Whisky",
+      "typ": "genuss",
+      "wiki": "Whisky",
+      "kurz": "Whisky wird aus Getreide gebrannt und reift im Holzfass. Scotch muss mindestens drei Jahre in Schottland lagern. Alkohol macht abhängig und schadet der Gesundheit.",
+      "frage": "Wie lange muss Scotch mindestens reifen?",
+      "antworten": [
+       "Drei Jahre",
+       "Ein Jahr",
+       "Zwölf Jahre"
+      ],
+      "unbekannt": "Was im Fass verdunstet, heißt Angels’ Share, der Anteil der Engel."
+     },
+     {
+      "id": "rum",
+      "titel": "Rum",
+      "typ": "genuss",
+      "wiki": "Rum",
+      "kurz": "Rum entsteht aus Zuckerrohr, meist aus Melasse. Seine Geschichte ist eng mit Kolonien und Sklaverei in der Karibik verbunden. Alkohol macht abhängig und schadet der Gesundheit.",
+      "frage": "Woraus wird Rum gemacht?",
+      "antworten": [
+       "Zuckerrohr",
+       "Getreide",
+       "Trauben"
+      ],
+      "unbekannt": "Die britische Marine gab bis 1970 täglich Rum an Matrosen aus."
+     },
+     {
+      "id": "gin",
+      "titel": "Gin",
+      "typ": "genuss",
+      "wiki": "Gin",
+      "kurz": "Gin ist ein Schnaps, der nach Wacholder schmecken muss. Tonic enthielt Chinin und wurde in den Tropen gegen Malaria getrunken. Alkohol macht abhängig und schadet der Gesundheit.",
+      "frage": "Welche Zutat ist bei Gin Pflicht?",
+      "antworten": [
+       "Wacholder",
+       "Anis",
+       "Zimt"
+      ]
+     },
+     {
+      "id": "cognac",
+      "titel": "Cognac",
+      "typ": "genuss",
+      "wiki": "Cognac",
+      "kurz": "Cognac ist Weinbrand, der nur aus der Gegend um die französische Stadt Cognac kommen darf. VS, VSOP und XO stehen für das Alter. Alkohol macht abhängig und schadet der Gesundheit.",
+      "frage": "Woher muss Cognac kommen?",
+      "antworten": [
+       "Aus der Region Cognac",
+       "Aus ganz Frankreich",
+       "Aus Europa"
+      ],
+      "unbekannt": "Dass Weinbrand in Deutschland nicht Cognac heißen darf, geht auf den Versailler Vertrag zurück."
+     },
+     {
+      "id": "wein",
+      "titel": "Wein",
+      "typ": "genuss",
+      "wiki": "Wein",
+      "kurz": "Rotwein bekommt seine Farbe aus den Schalen, der Saft ist fast immer hell. In Deutschland ist Riesling die wichtigste Rebsorte. Alkohol macht abhängig und schadet der Gesundheit.",
+      "frage": "Woher kommt die Farbe im Rotwein?",
+      "antworten": [
+       "Aus den Schalen",
+       "Aus dem Saft",
+       "Aus dem Fass"
+      ],
+      "unbekannt": "Im 19. Jahrhundert zerstörte die Reblaus fast Europas gesamten Weinbau. Gerettet haben ihn amerikanische Wurzeln."
+     },
+     {
+      "id": "bier",
+      "titel": "Bier und Reinheitsgebot",
+      "typ": "genuss",
+      "wiki": "Reinheitsgebot",
+      "kurz": "1516 legte Bayern fest, dass Bier nur aus Wasser, Gerste und Hopfen bestehen darf. Hefe fehlte im Text. Alkohol macht abhängig und schadet der Gesundheit.",
+      "frage": "Welche Zutat fehlte 1516 im Text?",
+      "antworten": [
+       "Hefe",
+       "Hopfen",
+       "Wasser"
+      ],
+      "unbekannt": "Ein Grund war, dass Weizen für Brot übrig bleiben sollte."
+     }
+    ]
+   },
+   {
+    "id": "tabak",
+    "titel": "Tabak",
+    "themen": [
+     {
+      "id": "zigarren",
+      "titel": "Zigarren",
+      "typ": "genuss",
+      "wiki": "Zigarre",
+      "kurz": "Eine Zigarre besteht aus Einlage, Umblatt und Deckblatt. Berühmt sind Kuba, Nicaragua und die Dominikanische Republik. Rauchen verursacht Krebs, auch ohne Lungenzug.",
+      "frage": "Aus welchen drei Teilen besteht eine Zigarre?",
+      "antworten": [
+       "Einlage, Umblatt, Deckblatt",
+       "Filter, Papier, Tabak",
+       "Kopf, Hals, Fuß"
+      ],
+      "unbekannt": "Kennedy ließ sich 1.200 kubanische Zigarren besorgen, bevor er das Embargo unterschrieb."
+     },
+     {
+      "id": "zigaretten",
+      "titel": "Zigaretten",
+      "typ": "genuss",
+      "wiki": "Zigarette",
+      "kurz": "Zigaretten wurden mit der Bonsack-Maschine ab etwa 1880 zur Massenware. In Deutschland sterben jedes Jahr weit über 100.000 Menschen an den Folgen des Rauchens.",
+      "frage": "Für wen wurde Marlboro zuerst beworben?",
+      "antworten": [
+       "Frauen",
+       "Cowboys",
+       "Soldaten"
+      ],
+      "unbekannt": "Marlboro wurde zuerst als Marke für Frauen beworben."
+     }
+    ]
+   },
+   {
+    "id": "kennerwissen",
+    "titel": "Uhren, Düfte, Sneaker",
+    "themen": [
+     {
+      "id": "rolex",
+      "titel": "Uhrenmarken",
+      "typ": "genuss",
+      "wiki": "Rolex",
+      "kurz": "Rolex wurde 1905 in London von Hans Wilsdorf aus dem fränkischen Kulmbach gegründet und zog später nach Genf. Die Firma gehört heute einer Stiftung.",
+      "frage": "Woher stammte der Rolex-Gründer?",
+      "antworten": [
+       "Kulmbach",
+       "Genf",
+       "London"
+      ],
+      "unbekannt": "Die Mondastronauten trugen aber eine Omega Speedmaster."
+     },
+     {
+      "id": "parfum",
+      "titel": "Parfum",
+      "typ": "genuss",
+      "wiki": "Parfüm",
+      "kurz": "Ein Duft hat Kopf-, Herz- und Basisnote, die nacheinander hervortreten. Eau de Cologne heißt nach der Stadt Köln.",
+      "frage": "Nach welcher Stadt heißt Eau de Cologne?",
+      "antworten": [
+       "Köln",
+       "Paris",
+       "Grasse"
+      ],
+      "unbekannt": "Das erste Eau de Cologne schuf 1709 der Italiener Johann Maria Farina in Köln."
+     },
+     {
+      "id": "sneaker",
+      "titel": "Sneaker",
+      "typ": "genuss",
+      "wiki": "Adidas",
+      "kurz": "Adidas und Puma entstanden aus dem Streit der Brüder Adolf und Rudolf Dassler in Herzogenaurach. Aus einer Schuhfabrik wurden zwei Weltmarken.",
+      "frage": "Woher kommen Adidas und Puma?",
+      "antworten": [
+       "Herzogenaurach",
+       "Nürnberg",
+       "Boston"
+      ],
+      "unbekannt": "Die Stadt war so gespalten, dass man den Leuten zuerst auf die Schuhe schaute."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "waffen",
+  "titel": "Waffenkunde",
+  "slimely": "s02",
+  "kurse": [
+   {
+    "id": "klingen",
+    "titel": "Klingen und Stangenwaffen",
+    "themen": [
+     {
+      "id": "schwert",
+      "titel": "Schwert",
+      "typ": "waffe",
+      "wiki": "Schwert",
+      "kurz": "Ein Schwert hat zwei Schneiden und war im Mittelalter teuer, ein Zeichen von Rang. Ein typisches Einhandschwert wog nur etwas mehr als ein Kilo.",
+      "frage": "Wie schwer war ein übliches Einhandschwert?",
+      "antworten": [
+       "Etwas über 1 Kilo",
+       "Rund 5 Kilo",
+       "Rund 10 Kilo"
+      ],
+      "unbekannt": "Dass Ritterschwerter plump und zehn Kilo schwer waren, ist ein Mythos."
+     },
+     {
+      "id": "gladius",
+      "titel": "Gladius",
+      "typ": "waffe",
+      "wiki": "Gladius (Waffe)",
+      "kurz": "Der Gladius war das Kurzschwert der römischen Legionäre. Er war vor allem zum Stechen gedacht, dicht hinter dem großen Schild.",
+      "frage": "Wovon kommt das Wort Gladiator?",
+      "antworten": [
+       "Vom Gladius",
+       "Von der Arena",
+       "Von einem Kaiser"
+      ],
+      "unbekannt": "Das Wort Gladiator kommt von dieser Waffe."
+     },
+     {
+      "id": "katana",
+      "titel": "Katana",
+      "typ": "waffe",
+      "wiki": "Katana",
+      "kurz": "Das Katana ist das gebogene Langschwert der Samurai mit nur einer Schneide. Die Krümmung entsteht beim Härten, weil Rücken und Schneide unterschiedlich schnell abkühlen.",
+      "frage": "Wodurch entsteht die Krümmung?",
+      "antworten": [
+       "Beim Härten",
+       "Durch Biegen über das Knie",
+       "Beim Schleifen"
+      ],
+      "unbekannt": "Japan verbot 1876 fast allen, öffentlich Schwerter zu tragen."
+     },
+     {
+      "id": "saebel",
+      "titel": "Säbel und Degen",
+      "typ": "waffe",
+      "wiki": "Säbel",
+      "kurz": "Der Säbel ist gebogen und einschneidig, ideal für Reiter. Der Degen ist gerade und schlank und wurde später zur Duellwaffe.",
+      "frage": "Für wen war der Säbel vor allem gedacht?",
+      "antworten": [
+       "Reiter",
+       "Bogenschützen",
+       "Seeleute im Mast"
+      ]
+     },
+     {
+      "id": "dolch",
+      "titel": "Dolch und Messer",
+      "typ": "waffe",
+      "wiki": "Dolch",
+      "kurz": "Der Dolch ist eine der ältesten Waffen, schon in der Steinzeit gab es ihn aus Feuerstein. Im Mittelalter trug man ihn als letzte Reserve am Gürtel.",
+      "frage": "Woraus war die Dolchklinge von Ötzi?",
+      "antworten": [
+       "Feuerstein",
+       "Bronze",
+       "Eisen"
+      ],
+      "unbekannt": "Ötzi hatte einen Dolch mit Klinge aus Feuerstein dabei."
+     },
+     {
+      "id": "hellebarde",
+      "titel": "Hellebarde und Speer",
+      "typ": "waffe",
+      "wiki": "Hellebarde",
+      "kurz": "Die Hellebarde verbindet Axt, Spitze und Haken an einer langen Stange. Damit konnten Fußsoldaten sogar Ritter vom Pferd holen.",
+      "frage": "Wer trägt heute noch Hellebarden?",
+      "antworten": [
+       "Die Schweizergarde",
+       "Die Fremdenlegion",
+       "Die Royal Guard"
+      ],
+      "unbekannt": "Die Schweizergarde im Vatikan trägt sie bis heute."
+     },
+     {
+      "id": "ruestung",
+      "titel": "Rüstung",
+      "typ": "waffe",
+      "wiki": "Rüstung",
+      "kurz": "Eine Plattenrüstung wog meist 20 bis 25 Kilo, gut verteilt am Körper. Damit konnte man laufen, aufstehen und aufs Pferd steigen.",
+      "frage": "Welche Stadt war berühmt für Rüstungen?",
+      "antworten": [
+       "Augsburg",
+       "Hamburg",
+       "Weimar"
+      ],
+      "unbekannt": "Augsburg war im 16. Jahrhundert berühmt für seine Plattner, die Rüstungsschmiede."
+     }
+    ]
+   },
+   {
+    "id": "fernwaffen",
+    "titel": "Bogen, Armbrust, Belagerung",
+    "themen": [
+     {
+      "id": "langbogen",
+      "titel": "Englischer Langbogen",
+      "typ": "waffe",
+      "wiki": "Englischer Langbogen",
+      "kurz": "Der Langbogen war etwa mannshoch und meist aus Eibe. 1415 halfen Bogenschützen den Engländern bei Azincourt gegen ein größeres französisches Heer.",
+      "frage": "In welcher Schlacht wurde der Langbogen berühmt?",
+      "antworten": [
+       "Azincourt",
+       "Waterloo",
+       "Cannae"
+      ],
+      "unbekannt": "Skelette von Bogenschützen zeigen verformte Schultern und Arme vom jahrelangen Üben."
+     },
+     {
+      "id": "kompositbogen",
+      "titel": "Bogen der Reitervölker",
+      "typ": "waffe",
+      "wiki": "Kompositbogen",
+      "kurz": "Der Kompositbogen besteht aus Holz, Horn und Sehnen. Er war kurz genug für den Sattel und machte Hunnen und Mongolen so gefährlich.",
+      "frage": "Woraus besteht ein Kompositbogen?",
+      "antworten": [
+       "Holz, Horn und Sehnen",
+       "Nur Eisen",
+       "Bambus und Seide"
+      ]
+     },
+     {
+      "id": "armbrust",
+      "titel": "Armbrust",
+      "typ": "waffe",
+      "wiki": "Armbrust",
+      "kurz": "Eine Armbrust hält die Spannung mechanisch, deshalb lernt man sie schneller als den Bogen. Sie schießt aber langsamer.",
+      "frage": "Wer wollte die Armbrust 1139 verbieten?",
+      "antworten": [
+       "Die Kirche",
+       "Der Kaiser von China",
+       "Die Hanse"
+      ],
+      "unbekannt": "1139 verbot ein Konzil ihren Einsatz gegen Christen. Gehalten hat sich kaum jemand daran."
+     },
+     {
+      "id": "trebuchet",
+      "titel": "Blide",
+      "typ": "waffe",
+      "wiki": "Blide",
+      "kurz": "Die Blide, auch Trebuchet, wirft mit einem Gegengewicht schwere Steine gegen Burgmauern. Sie war die stärkste Belagerungswaffe vor den Kanonen.",
+      "frage": "Was treibt eine Blide an?",
+      "antworten": [
+       "Ein Gegengewicht",
+       "Schießpulver",
+       "Gespannte Seile allein"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "pulver",
+    "titel": "Schwarzpulver und frühe Feuerwaffen",
+    "themen": [
+     {
+      "id": "schwarzpulver",
+      "titel": "Schießpulver",
+      "typ": "waffe",
+      "wiki": "Schwarzpulver",
+      "kurz": "Schießpulver wurde in China erfunden und kam im 13. Jahrhundert nach Europa. Es veränderte Burgen, Heere und am Ende die ganze Gesellschaft.",
+      "frage": "Wo wurde Schießpulver erfunden?",
+      "antworten": [
+       "China",
+       "Italien",
+       "Ägypten"
+      ],
+      "unbekannt": "Chinesische Alchemisten suchten der Überlieferung nach eigentlich ein Mittel für langes Leben."
+     },
+     {
+      "id": "kanone",
+      "titel": "Kanonen",
+      "typ": "waffe",
+      "wiki": "Kanone",
+      "kurz": "Kanonen machten ab dem 15. Jahrhundert hohe Burgmauern wertlos. 1453 schossen osmanische Riesengeschütze die Mauern von Konstantinopel sturmreif.",
+      "frage": "Welche Stadt fiel 1453 auch wegen Kanonen?",
+      "antworten": [
+       "Konstantinopel",
+       "Rom",
+       "Wien"
+      ],
+      "unbekannt": "Danach baute man Festungen niedrig, dick und sternförmig."
+     },
+     {
+      "id": "muskete",
+      "titel": "Muskete",
+      "typ": "waffe",
+      "wiki": "Muskete",
+      "kurz": "Musketen waren Vorderlader mit glattem Lauf und trafen auf weite Strecken schlecht. Deshalb schossen Soldaten in dichten Reihen gleichzeitig.",
+      "frage": "Warum schoss man in Reihen?",
+      "antworten": [
+       "Einzelne Schüsse trafen schlecht",
+       "Zum Marschieren",
+       "Wegen der Uniformen"
+      ],
+      "unbekannt": "Das Bajonett ersetzte die Pike, weil es das Gewehr zum Spieß machte."
+     },
+     {
+      "id": "steinschloss",
+      "titel": "Steinschloss",
+      "typ": "waffe",
+      "wiki": "Steinschlosspistole",
+      "kurz": "Beim Steinschloss schlägt ein Feuerstein Funken und zündet so das Pulver. Es war rund 200 Jahre lang Standard, auch bei Piraten und Duellen.",
+      "frage": "Was erzeugt beim Steinschloss den Funken?",
+      "antworten": [
+       "Feuerstein",
+       "Ein Streichholz",
+       "Strom"
+      ],
+      "unbekannt": "Aus dieser Zeit kommt die Redewendung, die Flinte ins Korn zu werfen."
+     }
+    ]
+   },
+   {
+    "id": "handfeuer",
+    "titel": "Berühmte Handfeuerwaffen",
+    "themen": [
+     {
+      "id": "colt",
+      "titel": "Colt und Revolver",
+      "typ": "waffe",
+      "wiki": "Colt Single Action Army",
+      "kurz": "Samuel Colt ließ 1836 einen Revolver mit drehbarer Trommel patentieren. Der Peacemaker von 1873 wurde zum Symbol des Wilden Westens.",
+      "frage": "Was dreht sich beim Revolver?",
+      "antworten": [
+       "Die Trommel",
+       "Der Lauf",
+       "Der Griff"
+      ],
+      "unbekannt": "Colt setzte früh auf austauschbare Serienteile, lange vor Fords Fließband."
+     },
+     {
+      "id": "winchester",
+      "titel": "Winchester",
+      "typ": "waffe",
+      "wiki": "Winchester-Repetiergewehr",
+      "kurz": "Die Winchester ist ein Gewehr mit Unterhebel, das mehrere Schüsse nacheinander erlaubt. Das Modell 73 gilt als das Gewehr, das den Westen gewann.",
+      "frage": "Woran erkennt man eine Winchester?",
+      "antworten": [
+       "Am Unterhebel",
+       "Am Trommelmagazin",
+       "Am Zielfernrohr"
+      ],
+      "unbekannt": "Die Witwe Sarah Winchester baute jahrzehntelang an einem verwinkelten Haus in Kalifornien."
+     },
+     {
+      "id": "mauser98",
+      "titel": "Mauser 98",
+      "typ": "waffe",
+      "wiki": "Mauser Modell 98",
+      "kurz": "Das Gewehr 98 wurde 1898 im Kaiserreich eingeführt. Sein Zylinderverschluss war so gut, dass viele Jagdgewehre ihn bis heute nachahmen.",
+      "frage": "Welcher Teil machte das Mauser 98 zum Vorbild?",
+      "antworten": [
+       "Der Verschluss",
+       "Der Riemen",
+       "Das Holz"
+      ]
+     },
+     {
+      "id": "luger",
+      "titel": "Luger P08",
+      "typ": "waffe",
+      "wiki": "Parabellumpistole",
+      "kurz": "Die Pistole 08 von Georg Luger fällt durch ihren Kniegelenkverschluss auf, der beim Schuss nach oben knickt. Im deutschen Heer war sie ab 1908 eingeführt.",
+      "frage": "Woran erkennt man die Luger?",
+      "antworten": [
+       "Am Kniegelenkverschluss",
+       "An der Trommel",
+       "Am Holzschaft"
+      ],
+      "unbekannt": "Der Name Parabellum kommt vom lateinischen Spruch: Wenn du Frieden willst, bereite den Krieg vor."
+     },
+     {
+      "id": "maxim",
+      "titel": "Maxim-Maschinengewehr",
+      "typ": "waffe",
+      "wiki": "Maxim-Maschinengewehr",
+      "kurz": "Hiram Maxim baute 1884 das erste vollautomatische Maschinengewehr, das den eigenen Rückstoß nutzt. Im Ersten Weltkrieg machten solche Waffen Sturmangriffe zum Massensterben.",
+      "frage": "In welchem Krieg prägte das Maschinengewehr die Schützengräben?",
+      "antworten": [
+       "Im Ersten Weltkrieg",
+       "Im Siebenjährigen Krieg",
+       "Im Kalten Krieg"
+      ],
+      "unbekannt": "Maxim war fast taub, vermutlich durch seine eigenen Versuche."
+     },
+     {
+      "id": "thompson",
+      "titel": "Thompson-Maschinenpistole",
+      "typ": "waffe",
+      "wiki": "Thompson-Maschinenpistole",
+      "kurz": "Die Tommy Gun mit dem runden Trommelmagazin wurde durch Gangster der Prohibition berühmt. Gedacht war sie für das Militär im Grabenkrieg.",
+      "frage": "Wodurch wurde die Tommy Gun berühmt?",
+      "antworten": [
+       "Durch Gangster der 1920er",
+       "Durch Cowboys",
+       "Durch die Olympischen Spiele"
+      ]
+     },
+     {
+      "id": "ak47",
+      "titel": "AK-47",
+      "typ": "waffe",
+      "wiki": "AK-47",
+      "kurz": "Michail Kalaschnikow entwickelte die AK-47 in der Sowjetunion, eingeführt wurde sie 1949. Sie gilt als einfach und robust und ist die meistverbreitete Schusswaffe der Welt.",
+      "frage": "Auf welcher Flagge ist eine AK-47?",
+      "antworten": [
+       "Mosambik",
+       "Kuba",
+       "Vietnam"
+      ],
+      "unbekannt": "Sie ist sogar auf der Flagge von Mosambik zu sehen."
+     },
+     {
+      "id": "m16",
+      "titel": "M16",
+      "typ": "waffe",
+      "wiki": "M16 (Gewehr)",
+      "kurz": "Das M16 ist das US-Gegenstück zur AK-47, entworfen von Eugene Stoner. Es war leicht und aus Aluminium und Kunststoff, hatte in Vietnam aber zuerst viele Störungen.",
+      "frage": "Wo fiel das M16 zuerst durch Störungen auf?",
+      "antworten": [
+       "In Vietnam",
+       "In Korea",
+       "In der Normandie"
+      ]
+     },
+     {
+      "id": "glock",
+      "titel": "Glock",
+      "typ": "waffe",
+      "wiki": "Glock-Pistole",
+      "kurz": "Der Österreicher Gaston Glock hatte vorher keine Pistole gebaut, als er 1982 den Auftrag des Bundesheers gewann. Das Griffstück aus Kunststoff war damals eine Sensation.",
+      "frage": "Aus welchem Land kommt die Glock?",
+      "antworten": [
+       "Österreich",
+       "Schweiz",
+       "USA"
+      ],
+      "unbekannt": "Er stellte vorher unter anderem Vorhangstangen und Messer her."
+     },
+     {
+      "id": "walther-ppk",
+      "titel": "Walther PPK",
+      "typ": "waffe",
+      "wiki": "Walther PP",
+      "kurz": "Die kleine Walther PPK kam 1931 auf den Markt, gedacht für Polizisten in Zivil. Weltberühmt wurde sie als Dienstwaffe von James Bond.",
+      "frage": "Wer machte die PPK weltberühmt?",
+      "antworten": [
+       "James Bond",
+       "Al Capone",
+       "Sherlock Holmes"
+      ],
+      "unbekannt": "Den Tipp bekam Autor Ian Fleming von einem Waffenkenner, der ihm einen Leserbrief schrieb."
+     },
+     {
+      "id": "g3",
+      "titel": "G3 und G36",
+      "typ": "waffe",
+      "wiki": "HK G3",
+      "kurz": "Das G3 von Heckler & Koch war ab 1959 das Standardgewehr der Bundeswehr. Ende der 1990er löste es das G36 mit viel Kunststoff ab.",
+      "frage": "Welche Firma baut G3 und G36?",
+      "antworten": [
+       "Heckler & Koch",
+       "Mauser",
+       "Glock"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "schwere",
+    "titel": "Panzer, Schiffe, Flugzeuge",
+    "themen": [
+     {
+      "id": "panzer",
+      "titel": "Die ersten Panzer",
+      "typ": "waffe",
+      "wiki": "Mark I (Panzer)",
+      "kurz": "Die Briten setzten 1916 an der Somme zum ersten Mal Panzer ein. Sie sollten Gräben und Stacheldraht überwinden, blieben aber oft liegen.",
+      "frage": "Woher kommt das Wort Tank?",
+      "antworten": [
+       "Ein Tarnname für Wasserbehälter",
+       "Vom Erfinder",
+       "Vom Treibstoff"
+      ],
+      "unbekannt": "Der Name Tank war Tarnung: Offiziell baute man Wassertanks."
+     },
+     {
+      "id": "tiger",
+      "titel": "Tiger und T-34",
+      "typ": "waffe",
+      "wiki": "T-34",
+      "kurz": "Der sowjetische T-34 war einfach, schräg gepanzert und wurde massenhaft gebaut. Der deutsche Tiger war stärker, aber teuer, schwer und anfällig.",
+      "frage": "Was war der Vorteil des T-34?",
+      "antworten": [
+       "Große Stückzahl und einfache Bauweise",
+       "Er konnte fliegen",
+       "Er war der schwerste Panzer"
+      ],
+      "unbekannt": "Vom T-34 entstanden Zehntausende, vom Tiger nur rund 1.350."
+     },
+     {
+      "id": "leopard2",
+      "titel": "Leopard 2",
+      "typ": "waffe",
+      "wiki": "Leopard 2",
+      "kurz": "Der Leopard 2 ist seit 1979 der Kampfpanzer der Bundeswehr. Er wiegt je nach Ausführung über 55 Tonnen und wird von vielen Ländern genutzt.",
+      "frage": "Seit wann nutzt die Bundeswehr den Leopard 2?",
+      "antworten": [
+       "1979",
+       "1955",
+       "1999"
+      ]
+     },
+     {
+      "id": "uboot",
+      "titel": "U-Boote",
+      "typ": "waffe",
+      "wiki": "U-Boot",
+      "kurz": "Deutsche U-Boote bedrohten in beiden Weltkriegen die Versorgung Englands. Im Zweiten Weltkrieg kamen rund drei Viertel der deutschen U-Boot-Fahrer ums Leben.",
+      "frage": "Was sollten die U-Boote unterbrechen?",
+      "antworten": [
+       "Die Versorgung Englands",
+       "Den Suezkanal",
+       "Den Funkverkehr"
+      ],
+      "unbekannt": "Alan Turings Arbeit an der Enigma half, U-Boote zu finden."
+     },
+     {
+      "id": "bismarck-schiff",
+      "titel": "Schlachtschiff Bismarck",
+      "typ": "waffe",
+      "wiki": "Bismarck (Schiff, 1939)",
+      "kurz": "Die Bismarck versenkte im Mai 1941 die britische Hood und wurde drei Tage später selbst versenkt. Von über 2.200 Mann überlebten rund 115.",
+      "frage": "Was machte die Bismarck manövrierunfähig?",
+      "antworten": [
+       "Ein Treffer am Ruder",
+       "Ein Eisberg",
+       "Treibstoffmangel"
+      ],
+      "unbekannt": "Ein alter Doppeldecker traf mit einem Torpedo ihr Ruder. Danach fuhr sie nur noch im Kreis."
+     },
+     {
+      "id": "spitfire",
+      "titel": "Spitfire und Me 109",
+      "typ": "waffe",
+      "wiki": "Supermarine Spitfire",
+      "kurz": "1940 kämpften in der Luftschlacht um England vor allem Spitfire und Hurricane gegen die Messerschmitt Bf 109. Es war Hitlers erste große Niederlage.",
+      "frage": "Welche Schlacht machte die Spitfire berühmt?",
+      "antworten": [
+       "Luftschlacht um England",
+       "Schlacht um Midway",
+       "Schlacht von Verdun"
+      ],
+      "unbekannt": "Die Bf 109 wurde zu großen Teilen in Augsburg und Regensburg entwickelt und gebaut."
+     },
+     {
+      "id": "stealth",
+      "titel": "Tarnkappenflugzeuge",
+      "typ": "waffe",
+      "wiki": "Lockheed F-117",
+      "kurz": "Tarnkappenflugzeuge lenken Radarstrahlen durch Form und Material ab. Die eckige F-117 flog schon ab 1981, zugegeben wurde sie erst 1988.",
+      "frage": "Wovor schützt Stealth vor allem?",
+      "antworten": [
+       "Vor Radar",
+       "Vor Regen",
+       "Vor Lärm"
+      ],
+      "unbekannt": "Eine wichtige Formel dafür stammt von einem sowjetischen Physiker, dessen Arbeit frei veröffentlicht war."
+     }
+    ]
+   },
+   {
+    "id": "raketen-bomben",
+    "titel": "Raketen und Atomwaffen",
+    "themen": [
+     {
+      "id": "v2",
+      "titel": "V2-Rakete",
+      "typ": "waffe",
+      "wiki": "Aggregat 4",
+      "kurz": "Die V2 flog ab 1944 als erste große Rakete und erreichte 1944 auch den Weltraum. Beim Bau im KZ Mittelbau-Dora starben mehr Menschen als durch ihre Einschläge.",
+      "frage": "Was baute Wernher von Braun später?",
+      "antworten": [
+       "Die Saturn V",
+       "Den Airbus",
+       "Das erste U-Boot"
+      ],
+      "unbekannt": "Ihr Konstrukteur Wernher von Braun baute später die Mondrakete Saturn V."
+     },
+     {
+      "id": "manhattan",
+      "titel": "Manhattan-Projekt",
+      "typ": "ereignis",
+      "wiki": "Manhattan-Projekt",
+      "kurz": "Das Manhattan-Projekt war das geheime US-Programm zum Bau der Atombombe unter Leitung von Robert Oppenheimer und General Groves. Am 16. Juli 1945 gelang in New Mexico der erste Test.",
+      "frage": "Wer leitete die Forschung in Los Alamos?",
+      "antworten": [
+       "Robert Oppenheimer",
+       "Albert Einstein",
+       "Otto Hahn"
+      ],
+      "unbekannt": "In Oak Ridge arbeiteten Zehntausende, von denen die meisten nicht wussten, woran."
+     },
+     {
+      "id": "hiroshima",
+      "titel": "Hiroshima und Nagasaki",
+      "typ": "ereignis",
+      "wiki": "Atombombenabwürfe auf Hiroshima und Nagasaki",
+      "kurz": "Am 6. und 9. August 1945 warfen die USA Atombomben auf zwei japanische Städte. Bis Ende 1945 starben schätzungsweise über 200.000 Menschen, viele an der Strahlung.",
+      "frage": "In welchem Jahr fielen die Bomben?",
+      "antworten": [
+       "1945",
+       "1939",
+       "1950"
+      ],
+      "unbekannt": "Ob die Abwürfe nötig waren, ist unter Historikern bis heute umstritten."
+     },
+     {
+      "id": "wettruesten",
+      "titel": "Atomares Wettrüsten",
+      "typ": "konzept",
+      "wiki": "Gleichgewicht des Schreckens",
+      "kurz": "Im Kalten Krieg hatten beide Seiten genug Atomwaffen, um einander sicher zu vernichten. Genau das sollte den Angriff verhindern: das Gleichgewicht des Schreckens.",
+      "frage": "Was tat Stanislaw Petrow?",
+      "antworten": [
+       "Er erkannte einen Fehlalarm",
+       "Er drückte den Knopf",
+       "Er floh in den Westen"
+      ],
+      "unbekannt": "1983 meldete ein sowjetisches Warnsystem falsch einen Angriff. Offizier Stanislaw Petrow hielt es für einen Fehler und behielt recht."
+     },
+     {
+      "id": "drohnen",
+      "titel": "Drohnen",
+      "typ": "waffe",
+      "wiki": "Unbemanntes Luftfahrzeug",
+      "kurz": "Drohnen fliegen ohne Pilot an Bord und reichen vom Spielzeug bis zum großen Militärflugzeug. Im Krieg in der Ukraine wurden auch kleine, billige Modelle entscheidend.",
+      "frage": "Welche Stadt sollte 1849 mit Ballons getroffen werden?",
+      "antworten": [
+       "Venedig",
+       "Paris",
+       "Berlin"
+      ],
+      "unbekannt": "Schon 1849 versuchte Österreich, Venedig mit unbemannten Ballons zu bombardieren."
+     }
+    ]
+   },
+   {
+    "id": "waffen-wissen",
+    "titel": "Recht, Regeln, Spuren",
+    "themen": [
+     {
+      "id": "waffenrecht",
+      "titel": "Waffenrecht",
+      "typ": "recht",
+      "wiki": "Waffengesetz (Deutschland)",
+      "kurz": "In Deutschland braucht man für scharfe Schusswaffen eine Erlaubnis, etwa als Jäger oder Sportschütze. Geprüft werden Alter, Zuverlässigkeit, Sachkunde und ein Bedürfnis.",
+      "frage": "Was muss man unter anderem nachweisen?",
+      "antworten": [
+       "Ein Bedürfnis",
+       "Einen Führerschein",
+       "Ein Eigenheim"
+      ],
+      "unbekannt": "Auch Springmesser und Schlagringe sind weitgehend verboten."
+     },
+     {
+      "id": "genfer",
+      "titel": "Genfer Konventionen",
+      "typ": "recht",
+      "wiki": "Genfer Konventionen",
+      "kurz": "Die Genfer Konventionen schützen Verwundete, Gefangene und Zivilisten im Krieg. Der Anstoß kam von Henry Dunant, der 1859 das Schlachtfeld von Solferino sah.",
+      "frage": "Wen schützen die Konventionen?",
+      "antworten": [
+       "Verwundete, Gefangene, Zivilisten",
+       "Nur Generäle",
+       "Nur Diplomaten"
+      ],
+      "unbekannt": "Dunant gründete das Rote Kreuz mit, ging aber selbst bankrott."
+     },
+     {
+      "id": "geaechtet",
+      "titel": "Verbotene Waffen",
+      "typ": "recht",
+      "wiki": "Chemische Waffe",
+      "kurz": "Biologische und chemische Waffen sind durch internationale Verträge verboten, viele Staaten verzichten auch auf Landminen. Giftgas prägte den Ersten Weltkrieg.",
+      "frage": "Welche Waffen sind weltweit geächtet?",
+      "antworten": [
+       "Chemische Waffen",
+       "Pfeil und Bogen",
+       "Segelschiffe"
+      ],
+      "unbekannt": "Der Chemiker Fritz Haber trieb den Gaskrieg voran. Seine Arbeit am Ammoniak ernährt heute zugleich Milliarden Menschen."
+     },
+     {
+      "id": "ballistik",
+      "titel": "Ballistik als Beweis",
+      "typ": "konzept",
+      "wiki": "Ballistik",
+      "kurz": "Jeder Lauf hinterlässt feine Spuren auf dem Geschoss. Ermittler vergleichen sie unter dem Mikroskop und ordnen so Kugeln einer Waffe zu.",
+      "frage": "Wo sucht man die Spuren?",
+      "antworten": [
+       "Auf dem Geschoss",
+       "Auf der Zielscheibe",
+       "Im Magazin"
+      ],
+      "unbekannt": "Bekannt wurde die Methode 1929 nach dem Valentinstag-Massaker in Chicago."
+     },
+     {
+      "id": "schusswaffen-arten",
+      "titel": "Pistole, Revolver, Gewehr",
+      "typ": "konzept",
+      "wiki": "Handfeuerwaffe",
+      "kurz": "Pistolen haben ein Magazin im Griff, Revolver eine drehbare Trommel, Gewehre einen langen Lauf und eine Schulterstütze. Flinten verschießen meist viele kleine Schrotkugeln.",
+      "frage": "Was verschießt eine Flinte meistens?",
+      "antworten": [
+       "Schrot",
+       "Pfeile",
+       "Raketen"
+      ],
+      "unbekannt": "Umgangssprachlich heißt alles Gewehr, Fachleute trennen Büchse und Flinte genau."
+     }
+    ]
+   }
+  ]
+ }
+]

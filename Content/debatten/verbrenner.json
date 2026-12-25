@@ -1,0 +1,115 @@
+{
+ "frage": "Soll die EU neue Verbrenner auch nach 2035 erlauben?",
+ "stand": "2026-12-15",
+ "worum": "Noch gilt: Ab 2035 müssen die CO2-Emissionen neuer Autos im Schnitt um 100 Prozent sinken. Das EU-Parlament will 95 Prozent, die Kommission schlug 90 Prozent vor. Parlament und Mitgliedstaaten verhandeln noch.",
+ "pro": [
+  {
+   "id": "p1",
+   "punkt": "Offenheit für Technik",
+   "text": "Der Staat soll das Klimaziel vorgeben, nicht den Antrieb. Mit CO2-neutralen Kraftstoffen könnten auch Verbrenner dazu beitragen.",
+   "stichworte": [
+    "technik",
+    "e-fuel",
+    "kraftstoff",
+    "antrieb"
+   ],
+   "konter": "c2"
+  },
+  {
+   "id": "p2",
+   "punkt": "Arbeitsplätze",
+   "text": "Viele Zulieferer leben vom Verbrenner. Ein weicherer Übergang gibt ihnen Zeit zum Umbauen.",
+   "stichworte": [
+    "arbeit",
+    "job",
+    "industrie",
+    "zulieferer"
+   ],
+   "konter": "c3"
+  },
+  {
+   "id": "p3",
+   "punkt": "Nicht für alle passt ein E-Auto",
+   "text": "Wer keine eigene Lademöglichkeit hat oder oft weit fährt, braucht eine Alternative.",
+   "stichworte": [
+    "laden",
+    "reichweite",
+    "land",
+    "teuer",
+    "preis"
+   ],
+   "konter": "c4"
+  }
+ ],
+ "contra": [
+  {
+   "id": "c1",
+   "punkt": "Autos fahren lange",
+   "text": "Ein Neuwagen von 2035 fährt oft noch weit nach 2045. Wer später klimaneutral sein will, muss früh umstellen.",
+   "stichworte": [
+    "klima",
+    "co2",
+    "umwelt",
+    "2045"
+   ],
+   "konter": "p1"
+  },
+  {
+   "id": "c2",
+   "punkt": "E-Fuels verbrauchen viel Strom",
+   "text": "Aus Strom erst Kraftstoff zu machen und ihn dann zu verbrennen, bringt pro Kilowattstunde deutlich weniger Kilometer als ein Akku.",
+   "stichworte": [
+    "e-fuel",
+    "kraftstoff",
+    "technik",
+    "strom"
+   ],
+   "konter": "p1"
+  },
+  {
+   "id": "c3",
+   "punkt": "Planungssicherheit",
+   "text": "Wer die Regeln ständig ändert, bestraft die Firmen, die schon umgebaut haben. Die Konkurrenz aus China wartet nicht.",
+   "stichworte": [
+    "arbeit",
+    "job",
+    "industrie",
+    "china",
+    "firmen"
+   ],
+   "konter": "p2"
+  },
+  {
+   "id": "c4",
+   "punkt": "Das Problem löst sich",
+   "text": "Reichweite und Ladenetz wachsen jedes Jahr. Bis 2035 bleibt Zeit, und alte Verbrenner dürfen weiterfahren.",
+   "stichworte": [
+    "laden",
+    "reichweite",
+    "land",
+    "teuer",
+    "preis"
+   ],
+   "konter": "p3"
+  }
+ ],
+ "fakten": [
+  "Das Ziel betrifft nur Neuwagen. Vorhandene Verbrenner dürfen weiterfahren.",
+  "Am 15.12.2026 stimmte das EU-Parlament für 95 statt 100 Prozent Minderung ab 2035.",
+  "Bis zu einer Einigung mit den Mitgliedstaaten gilt weiter das Ziel von 100 Prozent."
+ ],
+ "quellen": [
+  {
+   "id": "ams",
+   "titel": "auto motor und sport, 15.12.2026",
+   "url": "https://www.auto-motor-und-sport.de/verkehr/eu-parlament-stimmt-gegen-verbrenner-aus-nach-2035-gibt-es-noch-diesel-benziner-hybride/"
+  },
+  {
+   "id": "electrive",
+   "titel": "electrive, 15.12.2026",
+   "url": "https://www.electrive.net/2026/12/15/jetzt-offiziell-eu-parlament-will-auch-nach-2035-noch-neue-verbrenner-zulassen/"
+  }
+ ],
+ "id": "verbrenner",
+ "thema": "verbrenner"
+}

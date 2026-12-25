@@ -1,0 +1,84 @@
+{
+ "id": "werk-autor",
+ "thema": "wagner",
+ "frage": "Kann man Kunst von ihrem Künstler trennen?",
+ "stand": "2026-12-25",
+ "worum": "Wagner schrieb große Musik und judenfeindliche Texte. Dieselbe Frage stellt sich bei vielen anderen.",
+ "pro": [
+  {
+   "id": "p1",
+   "punkt": "Das Werk steht für sich",
+   "text": "Musik klingt gleich, egal wer sie schrieb. Man kann sie lieben und den Menschen ablehnen.",
+   "stichworte": [
+    "musik",
+    "werk",
+    "klingt",
+    "mensch"
+   ],
+   "konter": "c1"
+  },
+  {
+   "id": "p2",
+   "punkt": "Sonst bleibt wenig übrig",
+   "text": "Viele große Künstler waren keine guten Menschen. Streicht man alle, verliert man halbe Museen.",
+   "stichworte": [
+    "museum",
+    "alle",
+    "früher",
+    "streich"
+   ],
+   "konter": "c2"
+  },
+  {
+   "id": "p3",
+   "punkt": "Er verdient nichts mehr daran",
+   "text": "Bei Toten unterstützt man mit dem Hören niemanden.",
+   "stichworte": [
+    "geld",
+    "tot",
+    "unterstütz"
+   ],
+   "konter": "c3"
+  }
+ ],
+ "contra": [
+  {
+   "id": "c1",
+   "punkt": "Haltung steckt oft im Werk",
+   "text": "Manche Forscher finden Wagners Vorurteile auch in seinen Figuren.",
+   "stichworte": [
+    "musik",
+    "werk",
+    "figur",
+    "vorurteil"
+   ],
+   "konter": "p1"
+  },
+  {
+   "id": "c2",
+   "punkt": "Ehrung ist etwas anderes als Verbot",
+   "text": "Niemand muss streichen. Aber Denkmal und Festspiele feiern auch die Person.",
+   "stichworte": [
+    "museum",
+    "ehrung",
+    "denkmal",
+    "streich"
+   ],
+   "konter": "p2"
+  },
+  {
+   "id": "c3",
+   "punkt": "Betroffene hören mit",
+   "text": "Für Überlebende und ihre Familien ist diese Musik mit dem Terror verbunden.",
+   "stichworte": [
+    "opfer",
+    "israel",
+    "betroffen",
+    "tot"
+   ],
+   "konter": "p3"
+  }
+ ],
+ "fakten": [],
+ "quellen": []
+}

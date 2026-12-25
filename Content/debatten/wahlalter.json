@@ -1,0 +1,86 @@
+{
+ "id": "wahlalter",
+ "thema": "wahlsystem",
+ "frage": "Soll man bei der Bundestagswahl ab 16 wählen dürfen?",
+ "stand": "2026-12-25",
+ "worum": "Bei der Europawahl 2024 durfte man in Deutschland ab 16 wählen, bei der Bundestagswahl gilt 18.",
+ "pro": [
+  {
+   "id": "p1",
+   "punkt": "Betroffen, aber ohne Stimme",
+   "text": "Klima, Rente und Schulden treffen Junge am längsten.",
+   "stichworte": [
+    "zukunft",
+    "klima",
+    "rente",
+    "jung"
+   ],
+   "konter": "c1"
+  },
+  {
+   "id": "p2",
+   "punkt": "Alt genug für anderes",
+   "text": "Mit 16 darf man arbeiten und zahlt Steuern.",
+   "stichworte": [
+    "arbeit",
+    "steuer",
+    "ausbildung",
+    "reif"
+   ],
+   "konter": "c2"
+  },
+  {
+   "id": "p3",
+   "punkt": "Früh üben bleibt hängen",
+   "text": "Wer noch in der Schule zum ersten Mal wählt, kann dort darüber sprechen.",
+   "stichworte": [
+    "schule",
+    "üben",
+    "gewohn"
+   ],
+   "konter": "c3"
+  }
+ ],
+ "contra": [
+  {
+   "id": "c1",
+   "punkt": "Auch Kinder sind betroffen",
+   "text": "Betroffenheit allein kann das Alter nicht festlegen. Irgendwo braucht es eine Grenze.",
+   "stichworte": [
+    "zukunft",
+    "grenze",
+    "jung",
+    "kind"
+   ],
+   "konter": "p1"
+  },
+  {
+   "id": "c2",
+   "punkt": "Rechte und Pflichten zusammen",
+   "text": "Volljährig wird man mit 18, dann haftet man auch voll. Das passt zueinander.",
+   "stichworte": [
+    "pflicht",
+    "reif",
+    "volljährig",
+    "steuer"
+   ],
+   "konter": "p2"
+  },
+  {
+   "id": "c3",
+   "punkt": "Leicht zu beeinflussen",
+   "text": "Kritiker fürchten, dass Eltern, Lehrer oder kurze Videos zu viel Einfluss haben.",
+   "stichworte": [
+    "tiktok",
+    "einfluss",
+    "schule",
+    "eltern"
+   ],
+   "konter": "p3"
+  }
+ ],
+ "fakten": [
+  "Artikel 38 des Grundgesetzes legt 18 Jahre fest. Eine Änderung braucht zwei Drittel in Bundestag und Bundesrat."
+ ],
+ "quellen": []
+}

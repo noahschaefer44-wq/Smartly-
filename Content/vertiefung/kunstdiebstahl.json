@@ -1,0 +1,286 @@
+{
+ "id": "kunstdiebstahl",
+ "stand": "2026-12-25",
+ "lektionen": [
+  {
+   "id": "kunst-1",
+   "titel": "Die Mona Lisa ist weg",
+   "schritte": [
+    {
+     "art": "bild",
+     "titel": "Paris, 21. August 1911",
+     "text": "Vincenzo Peruggia hatte früher im Louvre gearbeitet. An einem Montag nimmt er das Bild von der Wand und trägt es unter der Kleidung hinaus.",
+     "bild": "mona-lisa",
+     "quellen": [
+      "npr",
+      "natgeo"
+     ]
+    },
+    {
+     "art": "text",
+     "titel": "Niemand merkt es",
+     "text": "Erst am nächsten Tag fällt die leere Stelle auf. Sogar Pablo Picasso gerät unter Verdacht.",
+     "quellen": [
+      "natgeo",
+      "tatler"
+     ]
+    },
+    {
+     "art": "text",
+     "titel": "Zwei Jahre später",
+     "text": "Peruggia will das Bild in Italien an einen Kunsthändler verkaufen. Der ruft die Behörden. Peruggia sitzt sieben Monate, die Mona Lisa kommt weltberühmt zurück.",
+     "quellen": [
+      "abc"
+     ]
+    },
+    {
+     "art": "auswahl",
+     "frage": "Was machte die Mona Lisa zum bekanntesten Bild der Welt?",
+     "antworten": [
+      "Der Diebstahl von 1911 half stark mit",
+      "Leonardo malte sie auf Wunsch von Picasso",
+      "Sie war schon immer das teuerste Bild im Louvre",
+      "Ein Hollywoodfilm aus den Dreißigern"
+     ],
+     "richtig": 0,
+     "erklaerung": "Vorher war sie eher Kennern ein Begriff. Die Schlagzeilen machten sie zum Star.",
+     "quellen": [
+      "npr"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kunst-2",
+   "titel": "Dresden und Berlin",
+   "schritte": [
+    {
+     "art": "text",
+     "titel": "Grünes Gewölbe",
+     "text": "Am 25. November 2019 brechen Diebe in Dresden ein. Beute: 21 Schmuckstücke mit rund 4.300 Diamanten, versichert mit 113,8 Millionen Euro.",
+     "quellen": [
+      "bz-urteil",
+      "evangelisch"
+     ]
+    },
+    {
+     "art": "text",
+     "titel": "Beute gegen Strafnachlass",
+     "text": "Kurz vor Weihnachten 2022 kommt der größte Teil zurück, teils beschädigt. 2023 werden fünf Männer verurteilt, einer wird freigesprochen. Drei Stücke fehlen weiter, darunter die Epaulette mit dem Sächsischen Weißen, fast 50 Karat.",
+     "quellen": [
+      "evangelisch",
+      "lto",
+      "bz-stuecke"
+     ]
+    },
+    {
+     "art": "text",
+     "titel": "100 Kilo Gold",
+     "text": "In der Nacht zum 27. März 2017 verschwindet in Berlin die Münze Big Maple Leaf, 100 Kilogramm schwer. Die Diebe nutzen Leiter, Rollbrett und Schubkarre. Sie ist nie wieder aufgetaucht.",
+     "quellen": [
+      "lto-muenze",
+      "tonline"
+     ]
+    },
+    {
+     "art": "auswahl",
+     "frage": "Warum fielen die Strafen in Dresden milder aus?",
+     "antworten": [
+      "Die Täter gaben einen Großteil der Beute zurück",
+      "Der Schmuck war nur eine Kopie",
+      "Das Museum hatte die Tür offen gelassen",
+      "Alle Täter waren unter 14"
+     ],
+     "richtig": 0,
+     "erklaerung": "Wiedergutmachung darf die Strafe mildern. Genau darüber wurde danach heftig gestritten.",
+     "quellen": [
+      "lto"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kunst-3",
+   "titel": "Louvre, die Zweite",
+   "schritte": [
+    {
+     "art": "text",
+     "titel": "19. Oktober 2025",
+     "text": "An einem Sonntagvormittag kommen Diebe mit Lastenaufzug und Trennschleifern. Sie nehmen acht Kronjuwelen mit, geschätzt 88 Millionen Euro. Die Krone der Kaiserin Eugénie verlieren sie auf der Flucht.",
+     "quellen": [
+      "zdf-louvre",
+      "newstime"
+     ]
+    },
+    {
+     "art": "text",
+     "titel": "Ein Jahr danach",
+     "text": "Es gab Festnahmen, aber die acht Stücke fehlten im Oktober 2026 noch immer.",
+     "quellen": [
+      "newstime"
+     ]
+    },
+    {
+     "art": "zeitstrahl",
+     "titel": "Die Fälle im Überblick",
+     "ereignisse": [
+      {
+       "jahr": "1911",
+       "text": "Mona Lisa, Paris. Zurück nach zwei Jahren"
+      },
+      {
+       "jahr": "1990",
+       "text": "Gardner-Museum, Boston. 13 Werke, bis heute weg"
+      },
+      {
+       "jahr": "2017",
+       "text": "Big Maple Leaf, Berlin. Verschwunden"
+      },
+      {
+       "jahr": "2019",
+       "text": "Grünes Gewölbe, Dresden. Großteils zurück"
+      },
+      {
+       "jahr": "2025",
+       "text": "Kronjuwelen, Paris. Verschwunden"
+      }
+     ],
+     "quellen": [
+      "webde",
+      "newstime"
+     ]
+    },
+    {
+     "art": "reihenfolge",
+     "frage": "Was geschah zuerst?",
+     "richtig": [
+      "Mona Lisa",
+      "Gardner-Museum",
+      "Big Maple Leaf",
+      "Grünes Gewölbe"
+     ],
+     "erklaerung": "1911, 1990, 2017, 2019."
+    }
+   ]
+  },
+  {
+   "id": "kunst-4",
+   "titel": "Warum Beute schwer verkäuflich ist",
+   "schritte": [
+    {
+     "art": "text",
+     "titel": "Zu berühmt für den Markt",
+     "text": "Ein bekanntes Gemälde kann niemand offen verkaufen. Gold und Edelsteine schon: Man schmilzt sie ein oder schleift sie um. Dann ist das Kunstwerk für immer zerstört."
+    },
+    {
+     "art": "text",
+     "titel": "Selten kommt etwas zurück",
+     "text": "Fachleute schätzen, dass nur etwa acht Prozent der gestohlenen Kunst wieder auftauchen.",
+     "quellen": [
+      "infranken"
+     ]
+    },
+    {
+     "art": "text",
+     "titel": "Raub oder Diebstahl?",
+     "text": "Juristisch ist Raub nur, was mit Gewalt gegen Menschen oder mit Drohung passiert. Fast alle berühmten „Kunstraube“ sind also Diebstähle.",
+     "quellen": [
+      "stgb"
+     ]
+    },
+    {
+     "art": "auswahl",
+     "frage": "Wann ist es juristisch ein Raub?",
+     "antworten": [
+      "Bei Gewalt gegen Menschen oder Drohung",
+      "Ab einer Beute von einer Million Euro",
+      "Wenn nachts eingebrochen wird",
+      "Sobald mehr als zwei Täter dabei sind"
+     ],
+     "richtig": 0,
+     "erklaerung": "So steht es in Paragraf 249 des Strafgesetzbuchs.",
+     "quellen": [
+      "stgb"
+     ]
+    }
+   ]
+  }
+ ],
+ "quellen": [
+  {
+   "id": "npr",
+   "titel": "NPR: Geschichte der Louvre-Diebstähle",
+   "url": "https://www.npr.org/2025/10/20/nx-s1-5580221/louvre-museum-robbery-history"
+  },
+  {
+   "id": "natgeo",
+   "titel": "National Geographic: Louvre",
+   "url": "https://www.nationalgeographic.com/history/article/louvre-museum-robbery-mona-lisa"
+  },
+  {
+   "id": "tatler",
+   "titel": "Tatler: Louvre-Diebstähle",
+   "url": "https://www.tatlerasia.com/lifestyle/travel/louvre-museum-heists-burglaries"
+  },
+  {
+   "id": "abc",
+   "titel": "ABC News: Louvre-Diebstähle",
+   "url": "https://www.aol.com/articles/history-heists-louvre-mona-lisa-215714111.html"
+  },
+  {
+   "id": "bz-urteil",
+   "titel": "Berliner Zeitung: Urteil",
+   "url": "https://www.berliner-zeitung.de/article/348862"
+  },
+  {
+   "id": "bz-stuecke",
+   "titel": "Berliner Zeitung: fehlende Stücke",
+   "url": "https://www.berliner-zeitung.de/article/349194"
+  },
+  {
+   "id": "evangelisch",
+   "titel": "evangelisch.de: Fünf Jahre danach",
+   "url": "https://www.evangelisch.de/inhalte/236441/24-11-2024/fuenf-jahre-nach-raub-gruenes-gewoelbe-noch-immer-offene-fragen"
+  },
+  {
+   "id": "lto",
+   "titel": "LTO: Urteil Grünes Gewölbe",
+   "url": "https://www.lto.de/recht/nachrichten/n/lg-dresden-diebstahl-juwelen-gruenes-gewoelbe-freiheitsstrafen"
+  },
+  {
+   "id": "lto-muenze",
+   "titel": "LTO: Urteil Goldmünze",
+   "url": "https://www.lto.de/recht/nachrichten/n/lg-berlin-freiheitsstrafen-diebstahl-goldmuenze-musem"
+  },
+  {
+   "id": "tonline",
+   "titel": "t-online: Goldmünze",
+   "url": "https://www.t-online.de/nachrichten/panorama/id_87373212/beute-bis-heute-verschwunden-diebstahl-von-goldmuenze-dreimal-haftstrafe-ein-freispruch.html"
+  },
+  {
+   "id": "zdf-louvre",
+   "titel": "ZDFheute: Louvre",
+   "url": "https://www.zdfheute.de/panorama/louvre-paris-museum-image-streik-diebstahl-100.html"
+  },
+  {
+   "id": "newstime",
+   "titel": "newstime: Ein Jahr nach dem Louvre-Coup",
+   "url": "https://newstime.joyn.de/themen/panorama/ein-jahr-nach-dem-louvre-coup-die-leere-bleibt-bestehen-203099"
+  },
+  {
+   "id": "webde",
+   "titel": "web.de: Vergleichbare Fälle",
+   "url": "https://web.de/magazine/panorama/dna-spuren-fuehren-festnahmen-louvre-raub-41521498"
+  },
+  {
+   "id": "infranken",
+   "titel": "inFranken: Rückführungsquote",
+   "url": "https://www.infranken.de/welt/paris-spektakulaerer-ueberfall-im-louvre-schmuck-von-napoleon-geraubt-art-6277730"
+  },
+  {
+   "id": "stgb",
+   "titel": "Strafgesetzbuch, Paragraf 249",
+   "url": "https://www.gesetze-im-internet.de/stgb/__249.html"
+  }
+ ]
+}
