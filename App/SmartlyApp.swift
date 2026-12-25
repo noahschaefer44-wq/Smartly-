@@ -90,6 +90,7 @@ enum Ziel: Hashable {
     case bereich(String), kurs(String), thema(String), debatte(String), wochenquiz, wiederholen, sprungspiel, partien
     case katalog(String), eintrag(String, String)
     case artikel(Int), rubrik(Int), marken, rangliste(String), vergleich(Int, Int?), zeitmaschine(Int), mythen, debatten
+    case route(String), routen(String?), deutschland
 }
 
 extension View {
@@ -114,6 +115,9 @@ extension View {
             case let .zeitmaschine(jahr): ZeitmaschineAnsicht(jahr: jahr)
             case .mythen: MythenAnsicht()
             case .debatten: DebattenListe()
+            case let .route(id): RoutenAnsicht(id: id)
+            case let .routen(b): RoutenListe(bereich: b)
+            case .deutschland: DeutschlandAnsicht()
             }
         }
     }
@@ -137,6 +141,8 @@ enum Startwunsch {
         case "mythen": [.mythen]
         case "debatten": [.debatten]
         case "marken": [.marken]
+        case "deutschland": [.deutschland]
+        case "route" where t.count == 2: [.route(t[1])]
         case "rangliste" where t.count == 2: [.rangliste(t[1])]
         case "zeit" where t.count == 2: [.zeitmaschine(Int(t[1]) ?? 1989)]
         default: []

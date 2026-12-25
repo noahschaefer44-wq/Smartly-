@@ -102,6 +102,12 @@ public enum Pruefung {
                 if t > 4_096 { f.append("Debatte \(d.id): zu lang für die lokale KI (\(t) Token)") }
             }
         }
+
+        doppelt(i.routen.map(\.id), "Routen")
+        for r in i.routen where r.orte.count < 2 || r.orte.contains(where: { abs($0.breite) > 90 || abs($0.laenge) > 180 }) { f.append("Route \(r.id): Orte prüfen") }
+        doppelt(i.mythen.map(\.id), "Mythen")
+        let bereiche = Set(i.bereiche.map(\.id))
+        for b in i.mythen.map(\.bereich) + i.routen.map(\.bereich) where !bereiche.contains(b) { f.append("Bereich „\(b)“ fehlt") }
         return f.sorted()
     }
 

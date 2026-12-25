@@ -289,6 +289,8 @@ public struct Inhalte: Sendable {
     /// Vertiefter Text je Thema-id
     public let profi: [String: String]
     public let welt: Weltkarte
+    public let deutschland: Deutschlandkarte
+    public let routen: [Route]
     public let mythen: [Mythos]
     /// Wie die Stimme Namen und Fremdwörter sprechen soll
     public let aussprache: [String: String]
@@ -325,6 +327,8 @@ public struct Inhalte: Sendable {
             begriffe: try datei([String: [Punkt]].self, "fachbegriffe.json"),
             profi: try datei([String: String].self, "profi.json"),
             welt: try datei(Weltkarte.self, "welt.json"),
+            deutschland: try datei(Deutschlandkarte.self, "deutschland.json"),
+            routen: try datei([Route].self, "routen.json"),
             mythen: try datei([Mythos].self, "mythen.json"),
             aussprache: try datei([String: String].self, "aussprache.json"))
     }
@@ -332,7 +336,7 @@ public struct Inhalte: Sendable {
     private init(bereiche: [Bereich], spruenge: [Sprung], vertiefungen: [Vertiefung], seiten: [Seite], debatten: [Debatte], lieder: [Lied],
                  partien: [Partie], europa: Europakarte, motorTeile: [String: String], modelle: [String: Automodell],
                  kataloge: [Katalog], begriffe: [String: [Punkt]], profi: [String: String],
-                 welt: Weltkarte, mythen: [Mythos], aussprache: [String: String]) {
+                 welt: Weltkarte, deutschland: Deutschlandkarte, routen: [Route], mythen: [Mythos], aussprache: [String: String]) {
         self.bereiche = bereiche
         self.spruenge = spruenge
         self.vertiefungen = Dictionary(vertiefungen.map { ($0.id, $0) }) { a, _ in a }
@@ -347,6 +351,8 @@ public struct Inhalte: Sendable {
         self.begriffe = begriffe
         self.profi = profi
         self.welt = welt
+        self.deutschland = deutschland
+        self.routen = routen
         self.mythen = mythen
         self.aussprache = aussprache
         themen = bereiche.flatMap { $0.kurse.flatMap(\.themen) }
@@ -360,7 +366,7 @@ public struct Inhalte: Sendable {
     /// Platzhalter, bis die App die echten Inhalte geladen hat.
     public static let leer = Inhalte(bereiche: [], spruenge: [], vertiefungen: [], seiten: [], debatten: [], lieder: [], partien: [],
                                      europa: .init(breite: 1, hoehe: 1, stand: "", laender: []), motorTeile: [:], modelle: [:], kataloge: [], begriffe: [:], profi: [:],
-                                     welt: .leer, mythen: [], aussprache: [:])
+                                     welt: .leer, deutschland: .leer, routen: [], mythen: [], aussprache: [:])
 
     public func thema(_ id: String) -> Thema? { nachId[id] }
     public func bereich(von id: String) -> Bereich? { ort[id]?.0 }

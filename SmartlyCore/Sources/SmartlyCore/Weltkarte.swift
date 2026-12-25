@@ -56,3 +56,26 @@ public struct Weltkarte: Codable, Sendable {
         return (lon * .pi / 180 * cos(t) / nenner, t * (a1 + a2 * t2 + t6 * (a3 + a4 * t2)))
     }
 }
+
+/// Bundesländer und, wo es sie gibt, Regierungsbezirke. `kontinent` ist hier der Titel der passenden Seite.
+public struct Deutschlandkarte: Codable, Sendable {
+    public let laender: Weltkarte
+    public let bezirke: Weltkarte
+    public static let leer = Deutschlandkarte(laender: .leer, bezirke: .leer)
+}
+
+/// Weg mit Stationen, etwa der Raub der Mona Lisa
+public struct Route: Codable, Identifiable, Hashable, Sendable {
+    public struct Ort: Codable, Hashable, Sendable {
+        public let breite: Double
+        public let laenge: Double
+        public let name: String
+        public let text: String
+    }
+    public let id: String
+    public let bereich: String
+    public let titel: String
+    /// Titel der Seite im Verzeichnis
+    public let artikel: String
+    public let orte: [Ort]
+}

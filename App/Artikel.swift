@@ -24,6 +24,7 @@ struct ArtikelAnsicht: View {
                         ArtikelText(artikel: a, stufe: stufe, vollbild: $vollbild)
                         if !a.steckbrief.isEmpty { steckbrief(a) }
                         if !a.auffaellig.isEmpty, stufe != .profi { Block(titel: "Weiter hinten im Artikel") { Text(a.auffaellig) }.padding(.top, 12) }
+                        if stufe != .einstieg { begriffe(a, archiv) }
                         werkzeuge(k, a)
                         verwandt(a, archiv)
                         herkunft(a, archiv)
@@ -92,6 +93,28 @@ struct ArtikelAnsicht: View {
             Tabelle(punkte: a.steckbrief.prefix(stufe == .einstieg ? 6 : 40).compactMap { $0.count == 2 ? Punkt(titel: $0[0], text: $0[1], thema: nil) : nil })
         }
         .padding(.top, 12)
+    }
+
+    /// Kurze Erklärung zu Begriffen, die im Text vorkommen und eine eigene Seite haben
+    @ViewBuilder private func begriffe(_ a: Artikel, _ archiv: Archiv) -> some View {
+        let b = a.verwandt.map { archiv.koepfe[$0] }.filter { $0.unten.count > 8 }.prefix(6)
+        if b.count > 1 {
+            Block(titel: "Begriffe aus dem Text") {
+                VStack(spacing: 0) {
+                    ForEach(b) { k in
+                        NavigationLink(value: Ziel.artikel(k.nr)) {
+                            VStack(alignment: .leading, spacing: 2) {
+                                Text(k.titel).font(.saira(.body, fett: true))
+                                Text(k.unten).foregroundStyle(Farbe.leise)
+                            }
+                            .multilineTextAlignment(.leading).frame(maxWidth: .infinity, minHeight: 44, alignment: .leading).padding(.vertical, 7).contentShape(.rect)
+                        }
+                        Divider()
+                    }
+                }
+            }
+            .padding(.top, 12)
+        }
     }
 
     @ViewBuilder private func werkzeuge(_ k: Seitenkopf, _ a: Artikel) -> some View {

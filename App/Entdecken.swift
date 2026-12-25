@@ -166,6 +166,13 @@ struct BereichAnsicht: View {
                         }
                         .padding(.top, 32)
                     }
+                    VStack(spacing: 0) {
+                        if inhalte.routen.contains(where: { $0.bereich == id }) {
+                            NavigationLink(value: Ziel.routen(id)) { Zeile(titel: "Routen auf der Karte", unten: inhalte.routen.filter { $0.bereich == id }.prefix(2).map(\.titel).joined(separator: ", ")) }
+                        }
+                        if id == "deutschland" { NavigationLink(value: Ziel.deutschland) { Zeile(titel: "Karte", unten: "Bundesländer und Regierungsbezirke") } }
+                    }
+                    .padding(.top, 16)
                     VStack(spacing: 32) { ArchivImBereich(bereich: id) }.padding(.top, 32).padding(.bottom, 24)
                 }
                 .padding(.horizontal, 24)

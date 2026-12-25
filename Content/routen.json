@@ -1,0 +1,632 @@
+[
+ {
+  "id": "mona-lisa",
+  "bereich": "krimi",
+  "titel": "Der Raub der Mona Lisa",
+  "artikel": "Mona Lisa",
+  "orte": [
+   {
+    "breite": 48.861,
+    "laenge": 2.336,
+    "name": "Paris, Louvre",
+    "text": "21. August 1911: Vincenzo Peruggia versteckt sich über Nacht im Louvre, hängt das Bild ab und geht hinaus. Es fällt erst am nächsten Tag auf."
+   },
+   {
+    "breite": 48.872,
+    "laenge": 2.372,
+    "name": "Paris, sein Zimmer",
+    "text": "Mehr als zwei Jahre liegt das berühmteste Bild der Welt in einem Koffer mit doppeltem Boden. Die Polizei verhört ihn sogar und merkt nichts."
+   },
+   {
+    "breite": 43.772,
+    "laenge": 11.25,
+    "name": "Florenz",
+    "text": "Dezember 1913: Er bietet es dem Händler Alfredo Geri an. Der lässt die Echtheit prüfen und ruft die Polizei."
+   },
+   {
+    "breite": 41.903,
+    "laenge": 12.466,
+    "name": "Rom",
+    "text": "Vor der Rückgabe reist das Bild als Star durch Italien."
+   },
+   {
+    "breite": 48.861,
+    "laenge": 2.336,
+    "name": "Zurück in Paris",
+    "text": "Januar 1914. Jetzt kennt es wirklich jeder."
+   }
+  ]
+ },
+ {
+  "id": "gladbeck",
+  "bereich": "krimi",
+  "titel": "Die Geiselnahme von Gladbeck",
+  "artikel": "Geiselnahme von Gladbeck",
+  "orte": [
+   {
+    "breite": 51.571,
+    "laenge": 6.987,
+    "name": "Gladbeck",
+    "text": "16. August 1988: Rösner und Degowski überfallen eine Bank und nehmen zwei Geiseln."
+   },
+   {
+    "breite": 53.079,
+    "laenge": 8.801,
+    "name": "Bremen",
+    "text": "17. August: Sie kapern einen Linienbus mit über 30 Menschen. Reporter führen Interviews mit den Tätern."
+   },
+   {
+    "breite": 53.113,
+    "laenge": 9.3,
+    "name": "Grundbergsee",
+    "text": "An der Raststätte nimmt die Polizei die Freundin fest. Degowski erschießt den 14-jährigen Emanuele De Giorgi."
+   },
+   {
+    "breite": 52.303,
+    "laenge": 7.04,
+    "name": "Grenze bei Bad Bentheim",
+    "text": "Der Bus fährt in die Niederlande. Dort bekommen die Täter ein Fluchtauto."
+   },
+   {
+    "breite": 50.938,
+    "laenge": 6.957,
+    "name": "Köln",
+    "text": "18. August: Das Auto steht in der Fußgängerzone, umringt von Journalisten."
+   },
+   {
+    "breite": 50.66,
+    "laenge": 7.26,
+    "name": "A3 bei Bad Honnef",
+    "text": "Die Polizei stürmt. Die Geisel Silke Bischoff stirbt durch eine Kugel Rösners."
+   }
+  ]
+ },
+ {
+  "id": "eichmann",
+  "bereich": "krimi",
+  "titel": "Die Entführung Adolf Eichmanns",
+  "artikel": "Adolf Eichmann",
+  "orte": [
+   {
+    "breite": 48.208,
+    "laenge": 16.373,
+    "name": "Wien",
+    "text": "Hier organisierte er ab 1938 die Vertreibung der Juden, später von Berlin aus die Transporte in den Tod."
+   },
+   {
+    "breite": 44.405,
+    "laenge": 8.946,
+    "name": "Genua",
+    "text": "1950 geht er mit Papieren auf den Namen Ricardo Klement an Bord."
+   },
+   {
+    "breite": -34.603,
+    "laenge": -58.381,
+    "name": "Buenos Aires",
+    "text": "11. Mai 1960: Agenten des Mossad greifen ihn an der Bushaltestelle und fliegen ihn betäubt in der Uniform einer Fluglinie aus."
+   },
+   {
+    "breite": 31.778,
+    "laenge": 35.235,
+    "name": "Jerusalem",
+    "text": "Prozess 1961, Hinrichtung 1962. Hannah Arendt schreibt darüber „Die Banalität des Bösen“."
+   }
+  ]
+ },
+ {
+  "id": "mh370",
+  "bereich": "katastrophen",
+  "titel": "Das Verschwinden von MH370",
+  "artikel": "Malaysia-Airlines-Flug 370",
+  "orte": [
+   {
+    "breite": 2.745,
+    "laenge": 101.71,
+    "name": "Kuala Lumpur",
+    "text": "8. März 2014, 0:42 Uhr: Start nach Peking mit 239 Menschen."
+   },
+   {
+    "breite": 6.93,
+    "laenge": 103.58,
+    "name": "Letzter Funkspruch",
+    "text": "„Good night, Malaysian three seven zero.“ Kurz darauf geht der Transponder aus."
+   },
+   {
+    "breite": 5.35,
+    "laenge": 100.3,
+    "name": "Penang",
+    "text": "Das Militärradar sieht die Maschine umdrehen und quer über Malaysia zurückfliegen."
+   },
+   {
+    "breite": 6.6,
+    "laenge": 96.3,
+    "name": "Andamanensee",
+    "text": "Danach nur noch stündliche Signale an einen Satelliten."
+   },
+   {
+    "breite": -35.6,
+    "laenge": 92.8,
+    "name": "Südlicher Indischer Ozean",
+    "text": "Ungefähr hier endet die berechnete Spur, wahrscheinlich ohne Treibstoff."
+   },
+   {
+    "breite": -20.9,
+    "laenge": 55.6,
+    "name": "La Réunion",
+    "text": "2015 wird ein Teil der Tragfläche angespült. Das Wrack ist bis heute nicht gefunden."
+   }
+  ]
+ },
+ {
+  "id": "titanic",
+  "bereich": "katastrophen",
+  "titel": "Die Fahrt der Titanic",
+  "artikel": "Titanic (Schiff)",
+  "orte": [
+   {
+    "breite": 50.9,
+    "laenge": -1.404,
+    "name": "Southampton",
+    "text": "10. April 1912, Mittag: Abfahrt. Fast stößt sie mit einem anderen Schiff zusammen."
+   },
+   {
+    "breite": 49.647,
+    "laenge": -1.622,
+    "name": "Cherbourg",
+    "text": "Hier steigen die Reichsten zu, unter ihnen John Jacob Astor."
+   },
+   {
+    "breite": 51.85,
+    "laenge": -8.294,
+    "name": "Queenstown, Irland",
+    "text": "11. April: letzter Halt. Der Priester Francis Browne steigt aus, seine Fotos sind heute berühmt."
+   },
+   {
+    "breite": 41.726,
+    "laenge": -49.948,
+    "name": "Der Eisberg",
+    "text": "14. April, 23:40 Uhr. Gesunken um 2:20 Uhr. Das Wrack liegt in 3.800 Metern Tiefe."
+   },
+   {
+    "breite": 40.713,
+    "laenge": -74.006,
+    "name": "New York",
+    "text": "Hier kommt nur die Carpathia an, mit rund 700 Überlebenden."
+   }
+  ]
+ },
+ {
+  "id": "kolumbus",
+  "bereich": "geschichte",
+  "titel": "Die erste Reise des Kolumbus",
+  "artikel": "Christoph Kolumbus",
+  "orte": [
+   {
+    "breite": 37.231,
+    "laenge": -6.893,
+    "name": "Palos de la Frontera",
+    "text": "3. August 1492: drei Schiffe, rund 90 Mann."
+   },
+   {
+    "breite": 28.1,
+    "laenge": -17.11,
+    "name": "La Gomera",
+    "text": "Reparaturen und Vorräte, danach nur noch Ozean."
+   },
+   {
+    "breite": 24.05,
+    "laenge": -74.5,
+    "name": "Bahamas",
+    "text": "12. Oktober: Land. Er nennt die Insel San Salvador und glaubt, vor Asien zu sein."
+   },
+   {
+    "breite": 21.1,
+    "laenge": -76.1,
+    "name": "Kuba",
+    "text": "Er hält Kuba für China und schickt Gesandte mit einem Brief an den Kaiser los."
+   },
+   {
+    "breite": 19.76,
+    "laenge": -72.2,
+    "name": "Hispaniola",
+    "text": "An Weihnachten läuft die Santa Maria auf Grund. Aus dem Holz wird die erste Siedlung."
+   },
+   {
+    "breite": 37.231,
+    "laenge": -6.893,
+    "name": "Zurück in Palos",
+    "text": "15. März 1493. Er brachte entführte Einheimische mit. Was folgte, kostete Millionen das Leben."
+   }
+  ]
+ },
+ {
+  "id": "magellan",
+  "bereich": "geschichte",
+  "titel": "Einmal um die Welt mit Magellan",
+  "artikel": "Ferdinand Magellan",
+  "orte": [
+   {
+    "breite": 37.389,
+    "laenge": -5.984,
+    "name": "Sevilla",
+    "text": "1519 brechen fünf Schiffe mit rund 240 Mann auf."
+   },
+   {
+    "breite": -22.907,
+    "laenge": -43.173,
+    "name": "Bucht von Rio",
+    "text": "Pause an der brasilianischen Küste."
+   },
+   {
+    "breite": -49.31,
+    "laenge": -67.73,
+    "name": "Puerto San Julián",
+    "text": "Überwintern und eine Meuterei. Magellan lässt einen Kapitän hinrichten und einen aussetzen."
+   },
+   {
+    "breite": -53.5,
+    "laenge": -70.9,
+    "name": "Magellanstraße",
+    "text": "38 Tage durch ein Labyrinth aus Fjorden. Dann ein so ruhiges Meer, dass er es Pazifik nennt."
+   },
+   {
+    "breite": 13.44,
+    "laenge": 144.79,
+    "name": "Guam",
+    "text": "Nach 99 Tagen ohne frisches Essen. Sie haben Leder und Ratten gegessen."
+   },
+   {
+    "breite": 10.31,
+    "laenge": 124.01,
+    "name": "Mactan, Philippinen",
+    "text": "27. April 1521: Magellan stirbt im Kampf."
+   },
+   {
+    "breite": -34.36,
+    "laenge": 18.47,
+    "name": "Kap der Guten Hoffnung",
+    "text": "Juan Sebastián Elcano führt das letzte Schiff nach Hause."
+   },
+   {
+    "breite": 37.389,
+    "laenge": -5.984,
+    "name": "Sevilla",
+    "text": "September 1522: 18 Mann kommen an. Das Tagebuch ist einen Tag zurück, die Datumsgrenze kannte noch keiner."
+   }
+  ]
+ },
+ {
+  "id": "napoleon",
+  "bereich": "geschichte",
+  "titel": "Napoleons Russlandfeldzug",
+  "artikel": "Russlandfeldzug 1812",
+  "orte": [
+   {
+    "breite": 54.9,
+    "laenge": 23.9,
+    "name": "Memel bei Kaunas",
+    "text": "24. Juni 1812: Mehrere Hunderttausend Soldaten überqueren den Fluss, ein großer Teil davon Deutsche."
+   },
+   {
+    "breite": 54.687,
+    "laenge": 25.28,
+    "name": "Vilnius",
+    "text": "Schon hier sterben Tausende Pferde und Männer an Hunger und Krankheit, bei Sommerhitze."
+   },
+   {
+    "breite": 54.783,
+    "laenge": 32.045,
+    "name": "Smolensk",
+    "text": "August: Die Stadt brennt, die Russen ziehen sich weiter zurück."
+   },
+   {
+    "breite": 55.52,
+    "laenge": 35.82,
+    "name": "Borodino",
+    "text": "7. September: rund 70.000 Tote und Verwundete an einem Tag."
+   },
+   {
+    "breite": 55.756,
+    "laenge": 37.617,
+    "name": "Moskau",
+    "text": "Die Stadt ist leer und steht in Flammen. Fünf Wochen wartet Napoleon auf ein Friedensangebot."
+   },
+   {
+    "breite": 54.32,
+    "laenge": 28.35,
+    "name": "Beresina",
+    "text": "Ende November: Pioniere bauen Brücken im Eiswasser. Zehntausende kommen nicht hinüber."
+   },
+   {
+    "breite": 54.9,
+    "laenge": 23.9,
+    "name": "Zurück am Memel",
+    "text": "Im Dezember sind nur noch einige Zehntausend übrig."
+   }
+  ]
+ },
+ {
+  "id": "hannibal",
+  "bereich": "geschichte",
+  "titel": "Hannibal zieht über die Alpen",
+  "artikel": "Hannibal",
+  "orte": [
+   {
+    "breite": 37.605,
+    "laenge": -0.991,
+    "name": "Cartagena",
+    "text": "218 v. Chr. bricht er mit Zehntausenden Soldaten und 37 Elefanten auf."
+   },
+   {
+    "breite": 43.95,
+    "laenge": 4.8,
+    "name": "Rhone",
+    "text": "Die Elefanten werden auf Flößen mit Erde darauf übergesetzt."
+   },
+   {
+    "breite": 44.7,
+    "laenge": 6.95,
+    "name": "Alpen",
+    "text": "Rund zwei Wochen über Schnee und Geröll. Welcher Pass es war, ist bis heute umstritten."
+   },
+   {
+    "breite": 45.05,
+    "laenge": 9.7,
+    "name": "Trebia",
+    "text": "Erster großer Sieg in Italien."
+   },
+   {
+    "breite": 43.2,
+    "laenge": 12.1,
+    "name": "Trasimenischer See",
+    "text": "Eine ganze römische Armee läuft im Nebel in einen Hinterhalt."
+   },
+   {
+    "breite": 41.306,
+    "laenge": 16.132,
+    "name": "Cannae",
+    "text": "216 v. Chr.: Umfassung von allen Seiten. Generäle studieren die Schlacht bis heute."
+   },
+   {
+    "breite": 36.3,
+    "laenge": 9.45,
+    "name": "Zama",
+    "text": "202 v. Chr. verliert er in Afrika gegen Scipio."
+   }
+  ]
+ },
+ {
+  "id": "barbarossa",
+  "bereich": "geschichte",
+  "titel": "Der Weg nach Stalingrad",
+  "artikel": "Schlacht von Stalingrad",
+  "orte": [
+   {
+    "breite": 50.05,
+    "laenge": 36.23,
+    "name": "Charkow",
+    "text": "Sommer 1942: Die Wehrmacht greift im Süden an, Ziel ist das Öl im Kaukasus."
+   },
+   {
+    "breite": 48.708,
+    "laenge": 44.513,
+    "name": "Stalingrad",
+    "text": "Ab August Kampf um jedes Haus. Ein neu angekommener sowjetischer Soldat soll zeitweise im Schnitt nur einen Tag überlebt haben."
+   },
+   {
+    "breite": 48.683,
+    "laenge": 43.5,
+    "name": "Kalatsch am Don",
+    "text": "23. November: Die Zange schließt sich, rund 300.000 Mann sitzen im Kessel."
+   },
+   {
+    "breite": 47.6,
+    "laenge": 43.15,
+    "name": "Kotelnikowo",
+    "text": "Der Entsatzversuch bleibt 50 Kilometer vor dem Kessel stecken."
+   },
+   {
+    "breite": 48.708,
+    "laenge": 44.513,
+    "name": "Kapitulation",
+    "text": "2. Februar 1943. Von rund 100.000 Gefangenen kehrten etwa 6.000 zurück, die letzten 1955."
+   }
+  ]
+ },
+ {
+  "id": "germanwings",
+  "bereich": "katastrophen",
+  "titel": "Germanwings 9525",
+  "artikel": "Germanwings-Flug 9525",
+  "orte": [
+   {
+    "breite": 41.297,
+    "laenge": 2.078,
+    "name": "Barcelona",
+    "text": "24. März 2015, 10:01 Uhr: Start nach Düsseldorf."
+   },
+   {
+    "breite": 43.1,
+    "laenge": 5.7,
+    "name": "Vor Toulon",
+    "text": "Der Kapitän verlässt das Cockpit. Der Copilot verriegelt die Tür und stellt 100 Fuß als Höhe ein."
+   },
+   {
+    "breite": 44.28,
+    "laenge": 6.439,
+    "name": "Prads-Haute-Bléone",
+    "text": "10:41 Uhr: Aufprall in den Alpen. 150 Menschen sterben."
+   }
+  ]
+ },
+ {
+  "id": "bonnie-clyde",
+  "bereich": "krimi",
+  "titel": "Bonnie und Clyde",
+  "artikel": "Bonnie und Clyde",
+  "orte": [
+   {
+    "breite": 32.777,
+    "laenge": -96.797,
+    "name": "Dallas",
+    "text": "1930 lernen sie sich kennen, er muss kurz danach ins Gefängnis."
+   },
+   {
+    "breite": 37.084,
+    "laenge": -94.513,
+    "name": "Joplin, Missouri",
+    "text": "April 1933: Bei einer Schießerei lassen sie eine Kamera zurück. Die Fotos machen sie berühmt."
+   },
+   {
+    "breite": 41.48,
+    "laenge": -94.33,
+    "name": "Dexter, Iowa",
+    "text": "Juli 1933: Sein Bruder Buck wird tödlich verletzt."
+   },
+   {
+    "breite": 30.95,
+    "laenge": -95.55,
+    "name": "Eastham Prison, Texas",
+    "text": "Januar 1934: Clyde befreit Gefangene aus dem Lager, in dem er selbst misshandelt wurde."
+   },
+   {
+    "breite": 32.44,
+    "laenge": -93.09,
+    "name": "Bienville Parish, Louisiana",
+    "text": "23. Mai 1934: Sechs Polizisten feuern aus dem Hinterhalt über hundert Kugeln ab."
+   }
+  ]
+ },
+ {
+  "id": "marco-polo",
+  "bereich": "geschichte",
+  "titel": "Marco Polo nach China",
+  "artikel": "Marco Polo",
+  "orte": [
+   {
+    "breite": 45.44,
+    "laenge": 12.315,
+    "name": "Venedig",
+    "text": "1271 reist er mit 17 mit Vater und Onkel los."
+   },
+   {
+    "breite": 27.18,
+    "laenge": 56.28,
+    "name": "Hormus",
+    "text": "Sie trauen den Schiffen dort nicht und nehmen den Landweg."
+   },
+   {
+    "breite": 37.1,
+    "laenge": 79.93,
+    "name": "Hotan",
+    "text": "An der Seidenstraße, südlich der Wüste Taklamakan."
+   },
+   {
+    "breite": 42.36,
+    "laenge": 116.18,
+    "name": "Shangdu",
+    "text": "Sommerpalast des Kublai Khan, auf Englisch „Xanadu“."
+   },
+   {
+    "breite": 39.904,
+    "laenge": 116.407,
+    "name": "Peking",
+    "text": "Rund 17 Jahre bleibt er im Dienst des Khans."
+   },
+   {
+    "breite": 24.87,
+    "laenge": 118.68,
+    "name": "Quanzhou",
+    "text": "1292 geht es per Schiff zurück."
+   },
+   {
+    "breite": 45.44,
+    "laenge": 12.315,
+    "name": "Venedig",
+    "text": "1295. Das Buch entsteht im Gefängnis in Genua. Einige Historiker zweifeln, ob er je dort war, die meisten glauben ihm."
+   }
+  ]
+ },
+ {
+  "id": "seidenstrasse",
+  "bereich": "geschichte",
+  "titel": "Der Weg der Pest nach Europa",
+  "artikel": "Schwarzer Tod",
+  "orte": [
+   {
+    "breite": 42.43,
+    "laenge": 76.9,
+    "name": "Yssykköl, Kirgisistan",
+    "text": "1338/39: Grabsteine nennen die Pest. Alte DNA von 2022 bestätigt den Ursprung hier."
+   },
+   {
+    "breite": 45.03,
+    "laenge": 35.38,
+    "name": "Kaffa auf der Krim",
+    "text": "1346 belagern Mongolen die Stadt. Laut einem Bericht schleudern sie Pesttote über die Mauer."
+   },
+   {
+    "breite": 41.01,
+    "laenge": 28.978,
+    "name": "Konstantinopel",
+    "text": "1347 auf Handelsschiffen angekommen."
+   },
+   {
+    "breite": 38.19,
+    "laenge": 15.55,
+    "name": "Messina",
+    "text": "Oktober 1347: Genueser Schiffe bringen Kranke nach Sizilien."
+   },
+   {
+    "breite": 43.296,
+    "laenge": 5.37,
+    "name": "Marseille",
+    "text": "Winter 1347/48."
+   },
+   {
+    "breite": 51.507,
+    "laenge": -0.128,
+    "name": "London",
+    "text": "Herbst 1348."
+   },
+   {
+    "breite": 60.39,
+    "laenge": 5.32,
+    "name": "Bergen",
+    "text": "1349. In wenigen Jahren stirbt etwa ein Drittel Europas."
+   }
+  ]
+ },
+ {
+  "id": "bin-laden",
+  "bereich": "krimi",
+  "titel": "Die Jagd auf Osama bin Laden",
+  "artikel": "Osama bin Laden",
+  "orte": [
+   {
+    "breite": 24.71,
+    "laenge": 46.675,
+    "name": "Riad",
+    "text": "1957 in eine sehr reiche Bauunternehmerfamilie geboren."
+   },
+   {
+    "breite": 15.5,
+    "laenge": 32.56,
+    "name": "Khartum",
+    "text": "1992 bis 1996 im Sudan."
+   },
+   {
+    "breite": 34.1,
+    "laenge": 70.2,
+    "name": "Tora Bora",
+    "text": "Dezember 2001: Er entkommt US-Truppen in den Bergen."
+   },
+   {
+    "breite": 34.169,
+    "laenge": 73.242,
+    "name": "Abbottabad",
+    "text": "2. Mai 2011: Navy Seals erschießen ihn in einem Haus nahe einer Militärakademie. Die Spur führte über seinen Boten."
+   }
+  ]
+ }
+]

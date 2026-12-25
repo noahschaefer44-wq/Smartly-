@@ -30,7 +30,11 @@ struct KartenAnsicht: View {
             .background(.white)
             .navigationTitle("Karte").navigationBarTitleDisplayMode(.inline)
             .toolbar {
-                Button("Zeitmaschine", systemImage: "clock.arrow.circlepath") { pfad.append(.zeitmaschine(1989)) }
+                Menu("Mehr Karten", systemImage: "map") {
+                    Button("Routen", systemImage: "point.topleft.down.to.point.bottomright.curvepath") { pfad.append(.routen(nil)) }
+                    Button("Deutschland", systemImage: "square.grid.3x3") { pfad.append(.deutschland) }
+                    Button("Zeitmaschine", systemImage: "clock.arrow.circlepath") { pfad.append(.zeitmaschine(1989)) }
+                }
             }
             .mitZielen()
             .task(id: archiv == nil) { if auswahl == nil, let l = UserDefaults.standard.string(forKey: "land") { auswahl = inhalte.welt.laender.first { $0.id == l } } }

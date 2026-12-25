@@ -162,7 +162,7 @@ public struct Abzeichen: Identifiable, Hashable, Sendable {
             .init(id: "spruenge", titel: "50 Denksprünge", ziel: 50, stand: s.spruenge, slimely: "weltall"),
             .init(id: "debatten", titel: "Fünf Debatten", ziel: 5, stand: s.debattiert.count, slimely: "reden"),
             .init(id: "spiel", titel: "Zehnmal ans Ziel gesprungen", ziel: 10, stand: s.spieleGewonnen, slimely: "s03"),
-        ] + i.bereiche.map { b in
+        ] + i.bereiche.filter { !$0.kurse.isEmpty }.map { b in
             let t = b.kurse.flatMap(\.themen)
             return .init(id: b.id, titel: b.titel, ziel: t.count, stand: s.geschafft(t), slimely: b.slimely)
         }
