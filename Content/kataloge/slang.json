@@ -1,0 +1,82 @@
+{
+ "id": "slang",
+ "bereich": "sprache",
+ "titel": "Slang und Jugendsprache",
+ "slimely": "menschen",
+ "gruppen": [
+  {
+   "titel": "Englisch aus dem Netz",
+   "eintraege": [
+    {
+     "id": "rizz",
+     "titel": "Rizz",
+     "unten": "Wort des Jahres 2023 in Oxford",
+     "text": "Jemanden rumkriegen können, von „charisma“. Als Verb: to rizz someone up.",
+     "profi": "Bekannt durch den Streamer Kai Cenat. Unspoken rizz heißt: überzeugt, ohne etwas zu sagen.",
+     "wiki": "Jugendsprache"
+    },
+    {
+     "id": "based-und-cringe",
+     "titel": "Based und cringe",
+     "unten": "Zu sich stehen oder fremdschämen",
+     "text": "Based sagt man zu jemandem, der seine Meinung vertritt, egal was andere denken. Das Gegenteil ist cringe.",
+     "profi": "Based kam über den Rapper Lil B aus dem Drogenslang, er drehte die Bedeutung ins Positive. Cringe war 2021 deutsches Jugendwort des Jahres.",
+     "wiki": "Jugendwort des Jahres (Deutschland)"
+    },
+    {
+     "id": "no-cap",
+     "titel": "No cap",
+     "unten": "Kein Witz",
+     "text": "Cap ist eine Lüge, no cap heißt „ehrlich“.",
+     "profi": "Stammt aus dem Slang schwarzer Amerikaner im Süden. Vieles, was als TikTok-Sprache gilt, kommt aus dem African American Vernacular English und ist deutlich älter.",
+     "wiki": "African American Vernacular English"
+    },
+    {
+     "id": "brainrot",
+     "titel": "Brainrot",
+     "unten": "Oxford-Wort des Jahres 2024",
+     "text": "Das Gefühl, nach stundenlangem Scrollen im Kopf Matsch zu haben, und die Videos, die das auslösen.",
+     "profi": "Der Begriff steht schon 1854 in „Walden“ von Henry David Thoreau.",
+     "wiki": "Brainrot"
+    },
+    {
+     "id": "npc-und-main-character",
+     "titel": "NPC und Main Character",
+     "unten": "Wer spielt die Hauptrolle?",
+     "text": "NPC sind Computerfiguren mit drei Sätzen. Im Netz: jemand ohne eigene Meinung. Main Character ist, wer sich wie die Hauptfigur benimmt.",
+     "profi": "Als Schimpfwort wurde NPC ab 2018 in politischen Memes benutzt.",
+     "wiki": "Nicht-Spieler-Charakter"
+    }
+   ]
+  },
+  {
+   "titel": "Deutsche Jugendsprache",
+   "eintraege": [
+    {
+     "id": "digga",
+     "titel": "Digga",
+     "unten": "Vom Hafen in den Rap",
+     "text": "Aus dem Hamburger „Dicker“, Freund. In den Neunzigern durch Hip-Hop im ganzen Land.",
+     "profi": "Es passt am Anfang, in der Mitte und am Ende von jedem Satz.",
+     "wiki": "Jugendsprache"
+    },
+    {
+     "id": "wallah-yallah-habibi",
+     "titel": "Wallah, Yallah, Habibi",
+     "unten": "Arabisch im deutschen Alltag",
+     "text": "Wallah: ich schwöre bei Gott. Yallah: los jetzt. Habibi: mein Schatz, auch unter Freunden.",
+     "profi": "Dazu kommt Türkisch: Lan (Alter), Babo (Chef), Çüş (krass). Sprachforscher nennen das Kiezdeutsch und halten es für einen neuen Dialekt, Kritiker für schlechtes Deutsch.",
+     "wiki": "Kiezdeutsch"
+    },
+    {
+     "id": "falsche-englische-woerter",
+     "titel": "Falsche englische Wörter",
+     "unten": "Handy, Beamer, Home Office",
+     "text": "Handy gibt es im Englischen nur als „praktisch“. Ein Beamer ist ein BMW. Home Office ist das britische Innenministerium.",
+     "profi": "Umgekehrt nahm Englisch deutsche Wörter auf: Kindergarten, Schadenfreude, Angst, Doppelgänger, Wanderlust.",
+     "wiki": "Scheinanglizismus"
+    }
+   ]
+  }
+ ]
+}

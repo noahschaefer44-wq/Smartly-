@@ -1,0 +1,95 @@
+{
+ "id": "saetze",
+ "bereich": "sprache",
+ "titel": "Sätze für den Süden",
+ "slimely": "genuss",
+ "gruppen": [
+  {
+   "titel": "Italienisch",
+   "eintraege": [
+    {
+     "id": "begruessen-auf-italienisch",
+     "titel": "Begrüßen auf Italienisch",
+     "unten": "Ciao, salve, buongiorno",
+     "text": "Ciao nur unter Freunden, salve geht fast immer, buongiorno bis zum Nachmittag, danach buonasera.",
+     "profi": "Danke: grazie (grátsie). Bitte: prego als Antwort, per favore beim Fragen. Wie geht’s: Come stai? Gut: Bene.",
+     "wiki": "Italienische Sprache"
+    },
+    {
+     "id": "bestellen-auf-italienisch",
+     "titel": "Bestellen auf Italienisch",
+     "unten": "Vorrei un caffè",
+     "text": "„Vorrei …“ ist höflich: ich hätte gern. „Il conto, per favore“ ist die Rechnung. „Un caffè“ ist immer ein Espresso.",
+     "profi": "Cappuccino nach 11 Uhr verrät den Touristen, schlimm ist es nicht. „Coperto“ auf der Rechnung ist das Gedeck, kein Trinkgeld.",
+     "wiki": "Italienische Küche"
+    },
+    {
+     "id": "aussprache-italienisch",
+     "titel": "Aussprache Italienisch",
+     "unten": "c und g kippen",
+     "text": "Vor e und i: ci ist tschi, gi ist dschi. Mit h dazwischen hart: chi ist ki, spaghetti. Gn ist nj, gli ist lji.",
+     "profi": "Bruschetta heißt also bruskétta, Gnocchi njókki, Tagliatelle taljatélle. Doppelte Konsonanten spricht man wirklich länger: penne sind Nudeln, pene ist der Penis.",
+     "wiki": "Aussprache der italienischen Sprache"
+    }
+   ]
+  },
+  {
+   "titel": "Spanisch",
+   "eintraege": [
+    {
+     "id": "begruessen-auf-spanisch",
+     "titel": "Begrüßen auf Spanisch",
+     "unten": "Hola, ¿qué tal?",
+     "text": "Hola passt immer. Das h ist stumm. Danke: gracias, bitte: por favor, gern geschehen: de nada.",
+     "profi": "¿Qué tal? heißt „Wie läuft’s?“, die Antwort ist fast immer bien. In Spanien klingt c vor e und i wie englisches th, in Südamerika wie s.",
+     "wiki": "Spanische Sprache"
+    },
+    {
+     "id": "bestellen-auf-spanisch",
+     "titel": "Bestellen auf Spanisch",
+     "unten": "Una caña, por favor",
+     "text": "Eine caña ist ein kleines Bier. „La cuenta, por favor“ ist die Rechnung, „para mí …“ heißt „für mich …“.",
+     "profi": "„Quisiera“ ist höflicher als „quiero“. Tapas heißen nach dem Deckel: Man legte früher angeblich Brot oder Schinken auf das Glas, gegen Fliegen.",
+     "wiki": "Tapas"
+    },
+    {
+     "id": "aussprache-spanisch",
+     "titel": "Aussprache Spanisch",
+     "unten": "ll, ñ, j, rr",
+     "text": "ll klingt wie j, ñ wie nj, j wie das ch in „ach“. Rr wird gerollt: perro ist der Hund, pero heißt aber.",
+     "profi": "Paella heißt also pa-éja. V und b klingen gleich, deshalb verschreiben sich auch Spanier.",
+     "wiki": "Aussprache der spanischen Sprache"
+    }
+   ]
+  },
+  {
+   "titel": "Französisch",
+   "eintraege": [
+    {
+     "id": "begruessen-auf-franzoesisch",
+     "titel": "Begrüßen auf Französisch",
+     "unten": "Ohne Bonjour geht nichts",
+     "text": "Wer einen Laden betritt, sagt zuerst Bonjour. Direkt zu fragen gilt als unhöflich.",
+     "profi": "Danke: merci. Bitte: s’il vous plaît (sil wu plä). Entschuldigung: pardon oder excusez-moi. Wie geht’s: Ça va? (sa wa), die Antwort ist auch Ça va.",
+     "wiki": "Französische Sprache"
+    },
+    {
+     "id": "bestellen-auf-franzoesisch",
+     "titel": "Bestellen auf Französisch",
+     "unten": "Je voudrais …",
+     "text": "„Je voudrais un café“ (schö wudrä): ich hätte gern einen Kaffee. „L’addition, s’il vous plaît“ ist die Rechnung. „Une carafe d’eau“ ist Leitungswasser und kostenlos.",
+     "profi": "„Garçon“ ruft man heute nicht mehr. Menü heißt festes Menü, die Speisekarte ist la carte.",
+     "wiki": "Französische Küche"
+    },
+    {
+     "id": "aussprache-franzoesisch",
+     "titel": "Aussprache Französisch",
+     "unten": "Hinten wird gespart",
+     "text": "Konsonanten am Ende sind meist stumm: Paris ist Pari, Renault ist Reno. Vor einem Vokal tauchen sie wieder auf: les amis ist lesami.",
+     "profi": "Hermès spricht man Ärmäs mit s, Moët mit t, Croissant kroassã. Peugeot ist Pöscho, Citroën Sitroän.",
+     "wiki": "Französische Phonologie"
+    }
+   ]
+  }
+ ]
+}

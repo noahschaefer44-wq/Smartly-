@@ -1,0 +1,82 @@
+{
+ "id": "schwaebisch",
+ "bereich": "sprache",
+ "titel": "Schwäbisch und Augsburgerisch",
+ "slimely": "geld",
+ "gruppen": [
+  {
+   "titel": "Schwäbisch",
+   "eintraege": [
+    {
+     "id": "was-schwaebisch-ist",
+     "titel": "Was Schwäbisch ist",
+     "unten": "Ein alemannischer Dialekt",
+     "text": "Gesprochen von der Schwäbischen Alb bis zum Lech, also auch in Bayerisch-Schwaben mit Augsburg. Verwandt mit Schweizerdeutsch, nicht mit Bairisch.",
+     "profi": "Kennzeichen: sch vor t und p mitten im Wort (fescht, Kaschper), Verkleinerung mit -le, und „mir“ statt „wir“. „Mir könnet alles. Außer Hochdeutsch“ war von 1999 bis 2021 der Werbespruch von Baden-Württemberg.",
+     "wiki": "Schwäbisch"
+    },
+    {
+     "id": "heben-laufen-springen",
+     "titel": "Heben, laufen, springen",
+     "unten": "Falsche Freunde",
+     "text": "Heben heißt halten („Heb mol!“), laufen heißt gehen, springen heißt rennen, schaffen heißt arbeiten.",
+     "profi": "Zum „lupfen“ sagt der Schwabe, wenn er wirklich hochheben meint. Ein Teppich ist eine Wolldecke, eine Bühne der Dachboden, und mit dem Fuß meint er das ganze Bein.",
+     "wiki": "Schwäbisch"
+    },
+    {
+     "id": "muggaseggele",
+     "titel": "Muggaseggele",
+     "unten": "Kleinste Maßeinheit",
+     "text": "Wörtlich der Geschlechtsteil einer Stubenfliege. „A Muggaseggele weiter links“ heißt: fast gar nichts.",
+     "profi": "2009 wählten Leser der Stuttgarter Nachrichten es zum schönsten schwäbischen Wort.",
+     "wiki": "Muggeseggele"
+    },
+    {
+     "id": "no-nix-narrets",
+     "titel": "No nix narrets",
+     "unten": "Bloß keine Hektik",
+     "text": "Schwäbische Lebensweisheit: Nur nichts Verrücktes. Verwandt: „Net gschimpft isch gnuag globt“, nicht geschimpft ist Lob genug.",
+     "profi": "Das Sparsame hat Geschichte: Durch Realteilung wurden die Höfe bei jedem Erben kleiner. Wer überleben wollte, brauchte ein Handwerk nebenbei. Daraus wurden viele Firmen.",
+     "wiki": "Schwaben"
+    }
+   ]
+  },
+  {
+   "titel": "Augsburg",
+   "eintraege": [
+    {
+     "id": "augsburgerisch",
+     "titel": "Augsburgerisch",
+     "unten": "Zwischen Schwäbisch und Bairisch",
+     "text": "Der Lech ist eine der schärfsten Sprachgrenzen Deutschlands. Westlich sagt man isch und hosch, östlich is und host.",
+     "profi": "Augsburg liegt links des Lechs und gehört zum Ostschwäbischen, hat aber viel Bairisches aufgenommen. Lechhausen und Hochzoll auf der anderen Seite gehörten bis ins 20. Jahrhundert zu Altbayern.",
+     "wiki": "Lechrainer Dialekt"
+    },
+    {
+     "id": "datschiburg",
+     "titel": "Datschiburg",
+     "unten": "Warum die Stadt so genannt wird",
+     "text": "Der Zwetschgendatschi ist ein flacher Hefekuchen mit Zwetschgen. „Datschen“ heißt drücken, die Früchte werden in den Teig gedrückt.",
+     "profi": "Eine Legende sagt, die Zirbelnuss im Stadtwappen sei ein Datschi. Das Wappen ist aber ein Pinienzapfen aus der Römerzeit.",
+     "wiki": "Zwetschgenkuchen"
+    },
+    {
+     "id": "der-turamichele",
+     "titel": "Der Turamichele",
+     "unten": "Ein Fest, das es nur in Augsburg gibt",
+     "text": "Ende September sticht am Perlachturm eine Figur des Erzengels Michael bei jedem Stundenschlag auf den Teufel ein. Kinder zählen laut mit.",
+     "profi": "Die Figur gibt es seit 1526. „Tura“ ist der Turm. Beim letzten Stich fliegen Luftballons.",
+     "wiki": "Turamichele"
+    },
+    {
+     "id": "hoigata-und-kuahschwoaf",
+     "titel": "Hoigata und Kuahschwoaf",
+     "unten": "Augsburger Wörter",
+     "text": "Ein Hoigata oder Hoigarta ist ein gemütliches Beisammensein. „Allat“ heißt immer, „fei“ macht einen Satz nachdrücklich: „Des isch fei hoiß.“",
+     "profi": "Fei kommt von fein im Sinn von „genau“ und lässt sich kaum übersetzen. Es ist in ganz Süddeutschland verbreitet, vom Allgäu bis Franken.",
+     "wiki": "Fei"
+    }
+   ]
+  }
+ ]
+}

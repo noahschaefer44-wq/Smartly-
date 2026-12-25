@@ -1,0 +1,140 @@
+{
+ "id": "seele",
+ "bereich": "psychologie",
+ "titel": "Persönlichkeit und Störungen",
+ "slimely": "menschen",
+ "gruppen": [
+  {
+   "titel": "Persönlichkeit",
+   "eintraege": [
+    {
+     "id": "big-five",
+     "titel": "Big Five",
+     "unten": "Das Modell, dem Forscher trauen",
+     "text": "Offenheit, Gewissenhaftigkeit, Extraversion, Verträglichkeit, Neurotizismus. Jeder liegt auf jeder Skala irgendwo dazwischen.",
+     "profi": "Etwa die Hälfte der Unterschiede ist erblich. Gewissenhaftigkeit sagt Erfolg im Beruf am besten voraus, nach der Intelligenz.",
+     "wiki": "Big Five (Psychologie)"
+    },
+    {
+     "id": "mbti-die-16-typen",
+     "titel": "MBTI, die 16 Typen",
+     "unten": "Beliebt, aber wackelig",
+     "text": "INTJ, ENFP und Co. stammen von Katharine Briggs und Isabel Myers, die keine Psychologinnen waren und sich auf C. G. Jung beriefen.",
+     "profi": "Bis zur Hälfte der Leute bekommt nach einigen Wochen einen anderen Typ, weil Menschen in der Mitte liegen und trotzdem in zwei Lager gesteckt werden.",
+     "wiki": "Myers-Briggs-Typenindikator",
+     "pro": [
+      "Gibt Leuten Worte, um über Unterschiede zu reden."
+     ],
+     "contra": [
+      "Für Bewerbungen und Teams nicht geeignet."
+     ]
+    },
+    {
+     "id": "intelligenz-und-iq",
+     "titel": "Intelligenz und IQ",
+     "unten": "Was der Test misst",
+     "text": "100 ist immer der Durchschnitt, zwei Drittel liegen zwischen 85 und 115.",
+     "profi": "Bis in die Neunziger stiegen die Rohwerte ständig (Flynn-Effekt), in einigen Ländern fallen sie inzwischen. Der IQ sagt Schulerfolg gut voraus, Glück kaum.",
+     "wiki": "Intelligenzquotient"
+    },
+    {
+     "id": "die-dunkle-triade",
+     "titel": "Die dunkle Triade",
+     "unten": "Narzissmus, Machiavellismus, Psychopathie",
+     "text": "Drei verschiedene Züge, die oft zusammen auftreten: Selbstbezug, Berechnung, fehlendes Mitgefühl.",
+     "profi": "Studien finden sie in Chefetagen etwas häufiger. Kurzfristig wirken solche Leute charmant, auf Dauer schaden sie ihrem Team.",
+     "wiki": "Dunkle Triade"
+    },
+    {
+     "id": "bindungsstile",
+     "titel": "Bindungsstile",
+     "unten": "Sicher, ängstlich, vermeidend",
+     "text": "John Bowlby und Mary Ainsworth zeigten, dass Kinder je nach Erfahrung anders auf Trennung reagieren.",
+     "profi": "Die Stile sind kein Schicksal, der Zusammenhang zwischen Kindheit und Erwachsenenalter ist mäßig. Gute Beziehungen können einen unsicheren Stil verändern.",
+     "wiki": "Bindungstheorie"
+    }
+   ]
+  },
+  {
+   "titel": "Störungen",
+   "eintraege": [
+    {
+     "id": "depression",
+     "titel": "Depression",
+     "unten": "Mehr als Traurigkeit",
+     "text": "Zwei Wochen oder länger gedrückt, ohne Interesse und Antrieb, dazu Schlaf- und Appetitprobleme. Etwa jeder Fünfte erlebt das einmal.",
+     "profi": "Die einfache Erklärung „zu wenig Serotonin“ gilt als überholt. Antidepressiva helfen vor allem bei schweren Formen, Psychotherapie wirkt ähnlich gut und hält länger. Sport hilft messbar mit.",
+     "wiki": "Depression",
+     "pro": [
+      "Gut behandelbar, die meisten werden wieder gesund."
+     ],
+     "contra": [
+      "Auf einen Therapieplatz wartet man oft Monate. Bei akuter Not hilft die Telefonseelsorge sofort: 0800 1110111."
+     ]
+    },
+    {
+     "id": "angststoerung-und-panik",
+     "titel": "Angststörung und Panik",
+     "unten": "Der Alarm geht grundlos los",
+     "text": "Herzrasen, Atemnot, Todesangst, nach etwa zehn Minuten ebbt es ab. Gefährlich ist die Attacke selbst nicht.",
+     "profi": "Am besten wirkt Konfrontation: sich der Angst stellen, bis der Körper merkt, dass nichts passiert. Vermeiden macht sie größer.",
+     "wiki": "Panikstörung"
+    },
+    {
+     "id": "adhs",
+     "titel": "ADHS",
+     "unten": "Aufmerksamkeit ohne Steuerung",
+     "text": "Betroffene können sich oft sehr wohl konzentrieren, aber nicht auf Knopfdruck. Etwa fünf Prozent der Kinder sind betroffen, oft bleibt es im Erwachsenenalter.",
+     "profi": "Es ist zu rund 75 Prozent erblich. Mädchen werden später erkannt, weil sie eher verträumt als laut sind.",
+     "wiki": "Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung",
+     "pro": [
+      "Medikamente gehören zu den wirksamsten der ganzen Psychiatrie."
+     ],
+     "contra": [
+      "Kritiker warnen vor zu schnellen Diagnosen, vor allem nach TikTok-Selbsttests."
+     ]
+    },
+    {
+     "id": "autismus",
+     "titel": "Autismus",
+     "unten": "Ein Spektrum",
+     "text": "Andere Wahrnehmung, Vorliebe für Routine, Mühe mit unausgesprochenen Regeln. Von schwer eingeschränkt bis unauffällig.",
+     "profi": "Impfungen verursachen keinen Autismus. Die Studie von Andrew Wakefield (1998) war gefälscht und wurde zurückgezogen. Untersuchungen an Hunderttausenden Kindern fanden keinen Zusammenhang.",
+     "wiki": "Autismus"
+    },
+    {
+     "id": "schizophrenie",
+     "titel": "Schizophrenie",
+     "unten": "Keine gespaltene Persönlichkeit",
+     "text": "Betroffene hören Stimmen oder fühlen sich verfolgt. Es trifft etwa jeden Hundertsten, meist zwischen 18 und 30.",
+     "profi": "Eine gespaltene Persönlichkeit ist etwas anderes, nämlich die dissoziative Identitätsstörung. Die meisten Erkrankten sind nicht gewalttätig, sie werden häufiger selbst Opfer.",
+     "wiki": "Schizophrenie"
+    },
+    {
+     "id": "psychopathie",
+     "titel": "Psychopathie",
+     "unten": "Nicht jeder ist ein Mörder",
+     "text": "Kaltes Gefühl, oberflächlicher Charme, keine Reue. Gemessen wird mit der Checkliste von Robert Hare.",
+     "profi": "In Studien reagiert die Amygdala schwächer auf Angst anderer. In den offiziellen Diagnosebüchern steht sie so nicht, dort heißt es dissoziale Persönlichkeitsstörung.",
+     "wiki": "Psychopathie"
+    },
+    {
+     "id": "posttraumatische-belastungsstoerung",
+     "titel": "Posttraumatische Belastungsstörung",
+     "unten": "Wenn das Gestern nicht vergeht",
+     "text": "Bilder und Geräusche drängen sich auf, der Körper bleibt in Alarm. Nach schweren Erlebnissen trifft es einen Teil der Menschen, nicht alle.",
+     "profi": "Bei der Bundeswehr rückte sie mit Afghanistan ins Bewusstsein. Traumatherapie und EMDR sind gut belegt, über das Erlebte sofort reden zu müssen dagegen nicht.",
+     "wiki": "Posttraumatische Belastungsstörung"
+    },
+    {
+     "id": "stockholm-syndrom",
+     "titel": "Stockholm-Syndrom",
+     "unten": "Nach einem Banküberfall benannt",
+     "text": "1973 hielten Täter in Stockholm vier Menschen sechs Tage fest. Diese verteidigten danach die Täter.",
+     "profi": "Es ist keine anerkannte Diagnose. Die Geisel Kristin Enmark sagte später, sie habe der Polizei misstraut, und das mit gutem Grund.",
+     "wiki": "Stockholm-Syndrom"
+    }
+   ]
+  }
+ ]
+}

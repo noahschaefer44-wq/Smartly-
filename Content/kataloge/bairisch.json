@@ -1,0 +1,82 @@
+{
+ "id": "bairisch",
+ "bereich": "sprache",
+ "titel": "Bairisch verstehen",
+ "slimely": "geschichte",
+ "gruppen": [
+  {
+   "titel": "Grundlagen",
+   "eintraege": [
+    {
+     "id": "was-bairisch-ist",
+     "titel": "Was Bairisch ist",
+     "unten": "Mehr als ein Akzent",
+     "text": "Bairisch wird in Altbayern, Österreich und Südtirol gesprochen, von rund 13 Millionen Menschen. Schwaben und Franken in Bayern sprechen etwas anderes.",
+     "profi": "Mit i geschrieben meint es den Dialekt, mit y das Land. Das y im Namen Bayern ließ König Ludwig I. 1825 einführen, aus Liebe zu Griechenland. Die UNESCO führt Bairisch als gefährdet.",
+     "wiki": "Bairisch"
+    },
+    {
+     "id": "vier-verneinungen-in-einem-satz",
+     "titel": "Vier Verneinungen in einem Satz",
+     "unten": "Doppelt hält besser",
+     "text": "„Bei uns hod no nia koana koan Hunger ned leidn miassn.“ Im Bairischen heben sich Verneinungen nicht auf, sie verstärken sich.",
+     "profi": "So war es auch im Mittelhochdeutschen. Die Regel „doppelt verneint ist bejaht“ kam erst mit den Grammatikern dazu, die sich am Latein orientierten.",
+     "wiki": "Bairisch"
+    },
+    {
+     "id": "kein-imperfekt",
+     "titel": "Kein Imperfekt",
+     "unten": "„I bin ganga“, nie „ich ging“",
+     "text": "Die einfache Vergangenheit ist im Bairischen ausgestorben, nur „war“ hat überlebt.",
+     "profi": "Der Schwund begann um 1500 im Süden, weil „er sagte“ und „er sagt“ nach dem Wegfall des e gleich klangen. Dafür gibt es eine doppelte Vergangenheit: „I hob’s gsogt ghabt.“",
+     "wiki": "Bairisch"
+    },
+    {
+     "id": "es-und-enk",
+     "titel": "Es und enk",
+     "unten": "Uralte Wörter für ihr und euch",
+     "text": "„Habts es enk des ogschaut?“ Es und enk sind alte Formen für genau zwei Leute.",
+     "profi": "Fast alle germanischen Sprachen haben diesen Dual verloren. Im Bairischen blieb die Form, die Bedeutung wurde zu „ihr“ allgemein. Daran erkennt man echtes Bairisch.",
+     "wiki": "Dual (Grammatik)"
+    }
+   ]
+  },
+  {
+   "titel": "Wörter",
+   "eintraege": [
+    {
+     "id": "griass-di-servus-pfiat-di",
+     "titel": "Griaß di, Servus, Pfiat di",
+     "unten": "Begrüßen und Verabschieden",
+     "text": "Griaß di (oder Griaß Eana per Sie) beim Kommen, Pfiat di beim Gehen, Servus für beides.",
+     "profi": "Pfiat di heißt „Behüte dich Gott“. Servus ist lateinisch für „Sklave“, gemeint ist „zu Diensten“. Ciao kommt aus derselben Idee, von venezianisch s-ciao.",
+     "wiki": "Servus"
+    },
+    {
+     "id": "gscheid-schmarrn-gspusi",
+     "titel": "Gscheid, Schmarrn, Gspusi",
+     "unten": "Zum Mitreden",
+     "text": "Gscheid heißt klug, aber auch „richtig“: gscheid gessn. Ein Schmarrn ist Unsinn oder eine Süßspeise. Ein Gspusi ist eine Liebschaft.",
+     "profi": "Gspusi kommt vom italienischen sposa, Braut. Mehr davon: a Hoibe (halber Liter), a Noagerl (der Rest im Glas), Ratsch (Plauderei), Watschn (Ohrfeige), Bazi (Schlitzohr).",
+     "wiki": "Bairisch"
+    },
+    {
+     "id": "oida-zefix-kruzifuenferl",
+     "titel": "Oida, Zefix, Kruzifünferl",
+     "unten": "Fluchen auf Bairisch",
+     "text": "Gern mit Religion: Zefix ist ein gekürztes Kruzifix, Sakradi kommt vom Sakrament.",
+     "profi": "Damit es nicht als Gotteslästerung zählte, wurden die Wörter verdreht, daher Kruzifünferl oder Herrschaftszeiten. Oida heißt wörtlich „Alter“ und passt zu Staunen, Ärger und Freude.",
+     "wiki": "Fluchen"
+    },
+    {
+     "id": "oachkatzlschwoaf",
+     "titel": "Oachkatzlschwoaf",
+     "unten": "Der Test für Zugereiste",
+     "text": "Eichhörnchenschwanz. Das oa steht für altes ei: Oachkatzl, Stoa (Stein), hoaß (heiß), zwoa (zwei).",
+     "profi": "Das funktioniert nur bei altem ei. „Zeit“ und „Eis“ hatten früher ein langes i und bleiben deshalb Zeit und Eis. Wer „Zoat“ sagt, hat sich verraten.",
+     "wiki": "Eichhörnchen"
+    }
+   ]
+  }
+ ]
+}

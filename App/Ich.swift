@@ -4,6 +4,7 @@ import UserNotifications
 
 struct IchAnsicht: View {
     @Environment(\.inhalte) private var inhalte
+    @Environment(\.archiv) private var archiv
     @Environment(AppModell.self) private var modell
     @AppStorage(Mitteilungen.an) private var mitteilungen = false
     @AppStorage(Mitteilungen.stunde) private var stunde = 19
@@ -25,12 +26,18 @@ struct IchAnsicht: View {
                     }
                     if !stand.gemerkt.isEmpty {
                         Block(titel: "Gemerkt") {
-                            VStack(spacing: 0) { ForEach(stand.gemerkt.compactMap { inhalte.thema($0) }) { ThemenZeile(thema: $0, zeigtKurs: true) } }
+                            VStack(spacing: 0) { ForEach(stand.gemerkt.compactMap { inhalte.thema($0) }) { ThemenZeile(thema: $0, zeigtKurs: true) }
+                                ForEach(gemerkteSeiten) { SeitenZeile(kopf: $0) } }
                         }
                     }
                     if !stand.faeden.isEmpty { faeden }
                     Block(titel: "Abzeichen") { AbzeichenListe(alle: Abzeichen.alle(stand, inhalte)) }
                     Block(titel: "Tiefe der Texte") { StufenWahl() }
+                    Block(titel: "Verzeichnis") {
+                        if let archiv { Text("\(Zahlen.schreibe(Double(archiv.koepfe.count))) Seiten auf dem iPhone, Wikipedia-Stand \(archiv.stand). Bilder werden mit Internet schärfer nachgeladen.") }
+                        else { Text(modell.archivFehler ?? "Lädt noch").foregroundStyle(Farbe.leise) }
+                        Text("Vorlesestimme: Supertonic 3 von Supertone, Lizenz OpenRAIL-M. Kartenumrisse: Natural Earth.").font(.saira(.footnote)).foregroundStyle(Farbe.leise)
+                    }
                     Block(titel: "Filmposter") {
                         Text("Poster kommen von The Movie Database. Dafür brauchst du dort ein kostenloses Konto und einen API-Schlüssel (v3).")
                         SecureField("API-Schlüssel", text: $tmdb).textInputAutocapitalization(.never).autocorrectionDisabled()
@@ -67,6 +74,11 @@ struct IchAnsicht: View {
             .onChange(of: mitteilungen) { _, an in Task { await schalten(an) } }
             .onChange(of: stunde) { Task { await Mitteilungen.planen(inhalte) } }
         }
+    }
+
+    private var gemerkteSeiten: [Seitenkopf] {
+        let t = Set(modell.stand.gemerkt.filter { $0.hasPrefix("w:") }.map { String($0.dropFirst(2)) })
+        return t.isEmpty ? [] : archiv?.koepfe.filter { t.contains($0.titel) } ?? []
     }
 
     private func schalten(_ an: Bool) async {

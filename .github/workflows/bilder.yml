@@ -17,7 +17,7 @@ jobs:
     timeout-minutes: 40
     steps:
       - uses: actions/checkout@v5
-      - run: brew install xcodegen coreutils && xcodegen generate
+      - run: tools/onnx.sh && tools/pakete.sh && brew install xcodegen coreutils && xcodegen generate
       - name: Für den Simulator bauen
         run: |
           set -o pipefail
@@ -32,11 +32,17 @@ jobs:
           mkdir fotos
           foto() { name=$1; shift; echo "$name $(date +%T)"; timeout 40 xcrun simctl terminate "$id" app.smartly.lernen || true; timeout 120 xcrun simctl launch "$id" app.smartly.lernen "$@" || true; sleep 8; timeout 60 xcrun simctl io "$id" screenshot "fotos/$name.png" || true; }
           foto 00-aufwaermen
-          foto 01-heute; foto 02-entdecken -tab 1; foto 03-ueben -tab 2; foto 04-debatten -tab 3; foto 05-ich -tab 4
-          foto 06-bereich -zeige bereich:autos
-          foto 08-a-klasse -zeige thema:a-klasse; foto 09-motor -zeige thema:motor; foto 10-queen -zeige thema:queen
-          foto 11-zinseszins -zeige thema:zinseszins; foto 13-debatte -zeige debatte:tempolimit
-          foto 16-w123 -zeige thema:w123; foto 17-filme -zeige katalog:filme; foto 18-firmen -zeige katalog:firmen; foto 19-kreatin -zeige eintrag:stoffe:kreatin; foto 20-waffen -zeige bereich:waffen; foto 21-profi -zeige thema:kant -stufe profi
+          foto 01-heute; foto 02-entdecken -tab 1; foto 03-spielen -tab 3; foto 05-ich -tab 4
+          foto 06-autos -zeige bereich:autos; foto 07-koerper -zeige bereich:koerper
+          foto 10-artikel -tab 1 -artikel "HK MP5"; foto 11-golf -tab 1 -artikel "VW Golf"; foto 12-tschernobyl -tab 1 -artikel "Nuklearkatastrophe von Tschernobyl"
+          foto 13-rubrik -tab 1 -rubrik Porsche; foto 14-vergleich -tab 1 -vergleich "Porsche 911|VW Käfer"
+          foto 15-karte -tab 2; foto 16-karte-krimi -tab 2 -kartenfilter krimi -land ITA; foto 17-zeit -zeige zeit:1989
+          foto 18-rangliste -zeige rangliste:auto-stark; foto 19-panzer -zeige rangliste:panzer
+          foto 20-mythen -tab 3 -zeige mythen; foto 21-testosteron -zeige eintrag:doping:testosteron; foto 22-frau -zeige katalog:frau
+          foto 23-ecke -zeige eintrag:doping:testosteron -ecke YES -eckmodus gegenseite -eckfrage "Ich finde das gut"; foto 24-dialekt -zeige katalog:bairisch
+          foto 25-dienstgrade -zeige katalog:verwendungen; foto 26-eschede -zeige eintrag:unfaelle:eschede; foto 27-queen -zeige thema:queen; foto 28-a-klasse -zeige thema:a-klasse
+          foto 29-hoeren -zeige eintrag:unfaelle:titanic -hoeren YES
+          xcrun simctl spawn "$id" log show --last 40m --predicate 'process == "Smartly" AND messageType >= 16' --style compact 2>/dev/null | tail -60 > fotos/log.txt || true
           sips -Z 1100 fotos/*.png >/dev/null
           cp ~/Library/Logs/DiagnosticReports/Smartly* fotos/ 2>/dev/null || true
       - uses: actions/upload-artifact@v4

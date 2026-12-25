@@ -1,7 +1,7 @@
 {
  "id": "stoffe",
- "bereich": "natur",
- "titel": "Supplements, Doping und Drogen",
+ "bereich": "koerper",
+ "titel": "Supplements und Medikamente",
  "slimely": "koerper",
  "gruppen": [
   {
@@ -119,67 +119,6 @@
    ]
   },
   {
-   "titel": "Doping",
-   "eintraege": [
-    {
-     "id": "anabole-steroide",
-     "titel": "Anabole Steroide",
-     "unten": "Verboten im Sport",
-     "text": "Künstliche Verwandte des Testosterons, die Muskeln wachsen lassen.",
-     "wiki": "Anabolikum",
-     "profi": "Mögliche Folgen: verdickter Herzmuskel, Schlaganfall, Unfruchtbarkeit, Brustwachstum, Depression. Handel und Besitz größerer Mengen sind in Deutschland strafbar."
-    },
-    {
-     "id": "epo",
-     "titel": "EPO",
-     "unten": "Ausdauer",
-     "text": "Ein Hormon, das mehr rote Blutkörperchen bildet. Prägte den Radsport der 1990er.",
-     "wiki": "Erythropoetin",
-     "profi": "Das Blut wird dicker, die Gefahr für Thrombosen steigt. Für Nierenkranke ist es ein wichtiges Medikament."
-    },
-    {
-     "id": "wachstumshormon",
-     "titel": "Wachstumshormon",
-     "unten": "HGH",
-     "text": "Wird für Muskelaufbau missbraucht, eigentlich Medizin für echten Mangel.",
-     "wiki": "Somatropin",
-     "profi": "Kann Organe und Knochen wachsen lassen und Diabetes auslösen."
-    },
-    {
-     "id": "sarms",
-     "titel": "SARMs",
-     "unten": "Graumarkt",
-     "text": "Sollen wie Steroide nur am Muskel wirken. Keines ist als Medikament zugelassen.",
-     "wiki": "Selektive Androgenrezeptor-Modulatoren",
-     "profi": "Leberschäden sind beschrieben, der Langzeiteffekt ist unbekannt. Im Sport verboten."
-    },
-    {
-     "id": "clenbuterol",
-     "titel": "Clenbuterol",
-     "unten": "Fettabbau",
-     "text": "Ein Asthmamittel, in Deutschland für Tiere und Menschen bekannt, als Abnehmmittel missbraucht.",
-     "wiki": "Clenbuterol",
-     "profi": "Herzrasen und Zittern sind typisch. Einige Sportler führten positive Tests auf belastetes Fleisch zurück."
-    },
-    {
-     "id": "bromantan",
-     "titel": "Bromantan",
-     "unten": "Sowjetische Forschung",
-     "text": "Ein Mittel aus Russland gegen Erschöpfung, das wach macht und angeblich nicht aufputscht.",
-     "wiki": "Bromantan",
-     "profi": "Fiel 1996 bei den Olympischen Spielen in Atlanta auf und steht auf der Verbotsliste. Außerhalb Russlands nicht zugelassen, unabhängige Studien sind dünn."
-    },
-    {
-     "id": "staatsdoping-der-ddr",
-     "titel": "Staatsdoping der DDR",
-     "unten": "Geschichte",
-     "text": "Tausende Sportler, auch Minderjährige, bekamen Hormone, oft als Vitamine getarnt.",
-     "wiki": "Doping in der DDR",
-     "profi": "Oral-Turinabol, die blauen Pillen. Viele Opfer leiden bis heute."
-    }
-   ]
-  },
-  {
    "titel": "Medikamente und Nootropika",
    "eintraege": [
     {
@@ -237,123 +176,6 @@
      "text": "Ahmt ein Sättigungshormon nach. Gegen Diabetes und starkes Übergewicht.",
      "wiki": "Semaglutid",
      "profi": "Neben Fett geht auch Muskelmasse verloren. Nur mit Arzt, Fälschungen sind im Umlauf."
-    }
-   ]
-  },
-  {
-   "titel": "Drogen",
-   "eintraege": [
-    {
-     "id": "alkohol",
-     "titel": "Alkohol",
-     "unten": "Legal",
-     "text": "Die verbreitetste Droge in Deutschland, wirkt erst enthemmend, dann betäubend.",
-     "wiki": "Ethanol",
-     "profi": "Wirkt auf GABA und Glutamat. Schwerer Entzug kann tödlich sein und gehört in ärztliche Hände."
-    },
-    {
-     "id": "nikotin",
-     "titel": "Nikotin",
-     "unten": "Legal",
-     "text": "Macht sehr schnell abhängig, das Krebsrisiko kommt aber vor allem vom Rauch.",
-     "wiki": "Nicotin",
-     "profi": "Erreicht beim Rauchen in wenigen Sekunden das Gehirn, genau das macht so süchtig."
-    },
-    {
-     "id": "cannabis",
-     "titel": "Cannabis",
-     "unten": "Teilweise legal",
-     "text": "Entspannt, verändert Zeitgefühl und Gedächtnis. In Deutschland seit April 2024 für Erwachsene begrenzt erlaubt.",
-     "wiki": "Cannabis als Rauschmittel",
-     "profi": "Bei Jugendlichen und bei Veranlagung steigt das Risiko für Psychosen."
-    },
-    {
-     "id": "kokain",
-     "titel": "Kokain",
-     "unten": "Illegal",
-     "text": "Aus der Kokapflanze, wirkt kurz und aufputschend, danach folgt das Loch.",
-     "wiki": "Kokain",
-     "profi": "Zusammen mit Alkohol entsteht Cocaethylen, das das Herz noch stärker belastet. Bis etwa 1903 steckte Koka in Coca-Cola."
-    },
-    {
-     "id": "amphetamin",
-     "titel": "Amphetamin",
-     "unten": "Illegal",
-     "text": "Speed hält wach und unterdrückt Hunger.",
-     "wiki": "Amphetamin",
-     "profi": "Im Zweiten Weltkrieg nahmen deutsche Soldaten das verwandte Methamphetamin als Pervitin."
-    },
-    {
-     "id": "mdma",
-     "titel": "MDMA",
-     "unten": "Illegal",
-     "text": "Ecstasy löst Nähe und Euphorie aus, danach oft ein Tief.",
-     "wiki": "MDMA",
-     "profi": "Gefahr durch Überhitzung und falsches Trinken. Pillen enthalten sehr unterschiedliche Mengen, deshalb gibt es in einigen Städten Drug-Checking."
-    },
-    {
-     "id": "lsd",
-     "titel": "LSD",
-     "unten": "Illegal",
-     "text": "Verändert Wahrnehmung und Denken für viele Stunden.",
-     "wiki": "LSD",
-     "profi": "Albert Hofmann entdeckte die Wirkung 1943 und fuhr dabei mit dem Fahrrad nach Hause."
-    },
-    {
-     "id": "psilocybin",
-     "titel": "Psilocybin",
-     "unten": "Illegal, in Forschung",
-     "text": "Der Wirkstoff der Zauberpilze. Wird gegen schwere Depression erforscht.",
-     "wiki": "Psilocybin",
-     "profi": "Studien laufen mit enger Begleitung, das ist nicht mit Eigenversuchen vergleichbar."
-    },
-    {
-     "id": "ketamin",
-     "titel": "Ketamin",
-     "unten": "Medikament und Droge",
-     "text": "Ein Narkosemittel, das in kleiner Menge das Gefühl vom eigenen Körper löst.",
-     "wiki": "Ketamin",
-     "profi": "Dauerkonsum kann die Blase zerstören. Ein Verwandter ist als Nasenspray gegen Depression zugelassen."
-    },
-    {
-     "id": "lachgas",
-     "titel": "Lachgas",
-     "unten": "Trend",
-     "text": "Kurzer Rausch aus Ballons, lange als harmlos abgetan.",
-     "wiki": "Distickstoffmonoxid",
-     "profi": "Es macht Vitamin B12 unbrauchbar, bei häufigem Konsum drohen Nervenschäden und Lähmungen."
-    },
-    {
-     "id": "heroin-und-fentanyl",
-     "titel": "Heroin und Fentanyl",
-     "unten": "Illegal",
-     "text": "Opioide gegen Schmerz mit extrem hohem Suchtrisiko.",
-     "wiki": "Fentanyl",
-     "profi": "Sie lähmen die Atmung. Fentanyl ist etwa 50-mal stärker als Heroin. Naloxon kann eine Überdosis stoppen: 112 rufen."
-    },
-    {
-     "id": "ghb-und-gbl",
-     "titel": "GHB und GBL",
-     "unten": "Illegal oder Industriechemikalie",
-     "text": "Als K.-o.-Tropfen gefürchtet.",
-     "wiki": "4-Hydroxybutansäure",
-     "profi": "Zwischen Rausch und Atemstillstand liegt sehr wenig, mit Alkohol wird es schnell lebensgefährlich."
-    },
-    {
-     "id": "kratom",
-     "titel": "Kratom",
-     "unten": "Grauzone",
-     "text": "Blätter aus Südostasien, wenig wirkt anregend, viel dämpfend.",
-     "wiki": "Kratom",
-     "profi": "Wirkt an Opioidrezeptoren und kann abhängig machen."
-    },
-    {
-     "id": "fliegenpilz",
-     "titel": "Fliegenpilz",
-     "unten": "Giftig",
-     "text": "Der rot-weiße Pilz aus dem Märchen. Seit einigen Jahren als Gummibärchen im Netz beworben.",
-     "wiki": "Fliegenpilz",
-     "profi": "Muscimol wirkt ganz anders als Psilocybin. Vergiftungen sind unberechenbar."
     }
    ]
   }

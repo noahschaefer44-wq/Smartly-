@@ -1,0 +1,148 @@
+{
+ "id": "verwendungen",
+ "bereich": "bundeswehr",
+ "titel": "Verwendungen: Was man dort macht",
+ "slimely": "technik",
+ "gruppen": [
+  {
+   "titel": "Heer",
+   "eintraege": [
+    {
+     "id": "jaeger-und-gebirgsjaeger",
+     "titel": "Jäger und Gebirgsjäger",
+     "unten": "Infanterie zu Fuß",
+     "text": "Kampf im Wald, in der Stadt und im Gebirge. Gebirgsjäger sitzen in Bad Reichenhall, Bischofswiesen und Mittenwald.",
+     "profi": "Viel Marschieren, Biwak, Waffenausbildung. Gebirgsjäger tragen das Edelweiß an der Mütze und haben als Letzte noch Mulis.",
+     "wiki": "Jägertruppe"
+    },
+    {
+     "id": "panzergrenadiere",
+     "titel": "Panzergrenadiere",
+     "unten": "Mit dem Schützenpanzer Puma oder Marder",
+     "text": "Sie fahren vor, sitzen ab und kämpfen neben den Panzern weiter.",
+     "profi": "Eng, laut, viel Technik und viel Zusammenspiel. Der Puma gilt als sehr modern und machte lange Ärger mit Ausfällen.",
+     "wiki": "Panzergrenadier"
+    },
+    {
+     "id": "panzertruppe",
+     "titel": "Panzertruppe",
+     "unten": "Vier Leute in einem Leopard 2",
+     "text": "Kommandant, Richtschütze, Ladeschütze, Fahrer. Jeder muss die anderen notfalls ersetzen können.",
+     "profi": "Ein großer Teil des Alltags ist Pflege und Reparatur. In Litauen baut Deutschland eine dauerhafte Panzerbrigade auf.",
+     "wiki": "Panzertruppe"
+    },
+    {
+     "id": "fallschirmjaeger",
+     "titel": "Fallschirmjäger",
+     "unten": "Aus der Luft",
+     "text": "Sie springen hinter die Linien, evakuieren Deutsche aus Krisengebieten und tragen das bordeauxrote Barett.",
+     "profi": "Voraussetzung sind Fitness und Sprungtauglichkeit. 2021 sicherten sie den Flughafen Kabul.",
+     "wiki": "Fallschirmjäger"
+    },
+    {
+     "id": "pioniere",
+     "titel": "Pioniere",
+     "unten": "Brücken, Minen, Sprengung",
+     "text": "Sie machen den Weg frei oder versperren ihn. Im Inland helfen sie bei Hochwasser.",
+     "profi": "Kampfmittelabwehr, Taucher und Brückenbau gehören dazu.",
+     "wiki": "Pioniertruppe"
+    },
+    {
+     "id": "fernspaeher-und-aufklaerer",
+     "titel": "Fernspäher und Aufklärer",
+     "unten": "Sehen, ohne gesehen zu werden",
+     "text": "Kleine Teams beobachten tagelang den Gegner. Aufklärer nutzen dazu den Fennek, Drohnen und Radar.",
+     "profi": "Geduld zählt mehr als Schießen.",
+     "wiki": "Fernspäher"
+    }
+   ]
+  },
+  {
+   "titel": "Spezialkräfte",
+   "eintraege": [
+    {
+     "id": "ksk",
+     "titel": "KSK",
+     "unten": "Kommando Spezialkräfte in Calw",
+     "text": "Geiselbefreiung, Terrorismus, Einsätze, über die kaum gesprochen wird.",
+     "profi": "Das Auswahlverfahren schaffen nur wenige. 2020 wurde eine Kompanie nach rechtsextremen Vorfällen aufgelöst und der Verband reformiert.",
+     "wiki": "Kommando Spezialkräfte"
+    },
+    {
+     "id": "kampfschwimmer",
+     "titel": "Kampfschwimmer",
+     "unten": "Die älteste Spezialeinheit",
+     "text": "Sie gehören zur Marine in Eckernförde und sind für alles am und unter Wasser zuständig.",
+     "profi": "Berühmt für die Fesselübung im Tauchbecken: Hände und Füße gebunden, und trotzdem ruhig bleiben.",
+     "wiki": "Kommando Spezialkräfte der Marine"
+    }
+   ]
+  },
+  {
+   "titel": "Luftwaffe und Marine",
+   "eintraege": [
+    {
+     "id": "pilot",
+     "titel": "Pilot",
+     "unten": "Der lange Weg",
+     "text": "Strenge Augen- und Gesundheitstests in Fürstenfeldbruck und Köln, dann Ausbildung in den USA. Jetpiloten fliegen Eurofighter oder Tornado, ab 2027 die F-35.",
+     "profi": "Man verpflichtet sich lange, meist 16 Jahre. Nur wenige Prozent der Bewerber kommen durch.",
+     "wiki": "Luftwaffe (Bundeswehr)"
+    },
+    {
+     "id": "flugabwehr",
+     "titel": "Flugabwehr",
+     "unten": "Patriot, IRIS-T und Arrow",
+     "text": "Sie schützt Städte und Truppen vor Raketen und Drohnen.",
+     "profi": "Seit dem Krieg in der Ukraine die am schnellsten wachsende Truppe. Arrow 3 trifft Raketen außerhalb der Atmosphäre.",
+     "wiki": "Flugabwehrraketentruppe"
+    },
+    {
+     "id": "marine",
+     "titel": "Marine",
+     "unten": "Monate auf See",
+     "text": "Fregatten, Korvetten, Minensucher, U-Boote. Auf einer Fregatte leben gut 100 bis 200 Leute auf engem Raum.",
+     "profi": "Die Freizeit gibt es danach am Stück. U-Boot-Fahrer teilen sich teils die Koje im Schichtwechsel.",
+     "wiki": "Deutsche Marine"
+    }
+   ]
+  },
+  {
+   "titel": "Querschnitt",
+   "eintraege": [
+    {
+     "id": "sanitaetsdienst",
+     "titel": "Sanitätsdienst",
+     "unten": "Medizin in Uniform",
+     "text": "Vom Rettungssanitäter bis zum Chirurgen im Bundeswehrkrankenhaus. Studium und Gehalt zahlt der Bund, dafür verpflichtet man sich 17 Jahre.",
+     "profi": "Sanitäter tragen eine Waffe nur zum Schutz von sich und ihren Patienten.",
+     "wiki": "Zentraler Sanitätsdienst der Bundeswehr"
+    },
+    {
+     "id": "feldjaeger",
+     "titel": "Feldjäger",
+     "unten": "Militärpolizei",
+     "text": "Verkehr, Personenschutz, Ermittlungen gegen Soldaten. Gegenüber Zivilisten haben sie fast keine Befugnisse.",
+     "profi": "Ihr Motto lautet Suum cuique, jedem das Seine, ein altes preußisches Ordensmotto.",
+     "wiki": "Feldjägertruppe"
+    },
+    {
+     "id": "cyber-und-it",
+     "titel": "Cyber und IT",
+     "unten": "Kampf am Rechner",
+     "text": "Netze betreiben, Angriffe abwehren, elektronische Aufklärung. Seit 2024 eine eigene Teilstreitkraft.",
+     "profi": "Gesucht werden Leute mit IT-Ausbildung, die Laufbahnen starten für sie weiter oben.",
+     "wiki": "Cyber- und Informationsraum"
+    },
+    {
+     "id": "logistik-und-instandsetzung",
+     "titel": "Logistik und Instandsetzung",
+     "unten": "Ohne sie steht alles",
+     "text": "Transport, Lager, Reparatur. Viele holen hier einen zivilen Beruf oder Führerschein.",
+     "profi": "„Amateure reden über Taktik, Profis über Logistik“ ist ein beliebter Spruch unter Offizieren.",
+     "wiki": "Logistiktruppe"
+    }
+   ]
+  }
+ ]
+}

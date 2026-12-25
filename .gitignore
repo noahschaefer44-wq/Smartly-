@@ -5,3 +5,7 @@ App/Info.plist
 Payload/
 *.ipa
 .DS_Store
+Wissen/
+Stimme/
+wissen.tar
+Packages/Onnx/onnxruntime.xcframework/

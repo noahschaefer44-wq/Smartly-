@@ -1,0 +1,71 @@
+{
+ "id": "dienstgrade",
+ "bereich": "bundeswehr",
+ "titel": "Dienstgrade der Bundeswehr",
+ "slimely": "s02",
+ "gruppen": [
+  {
+   "titel": "Mannschaften",
+   "eintraege": [
+    {
+     "id": "gefreiter-bis-oberstabsgefreiter",
+     "titel": "Gefreiter bis Oberstabsgefreiter",
+     "unten": "So fangen fast alle an",
+     "text": "Schütze heißt es im Heer nur am Anfang, bei der Luftwaffe Flieger, bei der Marine Matrose. Dann folgen Gefreiter, Obergefreiter, Hauptgefreiter, Stabsgefreiter, Oberstabsgefreiter.",
+     "profi": "Seit 2021 geht es weiter mit Korporal und Stabskorporal. Mannschaften tragen schräge Balken. Sie führen Aufträge aus und haben normalerweise keine Untergebenen.",
+     "wiki": "Dienstgrade der Bundeswehr"
+    }
+   ]
+  },
+  {
+   "titel": "Unteroffiziere",
+   "eintraege": [
+    {
+     "id": "unteroffizier-und-stabsunteroffizier",
+     "titel": "Unteroffizier und Stabsunteroffizier",
+     "unten": "Fachleute",
+     "text": "Unteroffiziere ohne Portepee sind Spezialisten: Mechaniker, Funker, Sanitäter. Bei der Marine heißen sie Maat und Obermaat.",
+     "profi": "Das Portepee war früher eine Quaste am Säbel und trennte die Gruppen.",
+     "wiki": "Unteroffizier"
+    },
+    {
+     "id": "feldwebel-bis-oberstabsfeldwebel",
+     "titel": "Feldwebel bis Oberstabsfeldwebel",
+     "unten": "Das Rückgrat",
+     "text": "Feldwebel, Oberfeldwebel, Hauptfeldwebel, Stabsfeldwebel, Oberstabsfeldwebel. Sie führen Gruppen oder Züge und bilden aus.",
+     "profi": "Bei der Marine: Bootsmann. Der Spieß, die „Mutter der Kompanie“, ist kein Dienstgrad, sondern ein Posten, zu erkennen an der gelben Schnur.",
+     "wiki": "Feldwebel"
+    }
+   ]
+  },
+  {
+   "titel": "Offiziere",
+   "eintraege": [
+    {
+     "id": "leutnant-bis-hauptmann",
+     "titel": "Leutnant bis Hauptmann",
+     "unten": "Zug und Kompanie",
+     "text": "Ein Leutnant oder Oberleutnant führt meist einen Zug mit etwa 30 bis 50 Leuten, ein Hauptmann oder Major eine Kompanie mit 100 bis 200.",
+     "profi": "Offiziere studieren in der Regel an einer Universität der Bundeswehr in Hamburg oder München und verpflichten sich auf 13 Jahre.",
+     "wiki": "Offizier"
+    },
+    {
+     "id": "major-bis-oberst",
+     "titel": "Major bis Oberst",
+     "unten": "Bataillon und mehr",
+     "text": "Major, Oberstleutnant, Oberst. Ein Oberstleutnant führt oft ein Bataillon mit einigen Hundert bis tausend Soldaten.",
+     "profi": "Erkennbar an Eichenlaub auf der Schulter. Ein Oberst bei der Marine heißt Kapitän zur See.",
+     "wiki": "Stabsoffizier"
+    },
+    {
+     "id": "generale",
+     "titel": "Generale",
+     "unten": "Ein bis vier Sterne",
+     "text": "Brigadegeneral, Generalmajor, Generalleutnant, General. Der höchste Soldat ist der Generalinspekteur.",
+     "profi": "Goldene Sterne und goldenes Eichenlaub. Einen Feldmarschall gibt es bewusst nicht mehr. Im Frieden hat der Verteidigungsminister die Befehlsgewalt, im Verteidigungsfall der Kanzler.",
+     "wiki": "Generalinspekteur der Bundeswehr"
+    }
+   ]
+  }
+ ]
+}

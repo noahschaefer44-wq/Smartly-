@@ -1,4 +1,3 @@
-import AVFoundation
 import SmartlyCore
 import SwiftUI
 
@@ -7,8 +6,10 @@ struct Themenseite: View {
     @Environment(\.inhalte) private var inhalte
     @Environment(AppModell.self) private var modell
     @AppStorage("stufe") private var stufe = Stufe.mittel
+    @Environment(\.archiv) private var archiv
     @State private var lektion: Lektion?
-    @State private var vorleser = Vorleser()
+    @State private var artikel: Artikel?
+    @State private var vollbild: Int?
 
     var body: some View {
         if let t = inhalte.thema(id) {
@@ -16,17 +17,17 @@ struct Themenseite: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: 36) {
                     kopf(t)
-                    Medienkopf(thema: t)
+                    if let a = artikel, !a.bilder.isEmpty, s?.modelle == nil, t.werkzeug != .motor { Galerie(bilder: a.bilder, vollbild: $vollbild) } else { Medienkopf(thema: t) }
                     StufenWahl()
                     Text(t.kurz).font(.saira(.title3))
                     if let u = t.unbekannt, s?.unbekannt == nil { Block(titel: "Kaum bekannt") { Text(u) } }
                     if let s { abschnitte(t, s) }
-                    if stufe == .profi {
+                    if stufe == .profi, inhalte.profi[id] != nil {
                         Block(titel: "Genauer") {
-                            if let p = inhalte.profi[id] { Text(p) }
-                            else { Text("Die Profi-Fassung zu diesem Thema ist noch nicht geschrieben.").foregroundStyle(Farbe.leise) }
+                            Text(inhalte.profi[id] ?? "")
                         }
                     }
+                    if let a = artikel { ausArchiv(a, hatSteckbrief: s?.steckbrief != nil) }
                     if stufe != .einstieg, let k = inhalte.kurs(von: id), let b = inhalte.begriffe[k.id] {
                         Block(titel: "Fachbegriffe") { Tabelle(punkte: b) }
                     }
@@ -40,25 +41,52 @@ struct Themenseite: View {
                         .font(.saira(.body)).tint(Farbe.leise)
                     schluss(t, s)
                 }
-                .padding(24)
+                .padding(24).padding(.bottom, 64)
             }
+            .overlay(alignment: .bottomTrailing) { SlimelyEcke(wissen: wissen(t, s)) }
+            .task(id: archiv == nil) { if let n = nummer { artikel = archiv?.artikel(n) } }
+            .fullScreenCover(item: $vollbild) { n in if let a = artikel { Vollbild(bilder: a.bilder, start: n) } }
             .background(.white)
             .navigationTitle(t.titel).navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 ToolbarItemGroup(placement: .topBarTrailing) {
-                    Button(vorleser.spricht ? "Vorlesen stoppen" : "Vorlesen", systemImage: vorleser.spricht ? "stop.fill" : "speaker.wave.2") {
-                        vorleser.umschalten([t.titel, t.kurz, t.unbekannt ?? ""].joined(separator: ". "))
-                    }
+                    HoerKnopf(titel: t.titel) { hoertext(t, s) }
                     let gemerkt = modell.stand.gemerkt.contains(id)
                     Button(gemerkt ? "Nicht mehr merken" : "Merken", systemImage: gemerkt ? "bookmark.fill" : "bookmark") { modell.stand.merke(id) }
                 }
             }
             .onAppear { modell.stand.geoeffnet(id) }
-            .onDisappear { vorleser.stopp() }
             .fullScreenCover(item: $lektion) { l in
                 if let v = inhalte.vertiefungen[id] { LektionAnsicht(vertiefung: v, lektion: l) }
             }
         }
+    }
+
+    private var nummer: Int? { archiv?.nummer(eigen: "t:" + id) }
+
+    private func wissen(_ t: Thema, _ s: Seite?) -> Seitenwissen {
+        if let archiv, let n = nummer, let a = artikel { return .init(kopf: archiv.koepfe[n], artikel: a, inhalte: inhalte, archiv: archiv) }
+        return .init(titel: t.titel, absaetze: [t.kurz, t.unbekannt ?? "", inhalte.profi[id] ?? ""], kritik: s?.schlecht ?? [], dafuer: s?.gut ?? [])
+    }
+
+    private func hoertext(_ t: Thema, _ s: Seite?) -> [String] {
+        [t.titel + ".", t.kurz, t.unbekannt ?? "", stufe == .profi ? inhalte.profi[id] ?? "" : ""].filter { !$0.isEmpty }
+            + (artikel?.auswahl(stufe).compactMap { b in if case .bild = b { nil } else if case .tabelle = b { nil } else { b.text } } ?? [])
+    }
+
+    /// Steckbrief und Text aus dem Wikipedia-Archiv, wenn der eigene Text nicht so weit reicht
+    @ViewBuilder private func ausArchiv(_ a: Artikel, hatSteckbrief: Bool) -> some View {
+        if !hatSteckbrief, !a.steckbrief.isEmpty {
+            Block(titel: "Steckbrief") { Tabelle(punkte: a.steckbrief.prefix(stufe == .einstieg ? 6 : 40).compactMap { $0.count == 2 ? Punkt(titel: $0[0], text: $0[1]) : nil }) }
+        }
+        if stufe != .einstieg {
+            VStack(alignment: .leading, spacing: 16) {
+                Text("Ausführlich").font(.saira(.title2, fett: true)).accessibilityAddTraits(.isHeader)
+                ArtikelText(artikel: a, stufe: stufe, vollbild: $vollbild)
+                Text("Aus der deutschen Wikipedia, CC BY-SA 4.0").font(.saira(.footnote)).foregroundStyle(Farbe.leise)
+            }
+        }
+        if a.steckbrief.count > 3, let n = nummer { NavigationLink(value: Ziel.vergleich(n, nil)) { Zeile(titel: "Vergleichen", unten: "Zwei Seiten nebeneinander, mit echten Maßen") } }
     }
 
     private func kopf(_ t: Thema) -> some View {
@@ -117,11 +145,6 @@ struct Themenseite: View {
                 NavigationLink(value: Ziel.thema(n.id)) { Zeile(titel: "Weiter im Kurs: \(n.titel)") }
                 Divider()
             }
-            let offen = Abschnitt.allCases.filter { a in !(s?.hat(a) ?? false) && !(a == .unbekannt && t.unbekannt != nil) && a != .verwandt }
-            if !offen.isEmpty {
-                Text("Kommt noch: " + offen.map { t.typ.titel($0) }.joined(separator: ", "))
-                    .font(.saira(.footnote)).foregroundStyle(Farbe.leise)
-            }
             QuellenZeile(quellen: s?.quellen ?? [])
             Weiterlinks(wiki: t.wiki, titel: t.titel)
         }
@@ -148,7 +171,7 @@ struct Medienkopf: View {
     }
 }
 
-private struct Tabelle: View {
+struct Tabelle: View {
     let punkte: [Punkt]
     var body: some View {
         VStack(spacing: 0) {
@@ -279,34 +302,5 @@ private struct FragenBlock: View {
             }
         }
         .sensoryFeedback(.success, trigger: beantwortet) { _, neu in neu }
-    }
-}
-
-@MainActor @Observable
-final class Vorleser: NSObject, AVSpeechSynthesizerDelegate {
-    private(set) var spricht = false
-    @ObservationIgnored private let stimme = AVSpeechSynthesizer()
-
-    override init() {
-        super.init()
-        stimme.delegate = self
-    }
-
-    func umschalten(_ text: String) {
-        if spricht { stopp(); return }
-        try? AVAudioSession.sharedInstance().setCategory(.playback, mode: .spokenAudio)
-        let a = AVSpeechUtterance(string: text)
-        a.voice = AVSpeechSynthesisVoice(language: "de-DE")
-        stimme.speak(a)
-        spricht = true
-    }
-
-    func stopp() {
-        stimme.stopSpeaking(at: .immediate)
-        spricht = false
-    }
-
-    nonisolated func speechSynthesizer(_ s: AVSpeechSynthesizer, didFinish u: AVSpeechUtterance) {
-        Task { @MainActor in self.spricht = false }
     }
 }

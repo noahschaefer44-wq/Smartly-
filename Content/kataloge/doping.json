@@ -1,0 +1,433 @@
+{
+ "id": "doping",
+ "bereich": "koerper",
+ "titel": "Doping von innen",
+ "slimely": "koerper",
+ "gruppen": [
+  {
+   "titel": "Grundlagen",
+   "eintraege": [
+    {
+     "id": "so-steuert-der-koerper-sein-testosteron",
+     "titel": "So steuert der Körper sein Testosteron",
+     "unten": "Die Achse vom Gehirn zum Hoden",
+     "text": "Der Hypothalamus gibt stoßweise GnRH ab, die Hirnanhangdrüse antwortet mit LH und FSH. LH lässt die Leydig-Zellen im Hoden Testosteron bilden, FSH braucht es für die Spermien. Ist genug Testosteron da, bremst es Gehirn und Hirnanhangdrüse.",
+     "profi": "Diese Rückkopplung erklärt fast alles beim Thema Anabolika. Kommt Testosteron von außen, sieht das Gehirn „genug“ und schaltet LH und FSH ab. Der Hoden schrumpft, weil er keine Signale mehr bekommt, nicht weil er vergiftet wird. Ein Teil des Testosterons wird im Fettgewebe durch Aromatase zu Estradiol, ein anderer durch 5-Alpha-Reduktase zu DHT.",
+     "wiki": "Testosteron",
+     "abschnitte": [
+      {
+       "titel": "Warum das wichtig ist",
+       "text": "Wer die Achse versteht, versteht Unfruchtbarkeit, Hodenschwund, Brustdrüsenwachstum und das Tief nach dem Absetzen. Alle vier sind Folgen derselben Regelung."
+      }
+     ]
+    },
+    {
+     "id": "was-anabolika-im-muskel-tun",
+     "titel": "Was Anabolika im Muskel tun",
+     "unten": "Androgenrezeptor, Eiweißaufbau, Zellkerne",
+     "text": "Anabole Steroide binden an den Androgenrezeptor in der Muskelzelle. Der wandert in den Zellkern und schaltet Gene an, die mehr Muskeleiweiß bauen. Außerdem verschmelzen mehr Satellitenzellen mit der Faser und bringen neue Zellkerne mit.",
+     "profi": "In einer bekannten Studie von Bhasin (1996) nahmen Männer mit Testosteron und ohne Training etwa so viel Muskelmasse zu wie Männer mit Training und ohne Testosteron. Am meisten gewann, wer beides hatte. Bei Mäusen blieben die zusätzlichen Zellkerne nach dem Absetzen lange erhalten. Ob das beim Menschen genauso ist, ist offen.",
+     "wiki": "Anabolikum",
+     "pro": [
+      "In der Medizin helfen Anabolika bei Muskelschwund, schweren Verbrennungen und fehlender eigener Hormonbildung."
+     ],
+     "contra": [
+      "Herz, Gefäße und Hormonachse reagieren genauso auf das Signal wie der Muskel. Eine Wirkung nur am Muskel gibt es bis heute nicht."
+     ]
+    },
+    {
+     "id": "warum-tabletten-die-leber-belasten",
+     "titel": "Warum Tabletten die Leber belasten",
+     "unten": "17-Alpha-Alkylierung",
+     "text": "Normales Testosteron als Tablette wäre fast wirkungslos, weil die Leber es beim ersten Durchgang abbaut. Deshalb hängt man an Position 17 eine kleine Kohlenstoffgruppe an. So übersteht der Stoff die Leber, belastet sie aber.",
+     "profi": "Typisch ist ein Gallestau: Die Leberzelle bekommt Gallensäuren schlechter heraus, der Bilirubinwert steigt, die Haut juckt und wird gelb. Selten entstehen blutgefüllte Hohlräume (Peliosis) oder Tumoren. Leberwerte wie GPT und GOT steigen auch durch hartes Training, deshalb schauen Ärzte zusätzlich auf Gamma-GT und Bilirubin.",
+     "wiki": "Anabolikum",
+     "abschnitte": [
+      {
+       "titel": "Was Ärzte tun",
+       "text": "Absetzen ist der wichtigste Schritt, meist erholt sich die Leber über Wochen. Pflanzenmittel wie Mariendistel sind dafür nicht überzeugend belegt."
+      }
+     ]
+    },
+    {
+     "id": "wie-doping-nachgewiesen-wird",
+     "titel": "Wie Doping nachgewiesen wird",
+     "unten": "Von der Urinprobe zum Blutpass",
+     "text": "Labore trennen eine Urinprobe in ihre Bestandteile und wiegen die Moleküle in einem Massenspektrometer. Viele Mittel verraten sich über Abbauprodukte, die noch Wochen später im Urin sind.",
+     "profi": "Körpereigenes Testosteron ist schwieriger. Hinweise gibt das Verhältnis von Testosteron zu Epitestosteron, den Beweis das Kohlenstoff-Isotopenverhältnis: Künstliches Testosteron aus Pflanzen hat einen anderen Anteil an C-13. Der biologische Pass sucht nicht den Stoff, sondern verdächtige Sprünge in den Blutwerten eines Sportlers.",
+     "wiki": "Dopingtest"
+    }
+   ]
+  },
+  {
+   "titel": "Anabole Steroide",
+   "eintraege": [
+    {
+     "id": "testosteron",
+     "titel": "Testosteron",
+     "unten": "Das Original, an dem alles gemessen wird",
+     "text": "Testosteron baut Muskeln auf, treibt die Blutbildung an und wirkt auf Stimmung und Libido. Medizinisch ersetzt es fehlendes Hormon, etwa nach einer Hodenerkrankung.",
+     "profi": "Reines Testosteron wäre nach Stunden weg. Deshalb wird es an Fettsäuren gehängt (Ester), die es langsam aus dem Muskeldepot freigeben. Je länger die Kette, desto länger wirkt es.",
+     "wiki": "Testosteron",
+     "abschnitte": [
+      {
+       "titel": "Nebenwirkungen und warum",
+       "text": "Akne und Haarausfall kommen über DHT, Brustdrüsenwachstum über Estradiol. Das Blut wird dicker, weil mehr rote Blutkörperchen entstehen. Das gute HDL-Cholesterin sinkt. Hoden schrumpfen und Spermien fehlen, weil LH und FSH abgeschaltet sind."
+      },
+      {
+       "titel": "Wie Ärzte damit umgehen",
+       "text": "Bei einer Ersatztherapie werden Hämatokrit, Blutfette, Blutdruck und Prostatawert regelmäßig geprüft. Ist das Blut zu dick, wird reduziert, pausiert oder Blut abgenommen. Bei Kinderwunsch ist Testosteron falsch, dann gibt es Mittel, die den Hoden selbst anregen."
+      }
+     ],
+     "pro": [
+      "Bei nachgewiesenem Mangel verbessert die Therapie Libido, Knochendichte, Blutarmut und oft die Stimmung.",
+      "Die TRAVERSE-Studie (2023) mit über 5.000 Männern fand unter ärztlicher Kontrolle nicht mehr Herzinfarkte und Schlaganfälle als mit Placebo."
+     ],
+     "contra": [
+      "Dieselbe Studie fand mehr Vorhofflimmern, Lungenembolien und Nierenschäden.",
+      "Für Männer mit normalen Werten ist der Nutzen klein, die Achse wird trotzdem abgeschaltet."
+     ]
+    },
+    {
+     "id": "nandrolon",
+     "titel": "Nandrolon",
+     "unten": "Deca, bekannt aus vielen Dopingfällen",
+     "text": "Nandrolon unterscheidet sich vom Testosteron nur durch ein fehlendes Kohlenstoffatom. Es baut Muskeln auf und wurde bei Osteoporose und Blutarmut eingesetzt.",
+     "profi": "Durch 5-Alpha-Reduktase wird es schwächer statt stärker, deshalb trifft es Haare und Haut weniger. Dafür bindet es auch an den Progesteronrezeptor. Abbauprodukte sind sehr lange nachweisbar, das überführte viele Sportler.",
+     "wiki": "Nandrolon",
+     "abschnitte": [
+      {
+       "titel": "Nebenwirkungen und warum",
+       "text": "Erektionsprobleme sind häufig, weil die eigene Testosteronbildung stark gedrückt wird und das schwächere Abbauprodukt DHT an vielen Stellen nicht ersetzt. Herz und Blutfette leiden wie bei allen Anabolika."
+      }
+     ],
+     "pro": [
+      "Hat in der Medizin echte Einsatzgebiete gehabt."
+     ],
+     "contra": [
+      "Der Ruf als „mildes“ Mittel täuscht, die Hormonachse wird besonders lange gebremst."
+     ]
+    },
+    {
+     "id": "trenbolon",
+     "titel": "Trenbolon",
+     "unten": "Mittel aus der Rindermast",
+     "text": "Trenbolon wurde nie als Medikament für Menschen zugelassen, außer kurz in Frankreich. In den USA steckt es als Implantat im Ohr von Mastrindern.",
+     "profi": "Es bindet deutlich fester an den Androgenrezeptor als Testosteron und wird nicht zu Östrogen umgewandelt. Zusätzlich dockt es an den Progesteronrezeptor an.",
+     "wiki": "Trenbolon",
+     "abschnitte": [
+      {
+       "titel": "Nebenwirkungen und warum",
+       "text": "Berichtet werden Schlaflosigkeit, Nachtschweiß, Aggression, Paranoia und Husten direkt nach dem Spritzen, wenn ölige Lösung in ein Blutgefäß gerät. Das Fehlen von Östrogen ist kein Vorteil: Es schützt normalerweise Gefäße, Knochen und Gehirn."
+      }
+     ],
+     "contra": [
+      "Zur Sicherheit beim Menschen gibt es keine ordentlichen Studien, nur Erfahrungsberichte und Fallberichte.",
+      "Der Stoff kommt fast nur aus Untergrundlaboren, was wirklich drin ist, weiß niemand."
+     ]
+    },
+    {
+     "id": "metandienon",
+     "titel": "Metandienon",
+     "unten": "Dianabol, die Pille der Fünfzigerjahre",
+     "text": "Der US-Arzt John Ziegler brachte Dianabol um 1958 in den Kraftsport. Er bereute das später öffentlich.",
+     "profi": "Es ist eine 17-alpha-alkylierte Tablette mit starker Wassereinlagerung, weil ein Teil zu einem sehr wirksamen Östrogen umgebaut wird. Der schnelle Gewichtszuwachs ist zu einem guten Teil Wasser.",
+     "wiki": "Metandienon",
+     "abschnitte": [
+      {
+       "titel": "Nebenwirkungen und warum",
+       "text": "Bluthochdruck durch Wasser und Salz, Brustdrüsenwachstum durch das Östrogen, Leberbelastung durch die Alkylierung."
+      }
+     ],
+     "contra": [
+      "Als Medikament in den meisten Ländern vom Markt, weil Nutzen und Risiko nicht zusammenpassen."
+     ]
+    },
+    {
+     "id": "stanozolol",
+     "titel": "Stanozolol",
+     "unten": "Winstrol, der Fall Ben Johnson",
+     "text": "1988 lief Ben Johnson in Seoul 9,79 Sekunden über 100 Meter und verlor das Gold drei Tage später wegen Stanozolol.",
+     "profi": "Es leitet sich von DHT ab, wird also nicht zu Östrogen. Es senkt außerdem das Bindungseiweiß SHBG, dadurch ist mehr freies Hormon da. In der Medizin half es beim angeborenen Angioödem.",
+     "wiki": "Stanozolol",
+     "abschnitte": [
+      {
+       "titel": "Nebenwirkungen und warum",
+       "text": "Es drückt das HDL-Cholesterin besonders stark und belastet als Tablette die Leber. Viele klagen über trockene, schmerzende Gelenke."
+      }
+     ],
+     "pro": [
+      "Bei seltenen Krankheiten ein sinnvolles Medikament."
+     ],
+     "contra": [
+      "Einer der ungünstigsten Stoffe für die Blutfette."
+     ]
+    },
+    {
+     "id": "oxandrolon",
+     "titel": "Oxandrolon",
+     "unten": "Anavar, als „mild“ verkauft",
+     "text": "Oxandrolon wurde bei Verbrennungen, starkem Gewichtsverlust und beim Turner-Syndrom eingesetzt. 2023 zog die US-Behörde FDA die Zulassung zurück.",
+     "profi": "Es wird kaum zu Östrogen und vermännlicht weniger als andere. Weniger heißt nicht gar nicht: Eine tiefere Stimme bei Frauen bleibt oft für immer, weil der Kehlkopf wächst.",
+     "wiki": "Oxandrolon",
+     "pro": [
+      "Bei Schwerverbrannten war der Nutzen gut belegt."
+     ],
+     "contra": [
+      "Auch hier fallen HDL und eigene Hormonbildung. Oft steckt in Schwarzmarktware ein anderer Stoff."
+     ]
+    },
+    {
+     "id": "oxymetholon",
+     "titel": "Oxymetholon",
+     "unten": "Anadrol, starkes Mittel gegen Blutarmut",
+     "text": "Oxymetholon regt die Blutbildung an und wurde bei schwerer Blutarmut gegeben, bevor es EPO gab.",
+     "profi": "Es gehört zu den Tabletten mit der stärksten Leberbelastung und wirkt östrogenartig, obwohl es nicht zu Östrogen umgewandelt wird.",
+     "wiki": "Oxymetholon",
+     "contra": [
+      "Bluthochdruck, Leberschäden und sehr starke Wassereinlagerung sind dokumentiert."
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Hormone und Peptide",
+   "eintraege": [
+    {
+     "id": "wachstumshormon",
+     "titel": "Wachstumshormon",
+     "unten": "HGH, Somatropin",
+     "text": "Wachstumshormon kommt aus der Hirnanhangdrüse, vor allem im Tiefschlaf. Es lässt die Leber IGF-1 bilden, baut Fett ab und lässt Kinder wachsen.",
+     "profi": "Bei gesunden Erwachsenen steigt vor allem die fettfreie Masse, zu der auch Wasser und Bindegewebe zählen. Mehr Kraft zeigten Studien kaum. Als Medikament ist es bei Kleinwuchs und nachgewiesenem Mangel wichtig.",
+     "wiki": "Somatropin",
+     "abschnitte": [
+      {
+       "titel": "Nebenwirkungen und warum",
+       "text": "Es macht Zellen unempfindlicher für Insulin, der Blutzucker steigt. Wasser drückt im Handgelenk auf den Nerv, die Finger kribbeln. Knochen an Kiefer, Händen und Stirn sowie innere Organe können wachsen, wie bei der Krankheit Akromegalie."
+      },
+      {
+       "titel": "Wie Ärzte damit umgehen",
+       "text": "Kontrolliert werden IGF-1 und Blutzucker. Knochenwachstum bildet sich nach dem Absetzen nicht zurück."
+      }
+     ],
+     "pro": [
+      "Für Kinder mit Hormonmangel ein Segen."
+     ],
+     "contra": [
+      "Bei Gesunden viel Risiko für wenig messbare Leistung."
+     ]
+    },
+    {
+     "id": "insulin",
+     "titel": "Insulin",
+     "unten": "Lebenswichtig und lebensgefährlich",
+     "text": "Insulin öffnet Muskel- und Fettzellen für Zucker. Im Bodybuilding wird es missbraucht, weil es Nährstoffe in die Zellen schiebt.",
+     "profi": "Insulin baut selbst kaum Muskeleiweiß auf, es bremst vor allem den Abbau. Der Wirkbereich ist eng, und das Gehirn lebt vom Zucker im Blut.",
+     "wiki": "Insulin",
+     "abschnitte": [
+      {
+       "titel": "Gefahr und warum",
+       "text": "Bei Unterzuckerung fehlt dem Gehirn der Brennstoff: Zittern, Schweiß, Verwirrung, Krampf, Koma. Das kann in Minuten kippen."
+      },
+      {
+       "titel": "Erste Hilfe",
+       "text": "Wer noch wach ist und schlucken kann, braucht sofort schnellen Zucker, zum Beispiel Saft. Bei Bewusstlosigkeit nichts einflößen und 112 rufen."
+      }
+     ],
+     "contra": [
+      "Es gab bereits Todesfälle und bleibende Hirnschäden im Kraftsport."
+     ]
+    },
+    {
+     "id": "epo",
+     "titel": "EPO",
+     "unten": "Mehr rote Blutkörperchen für Ausdauer",
+     "text": "Erythropoetin kommt aus der Niere und regt das Knochenmark an, rote Blutkörperchen zu bilden. Mehr davon transportieren mehr Sauerstoff.",
+     "profi": "In den Neunzigern prägte es den Radsport. Der direkte Nachweis im Urin gelang erst um 2000, vorher gab es nur eine Obergrenze beim Hämatokrit von 50 Prozent.",
+     "wiki": "Erythropoetin",
+     "abschnitte": [
+      {
+       "titel": "Nebenwirkungen und warum",
+       "text": "Mehr Zellen machen das Blut zäher. Dazu kommt Wasserverlust beim Sport. Das Risiko für Thrombose, Schlaganfall und Herzinfarkt steigt."
+      },
+      {
+       "titel": "Medizinischer Einsatz",
+       "text": "Bei Nierenkranken und in der Krebstherapie ersetzt es fehlendes EPO. Auch dort wird der Blutwert bewusst nicht ganz normalisiert, weil Studien dann mehr Schlaganfälle zeigten."
+      }
+     ],
+     "pro": [
+      "Hat vielen Nierenkranken ständige Bluttransfusionen erspart."
+     ],
+     "contra": [
+      "Im Sport wurde es mit mehreren ungeklärten Todesfällen junger Radfahrer in Verbindung gebracht, bewiesen ist der Zusammenhang nicht."
+     ]
+    },
+    {
+     "id": "sarms",
+     "titel": "SARMs",
+     "unten": "Versprechen auf Muskel ohne Nebenwirkung",
+     "text": "Selektive Androgenrezeptor-Modulatoren sollten Muskeln und Knochen aufbauen, aber Prostata und Haut schonen. Zugelassen ist bis heute keiner.",
+     "profi": "Ostarin und andere brachten in Studien etwas Muskelmasse, aber zu wenig Alltagsnutzen für eine Zulassung. Im Internet werden sie als „Forschungschemikalie“ verkauft. Analysen fanden oft falsche Stoffe oder falsche Mengen.",
+     "wiki": "Selektiver Androgenrezeptor-Modulator",
+     "abschnitte": [
+      {
+       "titel": "Nebenwirkungen und warum",
+       "text": "Auch sie bremsen LH und das eigene Testosteron, weil das Gehirn ebenfalls Androgenrezeptoren hat. HDL fällt, Leberschäden sind mehrfach beschrieben."
+      }
+     ],
+     "pro": [
+      "Die Idee ist gut und wird bei Muskelschwund weiter erforscht."
+     ],
+     "contra": [
+      "„Ohne Nebenwirkungen“ ist widerlegt."
+     ]
+    },
+    {
+     "id": "myostatin-blocker",
+     "titel": "Myostatin-Blocker",
+     "unten": "Der Bremsklotz im Muskel",
+     "text": "Myostatin verhindert, dass Muskeln ungebremst wachsen. Rinder der Rasse Weißblaue Belgier haben ein defektes Myostatin-Gen und sehen aus wie Bodybuilder.",
+     "profi": "2004 beschrieben Ärzte in Berlin einen Jungen ohne funktionierendes Myostatin, der schon als Säugling auffallend kräftig war. Medikamente dagegen enttäuschten bei Muskelkrankheiten bisher, sind aber wieder im Gespräch, um beim Abnehmen mit Spritzen Muskeln zu erhalten.",
+     "wiki": "Myostatin",
+     "pro": [
+      "Große Hoffnung für Muskelkranke."
+     ],
+     "contra": [
+      "Mehr Masse bedeutete in Studien oft nicht mehr Kraft."
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Begleitmittel und andere",
+   "eintraege": [
+    {
+     "id": "aromatasehemmer",
+     "titel": "Aromatasehemmer",
+     "unten": "Weniger Östrogen beim Mann",
+     "text": "Aromatasehemmer blockieren das Enzym, das Testosteron in Estradiol umbaut. Eigentlich sind sie Medikamente gegen Brustkrebs nach den Wechseljahren.",
+     "profi": "Im Kraftsport sollen sie Brustwachstum und Wasser verhindern. Männer brauchen aber Estradiol: für Knochen, Libido, Fettstoffwechsel und Gelenke.",
+     "wiki": "Aromatasehemmer",
+     "abschnitte": [
+      {
+       "titel": "Nebenwirkungen und warum",
+       "text": "Ohne Östrogen schmerzen die Gelenke, die Knochendichte sinkt, das HDL fällt weiter und die Stimmung kippt."
+      }
+     ],
+     "contra": [
+      "Ein selbst gemachtes Problem mit einem zweiten Medikament zu bekämpfen, schafft oft ein drittes."
+     ]
+    },
+    {
+     "id": "serms-und-die-zeit-danach",
+     "titel": "SERMs und die Zeit danach",
+     "unten": "Tamoxifen, Clomifen und die Achse",
+     "text": "Diese Stoffe blockieren Östrogen an bestimmten Stellen, unter anderem im Gehirn. Das Gehirn denkt, es sei zu wenig Hormon da, und schickt wieder LH und FSH.",
+     "profi": "Ärzte nutzen das bei Unfruchtbarkeit des Mannes außerhalb der offiziellen Zulassung. Nach Anabolika erholt sich die Achse meist über Monate, bei einigen Männern dauert es über ein Jahr, bei manchen bleibt ein Mangel.",
+     "wiki": "Selektiver Estrogenrezeptormodulator",
+     "abschnitte": [
+      {
+       "titel": "Das Tief nach dem Absetzen",
+       "text": "Kaum eigenes und kein fremdes Testosteron mehr: Müdigkeit, keine Lust, Muskelabbau, teils schwere Depression. Das ist ein medizinischer Zustand und gehört zum Endokrinologen oder Andrologen, bei dunklen Gedanken sofort zu einem Notdienst."
+      }
+     ],
+     "pro": [
+      "Als ärztliche Behandlung sinnvoll und erforscht."
+     ],
+     "contra": [
+      "Selbstversuche nach Forenplan sind weder geprüft noch überwacht."
+     ]
+    },
+    {
+     "id": "clenbuterol",
+     "titel": "Clenbuterol",
+     "unten": "Asthmamittel für Pferde",
+     "text": "Clenbuterol erweitert die Bronchien und ist in Deutschland für Tiere, teils auch als Asthmamittel für Menschen bekannt. Im Bodybuilding gilt es als Fettverbrenner.",
+     "profi": "Es regt Beta-2-Rezeptoren an, das steigert den Energieverbrauch. Bei Nagern wächst dadurch Muskel, beim Menschen ist das nicht überzeugend gezeigt. Es bleibt sehr lange im Körper.",
+     "wiki": "Clenbuterol",
+     "abschnitte": [
+      {
+       "titel": "Nebenwirkungen und warum",
+       "text": "Zittern, Herzrasen und Krämpfe, weil dieselben Rezeptoren im Herz und Muskel sitzen und Kalium in die Zellen wandert. Der Herzmuskel kann dauerhaft Schaden nehmen."
+      }
+     ],
+     "contra": [
+      "Der Körper gewöhnt sich in wenigen Wochen daran, die Wirkung lässt nach, die Belastung fürs Herz nicht."
+     ]
+    },
+    {
+     "id": "dnp",
+     "titel": "DNP",
+     "unten": "Ein Gift, kein Mittel zum Abnehmen",
+     "text": "Dinitrophenol macht die Kraftwerke der Zelle undicht. Statt Energie entsteht Hitze. In den Dreißigern wurde es zum Abnehmen verkauft und 1938 in den USA verboten.",
+     "profi": "Es entkoppelt die Atmungskette: Protonen fließen an der ATP-Synthase vorbei zurück. Der Körper überhitzt von innen, und dagegen gibt es kein Gegenmittel.",
+     "wiki": "2,4-Dinitrophenol",
+     "abschnitte": [
+      {
+       "titel": "Warum es tötet",
+       "text": "Fieber über 40 Grad, das kein Fiebermittel senkt, weil es nicht vom Gehirn gesteuert wird. Dazu Herzversagen. Zwischen spürbar und tödlich liegt fast kein Abstand."
+      }
+     ],
+     "contra": [
+      "Es gibt keine sichere Anwendung. Die Behörden warnen ausdrücklich."
+     ]
+    },
+    {
+     "id": "diuretika-im-wettkampf",
+     "titel": "Diuretika im Wettkampf",
+     "unten": "Wasser raus für die Bühne",
+     "text": "Diuretika lassen die Niere mehr Wasser und Salz ausscheiden. Im Bodybuilding sollen sie die Haut dünner wirken lassen, im Kampfsport beim Gewichtmachen helfen.",
+     "profi": "1992 starb der Profi Mohammed Benaziza nach einem Wettkampf, sein Fall gilt als Mahnung. Auf der Dopingliste stehen sie auch, weil sie andere Mittel im Urin verdünnen.",
+     "wiki": "Diuretikum",
+     "abschnitte": [
+      {
+       "titel": "Warum das gefährlich ist",
+       "text": "Mit dem Wasser gehen Kalium und Magnesium verloren. Das Herz braucht beide für seinen Takt, sonst drohen Rhythmusstörungen bis zum Stillstand."
+      }
+     ],
+     "pro": [
+      "Bei Bluthochdruck und Herzschwäche gehören sie zu den wichtigsten Medikamenten."
+     ],
+     "contra": [
+      "Entwässern ohne Krankheit ist einer der häufigsten Gründe für Zusammenbrüche rund um Wettkämpfe."
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Folgen und Streit",
+   "eintraege": [
+    {
+     "id": "das-herz-unter-anabolika",
+     "titel": "Das Herz unter Anabolika",
+     "unten": "Der wichtigste Grund für frühe Todesfälle",
+     "text": "Steroide lassen auch den Herzmuskel wachsen. Er wird dick und steif, pumpt schlechter und bekommt leichter Rhythmusstörungen. Dazu verkalken die Kranzgefäße früher.",
+     "profi": "Eine dänische Studie (2019) verfolgte Männer, die in Fitnessstudios positiv getestet worden waren: Ihr Sterberisiko war etwa dreimal so hoch wie das der Vergleichsgruppe. Ein Teil der Herzschwäche kann sich nach dem Absetzen bessern, verkalkte Gefäße nicht.",
+     "wiki": "Anabolikum",
+     "abschnitte": [
+      {
+       "titel": "Was Ärzte untersuchen",
+       "text": "Blutdruck, EKG, Herzultraschall, Blutfette und Hämatokrit. Wer Anabolika nimmt oder genommen hat, sollte das offen sagen, Ärzte haben Schweigepflicht."
+      }
+     ]
+    },
+    {
+     "id": "soll-man-doping-freigeben",
+     "titel": "Soll man Doping freigeben?",
+     "unten": "Der Streit mit beiden Seiten",
+     "text": "Manche Ethiker fordern, Doping unter ärztlicher Kontrolle zu erlauben. Andere sehen darin das Ende des fairen Sports.",
+     "profi": "Die Enhanced Games wollen einen Wettkampf ohne Dopingtests veranstalten. Die WADA nennt das gefährlich und verantwortungslos.",
+     "wiki": "Doping",
+     "pro": [
+      "Kontrollen erwischen nur einen Teil, die Ehrlichen sind im Nachteil.",
+      "Offen und überwacht wäre es womöglich sicherer als heimlich mit Schwarzmarktware."
+     ],
+     "contra": [
+      "Wer sauber bleiben will, müsste mitdopen, um mitzuhalten. Aus Freiheit würde Zwang.",
+      "Am Ende gewinnt, wer seinen Körper am meisten riskiert, auch bei Jugendlichen."
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "id": "familien",
+ "bereich": "sprache",
+ "titel": "Woher Sprachen kommen",
+ "slimely": "weltall",
+ "gruppen": [
+  {
+   "titel": "Verwandtschaft",
+   "eintraege": [
+    {
+     "id": "indogermanisch",
+     "titel": "Indogermanisch",
+     "unten": "Eine Sprache, die niemand aufgeschrieben hat",
+     "text": "Vor etwa 6.000 Jahren sprach vermutlich ein Volk in der Steppe nördlich des Schwarzen Meers die Ursprache von Deutsch, Russisch, Persisch und Hindi.",
+     "profi": "Mutter heißt lateinisch mater, russisch mat, auf Sanskrit matar. 1786 fiel das dem britischen Richter William Jones in Indien auf. Alte DNA stützt die Steppentheorie, eine andere Forschergruppe sieht den Ursprung in Anatolien.",
+     "wiki": "Indogermanische Ursprache"
+    },
+    {
+     "id": "lautverschiebung",
+     "titel": "Lautverschiebung",
+     "unten": "Warum es Apfel und apple heißt",
+     "text": "Ab etwa dem 6. Jahrhundert wurde im Süden aus p ein pf oder f, aus t ein z oder s, aus k ein ch: ship und Schiff, ten und zehn, make und machen.",
+     "profi": "Der Norden machte nicht mit, deshalb sagt Plattdeutsch Appel, tein und maken. Die Grenze, die Benrather Linie, läuft von Düsseldorf nach Osten bis zur Oder.",
+     "wiki": "Zweite Lautverschiebung"
+    },
+    {
+     "id": "ungarisch-finnisch-baskisch",
+     "titel": "Ungarisch, Finnisch, Baskisch",
+     "unten": "Fremde mitten in Europa",
+     "text": "Ungarisch und Finnisch gehören zur uralischen Familie, verwandt sind sie aber nur sehr entfernt. Baskisch hat gar keine Verwandten.",
+     "profi": "Baskisch gab es wohl schon, bevor die Indogermanen kamen. Finnisch hat 15 Fälle, Ungarisch je nach Zählung um die 18.",
+     "wiki": "Baskische Sprache"
+    },
+    {
+     "id": "wie-ein-kind-sprechen-lernt",
+     "titel": "Wie ein Kind sprechen lernt",
+     "unten": "Ohne Unterricht",
+     "text": "Mit einem Jahr das erste Wort, mit zwei etwa 200, mit sechs über 10.000 verstandene. Babys können am Anfang Laute aller Sprachen unterscheiden und verlernen das mit etwa zehn Monaten.",
+     "profi": "Noam Chomsky hielt eine Grammatik für angeboren. Andere Forscher sagen, Statistik und Nachahmen reichen. Der Streit läuft seit den Sechzigern.",
+     "wiki": "Spracherwerb"
+    },
+    {
+     "id": "klicklaute",
+     "titel": "Klicklaute",
+     "unten": "Sprechen mit der Zunge am Gaumen",
+     "text": "Einige Sprachen im südlichen Afrika nutzen Klicks als normale Konsonanten. !Xóõ hat weit über 80 Konsonanten.",
+     "profi": "Zulu und Xhosa haben sie von Nachbarn übernommen. Miriam Makeba machte sie mit dem „Click Song“ bekannt.",
+     "wiki": "Klick (Phonetik)"
+    }
+   ]
+  },
+  {
+   "titel": "Sterben und Wandel",
+   "eintraege": [
+    {
+     "id": "sprachen-sterben",
+     "titel": "Sprachen sterben",
+     "unten": "Alle paar Wochen eine",
+     "text": "Von rund 7.000 Sprachen gilt fast die Hälfte als gefährdet. Hebräisch ist das einzige Beispiel, wie eine fast nur noch gelesene Sprache wieder Muttersprache von Millionen wurde.",
+     "profi": "Der Mann dahinter, Elieser Ben-Jehuda, sprach mit seinem Sohn nur Hebräisch, der damit als erstes Kind seit Jahrhunderten so aufwuchs.",
+     "wiki": "Sprachtod"
+    },
+    {
+     "id": "gendern",
+     "titel": "Gendern",
+     "unten": "Der lauteste Sprachstreit",
+     "text": "Sternchen, Doppelpunkt oder Paarform sollen alle ansprechen. Bayern verbot 2024 Sonderzeichen in Schulen und Behörden.",
+     "profi": "Studien zeigen, dass viele bei „die Ärzte“ eher an Männer denken. Ob Sternchen im Alltag etwas an Gleichberechtigung ändern, ist nicht belegt.",
+     "wiki": "Geschlechtergerechte Sprache",
+     "pro": [
+      "Macht sichtbar, wer gemeint ist."
+     ],
+     "contra": [
+      "Umfragen zeigen eine deutliche Mehrheit dagegen, viele stören sich an Lesbarkeit und Vorschriften."
+     ]
+    }
+   ]
+  }
+ ]
+}

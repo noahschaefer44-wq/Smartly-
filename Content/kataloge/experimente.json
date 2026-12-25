@@ -1,0 +1,107 @@
+{
+ "id": "experimente",
+ "bereich": "psychologie",
+ "titel": "Berühmte Experimente",
+ "slimely": "s03",
+ "gruppen": [
+  {
+   "titel": "Gehorsam und Gruppe",
+   "eintraege": [
+    {
+     "id": "milgram-experiment",
+     "titel": "Milgram-Experiment",
+     "unten": "Gehorsam bis 450 Volt",
+     "text": "1961 sollten Teilnehmer einem Mann nebenan Stromstöße geben. 26 von 40 gingen bis zum Ende, obwohl er schrie. Der Strom war gespielt.",
+     "profi": "Milgram machte über 20 Varianten: War das Opfer im selben Raum, brachen mehr ab, widersprach ein zweiter Teilnehmer, fast alle. Archivfunde zeigen, dass viele Zweifel an der Echtheit hatten. Wiederholungen mit Abbruch bei 150 Volt kamen auf ähnliche Werte.",
+     "wiki": "Milgram-Experiment",
+     "pro": [
+      "Zeigt, wie stark die Situation wirkt, nicht nur der Charakter."
+     ],
+     "contra": [
+      "Teilnehmer wurden getäuscht und stark belastet, heute wäre das verboten."
+     ]
+    },
+    {
+     "id": "stanford-prison-experiment",
+     "titel": "Stanford-Prison-Experiment",
+     "unten": "Berühmt und stark angezweifelt",
+     "text": "1971 spielten Studenten Wärter und Gefangene. Nach sechs Tagen brach Philip Zimbardo ab, weil die Wärter quälten.",
+     "profi": "Tonbänder zeigten 2018, dass die Wärter zu Härte gedrängt wurden und ein Zusammenbruch gespielt war. Eine britische Wiederholung mit der BBC kam zu anderen Ergebnissen.",
+     "wiki": "Stanford-Prison-Experiment",
+     "contra": [
+      "Taugt kaum als Beweis, dass jeder durch eine Rolle zum Täter wird."
+     ]
+    },
+    {
+     "id": "asch-experiment",
+     "titel": "Asch-Experiment",
+     "unten": "Alle sagen das Falsche",
+     "text": "Sieben Eingeweihte nennen bei einem simplen Linienvergleich dieselbe falsche Antwort. Rund drei Viertel der Testpersonen schlossen sich mindestens einmal an.",
+     "profi": "Insgesamt blieben aber zwei Drittel aller Antworten richtig. Schon ein einziger Verbündeter senkte die Anpassung stark.",
+     "wiki": "Konformitätsexperiment von Asch"
+    },
+    {
+     "id": "die-welle",
+     "titel": "Die Welle",
+     "unten": "Ein Schulversuch läuft aus dem Ruder",
+     "text": "Der Lehrer Ron Jones wollte 1967 in Kalifornien zeigen, wie Mitläufertum entsteht. Nach fünf Tagen hatte er eine Bewegung mit Gruß und Ausweisen.",
+     "profi": "Es gibt kaum Aufzeichnungen, das meiste stammt von Jones selbst. Der deutsche Film von 2008 ändert das Ende dramatisch.",
+     "wiki": "The Third Wave"
+    },
+    {
+     "id": "zuschauereffekt",
+     "titel": "Zuschauereffekt",
+     "unten": "Viele sehen zu, keiner hilft",
+     "text": "Je mehr Leute da sind, desto weniger fühlt sich der Einzelne zuständig.",
+     "profi": "Auslöser war 1964 der Mord an Kitty Genovese. Die Geschichte von 38 untätigen Zeugen war falsch, mehrere riefen die Polizei. Auswertungen echter Überwachungsvideos zeigen: In neun von zehn Fällen hilft jemand. Tipp für den Ernstfall: eine Person direkt ansprechen.",
+     "wiki": "Zuschauereffekt"
+    }
+   ]
+  },
+  {
+   "titel": "Kinder und Lernen",
+   "eintraege": [
+    {
+     "id": "marshmallow-test",
+     "titel": "Marshmallow-Test",
+     "unten": "Warten für später",
+     "text": "Kinder durften eine Süßigkeit sofort essen oder später zwei bekommen. Wer warten konnte, schien später erfolgreicher.",
+     "profi": "Eine größere Studie von 2018 mit über 900 Kindern fand nur noch einen halb so großen Zusammenhang, und der verschwand fast, wenn man das Elternhaus berücksichtigte.",
+     "wiki": "Marshmallow-Test"
+    },
+    {
+     "id": "der-kleine-albert",
+     "titel": "Der kleine Albert",
+     "unten": "Angst zum Anlernen",
+     "text": "1920 erschreckte John Watson ein Baby jedes Mal mit Lärm, wenn es eine weiße Ratte berührte. Bald weinte es schon beim Anblick.",
+     "profi": "Die Angst wurde nie wieder verlernt, das Kind zog weg. Heute gilt der Versuch als Beispiel für unethische Forschung.",
+     "wiki": "Little-Albert-Experiment"
+    },
+    {
+     "id": "pawlows-hunde",
+     "titel": "Pawlows Hunde",
+     "unten": "Klingeln macht Appetit",
+     "text": "Hunde bekamen Futter und hörten dazu ein Signal. Später lief der Speichel schon beim Signal.",
+     "profi": "Pawlow benutzte eher Metronome und Summer als eine Glocke. Er bekam den Nobelpreis 1904 für Verdauung, nicht für das Lernen.",
+     "wiki": "Pawlowscher Hund"
+    },
+    {
+     "id": "kleiner-hans-und-kluger-hans",
+     "titel": "Kleiner Hans und Kluger Hans",
+     "unten": "Das rechnende Pferd",
+     "text": "Das Pferd Kluger Hans klopfte um 1904 richtige Ergebnisse mit dem Huf. Oskar Pfungst fand heraus: Es las winzige Bewegungen der Fragenden.",
+     "profi": "Deshalb prüft man Medikamente heute doppelt blind. Auch Spürhunde richten sich nach dem, was ihr Führer glaubt.",
+     "wiki": "Kluger Hans"
+    },
+    {
+     "id": "harlows-affen",
+     "titel": "Harlows Affen",
+     "unten": "Liebe ist mehr als Futter",
+     "text": "Junge Rhesusaffen klammerten sich an eine Stoffmutter ohne Milch statt an eine Drahtmutter mit Milch.",
+     "profi": "Das beendete die Lehre, man solle Kinder nicht zu viel berühren. Die Tiere blieben schwer gestört, der Versuch gab der Tierschutzbewegung Auftrieb.",
+     "wiki": "Harry Harlow"
+    }
+   ]
+  }
+ ]
+}

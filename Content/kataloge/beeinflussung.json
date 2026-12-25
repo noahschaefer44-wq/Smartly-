@@ -1,0 +1,77 @@
+{
+ "id": "beeinflussung",
+ "bereich": "psychologie",
+ "titel": "Beeinflussung und Manipulation",
+ "slimely": "reden",
+ "gruppen": [
+  {
+   "titel": "Techniken",
+   "eintraege": [
+    {
+     "id": "sechs-hebel-nach-cialdini",
+     "titel": "Sechs Hebel nach Cialdini",
+     "unten": "Warum wir Ja sagen",
+     "text": "Robert Cialdini nannte 1984 Gegenseitigkeit, Festlegung, soziale Bewährtheit, Sympathie, Autorität und Knappheit. Später kam Einheit dazu.",
+     "profi": "„Nur noch zwei Zimmer frei“ ist Knappheit, „8.000 Bewertungen“ ist soziale Bewährtheit, die Gratisprobe ist Gegenseitigkeit. Wer den Hebel erkennt, kann einen Schritt zurücktreten.",
+     "wiki": "Robert Cialdini"
+    },
+    {
+     "id": "fuss-in-der-tuer",
+     "titel": "Fuß in der Tür",
+     "unten": "Erst klein, dann groß",
+     "text": "Wer einer kleinen Bitte zustimmt, sagt danach eher Ja zur großen, weil er sich als hilfsbereit sieht.",
+     "profi": "1966 stellten Hausbesitzer eher ein riesiges Schild in den Garten, wenn sie vorher einen kleinen Aufkleber angenommen hatten.",
+     "wiki": "Compliance (Psychologie)"
+    },
+    {
+     "id": "tuer-ins-gesicht",
+     "titel": "Tür ins Gesicht",
+     "unten": "Erst zu viel, dann „nur noch“",
+     "text": "Eine überzogene Bitte wird abgelehnt, die kleinere danach wirkt wie ein Zugeständnis.",
+     "profi": "Klappt vor allem, wenn dieselbe Person beide Bitten stellt und kaum Zeit dazwischen liegt. Bekannt aus Gehaltsverhandlungen und Basaren.",
+     "wiki": "Door-in-the-face-Technik"
+    },
+    {
+     "id": "gaslighting",
+     "titel": "Gaslighting",
+     "unten": "Jemandem die Wahrnehmung ausreden",
+     "text": "„Das hast du dir eingebildet“, immer wieder. Bis das Opfer sich selbst nicht mehr traut. Der Name kommt vom Theaterstück „Gas Light“ (1938).",
+     "profi": "Der Begriff wird heute auch für einfachen Streit benutzt. Gemeint ist ein Muster über längere Zeit. Aufschreiben, was passiert ist, hilft dagegen.",
+     "wiki": "Gaslighting"
+    },
+    {
+     "id": "love-bombing",
+     "titel": "Love Bombing",
+     "unten": "Überschüttet mit Zuneigung",
+     "text": "Sekten und manche Partner geben am Anfang extrem viel Aufmerksamkeit und machen sie später von Gehorsam abhängig.",
+     "profi": "Der Begriff stammt aus dem Umfeld der Vereinigungskirche („Moonies“). Der Wechsel von Lob und Entzug bindet stärker als gleichmäßige Freundlichkeit, ähnlich wie ein Spielautomat.",
+     "wiki": "Love Bombing"
+    },
+    {
+     "id": "dark-patterns",
+     "titel": "Dark Patterns",
+     "unten": "Knöpfe, die dich austricksen",
+     "text": "Graues „Ablehnen“, buntes „Akzeptieren“, versteckte Kündigung. Webseiten nutzen Bequemlichkeit gegen dich.",
+     "profi": "Der Begriff stammt von Harry Brignull (2010). Das EU-Gesetz über digitale Dienste verbietet solche Täuschung auf Plattformen inzwischen.",
+     "wiki": "Dark Pattern"
+    },
+    {
+     "id": "framing",
+     "titel": "Framing",
+     "unten": "Dieselbe Sache, andere Wirkung",
+     "text": "„90 Prozent überleben“ klingt besser als „10 Prozent sterben“.",
+     "profi": "Auch Ärzte ließen sich davon in Studien beeinflussen. In der Politik entscheidet der Rahmen oft mehr als die Zahl.",
+     "wiki": "Framing-Effekt"
+    },
+    {
+     "id": "illusorischer-wahrheitseffekt",
+     "titel": "Illusorischer Wahrheitseffekt",
+     "unten": "Oft gehört, also wahr",
+     "text": "Was man wiederholt hört, hält man eher für richtig, selbst wenn man es besser wusste.",
+     "profi": "Der Effekt ist seit 1977 gut belegt. Darum sollte man beim Richtigstellen mit der Wahrheit beginnen und den Mythos nur einmal nennen.",
+     "wiki": "Wahrheitseffekt"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "id": "denkfehler",
+ "bereich": "psychologie",
+ "titel": "Denkfehler",
+ "slimely": "ki",
+ "gruppen": [
+  {
+   "titel": "Wie du dich selbst täuschst",
+   "eintraege": [
+    {
+     "id": "bestaetigungsfehler",
+     "titel": "Bestätigungsfehler",
+     "unten": "Du findest, was du suchst",
+     "text": "Menschen suchen und merken sich eher, was ihre Meinung stützt. Gegenbeispiele werden strenger geprüft oder vergessen.",
+     "profi": "Peter Wason ließ 1960 die Regel hinter „2, 4, 6“ raten. Fast alle testeten nur Zahlen, die zu ihrer Vermutung passten. Die Regel war einfach „aufsteigend“. Gegenmittel: aktiv nach dem suchen, was einen widerlegen würde.",
+     "wiki": "Bestätigungsfehler"
+    },
+    {
+     "id": "dunning-kruger-effekt",
+     "titel": "Dunning-Kruger-Effekt",
+     "unten": "Wer wenig weiß, überschätzt sich",
+     "text": "In den Tests von 1999 glaubten die Schlechtesten, über dem Durchschnitt zu liegen. Ihnen fehlte genau das Wissen, um ihre Fehler zu erkennen.",
+     "profi": "Der berühmte „Berg der Dummheit“ aus dem Internet steht nicht in der Studie. Statistiker wenden ein, dass ein Teil des Effekts auch mit Zufallszahlen entsteht.",
+     "wiki": "Dunning-Kruger-Effekt"
+    },
+    {
+     "id": "rueckschaufehler",
+     "titel": "Rückschaufehler",
+     "unten": "„Hab ich doch gewusst“",
+     "text": "Nach einem Ereignis hält man es für vorhersehbar und erinnert die eigene Schätzung falsch.",
+     "profi": "Er macht Schuldurteile unfair: Vor Gericht wirkt ein Risiko im Nachhinein offensichtlicher, als es war. Wer Vorhersagen aufschreibt, kann sich nicht mehr belügen.",
+     "wiki": "Rückschaufehler"
+    },
+    {
+     "id": "verfuegbarkeitsheuristik",
+     "titel": "Verfügbarkeitsheuristik",
+     "unten": "Was leicht einfällt, wirkt häufig",
+     "text": "Nach Berichten über Flugzeugabstürze fahren mehr Leute Auto, obwohl das gefährlicher ist.",
+     "profi": "Nach dem 11. September 2001 starben laut Gerd Gigerenzer in den USA rund 1.500 Menschen zusätzlich im Straßenverkehr, weil sie das Flugzeug mieden.",
+     "wiki": "Verfügbarkeitsheuristik"
+    },
+    {
+     "id": "ankereffekt",
+     "titel": "Ankereffekt",
+     "unten": "Die erste Zahl zieht",
+     "text": "Wer zuerst eine hohe Zahl hört, schätzt höher, auch wenn sie sichtbar zufällig ist.",
+     "profi": "Tversky und Kahneman drehten 1974 ein Glücksrad und fragten danach nach afrikanischen Staaten in der UNO. Richter urteilten in Tests härter, nachdem sie eine hohe Zahl gewürfelt hatten. Beim Verhandeln lohnt sich das erste, gut begründete Angebot.",
+     "wiki": "Ankerheuristik"
+    },
+    {
+     "id": "versunkene-kosten",
+     "titel": "Versunkene Kosten",
+     "unten": "Weitermachen, weil es schon so viel gekostet hat",
+     "text": "Man schaut einen schlechten Film zu Ende, weil die Karte bezahlt ist. Das Geld ist aber so oder so weg.",
+     "profi": "Bekannt als Concorde-Effekt: Frankreich und Großbritannien bauten weiter, obwohl klar war, dass es sich nie lohnt. Die richtige Frage lautet: Würde ich heute damit anfangen?",
+     "wiki": "Versunkene Kosten"
+    },
+    {
+     "id": "ueberlebensirrtum",
+     "titel": "Überlebensirrtum",
+     "unten": "Nur die Sieger sind sichtbar",
+     "text": "Im Zweiten Weltkrieg wollte man Bomber dort panzern, wo Rückkehrer Löcher hatten. Abraham Wald riet zum Gegenteil: Die an anderen Stellen Getroffenen kamen nicht zurück.",
+     "profi": "Darum sagen Ratgeber über erfolgreiche Gründer wenig: Tausende mit denselben Gewohnheiten sind gescheitert, nur schreibt niemand über sie.",
+     "wiki": "Survivorship Bias"
+    },
+    {
+     "id": "halo-effekt",
+     "titel": "Halo-Effekt",
+     "unten": "Eine Eigenschaft überstrahlt alle",
+     "text": "Wer gut aussieht, gilt schnell auch als klug und ehrlich.",
+     "profi": "Edward Thorndike fand das 1920 bei Offizieren, die ihre Soldaten beurteilten. Attraktive Angeklagte bekamen in Studien im Schnitt mildere Strafen, außer sie hatten ihr Aussehen für die Tat genutzt.",
+     "wiki": "Halo-Effekt"
+    },
+    {
+     "id": "verlustaversion",
+     "titel": "Verlustaversion",
+     "unten": "Verlieren tut doppelt weh",
+     "text": "Einen Verlust von 100 Euro empfinden viele so stark wie einen Gewinn von etwa 200.",
+     "profi": "Der Effekt gehört zur Neuen Erwartungstheorie, für die Daniel Kahneman 2002 den Wirtschaftsnobelpreis bekam. Bei kleinen Beträgen ist er schwächer als lange gedacht.",
+     "wiki": "Verlustaversion"
+    },
+    {
+     "id": "barnum-effekt",
+     "titel": "Barnum-Effekt",
+     "unten": "Warum Horoskope passen",
+     "text": "Bertram Forer gab 1948 allen Studenten denselben Text als „persönliches“ Ergebnis. Sie bewerteten ihn im Schnitt mit 4,26 von 5.",
+     "profi": "Sätze wie „Du bist manchmal unsicher“ stimmen bei jedem. Damit arbeiten Horoskope, Wahrsager und viele Persönlichkeitstests.",
+     "wiki": "Barnum-Effekt"
+    }
+   ]
+  }
+ ]
+}

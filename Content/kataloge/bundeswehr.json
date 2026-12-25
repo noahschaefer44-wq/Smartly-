@@ -1,6 +1,6 @@
 {
  "id": "bundeswehr",
- "bereich": "waffen",
+ "bereich": "bundeswehr",
  "titel": "Bundeswehr von A bis Z",
  "slimely": "s02",
  "gruppen": [
@@ -70,43 +70,6 @@
      "text": "Die Bundespolizei gehört zum Innenministerium. Im Inland darf die Bundeswehr nur in engen Ausnahmen helfen.",
      "wiki": "Bundespolizei (Deutschland)",
      "profi": "Katastrophenhilfe läuft über Artikel 35 des Grundgesetzes."
-    }
-   ]
-  },
-  {
-   "titel": "Dienstgrade",
-   "eintraege": [
-    {
-     "id": "mannschaften",
-     "titel": "Mannschaften",
-     "unten": "Schütze bis Korporal",
-     "text": "Der Einstieg, vom Schützen über Gefreiter und Obergefreiter bis zum Korporal.",
-     "wiki": "Dienstgrade der Bundeswehr",
-     "profi": "Den Korporal gibt es erst seit 2021."
-    },
-    {
-     "id": "unteroffiziere",
-     "titel": "Unteroffiziere",
-     "unten": "Unteroffizier bis Oberstabsfeldwebel",
-     "text": "Sie führen kleine Gruppen und bilden aus. Feldwebel gelten als Rückgrat der Truppe.",
-     "wiki": "Unteroffizier",
-     "profi": "Man trennt Unteroffiziere ohne und mit Portepee, benannt nach dem Band am Säbel."
-    },
-    {
-     "id": "offiziere",
-     "titel": "Offiziere",
-     "unten": "Leutnant bis Oberst",
-     "text": "Sie führen Züge, Kompanien und Bataillone. Viele studieren an den Universitäten der Bundeswehr in Hamburg oder München.",
-     "wiki": "Offizier",
-     "profi": "Eine Kompanie führt meist ein Hauptmann oder Major."
-    },
-    {
-     "id": "generale",
-     "titel": "Generale",
-     "unten": "Brigadegeneral bis General",
-     "text": "Vier Stufen, erkennbar an ein bis vier goldenen Sternen. Bei der Marine heißen sie Admirale.",
-     "wiki": "General",
-     "profi": "Der ranghöchste Soldat ist der Generalinspekteur."
     }
    ]
   },

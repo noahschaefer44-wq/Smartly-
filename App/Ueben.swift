@@ -9,6 +9,10 @@ struct UebenAnsicht: View {
         NavigationStack {
             ScrollView {
                 VStack(spacing: 0) {
+                    NavigationLink(value: Ziel.mythen) { Zeile(titel: "Mythos oder wahr", unten: "Wischen, dann kommt die Auflösung", slimely: "s02") }
+                    Divider()
+                    NavigationLink(value: Ziel.debatten) { Zeile(titel: "Debattieren", unten: "Such dir eine Seite aus, Slimely nimmt die andere", slimely: "reden") }
+                    Divider()
                     NavigationLink(value: Ziel.sprungspiel) { Zeile(titel: "Sprungspiel", unten: "Von einem Thema zum anderen, mit möglichst wenigen Denksprüngen", slimely: "weltall") }
                     Divider()
                     NavigationLink(value: Ziel.partien) { Zeile(titel: "Schach nachspielen", unten: "Eröffnungen und die Opernpartie", slimely: "s03") }

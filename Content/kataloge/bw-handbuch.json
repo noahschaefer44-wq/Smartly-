@@ -1,0 +1,170 @@
+{
+ "id": "bw-handbuch",
+ "bereich": "bundeswehr",
+ "titel": "Handbuch für den Dienst",
+ "slimely": "s02",
+ "gruppen": [
+  {
+   "titel": "Vorbereitung",
+   "eintraege": [
+    {
+     "id": "wehrdienst-so-laeuft-es",
+     "titel": "Wehrdienst: So läuft es",
+     "unten": "Musterung, Assessment, Dienstantritt",
+     "text": "Beratung im Karrierecenter, dann Test: Gesundheit, Computerfragen, Sport, Gespräch. Danach stehen Laufbahn und Standort fest.",
+     "profi": "Seit Januar 2026 bekommen 18-Jährige Post mit einem Fragebogen, Männer müssen antworten. Der Dienst selbst ist freiwillig, der Bundestag könnte aber eine Pflicht beschließen.",
+     "wiki": "Wehrpflicht in Deutschland",
+     "pro": [
+      "Führerschein, gutes Gehalt, Kameradschaft, Zeit zum Nachdenken."
+     ],
+     "contra": [
+      "Du kannst versetzt werden, und Dienst bedeutet im Ernstfall Einsatz."
+     ]
+    },
+    {
+     "id": "basis-fitness-test",
+     "titel": "Basis-Fitness-Test",
+     "unten": "Sprint, Klimmhang, 1000 Meter",
+     "text": "11 mal 10 Meter Sprint mit Hinlegen, danach im Klimmhang hängen, dann 1000 Meter laufen. Alles innerhalb von 90 Minuten.",
+     "profi": "Mindestens gefordert sind 60 Sekunden im Sprint, 5 Sekunden Hang und 6:30 auf 1000 Meter. Das ist gut schaffbar, zählt aber für die Bewertung.",
+     "wiki": "Basis-Fitness-Test"
+    },
+    {
+     "id": "fit-werden-in-acht-wochen",
+     "titel": "Fit werden in acht Wochen",
+     "unten": "Laufen, Klimmzüge, Marsch",
+     "text": "Dreimal die Woche laufen, davon einmal schnell in Abschnitten. Zweimal Klimmzüge, Liegestütze, Kniebeugen. Einmal zügig gehen mit Rucksack, langsam steigern.",
+     "profi": "Die meisten scheitern nicht an der Kraft, sondern an Blasen und Schienbeinen. Schuhe einlaufen, Umfang höchstens um etwa ein Zehntel pro Woche erhöhen.",
+     "wiki": "Ausdauertraining"
+    },
+    {
+     "id": "was-einpacken",
+     "titel": "Was einpacken",
+     "unten": "Weniger, als man denkt",
+     "text": "Die Ausrüstung bekommst du gestellt. Mitbringen: Unterlagen, Waschzeug, Vorhängeschlösser, gute Laufschuhe, Einlagen, Ladegerät.",
+     "profi": "Ein zweites Paar gute Socken und Blasenpflaster sind mehr wert als jedes taktische Zubehör.",
+     "wiki": "Grundausbildung"
+    }
+   ]
+  },
+  {
+   "titel": "Unterricht",
+   "eintraege": [
+    {
+     "id": "innere-fuehrung",
+     "titel": "Innere Führung",
+     "unten": "Staatsbürger in Uniform",
+     "text": "Soldaten sollen aus Einsicht gehorchen und bleiben Bürger mit Rechten. Die Antwort auf den blinden Gehorsam der Wehrmacht.",
+     "profi": "Entwickelt von Wolf Graf von Baudissin in den Fünfzigern. Kritiker aus der Truppe finden sie zu weich, andere sagen, sie werde zu wenig gelebt.",
+     "wiki": "Innere Führung"
+    },
+    {
+     "id": "befehl-und-gehorsam",
+     "titel": "Befehl und Gehorsam",
+     "unten": "Wo Schluss ist",
+     "text": "Befehle müssen befolgt werden. Verletzt einer die Menschenwürde oder dient keinem dienstlichen Zweck, muss man nicht. Wäre er eine Straftat, darf man nicht.",
+     "profi": "Steht in § 11 Soldatengesetz. „Ich habe nur Befehle befolgt“ schützt seit den Nürnberger Prozessen nicht mehr.",
+     "wiki": "Befehl"
+    },
+    {
+     "id": "wehrbeauftragter",
+     "titel": "Wehrbeauftragter",
+     "unten": "Der direkte Draht",
+     "text": "Jeder Soldat darf sich ohne Dienstweg beim Wehrbeauftragten des Bundestags beschweren, ohne Nachteile.",
+     "profi": "Das Amt gibt es seit 1959. Der Jahresbericht ist eine der ehrlichsten Beschreibungen der Truppe.",
+     "wiki": "Wehrbeauftragter des Deutschen Bundestages"
+    },
+    {
+     "id": "kriegsvoelkerrecht",
+     "titel": "Kriegsvölkerrecht",
+     "unten": "Auch im Krieg gibt es Regeln",
+     "text": "Zivilisten, Verwundete, Gefangene und Sanitäter sind geschützt. Waffen dürfen kein unnötiges Leid verursachen.",
+     "profi": "Grundlage sind die Genfer Konventionen von 1949. Jeder Soldat trägt eine Karte mit den wichtigsten Regeln.",
+     "wiki": "Humanitäres Völkerrecht"
+    },
+    {
+     "id": "formaldienst",
+     "titel": "Formaldienst",
+     "unten": "Antreten, grüßen, marschieren",
+     "text": "Stillgestanden, rührt euch, Augen geradeaus. Gegrüßt wird mit der rechten Hand an der Schläfe, außer man trägt etwas oder läuft.",
+     "profi": "Der Sinn ist nicht der Gleichschritt, sondern dass eine Gruppe auf ein Wort reagiert. Der militärische Gruß geht der Legende nach auf das Hochklappen des Visiers zurück, belegt ist das nicht.",
+     "wiki": "Formaldienst"
+    }
+   ]
+  },
+  {
+   "titel": "Im Feld",
+   "eintraege": [
+    {
+     "id": "karte-und-kompass",
+     "titel": "Karte und Kompass",
+     "unten": "Ohne Handy ans Ziel",
+     "text": "Karte einnorden, Marschzahl ablesen, einen Punkt im Gelände anpeilen, hingehen, neu peilen. Doppelschritte zählen für die Strecke.",
+     "profi": "Ein Marschkompass teilt den Kreis in 6.400 Strich. Ein Strich ist auf 1.000 Metern etwa ein Meter. Koordinaten werden im UTM-System angegeben: erst rechts, dann hoch.",
+     "wiki": "Marschkompass"
+    },
+    {
+     "id": "tarnen-und-taeuschen",
+     "titel": "Tarnen und Täuschen",
+     "unten": "Form, Schatten, Glanz, Bewegung",
+     "text": "Umrisse brechen, im Schatten bleiben, nichts darf glänzen. Bewegung verrät am schnellsten.",
+     "profi": "Fünffarb-Tarndruck heißt Flecktarn und wurde 1990 eingeführt. Gegen Wärmebild und Drohnen hilft Grün kaum, dafür Decken und Abstand.",
+     "wiki": "Flecktarn"
+    },
+    {
+     "id": "biwak",
+     "titel": "Biwak",
+     "unten": "Schlafen im Feld",
+     "text": "Zeltbahn oder Dackelgarage, Isomatte, Schlafsack. Trockene Socken und Wäsche nur zum Schlafen aufheben.",
+     "profi": "Waffe, Schuhe und Stirnlampe liegen immer am selben Platz, damit man sie blind findet.",
+     "wiki": "Biwak"
+    },
+    {
+     "id": "epa",
+     "titel": "EPa",
+     "unten": "Essen aus dem Karton",
+     "text": "Die Einmannpackung liefert etwa 3.600 Kilokalorien am Tag und wird auf einem kleinen Esbitkocher warm gemacht.",
+     "profi": "Unter Soldaten berühmt: Panzerplatten, die harten Kekse. Mit EPa wird getauscht wie auf dem Schulhof.",
+     "wiki": "Einmannpackung"
+    },
+    {
+     "id": "funken",
+     "titel": "Funken",
+     "unten": "Kurz, klar, verschlüsselt",
+     "text": "Erst denken, dann drücken, dann sprechen. Buchstaben nach dem NATO-Alphabet: Alfa, Bravo, Charlie.",
+     "profi": "„Kommen“ heißt: Ich erwarte Antwort. „Ende“ beendet. Lange Funksprüche können angepeilt werden, deshalb: kurz halten.",
+     "wiki": "Buchstabiertafel"
+    },
+    {
+     "id": "verwundete-versorgen",
+     "titel": "Verwundete versorgen",
+     "unten": "Die Reihenfolge rettet",
+     "text": "Erst aus der Gefahr, dann starke Blutung stoppen, dann Atemweg, Atmung, Kreislauf, Unterkühlung. Das Kürzel dafür ist MARCH.",
+     "profi": "Die Regeln heißen TCCC und stammen aus Auswertungen echter Gefechte: Die meisten vermeidbaren Toten verbluteten an Armen und Beinen.",
+     "wiki": "Tactical Combat Casualty Care"
+    }
+   ]
+  },
+  {
+   "titel": "Leben in der Kaserne",
+   "eintraege": [
+    {
+     "id": "stube-revier-spind",
+     "titel": "Stube, Revier, Spind",
+     "unten": "Der erste Schock",
+     "text": "Mehrere Leute auf einer Stube, gemeinsames Putzen, ein Spind nach Vorschrift. Um fünf oder sechs geht das Licht an.",
+     "profi": "Der gefaltete Spind soll zeigen, ob jemand Anweisungen genau umsetzt, und im Alarm findet man alles im Dunkeln.",
+     "wiki": "Grundausbildung"
+    },
+    {
+     "id": "kameradschaft",
+     "titel": "Kameradschaft",
+     "unten": "Steht im Gesetz",
+     "text": "§ 12 Soldatengesetz verpflichtet alle, einander beizustehen, in Not und Gefahr. Das schließt Mobbing und Aufnahmerituale aus.",
+     "profi": "Wer mit etwas nicht klarkommt: Spieß, Vertrauensperson, Militärpfarrer oder Truppenpsychologe. Alle vier sind dafür da.",
+     "wiki": "Kameradschaft"
+    }
+   ]
+  }
+ ]
+}

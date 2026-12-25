@@ -1,0 +1,211 @@
+{
+ "id": "frau",
+ "bereich": "koerper",
+ "titel": "Frau",
+ "slimely": "natur",
+ "gruppen": [
+  {
+   "titel": "Hormone",
+   "eintraege": [
+    {
+     "id": "der-zyklus",
+     "titel": "Der Zyklus",
+     "unten": "Vier Phasen, zwei Hormone",
+     "text": "Östrogen baut die Gebärmutterschleimhaut auf, der Eisprung folgt auf einen LH-Gipfel, danach hält Progesteron alles bereit. Ohne Schwangerschaft fallen beide ab und die Blutung beginnt.",
+     "profi": "28 Tage sind nur ein Durchschnitt, 24 bis 38 gelten als normal. Fast alle Schwankungen liegen in der ersten Hälfte, nach dem Eisprung vergehen recht konstant etwa 14 Tage.",
+     "wiki": "Menstruationszyklus"
+    },
+    {
+     "id": "oestrogen",
+     "titel": "Östrogen",
+     "unten": "Nicht nur ein Frauenhormon",
+     "text": "Es wirkt auf Knochen, Gefäße, Gehirn, Haut und Fettverteilung. Auch Männer brauchen es für Knochen und Libido.",
+     "profi": "Das wichtigste ist Estradiol. Bis zu den Wechseljahren schützt es die Gefäße, danach holen Frauen beim Herzinfarkt auf.",
+     "wiki": "Estradiol"
+    },
+    {
+     "id": "testosteron-bei-frauen",
+     "titel": "Testosteron bei Frauen",
+     "unten": "Wenig, aber wichtig",
+     "text": "Frauen haben etwa ein Zehntel bis ein Zwanzigstel der Männerwerte, gebildet in Eierstöcken und Nebennieren.",
+     "profi": "Vor den Wechseljahren kreist im Blut mengenmäßig sogar mehr Testosteron als Estradiol. Dopen Frauen mit Anabolika, bleiben tiefe Stimme und Klitoriswachstum meist für immer.",
+     "wiki": "Testosteron"
+    },
+    {
+     "id": "pille-und-hormonverhuetung",
+     "titel": "Pille und Hormonverhütung",
+     "unten": "Dem Körper den Eisprung ausreden",
+     "text": "Künstliches Östrogen und Gestagen bremsen die Hirnanhangdrüse, der LH-Gipfel und damit der Eisprung bleiben aus.",
+     "profi": "Bei perfekter Anwendung wird weniger als eine von 100 Frauen im Jahr schwanger, im echten Leben eher sieben. Das Thromboserisiko steigt je nach Präparat von etwa 2 auf 5 bis 12 pro 10.000 Frauen im Jahr. In einer Schwangerschaft ist es höher.",
+     "wiki": "Antibabypille",
+     "pro": [
+      "Sehr sicher, macht Blutungen oft schwächer und senkt das Risiko für Eierstockkrebs."
+     ],
+     "contra": [
+      "Manche berichten über Stimmungstiefs und Lustverlust. Eine große dänische Studie fand einen Zusammenhang mit Depressionen, bewiesen ist die Ursache nicht."
+     ]
+    },
+    {
+     "id": "wechseljahre",
+     "titel": "Wechseljahre",
+     "unten": "Wenn die Eierstöcke aufhören",
+     "text": "Im Schnitt kommt die letzte Regel mit 51. Schon Jahre vorher schwanken die Hormone, daher Hitzewallungen, Schlafprobleme und Stimmungsschwankungen.",
+     "profi": "Eine Hormontherapie galt nach einer Studie von 2002 lange als gefährlich. Heute sieht man es differenzierter: Bei gesunden Frauen unter 60 mit starken Beschwerden überwiegt meist der Nutzen.",
+     "wiki": "Klimakterium",
+     "pro": [
+      "Hormone lindern Hitzewallungen am besten und schützen die Knochen."
+     ],
+     "contra": [
+      "Das Brustkrebsrisiko steigt bei langer Kombinationstherapie leicht."
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Training und Ernährung",
+   "eintraege": [
+    {
+     "id": "krafttraining-fuer-frauen",
+     "titel": "Krafttraining für Frauen",
+     "unten": "Macht nicht „zu breit“",
+     "text": "Frauen gewinnen prozentual ähnlich viel Muskeln wie Männer, starten aber mit weniger. Sehr breite Schultern brauchen Jahre, Veranlagung und oft Doping.",
+     "profi": "Frauen ermüden bei gleicher relativer Last oft langsamer und erholen sich schneller zwischen den Sätzen. Krafttraining ist das beste Mittel gegen Osteoporose.",
+     "wiki": "Krafttraining"
+    },
+    {
+     "id": "training-nach-dem-zyklus",
+     "titel": "Training nach dem Zyklus",
+     "unten": "Beliebt, aber dünn belegt",
+     "text": "Die Idee: in der ersten Hälfte schwer, in der zweiten leichter. Große Auswertungen finden nur winzige Unterschiede in der Leistung.",
+     "profi": "Sinnvoller ist es, nach dem eigenen Gefühl zu gehen. Bleibt die Regel im Sport weg, ist das kein Zeichen von Fitness, sondern ein Warnsignal für zu wenig Energie.",
+     "wiki": "Menstruationszyklus"
+    },
+    {
+     "id": "eisen",
+     "titel": "Eisen",
+     "unten": "Warum Frauen öfter einen Mangel haben",
+     "text": "Mit jeder Regelblutung geht Eisen verloren. Müdigkeit, blasse Haut und schlechtere Ausdauer sind typische Folgen.",
+     "profi": "Der Speicherwert heißt Ferritin. Vitamin C verbessert die Aufnahme aus Pflanzen, Kaffee und Tee direkt zum Essen verschlechtern sie. Vor Tabletten sollte der Wert gemessen werden, zu viel Eisen schadet.",
+     "wiki": "Eisenmangel"
+    }
+   ]
+  },
+  {
+   "titel": "Gesundheit",
+   "eintraege": [
+    {
+     "id": "endometriose",
+     "titel": "Endometriose",
+     "unten": "Oft erst nach Jahren erkannt",
+     "text": "Gewebe ähnlich der Gebärmutterschleimhaut wächst außerhalb der Gebärmutter und entzündet sich. Etwa jede zehnte Frau ist betroffen.",
+     "profi": "Bis zur Diagnose vergehen im Schnitt sieben bis zehn Jahre, weil starke Regelschmerzen als normal abgetan werden. Behandelt wird mit Schmerzmitteln, Hormonen oder einer Bauchspiegelung.",
+     "wiki": "Endometriose"
+    },
+    {
+     "id": "pcos",
+     "titel": "PCOS",
+     "unten": "Die häufigste Hormonstörung",
+     "text": "Beim polyzystischen Ovarsyndrom sind die Androgene erhöht, der Eisprung bleibt oft aus. Dazu kommen Akne, stärkere Behaarung und Insulinresistenz.",
+     "profi": "Die „Zysten“ sind gar keine, sondern Eibläschen, die nicht zu Ende gereift sind. Bei Übergewicht bringen schon fünf Prozent weniger Gewicht den Zyklus oft wieder in Gang.",
+     "wiki": "Polyzystisches Ovar-Syndrom"
+    },
+    {
+     "id": "brustkrebs",
+     "titel": "Brustkrebs",
+     "unten": "Der häufigste Krebs bei Frauen",
+     "text": "Etwa jede achte Frau in Deutschland erkrankt im Lauf des Lebens. Auch Männer können ihn bekommen, rund ein Prozent der Fälle.",
+     "profi": "Veränderungen in BRCA1 oder BRCA2 heben das Risiko auf bis zu 70 Prozent. Angelina Jolie ließ sich deshalb 2013 vorsorglich die Brüste entfernen.",
+     "wiki": "Brustkrebs",
+     "pro": [
+      "Die Mammografie zwischen 50 und 75 findet Tumoren früher."
+     ],
+     "contra": [
+      "Einige gefundene Tumoren hätten nie Probleme gemacht, das nennt man Überdiagnose."
+     ]
+    },
+    {
+     "id": "herzinfarkt-bei-frauen",
+     "titel": "Herzinfarkt bei Frauen",
+     "unten": "Andere Zeichen, spätere Hilfe",
+     "text": "Auch Frauen haben meist Brustschmerz, aber häufiger zusätzlich Übelkeit, Rückenschmerz, Atemnot oder starke Erschöpfung.",
+     "profi": "Sie kommen im Schnitt später ins Krankenhaus und wurden in Studien lange zu wenig untersucht. Im Zweifel immer 112.",
+     "wiki": "Myokardinfarkt"
+    },
+    {
+     "id": "schwangerschaft",
+     "titel": "Schwangerschaft",
+     "unten": "40 Wochen in drei Abschnitten",
+     "text": "Gerechnet wird ab der letzten Regel, das Kind ist also zwei Wochen „jünger“. Im ersten Drittel entstehen alle Organe, deshalb ist es das empfindlichste.",
+     "profi": "Das Blutvolumen steigt um etwa 40 Prozent, das Herz pumpt deutlich mehr. Folsäure schon vor der Schwangerschaft senkt das Risiko für einen offenen Rücken.",
+     "wiki": "Schwangerschaft"
+    },
+    {
+     "id": "scheidenflora",
+     "titel": "Scheidenflora",
+     "unten": "Warum weniger Pflege mehr ist",
+     "text": "Milchsäurebakterien halten die Vagina sauer und schützen vor Keimen. Sie reinigt sich selbst.",
+     "profi": "Seifen und Spülungen stören das und führen öfter zu Infektionen. Für außen reicht Wasser.",
+     "wiki": "Vaginalflora"
+    }
+   ]
+  },
+  {
+   "titel": "Haut, Haare, Aussehen",
+   "eintraege": [
+    {
+     "id": "cellulite",
+     "titel": "Cellulite",
+     "unten": "Keine Krankheit",
+     "text": "80 bis 90 Prozent der Frauen haben sie. Bindegewebsfasern laufen bei Frauen eher senkrecht zur Haut, Fettzellen können dazwischen nach oben drücken.",
+     "profi": "Bei Männern kreuzen sich die Fasern netzartig. Cremes ändern daran nichts Messbares, Muskelaufbau und stabiles Gewicht glätten etwas.",
+     "wiki": "Cellulite"
+    },
+    {
+     "id": "haut-im-zyklus",
+     "titel": "Haut im Zyklus",
+     "unten": "Warum Pickel vor der Regel kommen",
+     "text": "In der zweiten Zyklushälfte sinkt das Östrogen im Verhältnis zu den Androgenen, die Talgdrüsen arbeiten stärker.",
+     "profi": "Sonnenschutz ist die am besten belegte Pflege gegen Falten, danach kommen Retinoide. Kollagen zum Trinken hat gemischte Studien, viele vom Hersteller bezahlt.",
+     "wiki": "Haut"
+    },
+    {
+     "id": "schoenheitsideale",
+     "titel": "Schönheitsideale",
+     "unten": "Sie wechseln schneller als Körper",
+     "text": "Im Barock galt Fülle als schön, in den Zwanzigern knabenhaft, in den Neunzigern sehr dünn, danach kurvig.",
+     "profi": "Gefilterte Bilder verändern messbar, wie junge Frauen den eigenen Körper bewerten. Als über die Kulturen hinweg attraktiv gelten vor allem Zeichen von Gesundheit wie reine Haut und Symmetrie.",
+     "wiki": "Schönheitsideal"
+    }
+   ]
+  },
+  {
+   "titel": "Anatomie",
+   "eintraege": [
+    {
+     "id": "klitoris",
+     "titel": "Klitoris",
+     "unten": "Größer, als man sieht",
+     "text": "Sichtbar ist nur die Spitze. Innen laufen zwei Schenkel und zwei Schwellkörper um die Vagina, insgesamt etwa zehn Zentimeter.",
+     "profi": "Vollständig vermessen hat sie die australische Urologin Helen O’Connell erst 1998. In vielen Schulbüchern fehlte sie noch lange danach. Sie entsteht aus derselben Anlage wie der Penis.",
+     "wiki": "Klitoris"
+    },
+    {
+     "id": "eierstoecke-und-eizellen",
+     "titel": "Eierstöcke und Eizellen",
+     "unten": "Alle schon bei der Geburt da",
+     "text": "Ein Mädchen kommt mit ein bis zwei Millionen Eizellen zur Welt, in der Pubertät sind es noch rund 400.000. Nur etwa 400 springen je.",
+     "profi": "Ab Mitte 30 sinken Zahl und Qualität schneller. Einfrieren erhöht die Chance auf später, garantiert aber keine Schwangerschaft.",
+     "wiki": "Eizelle"
+    },
+    {
+     "id": "beckenboden",
+     "titel": "Beckenboden",
+     "unten": "Der unsichtbare Muskel",
+     "text": "Eine Muskelplatte trägt Blase, Gebärmutter und Darm. Nach Geburten ist sie oft geschwächt.",
+     "profi": "Gezieltes Training hilft gut belegt gegen Blasenschwäche, auch bei Männern nach einer Prostata-OP.",
+     "wiki": "Beckenboden"
+    }
+   ]
+  }
+ ]
+}

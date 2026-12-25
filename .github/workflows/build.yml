@@ -30,6 +30,8 @@ jobs:
 
       - name: Xcode-Projekt erzeugen
         run: |
+          tools/onnx.sh
+          tools/pakete.sh
           brew install xcodegen
           xcodegen generate
 

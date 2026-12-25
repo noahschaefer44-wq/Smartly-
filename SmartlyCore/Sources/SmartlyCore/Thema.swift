@@ -129,6 +129,12 @@ public struct Punkt: Codable, Hashable, Sendable {
     public let titel: String
     public let text: String
     public let thema: String?
+
+    public init(titel: String, text: String, thema: String? = nil) {
+        self.titel = titel
+        self.text = text
+        self.thema = thema
+    }
 }
 
 /// Wie tief eine Seite geht. Gilt in der ganzen App.
@@ -158,6 +164,10 @@ public struct Katalog: Codable, Identifiable, Hashable, Sendable {
         public let text: String
         public let profi: String?
         public let wiki: String
+        /// Vertiefung mit eigenen Überschriften, etwa „Nebenwirkungen und warum“
+        public let abschnitte: [Punkt]?
+        public let pro: [String]?
+        public let contra: [String]?
         /// Erscheinungsjahr, falls die zweite Zeile damit beginnt
         public var jahr: Int? { Int(unten.prefix(4)) }
     }
@@ -278,6 +288,10 @@ public struct Inhalte: Sendable {
     public let begriffe: [String: [Punkt]]
     /// Vertiefter Text je Thema-id
     public let profi: [String: String]
+    public let welt: Weltkarte
+    public let mythen: [Mythos]
+    /// Wie die Stimme Namen und Fremdwörter sprechen soll
+    public let aussprache: [String: String]
     public let themen: [Thema]
     private let nachId: [String: Thema]
     private let ort: [String: (Bereich, Kurs)]
@@ -309,12 +323,16 @@ public struct Inhalte: Sendable {
             modelle: try datei([String: Automodell].self, "modelle-herkunft.json"),
             kataloge: try alle(Katalog.self, "kataloge"),
             begriffe: try datei([String: [Punkt]].self, "fachbegriffe.json"),
-            profi: try datei([String: String].self, "profi.json"))
+            profi: try datei([String: String].self, "profi.json"),
+            welt: try datei(Weltkarte.self, "welt.json"),
+            mythen: try datei([Mythos].self, "mythen.json"),
+            aussprache: try datei([String: String].self, "aussprache.json"))
     }
 
     private init(bereiche: [Bereich], spruenge: [Sprung], vertiefungen: [Vertiefung], seiten: [Seite], debatten: [Debatte], lieder: [Lied],
                  partien: [Partie], europa: Europakarte, motorTeile: [String: String], modelle: [String: Automodell],
-                 kataloge: [Katalog], begriffe: [String: [Punkt]], profi: [String: String]) {
+                 kataloge: [Katalog], begriffe: [String: [Punkt]], profi: [String: String],
+                 welt: Weltkarte, mythen: [Mythos], aussprache: [String: String]) {
         self.bereiche = bereiche
         self.spruenge = spruenge
         self.vertiefungen = Dictionary(vertiefungen.map { ($0.id, $0) }) { a, _ in a }
@@ -328,6 +346,9 @@ public struct Inhalte: Sendable {
         self.kataloge = kataloge
         self.begriffe = begriffe
         self.profi = profi
+        self.welt = welt
+        self.mythen = mythen
+        self.aussprache = aussprache
         themen = bereiche.flatMap { $0.kurse.flatMap(\.themen) }
         nachId = Dictionary(themen.map { ($0.id, $0) }) { a, _ in a }
         var wo: [String: (Bereich, Kurs)] = [:]
@@ -338,7 +359,8 @@ public struct Inhalte: Sendable {
 
     /// Platzhalter, bis die App die echten Inhalte geladen hat.
     public static let leer = Inhalte(bereiche: [], spruenge: [], vertiefungen: [], seiten: [], debatten: [], lieder: [], partien: [],
-                                     europa: .init(breite: 1, hoehe: 1, stand: "", laender: []), motorTeile: [:], modelle: [:], kataloge: [], begriffe: [:], profi: [:])
+                                     europa: .init(breite: 1, hoehe: 1, stand: "", laender: []), motorTeile: [:], modelle: [:], kataloge: [], begriffe: [:], profi: [:],
+                                     welt: .leer, mythen: [], aussprache: [:])
 
     public func thema(_ id: String) -> Thema? { nachId[id] }
     public func bereich(von id: String) -> Bereich? { ort[id]?.0 }
@@ -377,6 +399,10 @@ public struct Inhalte: Sendable {
         }
         return themen.enumerated().compactMap { i, t in rang(t).map { ($0, i, t) } }
             .sorted { ($0.0, $0.1) < ($1.0, $1.1) }.map(\.2)
+    }
+
+    public func eintrag(_ katalog: String, _ id: String) -> Fund? {
+        kataloge.first { $0.id == katalog }.flatMap { k in k.eintraege.first { $0.id == id }.map { Fund(katalog: k, eintrag: $0) } }
     }
 
     public func kataloge(in bereich: String) -> [Katalog] { kataloge.filter { $0.bereich == bereich } }

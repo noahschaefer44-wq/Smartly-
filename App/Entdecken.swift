@@ -4,6 +4,7 @@ import SwiftUI
 struct HeuteAnsicht: View {
     @Environment(\.inhalte) private var inhalte
     @Environment(AppModell.self) private var modell
+    @Environment(\.archiv) private var archiv
     @State private var pfad: [Ziel] = Startwunsch.pfad
 
     var body: some View {
@@ -34,7 +35,16 @@ struct HeuteAnsicht: View {
                         }
                         Button {
                             if let t = inhalte.themen.randomElement() { pfad.append(.thema(t.id)) }
-                        } label: { Zeile(titel: "Zufallsthema", unten: "Eins von \(inhalte.themen.count)", slimely: "s01") }
+                        } label: { Zeile(titel: "Zufallsthema", unten: "Eins von \(inhalte.themen.count) eigenen", slimely: "s01") }
+                        if let archiv {
+                            Divider()
+                            Button {
+                                // Die bekannteren Seiten kommen häufiger dran.
+                                if let k = (0..<6).compactMap({ _ in archiv.koepfe.randomElement() }).max(by: { $0.rang < $1.rang }) { pfad.append(.artikel(k.nr)) }
+                            } label: { Zeile(titel: "Irgendwohin", unten: "Eine von \(Zahlen.schreibe(Double(archiv.koepfe.count))) Seiten", slimely: "weltall") }
+                            Divider()
+                            NavigationLink(value: Ziel.zeitmaschine(1989)) { Zeile(titel: "Zeitmaschine", unten: "Ein Jahr wählen und sehen, was war", slimely: "geschichte") }
+                        }
                         ForEach(inhalte.kataloge.filter(\.hatPoster)) { k in
                             Divider()
                             NavigationLink(value: Ziel.katalog(k.id)) { Zeile(titel: k.titel, unten: "\(k.eintraege.count) zum Entdecken", slimely: k.slimely) }
@@ -57,10 +67,13 @@ struct HeuteAnsicht: View {
 struct EntdeckenAnsicht: View {
     @Environment(\.inhalte) private var inhalte
     @Environment(AppModell.self) private var modell
+    @Environment(\.archiv) private var archiv
     @State private var suche = ""
+    @State private var pfad: [Ziel] = []
+    @State private var funde: [Seitenkopf] = []
 
     var body: some View {
-        NavigationStack {
+        NavigationStack(path: $pfad) {
             ScrollView {
                 if suche.trimmingCharacters(in: .whitespaces).isEmpty {
                     LazyVGrid(columns: [.init(.adaptive(minimum: 150), spacing: 12)], spacing: 12) {
@@ -69,7 +82,7 @@ struct EntdeckenAnsicht: View {
                                 VStack(spacing: 4) {
                                     Slimely(name: b.slimely).frame(height: 76)
                                     Text(b.titel).font(.saira(.subheadline, fett: true)).multilineTextAlignment(.center)
-                                    Text("\(b.kurse.flatMap(\.themen).count + inhalte.kataloge(in: b.id).flatMap(\.eintraege).count) Themen").font(.saira(.footnote)).foregroundStyle(Farbe.leise)
+                                    Text("\(b.kurse.flatMap(\.themen).count + inhalte.kataloge(in: b.id).flatMap(\.eintraege).count + (archiv?.anzahl(in: b.id) ?? 0)) Seiten").monospacedDigit().font(.saira(.footnote)).foregroundStyle(Farbe.leise)
                                 }
                                 .padding(12).frame(maxWidth: .infinity, minHeight: 168, maxHeight: .infinity)
                                 .background(Farbe.flaeche, in: .rect(cornerRadius: 18))
@@ -80,22 +93,25 @@ struct EntdeckenAnsicht: View {
                 } else {
                     let treffer = inhalte.suche(suche)
                     LazyVStack(spacing: 0) {
-                        ForEach(treffer) { t in ThemenZeile(thema: t, zeigtKurs: true) }
-                        let funde = inhalte.sucheEintraege(suche)
-                        ForEach(funde) { f in
+                        ForEach(treffer.prefix(5)) { t in ThemenZeile(thema: t, zeigtKurs: true) }
+                        let eintraege = inhalte.sucheEintraege(suche)
+                        ForEach(eintraege.prefix(5)) { f in
                             NavigationLink(value: Ziel.eintrag(f.katalog.id, f.eintrag.id)) {
                                 Zeile(titel: f.eintrag.titel, unten: f.katalog.titel, slimely: f.katalog.slimely)
                             }
                             Divider()
                         }
-                        if treffer.isEmpty, funde.isEmpty { ContentUnavailableView.search(text: suche) }
+                        ForEach(funde) { SeitenZeile(kopf: $0) }
+                        if treffer.isEmpty, eintraege.isEmpty, funde.isEmpty { ContentUnavailableView.search(text: suche) }
                     }
                     .padding(.horizontal, 24)
                 }
             }
             .background(.white)
             .navigationTitle("Entdecken")
-            .searchable(text: $suche, prompt: "Thema suchen")
+            .searchable(text: $suche, prompt: "In \(Zahlen.schreibe(Double((archiv?.koepfe.count ?? 0) + inhalte.themen.count))) Seiten suchen")
+            .task(id: suche) { funde = archiv?.suche(suche) ?? [] }
+            .task(id: archiv == nil) { if let archiv, pfad.isEmpty { pfad = Startwunsch.spaeter(archiv) } }
             .mitZielen()
         }
     }
@@ -150,6 +166,7 @@ struct BereichAnsicht: View {
                         }
                         .padding(.top, 32)
                     }
+                    VStack(spacing: 32) { ArchivImBereich(bereich: id) }.padding(.top, 32).padding(.bottom, 24)
                 }
                 .padding(.horizontal, 24)
             }

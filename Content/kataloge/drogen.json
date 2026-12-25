@@ -1,0 +1,392 @@
+{
+ "id": "drogen",
+ "bereich": "koerper",
+ "titel": "Drogen und Gehirn",
+ "slimely": "ki",
+ "gruppen": [
+  {
+   "titel": "So wirken Drogen",
+   "eintraege": [
+    {
+     "id": "belohnungssystem",
+     "titel": "Belohnungssystem",
+     "unten": "Warum das Gehirn „nochmal“ sagt",
+     "text": "Im Mittelhirn sitzen Nervenzellen, die Dopamin zum Nucleus accumbens schicken. Dopamin heißt weniger „Genuss“ als „merk dir das, mach es wieder“. Fast alle süchtig machenden Stoffe heben es an.",
+     "profi": "Der Forscher Wolfram Schultz zeigte an Affen, dass die Zellen auf den Unterschied zwischen erwarteter und tatsächlicher Belohnung reagieren. Drogen täuschen jedes Mal eine unerwartet große Belohnung vor. Die Neurowissenschaft trennt deshalb Wollen und Mögen: Süchtige wollen oft immer mehr und mögen es immer weniger.",
+     "wiki": "Mesolimbisches System"
+    },
+    {
+     "id": "toleranz-und-entzug",
+     "titel": "Toleranz und Entzug",
+     "unten": "Der Körper hält dagegen",
+     "text": "Bei ständiger Wirkung zieht die Zelle Rezeptoren ein oder steuert gegen. Dann braucht man mehr. Fällt der Stoff weg, bleibt die Gegensteuerung übrig, das ist der Entzug.",
+     "profi": "Darum ist der Entzug meist das Gegenteil der Wirkung: Beruhigungsmittel führen zu Unruhe und Krämpfen, Aufputschmittel zu Erschöpfung. Lebensgefährlich ohne Arzt sind vor allem der Entzug von Alkohol, Benzodiazepinen und GHB.",
+     "wiki": "Toleranzentwicklung"
+    },
+    {
+     "id": "sucht-als-krankheit",
+     "titel": "Sucht als Krankheit",
+     "unten": "Wille, Gene, Umfeld",
+     "text": "Ob jemand süchtig wird, hängt etwa zur Hälfte an den Genen, der Rest an Umfeld, Stress und Alter beim Einstieg. Die meisten, die Drogen probieren, werden nicht abhängig.",
+     "profi": "Der „Rat Park“ von Bruce Alexander zeigte, dass Ratten in guter Gesellschaft weniger Morphin tranken. Spätere Wiederholungen fanden den Effekt nur teilweise. Viele Vietnamsoldaten, die dort Heroin nahmen, hörten zu Hause wieder auf.",
+     "wiki": "Abhängigkeit (Medizin)",
+     "pro": [
+      "Das Krankheitsmodell nimmt Schuld weg und öffnet den Weg zur Behandlung."
+     ],
+     "contra": [
+      "Kritiker sagen, es unterschätzt, wie viele Menschen von selbst aufhören, wenn sich ihr Leben ändert."
+     ]
+    },
+    {
+     "id": "mischkonsum",
+     "titel": "Mischkonsum",
+     "unten": "Die häufigste Todesursache",
+     "text": "Die meisten Drogentoten hatten mehrere Stoffe im Blut. Alkohol, Opioide, Benzodiazepine und GHB dämpfen alle die Atmung, zusammen viel stärker als einzeln.",
+     "profi": "Abstand zwischen den Stoffen macht das nicht sicher, weil Wirkstoffe unterschiedlich lange im Körper bleiben. Kokain und Alkohol bilden zusammen Cocaethylen, das das Herz stärker belastet.",
+     "wiki": "Mischkonsum",
+     "abschnitte": [
+      {
+       "titel": "Notfall",
+       "text": "Nicht weckbar, langsame oder schnarchende Atmung, blaue Lippen: 112, stabile Seitenlage, dableiben. Ehrlich sagen, was genommen wurde. Das rettet Leben."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Erlaubte Drogen",
+   "eintraege": [
+    {
+     "id": "alkohol",
+     "titel": "Alkohol",
+     "unten": "Dämpft, enthemmt, schädigt fast jedes Organ",
+     "text": "Alkohol verstärkt den Bremsstoff GABA und blockiert den Antreiber Glutamat. Zuerst fällt die Hemmung weg, später Sprache, Gleichgewicht und Atmung.",
+     "profi": "Die Leber baut ihn über Acetaldehyd ab. Dieser Zwischenstoff ist giftig und krebserregend, er macht auch einen Teil des Katers. Pro Stunde schafft der Körper grob 0,1 bis 0,2 Promille, Kaffee und kalte Dusche ändern daran nichts.",
+     "wiki": "Alkoholkonsum",
+     "abschnitte": [
+      {
+       "titel": "Warum der Entzug gefährlich ist",
+       "text": "Das Gehirn hat sich auf Dauerbremse eingestellt und überdreht ohne sie: Zittern, Krampfanfälle, Delirium. Ein Entzug bei schwerer Abhängigkeit gehört ins Krankenhaus."
+      },
+      {
+       "titel": "Wie Ärzte helfen",
+       "text": "Überwachter Entzug mit Medikamenten, danach Therapie. Es gibt Mittel, die das Verlangen dämpfen, zum Beispiel Naltrexon und Acamprosat."
+      }
+     ],
+     "pro": [
+      "In vielen Kulturen fest mit Gemeinschaft und Genuss verbunden."
+     ],
+     "contra": [
+      "Die Deutsche Gesellschaft für Ernährung nennt seit 2024 keine sichere Menge mehr und rät zu null.",
+      "In Deutschland sterben jedes Jahr Zehntausende an den Folgen, viel mehr als an allen illegalen Drogen zusammen."
+     ]
+    },
+    {
+     "id": "nikotin",
+     "titel": "Nikotin",
+     "unten": "Schnell im Gehirn, schnell wieder weg",
+     "text": "Eingeatmetes Nikotin erreicht das Gehirn in rund zehn Sekunden. Es dockt an Acetylcholin-Rezeptoren an und setzt Dopamin frei.",
+     "profi": "Weil der Pegel nach etwa zwei Stunden halbiert ist, folgt Zigarette auf Zigarette. Viel von der „Entspannung“ ist nur das Ende des Entzugs. Krebs macht vor allem der Rauch, nicht das Nikotin selbst.",
+     "wiki": "Nicotin",
+     "abschnitte": [
+      {
+       "titel": "Aufhören",
+       "text": "Nikotinersatz und Medikamente wie Vareniclin erhöhen die Chance deutlich, zusammen mit Beratung noch mehr. Nach einem Jahr ist das zusätzliche Herzrisiko etwa halbiert."
+      }
+     ],
+     "pro": [
+      "E-Zigaretten sind nach heutigem Wissen weniger schädlich als Rauchen und helfen manchen beim Ausstieg."
+     ],
+     "contra": [
+      "Für Nichtraucher und Jugendliche sind sie ein Einstieg in die Abhängigkeit, Langzeitdaten fehlen."
+     ]
+    },
+    {
+     "id": "koffein",
+     "titel": "Koffein",
+     "unten": "Blockiert das Müdigkeitssignal",
+     "text": "Im Lauf des Tages sammelt sich Adenosin und macht müde. Koffein setzt sich auf dessen Rezeptoren, ohne sie auszulösen. Die Müdigkeit ist noch da, man merkt sie nur nicht.",
+     "profi": "Die Halbwertszeit liegt bei etwa fünf Stunden, mit der Pille länger, bei Rauchern kürzer. Wie schnell jemand abbaut, bestimmt vor allem das Leberenzym CYP1A2.",
+     "wiki": "Coffein",
+     "pro": [
+      "Verbessert Wachheit und Ausdauerleistung, gut belegt."
+     ],
+     "contra": [
+      "Später Kaffee kostet Tiefschlaf, auch wenn man gut einschläft."
+     ]
+    },
+    {
+     "id": "cannabis",
+     "titel": "Cannabis",
+     "unten": "In Deutschland seit April 2024 teilweise erlaubt",
+     "text": "THC bindet an CB1-Rezeptoren, die sonst körpereigene Stoffe nutzen. Es verändert Zeitgefühl, Appetit, Stimmung und das Kurzzeitgedächtnis.",
+     "profi": "CBD berauscht nicht und mildert manche THC-Wirkung. Heutige Blüten enthalten viel mehr THC als vor 30 Jahren. Essbares wirkt spät und stark, weil die Leber ein wirksameres Abbauprodukt bildet.",
+     "wiki": "Cannabis als Rauschmittel",
+     "abschnitte": [
+      {
+       "titel": "Risiken und warum",
+       "text": "Früher und häufiger Konsum mit viel THC erhöht das Risiko für Psychosen, besonders bei familiärer Veranlagung, weil das Gehirn bis etwa 25 noch reift. Etwa jeder zehnte Konsument wird abhängig."
+      }
+     ],
+     "pro": [
+      "Hilft bei Spastik, Übelkeit unter Chemotherapie und manchen chronischen Schmerzen.",
+      "Die Teillegalisierung soll Konsumenten entkriminalisieren und den Schwarzmarkt schwächen."
+     ],
+     "contra": [
+      "Der Schwarzmarkt blieb bisher groß, und Jugendmediziner warnen vor Verharmlosung."
+     ]
+    },
+    {
+     "id": "lachgas",
+     "titel": "Lachgas",
+     "unten": "Aus der Sahnekapsel in den Kopf",
+     "text": "Distickstoffmonoxid wirkt kurz, betäubend und albern. Beim Zahnarzt wird es mit Sauerstoff gemischt.",
+     "profi": "Es macht Vitamin B12 unbrauchbar. Bei häufigem Konsum zerfällt die Schutzhülle der Nerven im Rückenmark: Kribbeln, Taubheit, unsicherer Gang.",
+     "wiki": "Lachgas",
+     "abschnitte": [
+      {
+       "titel": "Behandlung",
+       "text": "Sofort aufhören und B12 beim Arzt. Je früher, desto eher bilden sich die Schäden zurück."
+      }
+     ],
+     "contra": [
+      "Direkt aus der Flasche drohen Erfrierungen und Ersticken, weil der Sauerstoff fehlt."
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Aufputschende Stoffe",
+   "eintraege": [
+    {
+     "id": "kokain",
+     "titel": "Kokain",
+     "unten": "Staut Dopamin an der Nervenzelle",
+     "text": "Kokain blockiert die Pumpe, die Dopamin, Noradrenalin und Serotonin zurückholt. Das macht wach, redselig und selbstsicher, für 30 bis 60 Minuten.",
+     "profi": "Der Reinheitsgrad ist in Europa stark gestiegen, der Preis fast gleich geblieben. Als Crack geraucht wirkt es in Sekunden und noch kürzer, deshalb ist die Suchtgefahr höher.",
+     "wiki": "Kokain",
+     "abschnitte": [
+      {
+       "titel": "Risiken und warum",
+       "text": "Es verengt Gefäße und treibt gleichzeitig das Herz an. So kann ein Herzinfarkt auch mit 25 und gesunden Gefäßen passieren. In der Nase stirbt Gewebe ab, weil es nicht mehr durchblutet wird."
+      },
+      {
+       "titel": "Behandlung",
+       "text": "Es gibt kein zugelassenes Ersatzmittel. Am besten wirkt Verhaltenstherapie, vor allem mit kleinen Belohnungen für saubere Tests. Brustschmerzen nach Kokain sind ein Notfall."
+      }
+     ],
+     "contra": [
+      "Die Lieferkette finanziert Gewalt, in Südamerika und inzwischen in Häfen wie Antwerpen und Rotterdam."
+     ]
+    },
+    {
+     "id": "amphetamin",
+     "titel": "Amphetamin",
+     "unten": "Speed und der medizinische Zwilling",
+     "text": "Amphetamin dringt in die Nervenzelle ein und drückt Dopamin und Noradrenalin heraus. Hunger und Müdigkeit verschwinden.",
+     "profi": "In niedriger, stabiler Form ist es ein ADHS-Medikament (in den USA Adderall, in Deutschland Elvanse als Vorstufe). Der Unterschied liegt in Menge, Tempo und Kontrolle, nicht im Molekül.",
+     "wiki": "Amphetamin",
+     "abschnitte": [
+      {
+       "titel": "Risiken und warum",
+       "text": "Tage ohne Schlaf und Essen führen zu Paranoia und Psychosen. Danach folgt ein Absturz, weil die Speicher leer sind."
+      }
+     ],
+     "pro": [
+      "Bei ADHS senkt richtig verordnete Behandlung Unfälle und spätere Suchtprobleme."
+     ],
+     "contra": [
+      "Als Lernhilfe für Gesunde bringt es mehr Selbstsicherheit als bessere Leistung."
+     ]
+    },
+    {
+     "id": "methamphetamin",
+     "titel": "Methamphetamin",
+     "unten": "Crystal Meth",
+     "text": "Eine zusätzliche Methylgruppe bringt den Stoff schneller ins Gehirn und lässt ihn viel länger wirken als Kokain, oft einen halben Tag.",
+     "profi": "Im Zweiten Weltkrieg bekam die Wehrmacht es als Pervitin in Millionen Tabletten. Es greift Dopamin-Nervenzellen selbst an, ein Teil erholt sich erst nach vielen Monaten Abstinenz.",
+     "wiki": "Methamphetamin",
+     "abschnitte": [
+      {
+       "titel": "Der „Meth-Mund“",
+       "text": "Der Speichel fehlt, die Zähne knirschen, dazu Zucker und fehlende Pflege. Das Meth selbst ätzt die Zähne nicht."
+      }
+     ],
+     "contra": [
+      "Zählt mit Heroin zu den Drogen mit der höchsten Abhängigkeitsrate."
+     ]
+    },
+    {
+     "id": "mdma",
+     "titel": "MDMA",
+     "unten": "Ecstasy, zwischen Party und Therapie",
+     "text": "MDMA schüttet vor allem Serotonin aus, dazu Oxytocin. Es entsteht Nähe, Wachheit und Vertrauen.",
+     "profi": "In Studien half es zusammen mit Psychotherapie bei Traumafolgen. Die US-Behörde lehnte die Zulassung 2024 ab und verlangte eine weitere Studie, unter anderem weil Teilnehmer merkten, ob sie den Stoff bekommen hatten.",
+     "wiki": "MDMA",
+     "abschnitte": [
+      {
+       "titel": "Risiken und warum",
+       "text": "Es stört die Temperaturregelung, Tanzen in Hitze kann zum Hitzschlag führen. Wer dazu literweise Wasser trinkt, riskiert einen Salzmangel im Blut, denn MDMA hält Wasser zurück. Pillen schwanken stark im Gehalt."
+      }
+     ],
+     "pro": [
+      "Vielversprechend in der begleiteten Traumatherapie."
+     ],
+     "contra": [
+      "Zusammen mit manchen Antidepressiva droht ein gefährliches Serotoninsyndrom."
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Dämpfende Stoffe",
+   "eintraege": [
+    {
+     "id": "heroin-und-opioide",
+     "titel": "Heroin und Opioide",
+     "unten": "Schmerzmittel mit Schattenseite",
+     "text": "Opioide docken an Rezeptoren für körpereigene Endorphine an. Schmerz und Angst verschwinden, Wärme und Ruhe kommen.",
+     "profi": "Bayer verkaufte Heroin ab 1898 als Hustenmittel. Im Körper wird es zu Morphin. Dieselben Rezeptoren sitzen im Atemzentrum, das bei hohem Pegel nicht mehr auf Kohlendioxid reagiert. Man vergisst zu atmen.",
+     "wiki": "Heroin",
+     "abschnitte": [
+      {
+       "titel": "Behandlung",
+       "text": "Naloxon verdrängt Opioide in Minuten vom Rezeptor, als Nasenspray auch für Laien. Es wirkt kürzer als viele Opioide, deshalb immer 112. Dauerhaft hilft Substitution mit Methadon oder Buprenorphin, sie senkt die Sterblichkeit deutlich."
+      }
+     ],
+     "pro": [
+      "In der Krebs- und Notfallmedizin sind Opioide unersetzlich."
+     ],
+     "contra": [
+      "Nach einer Pause ist die Toleranz weg. Die alte Menge ist dann oft tödlich."
+     ]
+    },
+    {
+     "id": "fentanyl",
+     "titel": "Fentanyl",
+     "unten": "Rund hundertmal so stark wie Morphin",
+     "text": "Fentanyl ist in Narkose und Schmerztherapie Alltag. In den USA wurde es zur häufigsten Todesursache bei jungen Erwachsenen.",
+     "profi": "Weil winzige Mengen reichen, lässt es sich leicht schmuggeln und schlecht gleichmäßig mischen. Seit 2023 sinken die Todeszahlen in den USA wieder deutlich. In Deutschland wurden Beimischungen im Heroin gefunden, bisher selten.",
+     "wiki": "Fentanyl",
+     "contra": [
+      "Ein Tablettenfälscher kann eine tödliche Pille herstellen, ohne es zu merken."
+     ]
+    },
+    {
+     "id": "benzodiazepine",
+     "titel": "Benzodiazepine",
+     "unten": "Valium, Tavor, Xanax",
+     "text": "Sie verstärken den Bremsstoff GABA. Gegen Panik und Krampfanfälle helfen sie sofort.",
+     "profi": "Schon nach wenigen Wochen kann Abhängigkeit entstehen. Plötzliches Absetzen löst Krampfanfälle aus, deshalb wird über Wochen bis Monate langsam verringert.",
+     "wiki": "Benzodiazepine",
+     "pro": [
+      "Im Notfall und kurz angewendet sehr gute Medikamente."
+     ],
+     "contra": [
+      "In Deutschland sind schätzungsweise über eine Million Menschen von Medikamenten abhängig, viele davon von diesen."
+     ]
+    },
+    {
+     "id": "ghb",
+     "titel": "GHB",
+     "unten": "Liquid Ecstasy, K.-o.-Tropfen",
+     "text": "GHB kommt in winziger Menge im Gehirn vor. Von außen macht es erst enthemmt, dann bewusstlos.",
+     "profi": "Zwischen Rausch und Koma liegt ein sehr kleiner Abstand, bei Alkohol dazu fast keiner. Im Blut ist es nur wenige Stunden nachweisbar, im Urin etwa zwölf. Deshalb bei Verdacht sofort zur Klinik.",
+     "wiki": "4-Hydroxybutansäure",
+     "contra": [
+      "Der Entzug bei täglicher Einnahme gehört auf die Intensivstation."
+     ]
+    },
+    {
+     "id": "ketamin",
+     "titel": "Ketamin",
+     "unten": "Narkosemittel gegen Depression",
+     "text": "Ketamin blockiert den NMDA-Rezeptor für Glutamat. Man fühlt sich vom Körper getrennt, bei hoher Dosis völlig weggetreten („K-Hole“).",
+     "profi": "Ein verwandter Stoff, Esketamin, ist als Nasenspray gegen schwere Depression zugelassen und wirkt innerhalb von Stunden statt Wochen. In Notarztwagen ist Ketamin beliebt, weil Atmung und Kreislauf stabiler bleiben als bei anderen Mitteln.",
+     "wiki": "Ketamin",
+     "abschnitte": [
+      {
+       "titel": "Risiken und warum",
+       "text": "Abbauprodukte reizen die Blase. Bei Dauerkonsum schrumpft und vernarbt sie, manche verlieren sie ganz."
+      }
+     ],
+     "pro": [
+      "Hilft Menschen, bei denen andere Antidepressiva versagt haben."
+     ],
+     "contra": [
+      "Der Effekt hält oft nur Tage, und das Missbrauchsrisiko ist real."
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Halluzinogene",
+   "eintraege": [
+    {
+     "id": "lsd",
+     "titel": "LSD",
+     "unten": "Albert Hofmanns Fahrradfahrt",
+     "text": "Am 19. April 1943 testete der Schweizer Chemiker Albert Hofmann seinen Stoff an sich selbst und fuhr berauscht mit dem Rad nach Hause.",
+     "profi": "LSD dockt an den Serotonin-Rezeptor 5-HT2A an, der sich wie ein Deckel darüber schließt. Deshalb wirkt es bis zu zwölf Stunden. Körperlich ist es kaum giftig und macht nicht abhängig.",
+     "wiki": "LSD",
+     "abschnitte": [
+      {
+       "titel": "Risiken und warum",
+       "text": "Die Gefahr ist psychisch: Panik, Unfälle, und bei Veranlagung eine ausgelöste Psychose. Selten bleiben Sehstörungen über Monate."
+      }
+     ],
+     "pro": [
+      "Neue Studien prüfen es gegen Angst und Depression."
+     ],
+     "contra": [
+      "Eine schlechte Umgebung macht einen schlechten Trip, und abbrechen kann man ihn nicht."
+     ]
+    },
+    {
+     "id": "psilocybin",
+     "titel": "Psilocybin",
+     "unten": "Zauberpilze im Labor",
+     "text": "Der Pilzstoff wird im Körper zu Psilocin und wirkt ähnlich wie LSD, aber nur vier bis sechs Stunden.",
+     "profi": "Es lockert das „Ruhezustandsnetzwerk“, das mit Grübeln verbunden ist. In Studien besserten ein bis zwei begleitete Sitzungen schwere Depressionen über Wochen. Ob das besser ist als übliche Mittel, ist noch umstritten. Verblindung klappt kaum, jeder merkt den Trip.",
+     "wiki": "Psilocybin",
+     "pro": [
+      "Eines der spannendsten Felder der Psychiatrie."
+     ],
+     "contra": [
+      "Verwechslung mit giftigen Pilzen kann die Leber zerstören."
+     ]
+    },
+    {
+     "id": "synthetische-cannabinoide",
+     "titel": "Synthetische Cannabinoide",
+     "unten": "Spice und die Chemie dahinter",
+     "text": "Kräuter werden mit künstlichen Stoffen besprüht, die denselben Rezeptor treffen wie THC, aber viel härter.",
+     "profi": "THC schaltet den Rezeptor nur teilweise an, viele künstliche voll. Darum gibt es hier Krampfanfälle, Nierenversagen und Todesfälle, die bei Cannabis selbst fast nie vorkommen.",
+     "wiki": "Synthetische Cannabinoide",
+     "contra": [
+      "Hersteller ändern ständig das Molekül, um Verboten auszuweichen. Niemand weiß, was gerade in der Tüte ist."
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Politik",
+   "eintraege": [
+    {
+     "id": "verbieten-oder-erlauben",
+     "titel": "Verbieten oder erlauben?",
+     "unten": "Prohibition, Entkriminalisierung, Regulierung",
+     "text": "Portugal behandelt seit 2001 den Besitz kleiner Mengen als Ordnungswidrigkeit und setzt auf Therapie. HIV-Fälle und Drogentote gingen zurück.",
+     "profi": "Oregon entkriminalisierte 2021 alle Drogen und nahm es 2024 zurück, weil Behandlungsplätze fehlten und der offene Konsum zunahm. Es kommt offenbar weniger auf das Verbot an als auf das Hilfesystem dahinter.",
+     "wiki": "Drogenpolitik",
+     "pro": [
+      "Weniger Strafverfahren, mehr Hilfe, bessere Kontrolle des Stoffs."
+     ],
+     "contra": [
+      "Leichterer Zugang kann den Konsum erhöhen, bei Alkohol und Tabak ist das gut belegt."
+     ]
+    }
+   ]
+  }
+ ]
+}

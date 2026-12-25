@@ -1,0 +1,898 @@
+[
+ {
+  "id": "man-nutzt-nur-zehn-prozent-seines-gehirn",
+  "aussage": "Man nutzt nur zehn Prozent seines Gehirns",
+  "wahr": false,
+  "erklaerung": "Im Hirnscanner sind über den Tag alle Bereiche aktiv, auch im Schlaf. Schon kleine Schäden an fast jeder Stelle haben Folgen.",
+  "bereich": "koerper"
+ },
+ {
+  "id": "zucker-macht-kinder-hyperaktiv",
+  "aussage": "Zucker macht Kinder hyperaktiv",
+  "wahr": false,
+  "erklaerung": "In Studien, bei denen niemand wusste, wer Zucker bekam, gab es keinen Unterschied. Eltern, die glaubten, ihr Kind habe Zucker gehabt, fanden es trotzdem wilder.",
+  "bereich": "koerper"
+ },
+ {
+  "id": "dein-magen-bekommt-staendig-eine-neue-sc",
+  "aussage": "Dein Magen bekommt ständig eine neue Schleimhaut",
+  "wahr": true,
+  "erklaerung": "Die Zellen werden alle paar Tage ersetzt, sonst würde die Magensäure den Magen selbst verdauen.",
+  "bereich": "koerper"
+ },
+ {
+  "id": "rasieren-laesst-haare-dicker-nachwachsen",
+  "aussage": "Rasieren lässt Haare dicker nachwachsen",
+  "wahr": false,
+  "erklaerung": "Die Haarwurzel merkt von der Klinge nichts. Das Haar hat nur eine stumpfe Kante statt einer Spitze.",
+  "bereich": "koerper"
+ },
+ {
+  "id": "kaelte-macht-eine-erkaeltung",
+  "aussage": "Kälte macht eine Erkältung",
+  "wahr": false,
+  "erklaerung": "Ohne Virus keine Erkältung. Kalte, trockene Luft hilft den Viren aber, und im Winter sitzt man enger zusammen.",
+  "bereich": "koerper"
+ },
+ {
+  "id": "ein-mensch-besteht-aus-etwa-so-vielen-ba",
+  "aussage": "Ein Mensch besteht aus etwa so vielen Bakterien wie eigenen Zellen",
+  "wahr": true,
+  "erklaerung": "Neuere Schätzungen kommen auf ein Verhältnis von rund eins zu eins. Die alte Zahl „zehnmal mehr“ war geraten.",
+  "bereich": "koerper"
+ },
+ {
+  "id": "nachts-essen-macht-automatisch-dick",
+  "aussage": "Nachts essen macht automatisch dick",
+  "wahr": false,
+  "erklaerung": "Es zählt vor allem, wie viel man insgesamt isst. Wer spät isst, isst nur oft zusätzlich.",
+  "bereich": "koerper"
+ },
+ {
+  "id": "man-muss-zwei-bis-drei-liter-wasser-extr",
+  "aussage": "Man muss zwei bis drei Liter Wasser extra am Tag trinken",
+  "wahr": false,
+  "erklaerung": "Etwa ein Drittel des Wassers steckt im Essen. Für Gesunde reicht als Regel der Durst, bei Hitze und Sport mehr.",
+  "bereich": "koerper"
+ },
+ {
+  "id": "muskelkater-kommt-von-winzigen-rissen-ni",
+  "aussage": "Muskelkater kommt von winzigen Rissen, nicht von Milchsäure",
+  "wahr": true,
+  "erklaerung": "Milchsäure ist nach ein bis zwei Stunden abgebaut, der Muskelkater kommt aber erst am nächsten Tag.",
+  "bereich": "koerper"
+ },
+ {
+  "id": "mit-bauchuebungen-verliert-man-bauchfett",
+  "aussage": "Mit Bauchübungen verliert man Bauchfett",
+  "wahr": false,
+  "erklaerung": "Der Körper holt Fett von überall. Bauchübungen machen die Muskeln darunter stärker.",
+  "bereich": "koerper"
+ },
+ {
+  "id": "frauen-haben-mehr-testosteron-als-oestra",
+  "aussage": "Frauen haben mehr Testosteron als Östradiol im Blut",
+  "wahr": true,
+  "erklaerung": "Mengenmäßig stimmt das vor den Wechseljahren an den meisten Tagen. Östradiol wirkt nur in viel kleineren Mengen.",
+  "bereich": "koerper"
+ },
+ {
+  "id": "kreatin-ist-ein-anabolikum",
+  "aussage": "Kreatin ist ein Anabolikum",
+  "wahr": false,
+  "erklaerung": "Es ist ein Stoff, den der Körper selbst bildet und der auch in Fleisch steckt. Mit Hormonen hat er nichts zu tun.",
+  "bereich": "koerper"
+ },
+ {
+  "id": "viel-eiweiss-schadet-gesunden-nieren",
+  "aussage": "Viel Eiweiß schadet gesunden Nieren",
+  "wahr": false,
+  "erklaerung": "Bei Gesunden fanden Studien keinen Schaden. Wer schon nierenkrank ist, muss dagegen aufpassen.",
+  "bereich": "koerper"
+ },
+ {
+  "id": "schmerz-entsteht-im-gehirn",
+  "aussage": "Schmerz entsteht im Gehirn",
+  "wahr": true,
+  "erklaerung": "Der Körper meldet nur Reize, das Gehirn entscheidet, ob es wehtut. Deshalb können Amputierte Schmerzen im fehlenden Bein haben.",
+  "bereich": "koerper"
+ },
+ {
+  "id": "lesen-bei-schlechtem-licht-ruiniert-die",
+  "aussage": "Lesen bei schlechtem Licht ruiniert die Augen",
+  "wahr": false,
+  "erklaerung": "Es strengt an, macht aber keinen bleibenden Schaden. Ständig nah lesen und wenig draußen sein fördert dagegen Kurzsichtigkeit.",
+  "bereich": "koerper"
+ },
+ {
+  "id": "knoechelknacken-fuehrt-zu-arthrose",
+  "aussage": "Knöchelknacken führt zu Arthrose",
+  "wahr": false,
+  "erklaerung": "Es knackt eine Gasblase in der Gelenkflüssigkeit. Der Arzt Donald Unger knackte 60 Jahre nur links und fand keinen Unterschied.",
+  "bereich": "koerper"
+ },
+ {
+  "id": "man-kann-an-zu-viel-wasser-sterben",
+  "aussage": "Man kann an zu viel Wasser sterben",
+  "wahr": true,
+  "erklaerung": "Trinkt man in kurzer Zeit viele Liter, sinkt das Salz im Blut und das Gehirn schwillt an. Das passiert bei Marathons und auf Partys.",
+  "bereich": "koerper"
+ },
+ {
+  "id": "die-zunge-hat-zonen-fuer-suess-sauer-sal",
+  "aussage": "Die Zunge hat Zonen für süß, sauer, salzig und bitter",
+  "wahr": false,
+  "erklaerung": "Die Karte entstand aus einem falsch gelesenen Diagramm von 1901. Alle Bereiche schmecken alles.",
+  "bereich": "koerper"
+ },
+ {
+  "id": "haie-muessen-immer-schwimmen-sonst-ersti",
+  "aussage": "Haie müssen immer schwimmen, sonst ersticken sie",
+  "wahr": false,
+  "erklaerung": "Das gilt für einige Arten wie den Weißen Hai. Ammenhaie liegen ruhig am Boden und pumpen Wasser durch die Kiemen.",
+  "bereich": "natur"
+ },
+ {
+  "id": "oktopusse-haben-drei-herzen",
+  "aussage": "Oktopusse haben drei Herzen",
+  "wahr": true,
+  "erklaerung": "Zwei pumpen Blut durch die Kiemen, eins durch den Körper. Ihr Blut ist blau, weil es Kupfer statt Eisen nutzt.",
+  "bereich": "natur"
+ },
+ {
+  "id": "stiere-hassen-rot",
+  "aussage": "Stiere hassen Rot",
+  "wahr": false,
+  "erklaerung": "Sie können Rot kaum erkennen. Sie reagieren auf die Bewegung des Tuchs.",
+  "bereich": "natur"
+ },
+ {
+  "id": "strausse-stecken-den-kopf-in-den-sand",
+  "aussage": "Strauße stecken den Kopf in den Sand",
+  "wahr": false,
+  "erklaerung": "Bei Gefahr rennen sie oder legen den Kopf flach auf den Boden. Aus der Ferne sieht das aus, als wäre er weg.",
+  "bereich": "natur"
+ },
+ {
+  "id": "bananen-sind-botanisch-beeren-erdbeeren",
+  "aussage": "Bananen sind botanisch Beeren, Erdbeeren nicht",
+  "wahr": true,
+  "erklaerung": "Beeren haben ihre Samen im Fruchtfleisch. Bei der Erdbeere sitzen die Früchte als kleine Nüsse außen.",
+  "bereich": "natur"
+ },
+ {
+  "id": "goldfische-haben-ein-gedaechtnis-von-dre",
+  "aussage": "Goldfische haben ein Gedächtnis von drei Sekunden",
+  "wahr": false,
+  "erklaerung": "Sie lernen Futterzeiten und erinnern sich nach Monaten.",
+  "bereich": "natur"
+ },
+ {
+  "id": "hummeln-duerften-nach-alten-formeln-nich",
+  "aussage": "Hummeln dürften nach alten Formeln nicht fliegen",
+  "wahr": true,
+  "erklaerung": "Die Formeln waren für starre Flügel gemacht. Mit schlagenden Flügeln und Luftwirbeln ist die Rechnung kein Problem.",
+  "bereich": "natur"
+ },
+ {
+  "id": "die-chinesische-mauer-sieht-man-vom-mond",
+  "aussage": "Die Chinesische Mauer sieht man vom Mond",
+  "wahr": false,
+  "erklaerung": "Sie ist lang, aber nur wenige Meter breit. Selbst aus der Erdumlaufbahn ist sie mit bloßem Auge kaum zu finden.",
+  "bereich": "natur"
+ },
+ {
+  "id": "auf-der-venus-dauert-ein-tag-laenger-als",
+  "aussage": "Auf der Venus dauert ein Tag länger als ein Jahr",
+  "wahr": true,
+  "erklaerung": "Sie dreht sich in 243 Erdtagen einmal um sich, braucht für die Sonne aber nur 225.",
+  "bereich": "natur"
+ },
+ {
+  "id": "im-weltall-ist-es-voellig-schwerelos-wei",
+  "aussage": "Im Weltall ist es völlig schwerelos, weil dort keine Schwerkraft wirkt",
+  "wahr": false,
+  "erklaerung": "Auf Höhe der ISS sind es noch fast 90 Prozent. Die Station fällt ständig um die Erde herum, deshalb schwebt alles.",
+  "bereich": "natur"
+ },
+ {
+  "id": "es-gibt-mehr-baeume-auf-der-erde-als-ste",
+  "aussage": "Es gibt mehr Bäume auf der Erde als Sterne in der Milchstraße",
+  "wahr": true,
+  "erklaerung": "Etwa drei Billionen Bäume gegen 100 bis 400 Milliarden Sterne.",
+  "bereich": "natur"
+ },
+ {
+  "id": "ein-blitz-schlaegt-nie-zweimal-am-selben",
+  "aussage": "Ein Blitz schlägt nie zweimal am selben Ort ein",
+  "wahr": false,
+  "erklaerung": "Das Empire State Building trifft es etwa 20-mal im Jahr.",
+  "bereich": "natur"
+ },
+ {
+  "id": "der-t-rex-lebte-zeitlich-naeher-an-uns-a",
+  "aussage": "Der T. rex lebte zeitlich näher an uns als am Stegosaurus",
+  "wahr": true,
+  "erklaerung": "Zwischen Stegosaurus und T. rex liegen rund 80 Millionen Jahre, zwischen ihm und uns 66.",
+  "bereich": "natur"
+ },
+ {
+  "id": "wikinger-trugen-hoernerhelme",
+  "aussage": "Wikinger trugen Hörnerhelme",
+  "wahr": false,
+  "erklaerung": "Kein einziger wurde gefunden. Das Bild stammt aus den Kostümen für Wagners Opern von 1876.",
+  "bereich": "geschichte"
+ },
+ {
+  "id": "napoleon-war-klein",
+  "aussage": "Napoleon war klein",
+  "wahr": false,
+  "erklaerung": "Mit rund 1,69 Metern lag er etwas über dem Durchschnitt. Französische Zoll waren länger als englische, und Karikaturen taten den Rest.",
+  "bereich": "geschichte"
+ },
+ {
+  "id": "im-mittelalter-hielt-man-die-erde-fuer-e",
+  "aussage": "Im Mittelalter hielt man die Erde für eine Scheibe",
+  "wahr": false,
+  "erklaerung": "Gebildete wussten seit der Antike, dass sie rund ist. Der Mythos stammt aus dem 19. Jahrhundert.",
+  "bereich": "geschichte"
+ },
+ {
+  "id": "marie-antoinette-sagte-dann-sollen-sie-k",
+  "aussage": "Marie Antoinette sagte: Dann sollen sie Kuchen essen",
+  "wahr": false,
+  "erklaerung": "Der Satz stand schon in einem Buch von Rousseau, da war sie noch ein Kind in Wien.",
+  "bereich": "geschichte"
+ },
+ {
+  "id": "kleopatra-lebte-zeitlich-naeher-an-der-m",
+  "aussage": "Kleopatra lebte zeitlich näher an der Mondlandung als am Bau der Cheops-Pyramide",
+  "wahr": true,
+  "erklaerung": "Die Pyramide entstand um 2560 v. Chr., Kleopatra starb 30 v. Chr. Bis 1969 waren es rund 2.000 Jahre, zurück 2.500.",
+  "bereich": "geschichte"
+ },
+ {
+  "id": "die-universitaet-oxford-ist-aelter-als-d",
+  "aussage": "Die Universität Oxford ist älter als das Reich der Azteken",
+  "wahr": true,
+  "erklaerung": "Unterricht gab es dort schon um 1096, Tenochtitlan wurde erst 1325 gegründet.",
+  "bereich": "geschichte"
+ },
+ {
+  "id": "die-pyramiden-wurden-von-sklaven-gebaut",
+  "aussage": "Die Pyramiden wurden von Sklaven gebaut",
+  "wahr": false,
+  "erklaerung": "Funde von Gräbern und Lohnlisten sprechen für bezahlte und gut versorgte Arbeiter, dazu Bauern im Pflichtdienst.",
+  "bereich": "geschichte"
+ },
+ {
+  "id": "einstein-war-schlecht-in-mathe",
+  "aussage": "Einstein war schlecht in Mathe",
+  "wahr": false,
+  "erklaerung": "Er konnte mit 15 Differentialrechnung. Die Verwechslung kommt wohl vom Schweizer Notensystem, in dem die 6 die beste Note ist.",
+  "bereich": "geschichte"
+ },
+ {
+  "id": "hitler-war-fuer-den-friedensnobelpreis-v",
+  "aussage": "Hitler war für den Friedensnobelpreis vorgeschlagen",
+  "wahr": true,
+  "erklaerung": "1939 von einem schwedischen Abgeordneten, der es satirisch meinte und zurückzog.",
+  "bereich": "geschichte"
+ },
+ {
+  "id": "kolumbus-hat-bewiesen-dass-die-erde-rund",
+  "aussage": "Kolumbus hat bewiesen, dass die Erde rund ist",
+  "wahr": false,
+  "erklaerung": "Das wusste man schon. Gestritten wurde über ihre Größe, und da lag er falsch. Amerika rettete ihn.",
+  "bereich": "geschichte"
+ },
+ {
+  "id": "der-hundertjaehrige-krieg-dauerte-laenge",
+  "aussage": "Der Hundertjährige Krieg dauerte länger als hundert Jahre",
+  "wahr": true,
+  "erklaerung": "Von 1337 bis 1453, also 116 Jahre, mit langen Pausen.",
+  "bereich": "geschichte"
+ },
+ {
+  "id": "hitler-hat-die-autobahn-erfunden",
+  "aussage": "Hitler hat die Autobahn erfunden",
+  "wahr": false,
+  "erklaerung": "Die erste Strecke zwischen Köln und Bonn eröffnete 1932 Konrad Adenauer. Die Nazis stuften sie danach zur Landstraße herab.",
+  "bereich": "geschichte"
+ },
+ {
+  "id": "in-der-schlacht-bei-den-thermopylen-kaem",
+  "aussage": "In der Schlacht bei den Thermopylen kämpften viel mehr als 300 Griechen",
+  "wahr": true,
+  "erklaerung": "Am Anfang waren es mehrere Tausend. Am letzten Tag blieben neben den Spartanern auch rund 700 Männer aus Thespiai.",
+  "bereich": "geschichte"
+ },
+ {
+  "id": "ritterruestungen-waren-so-schwer-dass-ma",
+  "aussage": "Ritterrüstungen waren so schwer, dass man nicht mehr aufstehen konnte",
+  "wahr": false,
+  "erklaerung": "Eine Feldrüstung wog 20 bis 25 Kilo, gut verteilt. Weniger als die Ausrüstung eines heutigen Soldaten.",
+  "bereich": "geschichte"
+ },
+ {
+  "id": "ein-samuraischwert-ist-aus-gefaltetem-st",
+  "aussage": "Ein Samuraischwert ist aus gefaltetem Stahl, weil der Rohstoff schlecht war",
+  "wahr": true,
+  "erklaerung": "Falten verteilte Verunreinigungen im japanischen Eisensand. Ab einer gewissen Zahl macht mehr Falten den Stahl nicht besser.",
+  "bereich": "waffen"
+ },
+ {
+  "id": "ein-schalldaempfer-macht-eine-pistole-la",
+  "aussage": "Ein Schalldämpfer macht eine Pistole lautlos",
+  "wahr": false,
+  "erklaerung": "Er senkt den Knall um etwa 20 bis 35 Dezibel. Das schont die Ohren, ist aber oft noch laut wie eine Kreissäge.",
+  "bereich": "waffen"
+ },
+ {
+  "id": "wer-von-einer-kugel-getroffen-wird-flieg",
+  "aussage": "Wer von einer Kugel getroffen wird, fliegt nach hinten",
+  "wahr": false,
+  "erklaerung": "Der Schütze bekommt denselben Rückstoß ab. Wer umfällt, fällt meistens einfach in sich zusammen.",
+  "bereich": "waffen"
+ },
+ {
+  "id": "das-maschinengewehr-42-war-so-schnell-da",
+  "aussage": "Das Maschinengewehr 42 war so schnell, dass man einzelne Schüsse nicht mehr hörte",
+  "wahr": true,
+  "erklaerung": "Bis zu 1.500 Schuss pro Minute. Das MG3 der Bundeswehr ist ein direkter Nachfolger.",
+  "bereich": "waffen"
+ },
+ {
+  "id": "ein-katana-schneidet-durch-einen-gewehrl",
+  "aussage": "Ein Katana schneidet durch einen Gewehrlauf",
+  "wahr": false,
+  "erklaerung": "Es würde ausbrechen. Die Klinge ist hart und scharf, aber gegen Stahl empfindlich.",
+  "bereich": "waffen"
+ },
+ {
+  "id": "napalm-wurde-in-einem-labor-der-universi",
+  "aussage": "Napalm wurde in einem Labor der Universität Harvard entwickelt",
+  "wahr": true,
+  "erklaerung": "1942 unter dem Chemiker Louis Fieser.",
+  "bereich": "waffen"
+ },
+ {
+  "id": "ein-soldat-darf-bestimmte-befehle-nicht",
+  "aussage": "Ein Soldat darf bestimmte Befehle nicht ausführen",
+  "wahr": true,
+  "erklaerung": "Wäre die Ausführung eine Straftat, muss er verweigern. Das steht im Soldatengesetz.",
+  "bereich": "bundeswehr"
+ },
+ {
+  "id": "die-bundeswehr-entscheidet-selbst-ueber",
+  "aussage": "Die Bundeswehr entscheidet selbst über ihre Einsätze",
+  "wahr": false,
+  "erklaerung": "Jeder bewaffnete Einsatz im Ausland braucht die Zustimmung des Bundestags. Deshalb heißt sie Parlamentsarmee.",
+  "bereich": "bundeswehr"
+ },
+ {
+  "id": "benzin-mit-mehr-oktan-macht-jedes-auto-s",
+  "aussage": "Benzin mit mehr Oktan macht jedes Auto schneller",
+  "wahr": false,
+  "erklaerung": "Oktan sagt nur, wie klopffest es ist. Ein Motor, der für Super gebaut ist, hat von mehr meist nichts.",
+  "bereich": "autos"
+ },
+ {
+  "id": "das-erste-auto-ueber-100-km-h-fuhr-elekt",
+  "aussage": "Das erste Auto über 100 km/h fuhr elektrisch",
+  "wahr": true,
+  "erklaerung": "1899, „La Jamais Contente“, die nie Zufriedene, mit 105,9 km/h.",
+  "bereich": "autos"
+ },
+ {
+  "id": "im-winter-muss-der-motor-im-stand-warmla",
+  "aussage": "Im Winter muss der Motor im Stand warmlaufen",
+  "wahr": false,
+  "erklaerung": "Im Stand wird er langsamer warm und verschleißt mehr. Gleich losfahren und sanft Gas geben. Laufenlassen ist in Deutschland sogar verboten.",
+  "bereich": "autos"
+ },
+ {
+  "id": "ein-formel-1-auto-koennte-theoretisch-an",
+  "aussage": "Ein Formel-1-Auto könnte theoretisch an der Decke fahren",
+  "wahr": true,
+  "erklaerung": "Ab grob 200 km/h ist der Abtrieb größer als das Gewicht. Probiert hat es niemand, Öl und Benzin würden nicht mitmachen.",
+  "bereich": "autos"
+ },
+ {
+  "id": "elektroautos-brennen-haeufiger-als-benzi",
+  "aussage": "Elektroautos brennen häufiger als Benziner",
+  "wahr": false,
+  "erklaerung": "Zahlen aus Norwegen und Schweden zeigen das Gegenteil. Brennt ein Akku, ist er aber schwerer zu löschen.",
+  "bereich": "autos"
+ },
+ {
+  "id": "mercedes-ist-nach-einem-maedchen-benannt",
+  "aussage": "Mercedes ist nach einem Mädchen benannt",
+  "wahr": true,
+  "erklaerung": "Mercédès Jellinek, die Tochter des Händlers Emil Jellinek, der ab 1900 Rennwagen bei Daimler bestellte.",
+  "bereich": "autos"
+ },
+ {
+  "id": "das-porsche-wappen-zeigt-ein-pferd-von-f",
+  "aussage": "Das Porsche-Wappen zeigt ein Pferd von Ferrari",
+  "wahr": false,
+  "erklaerung": "Das Pferd kommt aus dem Stadtwappen von Stuttgart, das aus einem Gestüt entstand, dem „Stutengarten“. Auch Ferraris Pferd hat möglicherweise dort seinen Ursprung.",
+  "bereich": "autos"
+ },
+ {
+  "id": "zinseszins-verdoppelt-geld-bei-sieben-pr",
+  "aussage": "Zinseszins verdoppelt Geld bei sieben Prozent in etwa zehn Jahren",
+  "wahr": true,
+  "erklaerung": "Faustregel: 72 geteilt durch den Zinssatz. Vor Steuern und Inflation.",
+  "bereich": "geld"
+ },
+ {
+  "id": "unser-geld-ist-durch-gold-gedeckt",
+  "aussage": "Unser Geld ist durch Gold gedeckt",
+  "wahr": false,
+  "erklaerung": "Seit 1971 nicht mehr. Es hat Wert, weil der Staat es annimmt und alle darauf vertrauen.",
+  "bereich": "geld"
+ },
+ {
+  "id": "banken-schaffen-neues-geld-wenn-sie-kred",
+  "aussage": "Banken schaffen neues Geld, wenn sie Kredite vergeben",
+  "wahr": true,
+  "erklaerung": "Der Betrag wird auf dem Konto gutgeschrieben, ohne dass jemand anders ihn verliert. Die Bundesbank erklärt das selbst so.",
+  "bereich": "geld"
+ },
+ {
+  "id": "mieten-ist-immer-rausgeworfenes-geld",
+  "aussage": "Mieten ist immer rausgeworfenes Geld",
+  "wahr": false,
+  "erklaerung": "Beim Kaufen zahlt man Zinsen, Steuern und Reparaturen, die auch weg sind. Was sich lohnt, hängt von Preis, Zins und Dauer ab.",
+  "bereich": "geld"
+ },
+ {
+  "id": "die-meisten-profi-fonds-schlagen-den-mar",
+  "aussage": "Die meisten Profi-Fonds schlagen den Markt auf lange Sicht nicht",
+  "wahr": true,
+  "erklaerung": "Über 15 Jahre bleiben je nach Markt rund 80 bis 90 Prozent hinter ihrem Index.",
+  "bereich": "geld"
+ },
+ {
+  "id": "glas-ist-eine-sehr-zaehe-fluessigkeit",
+  "aussage": "Glas ist eine sehr zähe Flüssigkeit",
+  "wahr": false,
+  "erklaerung": "Alte Kirchenfenster sind unten oft dicker, weil sie ungleich hergestellt und so eingebaut wurden. Glas ist ein fester Stoff ohne Kristallordnung.",
+  "bereich": "technik"
+ },
+ {
+  "id": "heisses-wasser-kann-unter-umstaenden-sch",
+  "aussage": "Heißes Wasser kann unter Umständen schneller gefrieren als kaltes",
+  "wahr": true,
+  "erklaerung": "Mpemba-Effekt, nach einem Schüler aus Tansania. Er tritt nicht immer auf, und warum genau, ist umstritten.",
+  "bereich": "technik"
+ },
+ {
+  "id": "die-linke-gehirnhaelfte-ist-logisch-die",
+  "aussage": "Die linke Gehirnhälfte ist logisch, die rechte kreativ",
+  "wahr": false,
+  "erklaerung": "Einige Aufgaben wie Sprache sitzen eher auf einer Seite. Für alles Komplexe arbeiten beide zusammen.",
+  "bereich": "technik"
+ },
+ {
+  "id": "handystrahlung-verursacht-nachweislich-h",
+  "aussage": "Handystrahlung verursacht nachweislich Hirntumoren",
+  "wahr": false,
+  "erklaerung": "Große Studien finden keinen Anstieg, auch nicht trotz Milliarden Handys. Die WHO-Krebsagentur stufte sie 2011 als „möglicherweise“ ein, in dieselbe Gruppe wie eingelegtes Gemüse.",
+  "bereich": "technik"
+ },
+ {
+  "id": "das-erste-computerproblem-mit-einem-bug",
+  "aussage": "Das erste Computerproblem mit einem „Bug“ war eine echte Motte",
+  "wahr": true,
+  "erklaerung": "1947 klebten Techniker sie in Harvard ins Logbuch. Das Wort für Fehler gab es aber schon vorher.",
+  "bereich": "technik"
+ },
+ {
+  "id": "im-inkognito-modus-surft-man-anonym",
+  "aussage": "Im Inkognito-Modus surft man anonym",
+  "wahr": false,
+  "erklaerung": "Nur der eigene Browser vergisst. Anbieter, Arbeitgeber und Webseiten sehen dich weiter.",
+  "bereich": "technik"
+ },
+ {
+  "id": "in-atomkraftwerken-macht-am-ende-eine-da",
+  "aussage": "In Atomkraftwerken macht am Ende eine Dampfturbine den Strom",
+  "wahr": true,
+  "erklaerung": "Die Kernspaltung kocht nur Wasser. Der Rest funktioniert wie im Kohlekraftwerk.",
+  "bereich": "technik"
+ },
+ {
+  "id": "eltern-haften-fuer-ihre-kinder",
+  "aussage": "Eltern haften für ihre Kinder",
+  "wahr": false,
+  "erklaerung": "Sie haften nur, wenn sie ihre Aufsicht verletzt haben. Das Schild auf der Baustelle ändert daran nichts.",
+  "bereich": "deutschland"
+ },
+ {
+  "id": "mit-drei-nachmietern-kommt-man-immer-aus",
+  "aussage": "Mit drei Nachmietern kommt man immer aus dem Mietvertrag",
+  "wahr": false,
+  "erklaerung": "Das ist ein Mythos. Einen Anspruch gibt es nur in Ausnahmefällen oder wenn eine Klausel im Vertrag steht.",
+  "bereich": "deutschland"
+ },
+ {
+  "id": "reduzierte-ware-ist-vom-umtausch-ausgesc",
+  "aussage": "Reduzierte Ware ist vom Umtausch ausgeschlossen",
+  "wahr": false,
+  "erklaerung": "Bei Mängeln gelten dieselben Rechte wie sonst. Nur das freiwillige Umtauschen kann der Laden ausschließen.",
+  "bereich": "deutschland"
+ },
+ {
+  "id": "ein-muendlicher-vertrag-gilt",
+  "aussage": "Ein mündlicher Vertrag gilt",
+  "wahr": true,
+  "erklaerung": "Kaufen, mieten, arbeiten: alles geht mündlich. Beweisen ist schwer. Beim Grundstück braucht es einen Notar.",
+  "bereich": "deutschland"
+ },
+ {
+  "id": "polizisten-muessen-sich-als-polizisten-z",
+  "aussage": "Polizisten müssen sich als Polizisten zu erkennen geben, wenn man fragt",
+  "wahr": false,
+  "erklaerung": "Verdeckte Ermittler dürfen lügen. Das kommt aus Filmen.",
+  "bereich": "deutschland"
+ },
+ {
+  "id": "in-deutschland-ist-es-nicht-strafbar-aus",
+  "aussage": "In Deutschland ist es nicht strafbar, aus dem Gefängnis auszubrechen",
+  "wahr": true,
+  "erklaerung": "Der Drang nach Freiheit gilt als natürlich. Bestraft wird, was man dabei anstellt, und die Helfer.",
+  "bereich": "deutschland"
+ },
+ {
+  "id": "einmal-im-monat-darf-man-auf-dem-balkon",
+  "aussage": "Einmal im Monat darf man auf dem Balkon grillen",
+  "wahr": false,
+  "erklaerung": "Es gibt kein bundesweites Gesetz. Gerichte entscheiden unterschiedlich, und der Mietvertrag kann es verbieten.",
+  "bereich": "deutschland"
+ },
+ {
+  "id": "man-muss-24-stunden-warten-bis-man-jeman",
+  "aussage": "Man muss 24 Stunden warten, bis man jemanden als vermisst melden kann",
+  "wahr": false,
+  "erklaerung": "Bei Kindern oder Gefahr sofort. Eine Wartezeit gibt es nicht.",
+  "bereich": "krimi"
+ },
+ {
+  "id": "fingerabdruecke-wurden-schon-vor-dna-tes",
+  "aussage": "Fingerabdrücke wurden schon vor DNA-Tests falsch zugeordnet und brachten Unschuldige in Haft",
+  "wahr": true,
+  "erklaerung": "2004 hielt das FBI den Anwalt Brandon Mayfield für den Täter von Madrid. Der Abdruck gehörte jemand anderem.",
+  "bereich": "krimi"
+ },
+ {
+  "id": "serienmoerder-sind-meist-hochintelligent",
+  "aussage": "Serienmörder sind meist hochintelligente Einzelgänger",
+  "wahr": false,
+  "erklaerung": "Der gemessene Durchschnitt liegt bei normaler Intelligenz. Viele hatten Familie und Arbeit.",
+  "bereich": "krimi"
+ },
+ {
+  "id": "der-diebstahl-machte-die-mona-lisa-erst",
+  "aussage": "Der Diebstahl machte die Mona Lisa erst weltberühmt",
+  "wahr": true,
+  "erklaerung": "1911 nahm sie der Handwerker Vincenzo Peruggia mit. Menschen standen Schlange, um die leere Wand zu sehen.",
+  "bereich": "krimi"
+ },
+ {
+  "id": "ein-luegendetektor-erkennt-luegen",
+  "aussage": "Ein Lügendetektor erkennt Lügen",
+  "wahr": false,
+  "erklaerung": "Er misst Aufregung. In deutschen Strafprozessen gilt er als völlig ungeeignetes Beweismittel.",
+  "bereich": "krimi"
+ },
+ {
+  "id": "bei-vollmond-drehen-mehr-menschen-durch",
+  "aussage": "Bei Vollmond drehen mehr Menschen durch",
+  "wahr": false,
+  "erklaerung": "Auswertungen von Notaufnahmen und Polizei finden keinen Zusammenhang. Man merkt sich nur die Nächte, in denen es passt.",
+  "bereich": "psychologie"
+ },
+ {
+  "id": "placebos-koennen-wirken-obwohl-man-weiss",
+  "aussage": "Placebos können wirken, obwohl man weiß, dass es Placebos sind",
+  "wahr": true,
+  "erklaerung": "In mehreren Studien, etwa bei Reizdarm, ging es Patienten trotzdem besser.",
+  "bereich": "psychologie"
+ },
+ {
+  "id": "menschen-lernen-besser-wenn-man-ihren-le",
+  "aussage": "Menschen lernen besser, wenn man ihren Lerntyp trifft",
+  "wahr": false,
+  "erklaerung": "Vorlieben gibt es, einen Vorteil fand man nie. Was hilft: sich abfragen und über Tage verteilen.",
+  "bereich": "psychologie"
+ },
+ {
+  "id": "man-kann-menschen-erinnerungen-einpflanz",
+  "aussage": "Man kann Menschen Erinnerungen einpflanzen",
+  "wahr": true,
+  "erklaerung": "Elizabeth Loftus brachte ein Viertel ihrer Testpersonen dazu, sich an ein Verlorengehen im Kaufhaus zu erinnern, das es nie gab.",
+  "bereich": "psychologie"
+ },
+ {
+  "id": "wut-rauslassen-baut-wut-ab",
+  "aussage": "Wut rauslassen baut Wut ab",
+  "wahr": false,
+  "erklaerung": "Auf einen Boxsack schlagen macht im Schnitt eher wütender. Besser helfen Ruhe und Abstand.",
+  "bereich": "psychologie"
+ },
+ {
+  "id": "die-bibel-nennt-drei-koenige",
+  "aussage": "Die Bibel nennt drei Könige",
+  "wahr": false,
+  "erklaerung": "Dort stehen „Sterndeuter“ ohne Zahl. Drei wurden es wegen der drei Geschenke, Könige und Namen kamen später.",
+  "bereich": "kultur"
+ },
+ {
+  "id": "der-weihnachtsmann-war-schon-vor-coca-co",
+  "aussage": "Der Weihnachtsmann war schon vor Coca-Cola rot",
+  "wahr": true,
+  "erklaerung": "Zeichner wie Thomas Nast malten ihn im 19. Jahrhundert so. Die Werbung ab 1931 machte das Bild nur überall bekannt.",
+  "bereich": "kultur"
+ },
+ {
+  "id": "buddha-war-der-dicke-lachende-mann",
+  "aussage": "Buddha war der dicke lachende Mann",
+  "wahr": false,
+  "erklaerung": "Das ist Budai, ein chinesischer Mönch. Siddhartha Gautama wird schlank dargestellt.",
+  "bereich": "kultur"
+ },
+ {
+  "id": "im-koran-kommt-jesus-als-prophet-vor",
+  "aussage": "Im Koran kommt Jesus als Prophet vor",
+  "wahr": true,
+  "erklaerung": "Er heißt dort Isa und wird häufiger mit Namen genannt als Mohammed.",
+  "bereich": "kultur"
+ },
+ {
+  "id": "van-gogh-hat-in-seinem-leben-kein-einzig",
+  "aussage": "Van Gogh hat in seinem Leben kein einziges Bild verkauft",
+  "wahr": false,
+  "erklaerung": "Mindestens eins ist sicher belegt: „Der rote Weingarten“ ging 1890 für 400 Franken an die Malerin Anna Boch.",
+  "bereich": "kunst"
+ },
+ {
+  "id": "beethoven-komponierte-seine-neunte-fast",
+  "aussage": "Beethoven komponierte seine Neunte fast taub",
+  "wahr": true,
+  "erklaerung": "Bei der Uraufführung 1824 musste man ihn umdrehen, damit er den Applaus sah.",
+  "bereich": "kunst"
+ },
+ {
+  "id": "sherlock-holmes-sagt-in-den-buechern-ele",
+  "aussage": "Sherlock Holmes sagt in den Büchern „Elementar, mein lieber Watson“",
+  "wahr": false,
+  "erklaerung": "Der Satz steht in keiner Geschichte von Doyle genau so. Bekannt wurde er durch Theater und Film.",
+  "bereich": "kunst"
+ },
+ {
+  "id": "frankenstein-ist-der-name-des-doktors-ni",
+  "aussage": "Frankenstein ist der Name des Doktors, nicht des Monsters",
+  "wahr": true,
+  "erklaerung": "Das Wesen hat bei Mary Shelley keinen Namen. Sie begann den Roman mit 18.",
+  "bereich": "kunst"
+ },
+ {
+  "id": "alkohol-verkocht-beim-kochen-vollstaendi",
+  "aussage": "Alkohol verkocht beim Kochen vollständig",
+  "wahr": false,
+  "erklaerung": "Nach 15 Minuten ist noch etwa 40 Prozent da, nach zweieinhalb Stunden rund 5.",
+  "bereich": "genuss"
+ },
+ {
+  "id": "weisse-schokolade-enthaelt-kein-kakaopul",
+  "aussage": "Weiße Schokolade enthält kein Kakaopulver",
+  "wahr": true,
+  "erklaerung": "Nur Kakaobutter, Milch und Zucker. Deshalb ist sie nicht braun.",
+  "bereich": "genuss"
+ },
+ {
+  "id": "scharfes-anbraten-schliesst-die-poren-un",
+  "aussage": "Scharfes Anbraten schließt die Poren und hält Fleisch saftig",
+  "wahr": false,
+  "erklaerung": "Fleisch hat keine Poren. Es verliert sogar mehr Saft, aber durch die Maillard-Reaktion schmeckt es besser.",
+  "bereich": "genuss"
+ },
+ {
+  "id": "bier-auf-wein-das-lass-sein",
+  "aussage": "Bier auf Wein, das lass sein",
+  "wahr": false,
+  "erklaerung": "Forscher in Witten ließen 2019 beide Reihenfolgen trinken. Der Kater hing nur davon ab, wie viel.",
+  "bereich": "genuss"
+ },
+ {
+  "id": "honig-wird-praktisch-nicht-schlecht",
+  "aussage": "Honig wird praktisch nicht schlecht",
+  "wahr": true,
+  "erklaerung": "Zu wenig Wasser und zu viel Säure für Bakterien. In ägyptischen Gräbern fand man jahrtausendealten.",
+  "bereich": "genuss"
+ },
+ {
+  "id": "je-schaerfer-eine-chili-desto-schaerfer",
+  "aussage": "Je schärfer eine Chili, desto schärfer sind die Kerne",
+  "wahr": false,
+  "erklaerung": "Die Schärfe sitzt in den weißen Häutchen, an denen die Kerne hängen.",
+  "bereich": "genuss"
+ },
+ {
+  "id": "area-51-gibt-es-nicht",
+  "aussage": "Area 51 gibt es nicht",
+  "wahr": false,
+  "erklaerung": "Die CIA bestätigte sie 2013. Getestet wurden dort Spionageflugzeuge wie die U-2, was viele Ufo-Meldungen erklärt.",
+  "bereich": "mythen"
+ },
+ {
+  "id": "die-cia-testete-heimlich-lsd-an-ahnungsl",
+  "aussage": "Die CIA testete heimlich LSD an ahnungslosen Menschen",
+  "wahr": true,
+  "erklaerung": "Das Programm MKULTRA lief von 1953 bis in die Siebziger und ist durch Akten und Anhörungen belegt.",
+  "bereich": "mythen"
+ },
+ {
+  "id": "kondensstreifen-sind-verspruehte-chemika",
+  "aussage": "Kondensstreifen sind versprühte Chemikalien",
+  "wahr": false,
+  "erklaerung": "Es ist Wasserdampf aus der Verbrennung, der gefriert. Ob ein Streifen bleibt, hängt von der Feuchtigkeit oben ab.",
+  "bereich": "mythen"
+ },
+ {
+  "id": "im-bermudadreieck-verschwinden-auffaelli",
+  "aussage": "Im Bermudadreieck verschwinden auffällig viele Schiffe",
+  "wahr": false,
+  "erklaerung": "Versicherer wie Lloyd’s sehen dort kein höheres Risiko. Es ist nur sehr viel Verkehr.",
+  "bereich": "mythen"
+ },
+ {
+  "id": "die-us-regierung-liess-schwarze-maenner",
+  "aussage": "Die US-Regierung ließ schwarze Männer mit Syphilis jahrzehntelang ohne Behandlung",
+  "wahr": true,
+  "erklaerung": "Tuskegee-Studie, 1932 bis 1972. Penicillin wurde ihnen verschwiegen. Präsident Clinton entschuldigte sich 1997.",
+  "bereich": "mythen"
+ },
+ {
+  "id": "eskimos-haben-hundert-woerter-fuer-schne",
+  "aussage": "Eskimos haben hundert Wörter für Schnee",
+  "wahr": false,
+  "erklaerung": "Es sind wenige Wortstämme, an die beliebig viel angehängt werden kann. So kommt Deutsch auch auf Neuschnee, Pulverschnee und Schneematsch.",
+  "bereich": "sprache"
+ },
+ {
+  "id": "ok-begann-als-witz-mit-falscher-rechtsch",
+  "aussage": "„OK“ begann als Witz mit falscher Rechtschreibung",
+  "wahr": true,
+  "erklaerung": "1839 in einer Bostoner Zeitung: „oll korrect“ für „all correct“.",
+  "bereich": "sprache"
+ },
+ {
+  "id": "islaender-koennen-texte-aus-dem-13-jahrh",
+  "aussage": "Isländer können Texte aus dem 13. Jahrhundert lesen",
+  "wahr": true,
+  "erklaerung": "Die Sprache hat sich so wenig verändert, dass die alten Sagas mit etwas Übung verständlich sind.",
+  "bereich": "sprache"
+ },
+ {
+  "id": "bei-erfrierungen-soll-man-mit-schnee-ein",
+  "aussage": "Bei Erfrierungen soll man mit Schnee einreiben",
+  "wahr": false,
+  "erklaerung": "Das zerstört noch mehr Gewebe. Langsam in warmem Wasser auftauen, aber nur, wenn es nicht wieder einfrieren kann.",
+  "bereich": "ueberleben"
+ },
+ {
+  "id": "bei-einem-schlangenbiss-die-wunde-aussau",
+  "aussage": "Bei einem Schlangenbiss die Wunde aussaugen",
+  "wahr": false,
+  "erklaerung": "Man bekommt fast kein Gift heraus und verletzt sich selbst. Ruhig halten, 112, Schmuck abnehmen.",
+  "bereich": "ueberleben"
+ },
+ {
+  "id": "ein-auto-ist-bei-gewitter-ein-sicherer-o",
+  "aussage": "Ein Auto ist bei Gewitter ein sicherer Ort",
+  "wahr": true,
+  "erklaerung": "Das Blech leitet den Strom außen herum. Bei Cabrios mit Stoffdach gilt das nicht zuverlässig.",
+  "bereich": "ueberleben"
+ },
+ {
+  "id": "moos-waechst-immer-an-der-nordseite",
+  "aussage": "Moos wächst immer an der Nordseite",
+  "wahr": false,
+  "erklaerung": "Es wächst, wo es feucht ist. In Deutschland ist das oft die Wetterseite, also Westen.",
+  "bereich": "ueberleben"
+ },
+ {
+  "id": "super-mario-ist-nach-einem-echten-vermie",
+  "aussage": "Super Mario ist nach einem echten Vermieter benannt",
+  "wahr": true,
+  "erklaerung": "Mario Segale vermietete Nintendo of America eine Lagerhalle.",
+  "bereich": "videospiele"
+ },
+ {
+  "id": "pac-man-hiess-zuerst-puck-man",
+  "aussage": "Pac-Man hieß zuerst Puck Man",
+  "wahr": true,
+  "erklaerung": "Man änderte den Namen für die USA, weil aus dem P auf dem Automaten zu leicht ein F geworden wäre.",
+  "bereich": "videospiele"
+ },
+ {
+  "id": "das-erste-youtube-video-zeigt-einen-grue",
+  "aussage": "Das erste YouTube-Video zeigt einen Gründer vor Elefanten",
+  "wahr": true,
+  "erklaerung": "„Me at the zoo“, 23. April 2005, Jawed Karim im Zoo von San Diego. 19 Sekunden.",
+  "bereich": "netz"
+ },
+ {
+  "id": "in-der-titanic-war-ein-langer-riss",
+  "aussage": "In der Titanic war ein langer Riss",
+  "wahr": false,
+  "erklaerung": "Sonar zeigte sechs schmale Spalten, zusammen etwa ein Quadratmeter.",
+  "bereich": "katastrophen"
+ },
+ {
+  "id": "die-fluggesellschaft-qantas-hat-noch-nie",
+  "aussage": "Die Fluggesellschaft Qantas hat noch nie Passagiere durch einen Jet-Absturz verloren",
+  "wahr": true,
+  "erklaerung": "Tödliche Unfälle gab es nur in der frühen Propellerzeit, zuletzt 1951.",
+  "bereich": "katastrophen"
+ },
+ {
+  "id": "wenn-ein-flugzeugfenster-bricht-werden-a",
+  "aussage": "Wenn ein Flugzeugfenster bricht, werden alle hinausgesaugt",
+  "wahr": false,
+  "erklaerung": "Gefährlich ist es für den, der direkt daneben sitzt. 2018 starb so eine Frau. Der Rest braucht vor allem Sauerstoff.",
+  "bereich": "katastrophen"
+ },
+ {
+  "id": "die-eu-verbietet-krumme-gurken",
+  "aussage": "Die EU verbietet krumme Gurken",
+  "wahr": false,
+  "erklaerung": "Die Verordnung ordnete Gurken nach Klassen, verboten waren krumme nie. 2009 wurde sie abgeschafft.",
+  "bereich": "europa"
+ },
+ {
+  "id": "frankreichs-laengste-landgrenze-ist-die",
+  "aussage": "Frankreichs längste Landgrenze ist die mit Brasilien",
+  "wahr": true,
+  "erklaerung": "Über Französisch-Guayana, etwa 730 Kilometer. Dort zahlt man mit Euro.",
+  "bereich": "europa"
+ },
+ {
+  "id": "istanbul-liegt-auf-zwei-kontinenten",
+  "aussage": "Istanbul liegt auf zwei Kontinenten",
+  "wahr": true,
+  "erklaerung": "Der Bosporus trennt den europäischen vom asiatischen Teil.",
+  "bereich": "europa"
+ },
+ {
+  "id": "die-schweiz-ist-in-der-eu",
+  "aussage": "Die Schweiz ist in der EU",
+  "wahr": false,
+  "erklaerung": "Sie ist nicht einmal im Europäischen Wirtschaftsraum, hat aber über hundert Einzelverträge und gehört zum Schengen-Raum.",
+  "bereich": "europa"
+ },
+ {
+  "id": "der-bundespraesident-wird-nicht-vom-volk",
+  "aussage": "Der Bundespräsident wird nicht vom Volk gewählt",
+  "wahr": true,
+  "erklaerung": "Das macht die Bundesversammlung: alle Abgeordneten des Bundestags und gleich viele Leute aus den Ländern.",
+  "bereich": "politik"
+ },
+ {
+  "id": "mit-einer-ungueltigen-stimme-protestiert",
+  "aussage": "Mit einer ungültigen Stimme protestiert man wirksam",
+  "wahr": false,
+  "erklaerung": "Sie zählt zur Wahlbeteiligung, verändert aber keine Sitze. Den Parteien nützt oder schadet sie nicht direkt.",
+  "bereich": "politik"
+ },
+ {
+  "id": "der-hoechste-berg-vom-fuss-bis-zum-gipfe",
+  "aussage": "Der höchste Berg vom Fuß bis zum Gipfel ist nicht der Mount Everest",
+  "wahr": true,
+  "erklaerung": "Der Mauna Kea auf Hawaii misst vom Meeresboden rund 10.200 Meter, der größte Teil liegt unter Wasser.",
+  "bereich": "rekorde"
+ }
+]

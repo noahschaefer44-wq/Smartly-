@@ -53,7 +53,10 @@ struct EintragAnsicht: View {
     let katalog: String
     let id: String
     @Environment(\.inhalte) private var inhalte
+    @Environment(\.archiv) private var archiv
     @AppStorage("stufe") private var stufe = Stufe.mittel
+    @State private var artikel: Artikel?
+    @State private var vollbild: Int?
 
     var body: some View {
         if let k = inhalte.kataloge.first(where: { $0.id == katalog }), let i = k.eintraege.firstIndex(where: { $0.id == id }) {
@@ -67,6 +70,8 @@ struct EintragAnsicht: View {
                     }
                     if k.hatPoster {
                         Poster(eintrag: e, serie: k.id == "serien").frame(maxWidth: 240).frame(maxWidth: .infinity)
+                    } else if let a = artikel, !a.bilder.isEmpty {
+                        Galerie(bilder: a.bilder, vollbild: $vollbild)
                     } else if let bild = UIImage(named: "\(k.id)-\(e.id)") {
                         Image(uiImage: bild).resizable().scaledToFit().clipShape(.rect(cornerRadius: 16)).accessibilityLabel(e.titel)
                     } else {
@@ -78,7 +83,10 @@ struct EintragAnsicht: View {
                     if let p = e.profi, stufe != .einstieg || k.hatPoster {
                         Block(titel: k.hatPoster ? "Wusstest du?" : "Genauer") { Text(p) }
                     }
-                    if katalog == "stoffe" {
+                    if stufe != .einstieg { ForEach(e.abschnitte ?? [], id: \.self) { p in Block(titel: p.titel) { Text(p.text) } } }
+                    if e.pro != nil || e.contra != nil { fuerUndWider(e) }
+                    if stufe != .einstieg, !k.hatPoster || stufe == .profi, let a = artikel { ausWikipedia(a) }
+                    if ["stoffe", "doping", "drogen", "mann", "frau", "seele"].contains(katalog) {
                         Text("Nur zum Verstehen, kein ärztlicher Rat. Bei Beschwerden oder Überdosis: 112. Der Giftnotruf und jede Apotheke helfen auch.")
                             .font(.saira(.footnote)).foregroundStyle(Farbe.leise)
                     }
@@ -87,10 +95,39 @@ struct EintragAnsicht: View {
                     }
                     Weiterlinks(wiki: e.wiki, titel: e.titel)
                 }
-                .padding(24)
+                .padding(24).padding(.bottom, 64)
             }
             .background(.white)
+            .overlay(alignment: .bottomTrailing) { SlimelyEcke(wissen: wissen(e)) }
+            .task(id: archiv == nil) { if let n = archiv?.nummer(eigen: "k:\(katalog)/\(id)") { artikel = archiv?.artikel(n) } }
+            .fullScreenCover(item: $vollbild) { n in if let a = artikel { Vollbild(bilder: a.bilder, start: n) } }
+            .toolbar { HoerKnopf(titel: e.titel) { [e.titel + "."] + e.alleTexte } }
             .navigationTitle(e.titel).navigationBarTitleDisplayMode(.inline)
+        }
+    }
+}
+
+extension EintragAnsicht {
+    private func wissen(_ e: Katalog.Eintrag) -> Seitenwissen {
+        let rest = artikel?.bausteine.compactMap { b -> String? in if case .absatz = b { b.text } else { nil } } ?? []
+        return .init(titel: e.titel, absaetze: e.alleTexte + rest, kritik: (e.contra ?? []) + (artikel?.kritik ?? []), dafuer: e.pro ?? [])
+    }
+
+    private func fuerUndWider(_ e: Katalog.Eintrag) -> some View {
+        Block(titel: "Dafür und dagegen") {
+            ForEach(e.pro ?? [], id: \.self) { t in Label { Text(t) } icon: { Image(systemName: "plus").foregroundStyle(Farbe.richtig) } }
+            ForEach(e.contra ?? [], id: \.self) { t in Label { Text(t) } icon: { Image(systemName: "minus").foregroundStyle(Farbe.falsch) } }
+        }
+    }
+
+    @ViewBuilder private func ausWikipedia(_ a: Artikel) -> some View {
+        if !a.steckbrief.isEmpty { Block(titel: "Steckbrief") { Tabelle(punkte: a.steckbrief.prefix(24).compactMap { $0.count == 2 ? Punkt(titel: $0[0], text: $0[1]) : nil }) } }
+        if stufe == .profi {
+            VStack(alignment: .leading, spacing: 16) {
+                Text("Der ganze Artikel").font(.saira(.title2, fett: true)).accessibilityAddTraits(.isHeader)
+                ArtikelText(artikel: a, stufe: .profi, vollbild: $vollbild)
+                Text("Aus der deutschen Wikipedia, CC BY-SA 4.0").font(.saira(.footnote)).foregroundStyle(Farbe.leise)
+            }
         }
     }
 }

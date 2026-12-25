@@ -15,7 +15,9 @@ struct SmartlyApp: App {
     var body: some Scene {
         WindowGroup {
             if let inhalte = modell.inhalte {
-                Hauptansicht().environment(modell).environment(\.inhalte, inhalte).preferredColorScheme(.light)
+                Hauptansicht().environment(modell).environment(Hoerer.gemeinsam).environment(\.inhalte, inhalte).environment(\.archiv, modell.archiv)
+                    .preferredColorScheme(.light)
+                    .task { await modell.archivLaden() }
             } else {
                 ContentUnavailableView("Inhalte fehlen", systemImage: "tray",
                                        description: Text(modell.ladefehler ?? "Der Ordner Content ist nicht in der App."))
@@ -28,6 +30,9 @@ struct SmartlyApp: App {
 final class AppModell {
     private(set) var inhalte: Inhalte?
     private(set) var ladefehler: String?
+    /// Das große Verzeichnis. Fehlt es, laufen die eigenen Inhalte trotzdem.
+    private(set) var archiv: Archiv?
+    private(set) var archivFehler: String?
     var stand: Lernstand { didSet { sichern() } }
 
     private static let datei = URL.applicationSupportDirectory.appending(path: "lernstand.json")
@@ -36,6 +41,18 @@ final class AppModell {
         stand = (try? Data(contentsOf: Self.datei)).flatMap { try? JSONDecoder().decode(Lernstand.self, from: $0) } ?? Lernstand()
         guard let ordner = Bundle.main.url(forResource: "Content", withExtension: nil) else { return }
         do { inhalte = try Inhalte(ordner: ordner) } catch { ladefehler = "\(error)" }
+    }
+
+    func archivLaden() async {
+        guard archiv == nil, archivFehler == nil else { return }
+        guard let ordner = Bundle.main.url(forResource: "Wissen", withExtension: nil) else { archivFehler = "Der Ordner Wissen ist nicht in der App."; return }
+        let ergebnis = await Task.detached(priority: .userInitiated) {
+            Result { try Archiv(ordner: ordner) { try? ($0 as NSData).decompressed(using: .zlib) as Data } }
+        }.value
+        switch ergebnis {
+        case let .success(a): archiv = a
+        case let .failure(f): archivFehler = "\(f)"
+        }
     }
 
     private func sichern() {
@@ -56,10 +73,23 @@ extension EnvironmentValues {
     }
 }
 
+private struct ArchivSchluessel: EnvironmentKey {
+    static let defaultValue: Archiv? = nil
+}
+
+extension EnvironmentValues {
+    /// Leer, solange das Verzeichnis noch lädt.
+    var archiv: Archiv? {
+        get { self[ArchivSchluessel.self] }
+        set { self[ArchivSchluessel.self] = newValue }
+    }
+}
+
 /// Alles, wohin man in der App gehen kann.
 enum Ziel: Hashable {
     case bereich(String), kurs(String), thema(String), debatte(String), wochenquiz, wiederholen, sprungspiel, partien
     case katalog(String), eintrag(String, String)
+    case artikel(Int), rubrik(Int), marken, rangliste(String), vergleich(Int, Int?), zeitmaschine(Int), mythen, debatten
 }
 
 extension View {
@@ -76,6 +106,14 @@ extension View {
             case .partien: PartienListe()
             case let .katalog(id): KatalogAnsicht(id: id)
             case let .eintrag(k, e): EintragAnsicht(katalog: k, id: e)
+            case let .artikel(nr): ArtikelAnsicht(nr: nr)
+            case let .rubrik(id): RubrikAnsicht(id: id)
+            case .marken: MarkenAnsicht()
+            case let .rangliste(id): RanglisteAnsicht(id: id)
+            case let .vergleich(a, b): VergleichAnsicht(links: a, rechts: b)
+            case let .zeitmaschine(jahr): ZeitmaschineAnsicht(jahr: jahr)
+            case .mythen: MythenAnsicht()
+            case .debatten: DebattenListe()
             }
         }
     }
@@ -96,8 +134,26 @@ enum Startwunsch {
         case "wochenquiz": [.wochenquiz]
         case "sprungspiel": [.sprungspiel]
         case "partien": [.partien]
+        case "mythen": [.mythen]
+        case "debatten": [.debatten]
+        case "marken": [.marken]
+        case "rangliste" where t.count == 2: [.rangliste(t[1])]
+        case "zeit" where t.count == 2: [.zeitmaschine(Int(t[1]) ?? 1989)]
         default: []
         }
+    }
+
+    /// Seiten aus dem Verzeichnis gehen erst auf, wenn es geladen ist: `-artikel "HK MP5"` oder `-vergleich "Porsche 911|VW Golf"`
+    static func spaeter(_ a: Archiv) -> [Ziel] {
+        let d = UserDefaults.standard
+        func nr(_ t: Substring) -> Int? { a.koepfe.first { $0.titel == t }?.nr }
+        if let t = d.string(forKey: "artikel"), let n = nr(t[...]) { return [.artikel(n)] }
+        if let t = d.string(forKey: "vergleich") {
+            let z = t.split(separator: "|").compactMap(nr)
+            if z.count == 2 { return [.vergleich(z[0], z[1])] }
+        }
+        if let t = d.string(forKey: "rubrik"), let r = a.rubriken.first(where: { $0.titel == t }) { return [.rubrik(r.id)] }
+        return []
     }
 }
 
@@ -111,10 +167,11 @@ struct Hauptansicht: View {
         TabView(selection: $tab) {
             Tab("Heute", systemImage: "sun.max", value: 0) { HeuteAnsicht() }
             Tab("Entdecken", systemImage: "square.grid.2x2", value: 1) { EntdeckenAnsicht() }
-            Tab("Spielen", systemImage: "puzzlepiece", value: 2) { UebenAnsicht() }
-            Tab("Debatten", systemImage: "bubble.left.and.bubble.right", value: 3) { DebattenListe() }
+            Tab("Karte", systemImage: "globe.europe.africa", value: 2) { KartenAnsicht() }
+            Tab("Spielen", systemImage: "puzzlepiece", value: 3) { UebenAnsicht() }
             Tab("Ich", systemImage: "person", value: 4) { IchAnsicht() }
         }
+        .overlay(alignment: .bottom) { HoerLeiste().padding(.bottom, 62) }
         .tint(Farbe.text)
         .font(.saira(.body))
         .foregroundStyle(Farbe.text)

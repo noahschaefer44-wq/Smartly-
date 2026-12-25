@@ -1,0 +1,260 @@
+{
+ "id": "unfaelle",
+ "bereich": "katastrophen",
+ "titel": "Unglücke auseinandergenommen",
+ "slimely": "s02",
+ "gruppen": [
+  {
+   "titel": "Luftfahrt",
+   "eintraege": [
+    {
+     "id": "flugzeugkatastrophe-von-teneriffa",
+     "titel": "Flugzeugkatastrophe von Teneriffa",
+     "unten": "1977, 583 Tote",
+     "text": "Zwei Jumbos stießen im Nebel auf der Startbahn zusammen. Es ist bis heute der schwerste Unfall der Luftfahrt.",
+     "profi": "Beide Maschinen waren wegen einer Bombendrohung auf den kleinen Flughafen Los Rodeos umgeleitet worden. Der KLM-Kapitän war der Chefausbilder der Fluglinie und auf Werbeanzeigen zu sehen.",
+     "wiki": "Flugzeugkatastrophe von Teneriffa",
+     "abschnitte": [
+      {
+       "titel": "Ablauf",
+       "text": "Die Pan-Am-Maschine rollte noch auf der Bahn und verpasste im Nebel die Abzweigung. Der KLM-Kapitän startete ohne Freigabe. Als er das andere Flugzeug sah, war es zu spät."
+      },
+      {
+       "titel": "Die Fehler",
+       "text": "Unklare Funksprüche, zwei gleichzeitige Meldungen, die sich überlagerten, Zeitdruck wegen der Dienstzeiten. Der Flugingenieur zweifelte laut, wagte aber keinen klaren Widerspruch."
+      },
+      {
+       "titel": "Was sich geändert hat",
+       "text": "Das Wort „takeoff“ fällt im Funk nur noch bei der echten Startfreigabe. Besatzungen lernen seitdem, dem Kapitän zu widersprechen (Crew Resource Management)."
+      }
+     ]
+    },
+    {
+     "id": "germanwings-9525",
+     "titel": "Germanwings 9525",
+     "unten": "2015, 150 Tote",
+     "text": "Der Copilot sperrte den Kapitän aus und steuerte das Flugzeug absichtlich in die französischen Alpen.",
+     "profi": "Ärzte hatten ihn krankgeschrieben, er verschwieg das seinem Arbeitgeber. Die gepanzerte Cockpittür, nach dem 11. September eingeführt, machte es unmöglich, ihn aufzuhalten.",
+     "wiki": "Germanwings-Flug 9525",
+     "abschnitte": [
+      {
+       "titel": "Was sich geändert hat",
+       "text": "Eine Zeit lang mussten immer zwei Personen im Cockpit sein, Deutschland schaffte das 2017 wieder ab. Neu sind Tests bei der Einstellung und anonyme Hilfsstellen für Piloten."
+      }
+     ],
+     "contra": [
+      "Kritiker sagen: Solange eine Krankheit den Beruf kostet, wird sie verschwiegen."
+     ]
+    },
+    {
+     "id": "air-france-447",
+     "titel": "Air France 447",
+     "unten": "2009, 228 Tote über dem Atlantik",
+     "text": "Die Geschwindigkeitsmesser vereisten, der Autopilot schaltete ab. Die Piloten zogen die Nase hoch, bis die Strömung abriss, und merkten es nicht.",
+     "profi": "Das Flugzeug fiel über drei Minuten mit funktionierenden Triebwerken. Die Flugschreiber wurden erst nach zwei Jahren in rund 4.000 Metern Tiefe gefunden.",
+     "wiki": "Air-France-Flug 447",
+     "abschnitte": [
+      {
+       "titel": "Die Fehler",
+       "text": "Die beiden Steuerhebel bei Airbus bewegen sich nicht gemeinsam. Der eine Pilot wusste deshalb nicht, dass der andere zog."
+      },
+      {
+       "titel": "Was sich geändert hat",
+       "text": "Neue Messsonden und Training für Strömungsabriss in großer Höhe."
+      }
+     ]
+    },
+    {
+     "id": "concorde-absturz",
+     "titel": "Concorde-Absturz",
+     "unten": "Paris, Juli 2000, 113 Tote",
+     "text": "Ein Metallstreifen auf der Startbahn zerfetzte einen Reifen, ein Stück davon ließ den Tank platzen. Die Concorde stand in Flammen, bevor sie abhob.",
+     "profi": "Der Streifen war von einer Maschine gefallen, die Minuten vorher gestartet war. Drei Jahre später wurde die Concorde ausgemustert, sie war ohnehin kaum noch zu bezahlen.",
+     "wiki": "Air-France-Flug 4590"
+    },
+    {
+     "id": "boeing-737-max",
+     "titel": "Boeing 737 MAX",
+     "unten": "2018 und 2019, 346 Tote",
+     "text": "Eine Software namens MCAS drückte die Nase nach unten, weil ein einziger defekter Sensor falsche Werte lieferte. Zwei Flugzeuge stürzten in fünf Monaten ab.",
+     "profi": "Boeing hatte das System eingebaut, weil größere Triebwerke das Flugverhalten änderten. Piloten wurden kaum darüber informiert, denn eine Neuschulung hätte Kunden Geld gekostet.",
+     "wiki": "Boeing 737 MAX",
+     "abschnitte": [
+      {
+       "titel": "Was sich geändert hat",
+       "text": "Fast zwei Jahre Flugverbot, zwei Sensoren statt einem, begrenzte Wirkung und Pflichttraining."
+      }
+     ],
+     "contra": [
+      "Der Fall gilt als Musterbeispiel dafür, was passiert, wenn ein Hersteller sich zu weit selbst prüft."
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Schifffahrt",
+   "eintraege": [
+    {
+     "id": "titanic",
+     "titel": "Titanic",
+     "unten": "1912, rund 1.500 Tote",
+     "text": "Vier Tage nach der Abfahrt schrammte sie an einem Eisberg entlang. In zwei Stunden und vierzig Minuten war sie weg.",
+     "profi": "Es war kein langer Riss, sondern mehrere schmale Spalten, zusammen kaum mehr als ein Quadratmeter. Das Wasser lief über die oben offenen Abteilungen von einer zur nächsten.",
+     "wiki": "Titanic (Schiff)",
+     "abschnitte": [
+      {
+       "titel": "Die Fehler",
+       "text": "Eiswarnungen wurden nicht alle weitergegeben, das Tempo blieb hoch. Für 2.200 Menschen gab es 1.178 Plätze in den Booten, das entsprach sogar der damaligen Vorschrift. Viele Boote legten halb leer ab."
+      },
+      {
+       "titel": "Was sich geändert hat",
+       "text": "Rettungsboote für alle, ständig besetzter Funk, internationale Eispatrouille. Daraus entstand das SOLAS-Abkommen, das bis heute gilt."
+      }
+     ]
+    },
+    {
+     "id": "estonia",
+     "titel": "Estonia",
+     "unten": "1994, 852 Tote in der Ostsee",
+     "text": "Im Sturm riss die Bugklappe der Fähre ab, das Autodeck lief voll. Nach weniger als einer Stunde sank sie.",
+     "profi": "2020 entdeckten Taucher ein Loch im Rumpf. Neue Untersuchungen führen es auf den felsigen Meeresgrund zurück, nicht auf eine Explosion. Einige Hinterbliebene glauben das nicht.",
+     "wiki": "Estonia (Schiff, 1980)"
+    },
+    {
+     "id": "costa-concordia",
+     "titel": "Costa Concordia",
+     "unten": "2012, 32 Tote",
+     "text": "Kapitän Schettino fuhr zu nah an die Insel Giglio, um zu grüßen, und rammte einen Felsen.",
+     "profi": "Er verließ das Schiff vor den Passagieren. Der Funkspruch der Küstenwache „Gehen Sie an Bord, verdammt!“ wurde in Italien auf T-Shirts gedruckt. Er bekam 16 Jahre Haft.",
+     "wiki": "Costa Concordia"
+    }
+   ]
+  },
+  {
+   "titel": "Technik und Industrie",
+   "eintraege": [
+    {
+     "id": "tschernobyl",
+     "titel": "Tschernobyl",
+     "unten": "26. April 1986",
+     "text": "Bei einem Sicherheitstest geriet Reaktor 4 außer Kontrolle und explodierte. Eine radioaktive Wolke zog über Europa.",
+     "profi": "Der RBMK-Reaktor wurde bei wenig Leistung instabil, und seine Notbremsstäbe hatten Graphitspitzen, die die Reaktion erst einmal beschleunigten. Das wussten die Konstrukteure, aber nicht die Bedienmannschaft.",
+     "wiki": "Nuklearkatastrophe von Tschernobyl",
+     "abschnitte": [
+      {
+       "titel": "Wie viele starben",
+       "text": "Etwa 30 Menschen in den ersten Monaten. Schätzungen für spätere Krebstote reichen von 4.000 (IAEA und WHO für die am stärksten Betroffenen) bis zu Zehntausenden in ganz Europa. Sicher nachweisen lässt sich das statistisch kaum."
+      },
+      {
+       "titel": "Was sich geändert hat",
+       "text": "Alle RBMK-Reaktoren wurden umgebaut. In Bayern sind Wildschweine und manche Pilze bis heute messbar belastet."
+      }
+     ]
+    },
+    {
+     "id": "fukushima",
+     "titel": "Fukushima",
+     "unten": "11. März 2011",
+     "text": "Ein Erdbeben schnitt den Strom ab, der Tsunami überflutete die Notstromaggregate im Keller. In drei Reaktoren schmolz der Kern.",
+     "profi": "Die Welle war rund 14 Meter hoch, die Mauer 5,7. Warnungen vor so hohen Wellen hatte der Betreiber nicht umgesetzt. An der Strahlung starb nach amtlicher Zählung ein Mensch, an der hastigen Evakuierung über 2.000.",
+     "wiki": "Nuklearkatastrophe von Fukushima",
+     "abschnitte": [
+      {
+       "titel": "Was sich geändert hat",
+       "text": "Deutschland beschloss den Atomausstieg, die letzten drei Kraftwerke gingen im April 2023 vom Netz."
+      }
+     ],
+     "pro": [
+      "Zeigt, dass Vorsorge gegen seltene Ereignisse Leben rettet."
+     ],
+     "contra": [
+      "Ob der deutsche Ausstieg die richtige Folgerung war, ist bis heute umstritten."
+     ]
+    },
+    {
+     "id": "challenger",
+     "titel": "Challenger",
+     "unten": "1986, sieben Tote vor laufender Kamera",
+     "text": "73 Sekunden nach dem Start zerbrach die Raumfähre. Ein Dichtungsring war in der Kälte hart geworden und ließ heißes Gas durch.",
+     "profi": "Ingenieure der Firma Thiokol hatten am Abend vorher vom Start abgeraten. Sie wurden überstimmt. Richard Feynman zeigte die Ursache im Fernsehen mit einem Ring in einem Glas Eiswasser.",
+     "wiki": "Challenger (Raumfähre)"
+    },
+    {
+     "id": "explosion-in-beirut",
+     "titel": "Explosion in Beirut",
+     "unten": "4. August 2020",
+     "text": "2.750 Tonnen Ammoniumnitrat lagerten sechs Jahre ungesichert im Hafen. Ein Brand löste die Explosion aus, über 200 Menschen starben.",
+     "profi": "Zoll und Hafen hatten mehrfach gewarnt. Verurteilt ist bis heute kaum jemand, Politiker blockierten die Ermittlungen.",
+     "wiki": "Explosionskatastrophe in Beirut 2020"
+    },
+    {
+     "id": "bhopal",
+     "titel": "Bhopal",
+     "unten": "1984, die schlimmste Chemiekatastrophe",
+     "text": "Aus einem Pestizidwerk in Indien entwich nachts Giftgas. Tausende starben sofort, viele weitere an den Folgen.",
+     "profi": "Mehrere Sicherungen waren abgeschaltet oder kaputt, um Geld zu sparen. Der Firmenchef von Union Carbide kam auf Kaution frei und verließ Indien für immer.",
+     "wiki": "Katastrophe von Bhopal"
+    }
+   ]
+  },
+  {
+   "titel": "Deutschland",
+   "eintraege": [
+    {
+     "id": "eschede",
+     "titel": "Eschede",
+     "unten": "1998, 101 Tote",
+     "text": "Ein Radreifen am ICE brach, verhakte sich in einer Weiche und ließ den Zug gegen eine Brücke prallen.",
+     "profi": "Die Räder hatten einen Gummiring, der das Dröhnen dämpfen sollte. Ermüdungsrisse von innen waren bei der Kontrolle nicht zu sehen.",
+     "wiki": "Eisenbahnunfall von Eschede",
+     "abschnitte": [
+      {
+       "titel": "Die Fehler",
+       "text": "Ein Fahrgast sah, wie das Metall durch den Boden stieß, und lief zum Schaffner. Der wollte erst selbst nachsehen, die Notbremse zog niemand."
+      },
+      {
+       "titel": "Was sich geändert hat",
+       "text": "Nur noch Räder aus einem Stück und engere Ultraschallprüfungen. Weichen vor Brücken werden vermieden."
+      }
+     ]
+    },
+    {
+     "id": "ahrtal",
+     "titel": "Ahrtal",
+     "unten": "Juli 2021, über 180 Tote in Deutschland",
+     "text": "Extremer Regen machte aus dem Flüsschen Ahr eine Flut von mehreren Metern. Allein im Ahrtal starben 135 Menschen.",
+     "profi": "Ähnlich hohe Fluten gab es dort 1804 und 1910, sie waren fast vergessen. Warnungen lagen vor, kamen aber zu spät oder zu unklar bei den Menschen an.",
+     "wiki": "Hochwasser in West- und Mitteleuropa 2021",
+     "abschnitte": [
+      {
+       "titel": "Was sich geändert hat",
+       "text": "Seit 2023 schickt der Staat Warnungen direkt aufs Handy (Cell Broadcast), und Sirenen werden wieder aufgebaut."
+      }
+     ]
+    },
+    {
+     "id": "loveparade",
+     "titel": "Loveparade",
+     "unten": "Duisburg 2010, 21 Tote",
+     "text": "Ein einziger Zugang diente als Ein- und Ausgang. In der Rampe wurden Menschen erdrückt.",
+     "profi": "Die Toten wurden nicht totgetrampelt, sie bekamen im Stehen keine Luft. Ab etwa sechs Personen pro Quadratmeter bewegt sich eine Menge wie eine Flüssigkeit. Der Strafprozess endete 2020 ohne Urteil.",
+     "wiki": "Unglück bei der Loveparade 2010",
+     "abschnitte": [
+      {
+       "titel": "Was du daraus lernen kannst",
+       "text": "Arme vor die Brust halten, mit der Welle seitlich zum Rand gehen, nicht dagegen drücken. Aufheben, was fällt, ist zu gefährlich."
+      }
+     ]
+    },
+    {
+     "id": "kaprun",
+     "titel": "Kaprun",
+     "unten": "2000, 155 Tote im Tunnel",
+     "text": "Ein Heizlüfter setzte die Standseilbahn am Kitzsteinhorn in Brand. Fast alle flohen nach oben, dorthin zog auch der Rauch.",
+     "profi": "Zwölf Menschen überlebten, weil ein Fahrgast sie nach unten führte, am Feuer vorbei. Der Lüfter war laut Anleitung nicht für Fahrzeuge gedacht. Alle Angeklagten wurden freigesprochen.",
+     "wiki": "Brandkatastrophe der Gletscherbahn Kaprun 2"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,126 @@
+{
+ "id": "spiele-k",
+ "bereich": "videospiele",
+ "titel": "Videospiele mit Geschichte",
+ "slimely": "s03",
+ "gruppen": [
+  {
+   "titel": "Meilensteine",
+   "eintraege": [
+    {
+     "id": "minecraft",
+     "titel": "Minecraft",
+     "unten": "Das meistverkaufte Spiel der Welt",
+     "text": "Markus „Notch“ Persson baute 2009 die erste Version in wenigen Tagen. 2014 kaufte Microsoft das Studio für 2,5 Milliarden Dollar.",
+     "profi": "Über 300 Millionen Exemplare. Der Creeper entstand aus einem missglückten Schweinemodell mit vertauschter Höhe und Länge.",
+     "wiki": "Minecraft"
+    },
+    {
+     "id": "tetris",
+     "titel": "Tetris",
+     "unten": "Aus Moskau auf den Game Boy",
+     "text": "Alexei Paschitnow schrieb es 1984 an der Akademie der Wissenschaften. Geld bekam er jahrelang keins, die Rechte lagen beim Staat.",
+     "profi": "2023 brachte der 13-jährige Willis Gibson die NES-Fassung als erster Mensch zum Absturz, bei Level 157. Tetris kurz nach einem Trauma kann laut Studien belastende Bilder verringern.",
+     "wiki": "Tetris"
+    },
+    {
+     "id": "grand-theft-auto-v",
+     "titel": "Grand Theft Auto V",
+     "unten": "Milliarden mit einer Satire",
+     "text": "2013 spielte es in drei Tagen eine Milliarde Dollar ein, schneller als jeder Film.",
+     "profi": "GTA Online verdient bis heute mehr als der Verkauf. Der Nachfolger GTA VI wurde mehrfach verschoben.",
+     "wiki": "Grand Theft Auto V"
+    },
+    {
+     "id": "doom",
+     "titel": "Doom",
+     "unten": "Das Spiel, das auf allem läuft",
+     "text": "1993 machte id Software den Ego-Shooter groß. Fans brachten es auf Taschenrechner, Traktoren und einen Schwangerschaftstest.",
+     "profi": "In Deutschland stand es bis 2011 auf dem Index. Der Programmierer John Carmack veröffentlichte den Quelltext.",
+     "wiki": "Doom (1993)"
+    },
+    {
+     "id": "pokemon",
+     "titel": "Pokémon",
+     "unten": "Die wertvollste Medienmarke",
+     "text": "Satoshi Tajiri sammelte als Kind Käfer und wollte dieses Gefühl ins Spiel bringen. Der Tausch über das Kabel war die eigentliche Idee.",
+     "profi": "Kämpfe folgen einem Schere-Stein-Papier mit 18 Typen. Pokémon Go brachte 2016 Hunderte Millionen Menschen auf die Straße.",
+     "wiki": "Pokémon"
+    },
+    {
+     "id": "world-of-warcraft",
+     "titel": "World of Warcraft",
+     "unten": "Eine Welt mit eigener Seuche",
+     "text": "2005 verbreitete sich durch einen Fehler eine Krankheit aus einem Endkampf in den Städten. Forscher werteten das Verhalten der Spieler für echte Epidemien aus.",
+     "profi": "Manche halfen, manche flohen, manche steckten absichtlich andere an. In der Corona-Pandemie wurde daran erinnert.",
+     "wiki": "World of Warcraft"
+    }
+   ]
+  },
+  {
+   "titel": "So sind Spiele gebaut",
+   "eintraege": [
+    {
+     "id": "lootboxen",
+     "titel": "Lootboxen",
+     "unten": "Glücksspiel für Kinder?",
+     "text": "Man bezahlt und weiß nicht, was man bekommt. Belgien verbietet sie, Österreichs Gerichte urteilten unterschiedlich, Deutschland kennzeichnet sie bei der Altersfreigabe.",
+     "profi": "Der Reiz ist derselbe wie beim Spielautomaten: Belohnung in zufälligem Abstand. Ein kleiner Teil der Spieler zahlt den Großteil, die Branche nennt sie Wale.",
+     "wiki": "Lootbox",
+     "pro": [
+      "Machen viele Spiele kostenlos spielbar."
+     ],
+     "contra": [
+      "Zielen auf Menschen, die schlecht aufhören können."
+     ]
+    },
+    {
+     "id": "spielesucht",
+     "titel": "Spielesucht",
+     "unten": "Seit 2022 eine offizielle Diagnose",
+     "text": "Die WHO meint damit: Kontrolle verloren, alles andere wird unwichtig, trotz Schaden weiter, über mindestens zwölf Monate.",
+     "profi": "Betroffen sind je nach Studie ein bis drei Prozent. Viel spielen allein ist keine Sucht.",
+     "wiki": "Computerspielabhängigkeit"
+    },
+    {
+     "id": "machen-killerspiele-gewalttaetig",
+     "titel": "Machen Killerspiele gewalttätig?",
+     "unten": "Seit Jahrzehnten untersucht",
+     "text": "Große neuere Studien finden keinen oder nur einen winzigen Zusammenhang mit echter Gewalt. Länder mit vielen Spielern haben nicht mehr Straftaten.",
+     "profi": "Die Debatte war nach Erfurt 2002 und Winnenden 2009 am lautesten. Laborversuche messen oft nur kurze Aggression, etwa wie viel scharfe Soße jemand anderem gibt.",
+     "wiki": "Killerspiel",
+     "pro": [
+      "Für Zusammenhänge sprechen einzelne ältere Studien mit kurzen Effekten."
+     ],
+     "contra": [
+      "Gegen eine Ursache spricht, dass Gewalt bei Jugendlichen fiel, während Spiele boomten."
+     ]
+    },
+    {
+     "id": "speedrun",
+     "titel": "Speedrun",
+     "unten": "So schnell wie möglich kaputt",
+     "text": "Spieler nutzen Fehler im Programm, um Teile zu überspringen. Super Mario Bros. liegt bei unter 4 Minuten 55 und ist fast am theoretischen Limit.",
+     "profi": "Betrugsversuche fliegen über Statistik auf. Minecraft-Star Dream gab nach langem Streit zu, eine veränderte Fassung benutzt zu haben.",
+     "wiki": "Speedrun"
+    },
+    {
+     "id": "e-sport",
+     "titel": "E-Sport",
+     "unten": "Stadien voller Zuschauer",
+     "text": "Das Finale von League of Legends sehen mehr Menschen als viele klassische Sportereignisse. Profis hören meist mit Mitte 20 auf.",
+     "profi": "Deutschland tut sich mit der Anerkennung als Sport schwer, seit 2026 ist E-Sport als gemeinnützig eingestuft.",
+     "wiki": "E-Sport"
+    },
+    {
+     "id": "der-videospielcrash",
+     "titel": "Der Videospielcrash",
+     "unten": "1983, als alles zusammenbrach",
+     "text": "Zu viele schlechte Spiele, der Umsatz in den USA fiel um 97 Prozent. Atari vergrub unverkaufte Kassetten von „E.T.“ in der Wüste.",
+     "profi": "2014 wurden sie wirklich ausgegraben. Nintendo rettete den Markt und nannte seine Konsole extra „Entertainment System“, damit sie nicht nach Videospiel klang.",
+     "wiki": "Video Game Crash"
+    }
+   ]
+  }
+ ]
+}

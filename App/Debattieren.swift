@@ -33,7 +33,6 @@ struct DebattenListe: View {
     @Environment(AppModell.self) private var modell
 
     var body: some View {
-        NavigationStack {
             ScrollView {
                 VStack(spacing: 0) {
                     ForEach(inhalte.debatten) { d in
@@ -47,9 +46,7 @@ struct DebattenListe: View {
                 .padding(.horizontal, 24)
             }
             .background(.white)
-            .navigationTitle("Debatten")
-            .mitZielen()
-        }
+            .navigationTitle("Debattieren").navigationBarTitleDisplayMode(.inline)
     }
 }
 

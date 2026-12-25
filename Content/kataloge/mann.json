@@ -1,0 +1,212 @@
+{
+ "id": "mann",
+ "bereich": "koerper",
+ "titel": "Mann",
+ "slimely": "koerper",
+ "gruppen": [
+  {
+   "titel": "Hormone",
+   "eintraege": [
+    {
+     "id": "normales-testosteron",
+     "titel": "Normales Testosteron",
+     "unten": "Welche Werte üblich sind",
+     "text": "Bei erwachsenen Männern gelten morgens etwa 12 bis 35 nmol/l als normal. Darunter wird es erst mit Beschwerden zum Problem.",
+     "profi": "Der Wert ist morgens am höchsten und schwankt von Tag zu Tag, deshalb zählen erst zwei Messungen vor 11 Uhr. Schlafmangel, starkes Übergewicht und Krankheit senken ihn.",
+     "wiki": "Testosteron",
+     "pro": [
+      "Schlaf, Abnehmen bei Übergewicht und Krafttraining heben niedrige Werte messbar."
+     ],
+     "contra": [
+      "„Booster“ aus dem Internet wirken bei normalen Werten nicht oder kaum."
+     ]
+    },
+    {
+     "id": "maennliche-wechseljahre",
+     "titel": "Männliche Wechseljahre",
+     "unten": "Gibt es die?",
+     "text": "Bei Frauen stoppt der Eierstock in wenigen Jahren. Bei Männern sinkt Testosteron ab etwa 40 nur langsam, rund ein Prozent im Jahr, oft weniger.",
+     "profi": "Ein echter Mangel im Alter betrifft nach einer großen europäischen Studie nur etwa zwei von hundert Männern zwischen 40 und 79. Häufiger stecken Übergewicht, Schlafapnoe oder Depression hinter Müdigkeit.",
+     "wiki": "Klimakterium virile"
+    },
+    {
+     "id": "pubertaet-beim-jungen",
+     "titel": "Pubertät beim Jungen",
+     "unten": "In welcher Reihenfolge es passiert",
+     "text": "Zuerst wachsen die Hoden, meist zwischen 9 und 14. Dann Schamhaare und Penis, danach der Wachstumsschub, am Ende Stimmbruch und Bart.",
+     "profi": "Der Kehlkopf wächst und die Stimmbänder werden etwa einen Zentimeter länger, die Stimme sinkt um rund eine Oktave. Der Wachstumsschub kommt bei Jungen etwa zwei Jahre später als bei Mädchen.",
+     "wiki": "Pubertät"
+    }
+   ]
+  },
+  {
+   "titel": "Training und Ernährung",
+   "eintraege": [
+    {
+     "id": "muskelaufbau-beim-mann",
+     "titel": "Muskelaufbau beim Mann",
+     "unten": "Was realistisch ist",
+     "text": "Anfänger schaffen im ersten Jahr oft einige Kilo Muskeln, danach wird es jedes Jahr weniger. Entscheidend sind regelmäßiges Training nah an der Erschöpfung, genug Eiweiß und Schlaf.",
+     "profi": "Männer starten mit mehr Muskelmasse, vor allem am Oberkörper, weil dort mehr Androgenrezeptoren sitzen. Prozentual gewinnen Frauen ähnlich viel dazu.",
+     "wiki": "Muskelaufbau"
+    },
+    {
+     "id": "bauchfett",
+     "titel": "Bauchfett",
+     "unten": "Warum es beim Mann gefährlicher sitzt",
+     "text": "Männer lagern Fett eher im Bauchraum um die Organe ein. Dieses viszerale Fett gibt Entzündungsstoffe ab und fördert Diabetes und Herzkrankheiten.",
+     "profi": "Ab 94 Zentimeter Bauchumfang steigt das Risiko, ab 102 deutlich. Gezielt am Bauch abnehmen geht nicht, viszerales Fett verschwindet aber oft als Erstes, wenn man abnimmt.",
+     "wiki": "Viszeralfett"
+    }
+   ]
+  },
+  {
+   "titel": "Gesundheit",
+   "eintraege": [
+    {
+     "id": "warum-maenner-frueher-sterben",
+     "titel": "Warum Männer früher sterben",
+     "unten": "Knapp fünf Jahre Unterschied",
+     "text": "In Deutschland leben Männer im Schnitt knapp fünf Jahre kürzer als Frauen. Ein großer Teil liegt am Verhalten: Rauchen, Alkohol, Unfälle, späte Arztbesuche.",
+     "profi": "Klosterstudien von Marc Luy zeigen: Mönche und Nonnen mit gleichem Alltag trennt nur etwa ein Jahr. Einen biologischen Anteil haben wohl das zweite X-Chromosom und Östrogen als Gefäßschutz.",
+     "wiki": "Lebenserwartung"
+    },
+    {
+     "id": "prostata",
+     "titel": "Prostata",
+     "unten": "Kastaniengroß und oft im Weg",
+     "text": "Die Prostata liegt unter der Blase und bildet einen Teil der Samenflüssigkeit. Mit dem Alter wächst sie und drückt auf die Harnröhre.",
+     "profi": "Gutartige Vergrößerung ist kein Krebs und führt nicht dazu. Die Tastuntersuchung allein findet frühen Krebs schlecht, das hat die deutsche PROBASE-Studie gezeigt. Heute setzt man eher auf PSA-Wert und MRT.",
+     "wiki": "Prostata",
+     "pro": [
+      "Früh erkannt ist Prostatakrebs sehr gut heilbar."
+     ],
+     "contra": [
+      "Viele Tumoren wachsen so langsam, dass die Behandlung mehr schadet als der Krebs. Deshalb wird oft nur überwacht."
+     ]
+    },
+    {
+     "id": "hodenkrebs",
+     "titel": "Hodenkrebs",
+     "unten": "Der häufigste Krebs bei jungen Männern",
+     "text": "Er trifft vor allem Männer zwischen 25 und 45. Typisch ist ein harter Knoten, der nicht wehtut.",
+     "profi": "Die Heilungsrate liegt bei über 95 Prozent, auch weil der Tumor sehr gut auf Cisplatin anspricht. Lance Armstrong wurde trotz Metastasen im Gehirn geheilt.",
+     "wiki": "Hodenkrebs",
+     "abschnitte": [
+      {
+       "titel": "Was sinnvoll ist",
+       "text": "Einmal im Monat nach dem Duschen abtasten. Ein neuer Knoten gehört in den nächsten Tagen zum Urologen."
+      }
+     ]
+    },
+    {
+     "id": "hodentorsion",
+     "titel": "Hodentorsion",
+     "unten": "Ein Notfall mit Stoppuhr",
+     "text": "Der Hoden dreht sich um seinen Samenstrang und bekommt kein Blut mehr. Plötzlicher, heftiger Schmerz, oft nachts und mit Übelkeit.",
+     "profi": "Innerhalb von etwa sechs Stunden lässt sich der Hoden fast immer retten, nach einem halben Tag selten. Deshalb sofort in die Klinik und nicht bis morgen warten.",
+     "wiki": "Hodentorsion"
+    },
+    {
+     "id": "erektionsprobleme",
+     "titel": "Erektionsprobleme",
+     "unten": "Oft ein frühes Warnzeichen",
+     "text": "Eine Erektion ist Durchblutung. Die Penisarterien sind enger als die Herzkranzgefäße, deshalb zeigen sich Gefäßschäden dort oft Jahre früher.",
+     "profi": "Sildenafil hemmt das Enzym, das die Durchblutung wieder beendet, es macht keine Lust. Mit Nitraten, auch Poppers, kann der Blutdruck lebensgefährlich abstürzen. Bei jungen Männern ist häufig Druck im Kopf der Grund.",
+     "wiki": "Erektile Dysfunktion"
+    },
+    {
+     "id": "fruchtbarkeit",
+     "titel": "Fruchtbarkeit",
+     "unten": "Was Spermien schadet",
+     "text": "Neue Spermien brauchen rund 74 Tage. Was heute schadet, zeigt sich also erst in Wochen, und was heute hilft auch.",
+     "profi": "Hitze, Rauchen, Anabolika und Übergewicht verschlechtern sie. Mehrere Auswertungen finden weltweit sinkende Zahlen seit den Siebzigern, Kritiker bemängeln, dass die Zählmethoden sich geändert haben.",
+     "wiki": "Spermium"
+    },
+    {
+     "id": "psyche-und-suizid-bei-maennern",
+     "titel": "Psyche und Suizid bei Männern",
+     "unten": "Darüber wird wenig gesprochen",
+     "text": "Etwa drei von vier Suiziden in Deutschland betreffen Männer, obwohl Depression bei Frauen doppelt so oft erkannt wird.",
+     "profi": "Bei Männern zeigt sich Depression öfter als Reizbarkeit, Rückzug, Alkohol oder Risikoverhalten und wird deshalb übersehen. Hilfe gibt es rund um die Uhr und kostenlos bei der Telefonseelsorge: 0800 1110111.",
+     "wiki": "Depression"
+    }
+   ]
+  },
+  {
+   "titel": "Haut, Haare, Aussehen",
+   "eintraege": [
+    {
+     "id": "haarausfall",
+     "titel": "Haarausfall",
+     "unten": "Warum er oben beginnt",
+     "text": "Bei erblichem Haarausfall reagieren die Haarwurzeln an Stirn und Oberkopf empfindlich auf DHT. Sie schrumpfen mit jedem Zyklus, bis nur noch Flaum kommt. Der Haarkranz ist unempfindlich.",
+     "profi": "Etwa die Hälfte der Männer ist mit 50 betroffen. Die Veranlagung kommt nicht nur von der Mutter, viele Gene beider Seiten spielen mit.",
+     "wiki": "Androgenetische Alopezie",
+     "abschnitte": [
+      {
+       "titel": "Was belegt ist",
+       "text": "Minoxidil verlängert die Wachstumsphase, Finasterid senkt DHT. Beides wirkt nur, solange man es nimmt. Bei einer Transplantation werden Haare vom Kranz versetzt, sie behalten dort ihre Unempfindlichkeit."
+      }
+     ],
+     "contra": [
+      "Finasterid kann Libido und Stimmung dämpfen, die Behörden warnen vor depressiven Verstimmungen."
+     ]
+    },
+    {
+     "id": "bart",
+     "titel": "Bart",
+     "unten": "Warum er bei manchen lückig bleibt",
+     "text": "Barthaare wachsen durch DHT, am Kopf fallen Haare durch denselben Stoff aus. Entscheidend sind die Gene in der Haarwurzel, nicht wie viel Testosteron jemand hat.",
+     "profi": "Viele bekommen ihren vollen Bart erst mit Ende 20. Rasieren macht Haare nicht dicker, das wurde schon 1928 getestet. Der abgeschnittene Haaransatz fühlt sich nur kantiger an.",
+     "wiki": "Bart"
+    },
+    {
+     "id": "akne",
+     "titel": "Akne",
+     "unten": "Talg, Hormone, Bakterien",
+     "text": "Androgene lassen die Talgdrüsen wachsen, der Ausgang verstopft, Bakterien entzünden ihn.",
+     "profi": "Gut belegt helfen Benzoylperoxid und Retinoide. Milch und sehr zuckerreiche Kost können bei manchen verstärken, Schokolade allein ist schlecht belegt. Isotretinoin wirkt am stärksten und wird vom Hautarzt überwacht.",
+     "wiki": "Akne"
+    },
+    {
+     "id": "koerpergroesse",
+     "titel": "Körpergröße",
+     "unten": "Was sie bestimmt und was nicht",
+     "text": "Rund 80 Prozent sind genetisch, der Rest Ernährung und Krankheit in der Kindheit. Sind die Wachstumsfugen zu, wächst man nicht mehr.",
+     "profi": "Beinverlängerungen sind möglich, der Knochen wird durchtrennt und etwa einen Millimeter am Tag auseinandergezogen. Das dauert Monate und birgt Risiken wie Nervenschäden und Infektionen.",
+     "wiki": "Körpergröße"
+    }
+   ]
+  },
+  {
+   "titel": "Anatomie",
+   "eintraege": [
+    {
+     "id": "penis",
+     "titel": "Penis",
+     "unten": "Schwellkörper statt Muskel oder Knochen",
+     "text": "Zwei Schwellkörper füllen sich mit Blut, die Venen werden abgeklemmt, der Druck hält die Form. Der Mensch hat anders als viele Affen keinen Penisknochen.",
+     "profi": "Die durchschnittliche Länge erigiert liegt laut einer Auswertung von 15.000 Messungen bei 13,1 Zentimetern. Selbst angegebene Werte sind im Schnitt größer.",
+     "wiki": "Penis"
+    },
+    {
+     "id": "hoden",
+     "titel": "Hoden",
+     "unten": "Warum sie draußen hängen",
+     "text": "Spermien reifen am besten bei zwei bis vier Grad unter der Körpertemperatur. Ein Muskel zieht die Hoden bei Kälte heran und lässt sie bei Wärme sinken.",
+     "profi": "Meist hängt einer etwas tiefer, das ist normal. Die Blut-Hoden-Schranke schützt die Spermien vor dem eigenen Immunsystem, das sie sonst als fremd angreifen würde.",
+     "wiki": "Hoden"
+    },
+    {
+     "id": "maennerstimme-und-kehlkopf",
+     "titel": "Männerstimme und Kehlkopf",
+     "unten": "Der Adamsapfel",
+     "text": "Der Schildknorpel wächst in der Pubertät und kippt in einen spitzeren Winkel, das sieht man als Adamsapfel. Frauen haben ihn auch, nur flacher.",
+     "profi": "Studien finden, dass tiefe Stimmen als dominanter eingeschätzt werden. Mit der tatsächlichen Stärke hängt die Stimme nur schwach zusammen.",
+     "wiki": "Adamsapfel"
+    }
+   ]
+  }
+ ]
+}

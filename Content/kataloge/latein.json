@@ -1,0 +1,119 @@
+{
+ "id": "latein",
+ "bereich": "sprache",
+ "titel": "Latein für Angeber",
+ "slimely": "kunst",
+ "gruppen": [
+  {
+   "titel": "Aus der Geschichte",
+   "eintraege": [
+    {
+     "id": "alea-iacta-est",
+     "titel": "Alea iacta est",
+     "unten": "Der Würfel ist gefallen",
+     "text": "Caesar 49 v. Chr. am Rubikon. Mit dem Übergang begann der Bürgerkrieg.",
+     "profi": "Wahrscheinlich sagte er es auf Griechisch und als Aufforderung: Der Würfel soll geworfen sein. Aussprache: aléa jákta est.",
+     "wiki": "Alea iacta est"
+    },
+    {
+     "id": "veni-vidi-vici",
+     "titel": "Veni, vidi, vici",
+     "unten": "Ich kam, sah, siegte",
+     "text": "Caesars kürzester Bericht, nach einem Sieg bei Zela 47 v. Chr.",
+     "profi": "Gesprochen im alten Rom etwa „weni, widi, wiki“.",
+     "wiki": "Veni vidi vici"
+    },
+    {
+     "id": "panem-et-circenses",
+     "titel": "Panem et circenses",
+     "unten": "Brot und Spiele",
+     "text": "Der Dichter Juvenal spottete, das Volk wolle nur noch satt und unterhalten sein.",
+     "profi": "Passt heute zu jeder Debatte über Ablenkung in der Politik.",
+     "wiki": "Panem et circenses"
+    },
+    {
+     "id": "divide-et-impera",
+     "titel": "Divide et impera",
+     "unten": "Teile und herrsche",
+     "text": "Wer Gegner gegeneinander ausspielt, behält die Macht. Der Spruch selbst ist nicht aus der Antike belegt.",
+     "profi": "Oft Machiavelli oder Ludwig XI. zugeschrieben. Gern benutzt für Kolonialpolitik.",
+     "wiki": "Divide et impera"
+    },
+    {
+     "id": "cui-bono",
+     "titel": "Cui bono?",
+     "unten": "Wem nützt es?",
+     "text": "Cicero fragte so vor Gericht nach dem Täter.",
+     "profi": "Bei Verschwörungstheorien beliebt, aber nur eine Frage, kein Beweis: Nutzen heißt nicht Schuld.",
+     "wiki": "Cui bono"
+    }
+   ]
+  },
+  {
+   "titel": "Vor Gericht",
+   "eintraege": [
+    {
+     "id": "in-dubio-pro-reo",
+     "titel": "In dubio pro reo",
+     "unten": "Im Zweifel für den Angeklagten",
+     "text": "Bleiben nach allen Beweisen Zweifel an der Tat, muss freigesprochen werden.",
+     "profi": "Steht so in keinem deutschen Gesetz, folgt aber aus der Unschuldsvermutung der Menschenrechtskonvention.",
+     "wiki": "In dubio pro reo"
+    },
+    {
+     "id": "pacta-sunt-servanda",
+     "titel": "Pacta sunt servanda",
+     "unten": "Verträge sind einzuhalten",
+     "text": "Grundregel des Vertragsrechts, im Mietrecht genauso wie zwischen Staaten.",
+     "profi": "Der Gegenspieler heißt clausula rebus sic stantibus: Ändern sich die Umstände grundlegend, darf angepasst werden, § 313 BGB.",
+     "wiki": "Pacta sunt servanda"
+    },
+    {
+     "id": "ne-bis-in-idem",
+     "titel": "Ne bis in idem",
+     "unten": "Nicht zweimal für dasselbe",
+     "text": "Wer rechtskräftig freigesprochen ist, darf für dieselbe Tat nicht noch einmal angeklagt werden. Artikel 103 Grundgesetz.",
+     "profi": "2023 kippte das Bundesverfassungsgericht ein Gesetz, das neue Verfahren bei Mord nach neuen Beweisen erlauben wollte. Anlass war der Fall Frederike von Möhlmann.",
+     "wiki": "Ne bis in idem"
+    }
+   ]
+  },
+  {
+   "titel": "Für den Alltag",
+   "eintraege": [
+    {
+     "id": "carpe-diem",
+     "titel": "Carpe diem",
+     "unten": "Pflücke den Tag",
+     "text": "Horaz meinte weniger „Gas geben“ als „genieß in Ruhe, was reif ist“.",
+     "profi": "Der ganze Vers rät, dem nächsten Tag so wenig wie möglich zu trauen.",
+     "wiki": "Carpe diem"
+    },
+    {
+     "id": "memento-mori",
+     "titel": "Memento mori",
+     "unten": "Denk daran, dass du stirbst",
+     "text": "Im Triumphzug soll ein Sklave dem Sieger so etwas zugeflüstert haben. Belegt ist das nur schwach.",
+     "profi": "Bei den Stoikern ein Mittel gegen Kleinkram, im Barock ein Bildmotiv mit Schädel und Sanduhr.",
+     "wiki": "Memento mori"
+    },
+    {
+     "id": "per-aspera-ad-astra",
+     "titel": "Per aspera ad astra",
+     "unten": "Durch das Raue zu den Sternen",
+     "text": "Beliebt bei Luftwaffen, Universitäten und als Tattoo. Bekannt durch den römischen Philosophen Seneca, dort in anderer Wortfolge.",
+     "profi": "Genauer schrieb er: Non est ad astra mollis e terris via, es gibt keinen bequemen Weg von der Erde zu den Sternen.",
+     "wiki": "Per aspera ad astra"
+    },
+    {
+     "id": "mens-sana-in-corpore-sano",
+     "titel": "Mens sana in corpore sano",
+     "unten": "Gesunder Geist im gesunden Körper",
+     "text": "Juvenal meinte, man solle die Götter darum bitten. Als Lob des Sports war es nicht gedacht.",
+     "profi": "Die Marke Asics kommt von der Variante „Anima sana in corpore sano“.",
+     "wiki": "Mens sana in corpore sano"
+    }
+   ]
+  }
+ ]
+}

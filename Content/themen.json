@@ -545,6 +545,1450 @@
   ]
  },
  {
+  "id": "waffen",
+  "titel": "Waffenkunde",
+  "slimely": "s02",
+  "kurse": [
+   {
+    "id": "klingen",
+    "titel": "Klingen und Stangenwaffen",
+    "themen": [
+     {
+      "id": "schwert",
+      "titel": "Schwert",
+      "typ": "waffe",
+      "wiki": "Schwert",
+      "kurz": "Ein Schwert hat zwei Schneiden und war im Mittelalter teuer, ein Zeichen von Rang. Ein typisches Einhandschwert wog nur etwas mehr als ein Kilo.",
+      "frage": "Wie schwer war ein übliches Einhandschwert?",
+      "antworten": [
+       "Etwas über 1 Kilo",
+       "Rund 5 Kilo",
+       "Rund 10 Kilo"
+      ],
+      "unbekannt": "Dass Ritterschwerter plump und zehn Kilo schwer waren, ist ein Mythos."
+     },
+     {
+      "id": "gladius",
+      "titel": "Gladius",
+      "typ": "waffe",
+      "wiki": "Gladius (Waffe)",
+      "kurz": "Der Gladius war das Kurzschwert der römischen Legionäre. Er war vor allem zum Stechen gedacht, dicht hinter dem großen Schild.",
+      "frage": "Wovon kommt das Wort Gladiator?",
+      "antworten": [
+       "Vom Gladius",
+       "Von der Arena",
+       "Von einem Kaiser"
+      ],
+      "unbekannt": "Das Wort Gladiator kommt von dieser Waffe."
+     },
+     {
+      "id": "katana",
+      "titel": "Katana",
+      "typ": "waffe",
+      "wiki": "Katana",
+      "kurz": "Das Katana ist das gebogene Langschwert der Samurai mit nur einer Schneide. Die Krümmung entsteht beim Härten, weil Rücken und Schneide unterschiedlich schnell abkühlen.",
+      "frage": "Wodurch entsteht die Krümmung?",
+      "antworten": [
+       "Beim Härten",
+       "Durch Biegen über das Knie",
+       "Beim Schleifen"
+      ],
+      "unbekannt": "Japan verbot 1876 fast allen, öffentlich Schwerter zu tragen."
+     },
+     {
+      "id": "saebel",
+      "titel": "Säbel und Degen",
+      "typ": "waffe",
+      "wiki": "Säbel",
+      "kurz": "Der Säbel ist gebogen und einschneidig, ideal für Reiter. Der Degen ist gerade und schlank und wurde später zur Duellwaffe.",
+      "frage": "Für wen war der Säbel vor allem gedacht?",
+      "antworten": [
+       "Reiter",
+       "Bogenschützen",
+       "Seeleute im Mast"
+      ]
+     },
+     {
+      "id": "dolch",
+      "titel": "Dolch und Messer",
+      "typ": "waffe",
+      "wiki": "Dolch",
+      "kurz": "Der Dolch ist eine der ältesten Waffen, schon in der Steinzeit gab es ihn aus Feuerstein. Im Mittelalter trug man ihn als letzte Reserve am Gürtel.",
+      "frage": "Woraus war die Dolchklinge von Ötzi?",
+      "antworten": [
+       "Feuerstein",
+       "Bronze",
+       "Eisen"
+      ],
+      "unbekannt": "Ötzi hatte einen Dolch mit Klinge aus Feuerstein dabei."
+     },
+     {
+      "id": "hellebarde",
+      "titel": "Hellebarde und Speer",
+      "typ": "waffe",
+      "wiki": "Hellebarde",
+      "kurz": "Die Hellebarde verbindet Axt, Spitze und Haken an einer langen Stange. Damit konnten Fußsoldaten sogar Ritter vom Pferd holen.",
+      "frage": "Wer trägt heute noch Hellebarden?",
+      "antworten": [
+       "Die Schweizergarde",
+       "Die Fremdenlegion",
+       "Die Royal Guard"
+      ],
+      "unbekannt": "Die Schweizergarde im Vatikan trägt sie bis heute."
+     },
+     {
+      "id": "ruestung",
+      "titel": "Rüstung",
+      "typ": "waffe",
+      "wiki": "Rüstung",
+      "kurz": "Eine Plattenrüstung wog meist 20 bis 25 Kilo, gut verteilt am Körper. Damit konnte man laufen, aufstehen und aufs Pferd steigen.",
+      "frage": "Welche Stadt war berühmt für Rüstungen?",
+      "antworten": [
+       "Augsburg",
+       "Hamburg",
+       "Weimar"
+      ],
+      "unbekannt": "Augsburg war im 16. Jahrhundert berühmt für seine Plattner, die Rüstungsschmiede."
+     }
+    ]
+   },
+   {
+    "id": "fernwaffen",
+    "titel": "Bogen, Armbrust, Belagerung",
+    "themen": [
+     {
+      "id": "langbogen",
+      "titel": "Englischer Langbogen",
+      "typ": "waffe",
+      "wiki": "Englischer Langbogen",
+      "kurz": "Der Langbogen war etwa mannshoch und meist aus Eibe. 1415 halfen Bogenschützen den Engländern bei Azincourt gegen ein größeres französisches Heer.",
+      "frage": "In welcher Schlacht wurde der Langbogen berühmt?",
+      "antworten": [
+       "Azincourt",
+       "Waterloo",
+       "Cannae"
+      ],
+      "unbekannt": "Skelette von Bogenschützen zeigen verformte Schultern und Arme vom jahrelangen Üben."
+     },
+     {
+      "id": "kompositbogen",
+      "titel": "Bogen der Reitervölker",
+      "typ": "waffe",
+      "wiki": "Kompositbogen",
+      "kurz": "Der Kompositbogen besteht aus Holz, Horn und Sehnen. Er war kurz genug für den Sattel und machte Hunnen und Mongolen so gefährlich.",
+      "frage": "Woraus besteht ein Kompositbogen?",
+      "antworten": [
+       "Holz, Horn und Sehnen",
+       "Nur Eisen",
+       "Bambus und Seide"
+      ]
+     },
+     {
+      "id": "armbrust",
+      "titel": "Armbrust",
+      "typ": "waffe",
+      "wiki": "Armbrust",
+      "kurz": "Eine Armbrust hält die Spannung mechanisch, deshalb lernt man sie schneller als den Bogen. Sie schießt aber langsamer.",
+      "frage": "Wer wollte die Armbrust 1139 verbieten?",
+      "antworten": [
+       "Die Kirche",
+       "Der Kaiser von China",
+       "Die Hanse"
+      ],
+      "unbekannt": "1139 verbot ein Konzil ihren Einsatz gegen Christen. Gehalten hat sich kaum jemand daran."
+     },
+     {
+      "id": "trebuchet",
+      "titel": "Blide",
+      "typ": "waffe",
+      "wiki": "Blide",
+      "kurz": "Die Blide, auch Trebuchet, wirft mit einem Gegengewicht schwere Steine gegen Burgmauern. Sie war die stärkste Belagerungswaffe vor den Kanonen.",
+      "frage": "Was treibt eine Blide an?",
+      "antworten": [
+       "Ein Gegengewicht",
+       "Schießpulver",
+       "Gespannte Seile allein"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "pulver",
+    "titel": "Schwarzpulver und frühe Feuerwaffen",
+    "themen": [
+     {
+      "id": "schwarzpulver",
+      "titel": "Schießpulver",
+      "typ": "waffe",
+      "wiki": "Schwarzpulver",
+      "kurz": "Schießpulver wurde in China erfunden und kam im 13. Jahrhundert nach Europa. Es veränderte Burgen, Heere und am Ende die ganze Gesellschaft.",
+      "frage": "Wo wurde Schießpulver erfunden?",
+      "antworten": [
+       "China",
+       "Italien",
+       "Ägypten"
+      ],
+      "unbekannt": "Chinesische Alchemisten suchten der Überlieferung nach eigentlich ein Mittel für langes Leben."
+     },
+     {
+      "id": "kanone",
+      "titel": "Kanonen",
+      "typ": "waffe",
+      "wiki": "Kanone",
+      "kurz": "Kanonen machten ab dem 15. Jahrhundert hohe Burgmauern wertlos. 1453 schossen osmanische Riesengeschütze die Mauern von Konstantinopel sturmreif.",
+      "frage": "Welche Stadt fiel 1453 auch wegen Kanonen?",
+      "antworten": [
+       "Konstantinopel",
+       "Rom",
+       "Wien"
+      ],
+      "unbekannt": "Danach baute man Festungen niedrig, dick und sternförmig."
+     },
+     {
+      "id": "muskete",
+      "titel": "Muskete",
+      "typ": "waffe",
+      "wiki": "Muskete",
+      "kurz": "Musketen waren Vorderlader mit glattem Lauf und trafen auf weite Strecken schlecht. Deshalb schossen Soldaten in dichten Reihen gleichzeitig.",
+      "frage": "Warum schoss man in Reihen?",
+      "antworten": [
+       "Einzelne Schüsse trafen schlecht",
+       "Zum Marschieren",
+       "Wegen der Uniformen"
+      ],
+      "unbekannt": "Das Bajonett ersetzte die Pike, weil es das Gewehr zum Spieß machte."
+     },
+     {
+      "id": "steinschloss",
+      "titel": "Steinschloss",
+      "typ": "waffe",
+      "wiki": "Steinschlosspistole",
+      "kurz": "Beim Steinschloss schlägt ein Feuerstein Funken und zündet so das Pulver. Es war rund 200 Jahre lang Standard, auch bei Piraten und Duellen.",
+      "frage": "Was erzeugt beim Steinschloss den Funken?",
+      "antworten": [
+       "Feuerstein",
+       "Ein Streichholz",
+       "Strom"
+      ],
+      "unbekannt": "Aus dieser Zeit kommt die Redewendung, die Flinte ins Korn zu werfen."
+     }
+    ]
+   },
+   {
+    "id": "handfeuer",
+    "titel": "Berühmte Handfeuerwaffen",
+    "themen": [
+     {
+      "id": "colt",
+      "titel": "Colt und Revolver",
+      "typ": "waffe",
+      "wiki": "Colt Single Action Army",
+      "kurz": "Samuel Colt ließ 1836 einen Revolver mit drehbarer Trommel patentieren. Der Peacemaker von 1873 wurde zum Symbol des Wilden Westens.",
+      "frage": "Was dreht sich beim Revolver?",
+      "antworten": [
+       "Die Trommel",
+       "Der Lauf",
+       "Der Griff"
+      ],
+      "unbekannt": "Colt setzte früh auf austauschbare Serienteile, lange vor Fords Fließband."
+     },
+     {
+      "id": "winchester",
+      "titel": "Winchester",
+      "typ": "waffe",
+      "wiki": "Winchester-Repetiergewehr",
+      "kurz": "Die Winchester ist ein Gewehr mit Unterhebel, das mehrere Schüsse nacheinander erlaubt. Das Modell 73 gilt als das Gewehr, das den Westen gewann.",
+      "frage": "Woran erkennt man eine Winchester?",
+      "antworten": [
+       "Am Unterhebel",
+       "Am Trommelmagazin",
+       "Am Zielfernrohr"
+      ],
+      "unbekannt": "Die Witwe Sarah Winchester baute jahrzehntelang an einem verwinkelten Haus in Kalifornien."
+     },
+     {
+      "id": "mauser98",
+      "titel": "Mauser 98",
+      "typ": "waffe",
+      "wiki": "Mauser Modell 98",
+      "kurz": "Das Gewehr 98 wurde 1898 im Kaiserreich eingeführt. Sein Zylinderverschluss war so gut, dass viele Jagdgewehre ihn bis heute nachahmen.",
+      "frage": "Welcher Teil machte das Mauser 98 zum Vorbild?",
+      "antworten": [
+       "Der Verschluss",
+       "Der Riemen",
+       "Das Holz"
+      ]
+     },
+     {
+      "id": "luger",
+      "titel": "Luger P08",
+      "typ": "waffe",
+      "wiki": "Parabellumpistole",
+      "kurz": "Die Pistole 08 von Georg Luger fällt durch ihren Kniegelenkverschluss auf, der beim Schuss nach oben knickt. Im deutschen Heer war sie ab 1908 eingeführt.",
+      "frage": "Woran erkennt man die Luger?",
+      "antworten": [
+       "Am Kniegelenkverschluss",
+       "An der Trommel",
+       "Am Holzschaft"
+      ],
+      "unbekannt": "Der Name Parabellum kommt vom lateinischen Spruch: Wenn du Frieden willst, bereite den Krieg vor."
+     },
+     {
+      "id": "maxim",
+      "titel": "Maxim-Maschinengewehr",
+      "typ": "waffe",
+      "wiki": "Maxim-Maschinengewehr",
+      "kurz": "Hiram Maxim baute 1884 das erste vollautomatische Maschinengewehr, das den eigenen Rückstoß nutzt. Im Ersten Weltkrieg machten solche Waffen Sturmangriffe zum Massensterben.",
+      "frage": "In welchem Krieg prägte das Maschinengewehr die Schützengräben?",
+      "antworten": [
+       "Im Ersten Weltkrieg",
+       "Im Siebenjährigen Krieg",
+       "Im Kalten Krieg"
+      ],
+      "unbekannt": "Maxim war fast taub, vermutlich durch seine eigenen Versuche."
+     },
+     {
+      "id": "thompson",
+      "titel": "Thompson-Maschinenpistole",
+      "typ": "waffe",
+      "wiki": "Thompson-Maschinenpistole",
+      "kurz": "Die Tommy Gun mit dem runden Trommelmagazin wurde durch Gangster der Prohibition berühmt. Gedacht war sie für das Militär im Grabenkrieg.",
+      "frage": "Wodurch wurde die Tommy Gun berühmt?",
+      "antworten": [
+       "Durch Gangster der 1920er",
+       "Durch Cowboys",
+       "Durch die Olympischen Spiele"
+      ]
+     },
+     {
+      "id": "ak47",
+      "titel": "AK-47",
+      "typ": "waffe",
+      "wiki": "AK-47",
+      "kurz": "Michail Kalaschnikow entwickelte die AK-47 in der Sowjetunion, eingeführt wurde sie 1949. Sie gilt als einfach und robust und ist die meistverbreitete Schusswaffe der Welt.",
+      "frage": "Auf welcher Flagge ist eine AK-47?",
+      "antworten": [
+       "Mosambik",
+       "Kuba",
+       "Vietnam"
+      ],
+      "unbekannt": "Sie ist sogar auf der Flagge von Mosambik zu sehen."
+     },
+     {
+      "id": "m16",
+      "titel": "M16",
+      "typ": "waffe",
+      "wiki": "M16 (Gewehr)",
+      "kurz": "Das M16 ist das US-Gegenstück zur AK-47, entworfen von Eugene Stoner. Es war leicht und aus Aluminium und Kunststoff, hatte in Vietnam aber zuerst viele Störungen.",
+      "frage": "Wo fiel das M16 zuerst durch Störungen auf?",
+      "antworten": [
+       "In Vietnam",
+       "In Korea",
+       "In der Normandie"
+      ]
+     },
+     {
+      "id": "glock",
+      "titel": "Glock",
+      "typ": "waffe",
+      "wiki": "Glock-Pistole",
+      "kurz": "Der Österreicher Gaston Glock hatte vorher keine Pistole gebaut, als er 1982 den Auftrag des Bundesheers gewann. Das Griffstück aus Kunststoff war damals eine Sensation.",
+      "frage": "Aus welchem Land kommt die Glock?",
+      "antworten": [
+       "Österreich",
+       "Schweiz",
+       "USA"
+      ],
+      "unbekannt": "Er stellte vorher unter anderem Vorhangstangen und Messer her."
+     },
+     {
+      "id": "walther-ppk",
+      "titel": "Walther PPK",
+      "typ": "waffe",
+      "wiki": "Walther PP",
+      "kurz": "Die kleine Walther PPK kam 1931 auf den Markt, gedacht für Polizisten in Zivil. Weltberühmt wurde sie als Dienstwaffe von James Bond.",
+      "frage": "Wer machte die PPK weltberühmt?",
+      "antworten": [
+       "James Bond",
+       "Al Capone",
+       "Sherlock Holmes"
+      ],
+      "unbekannt": "Den Tipp bekam Autor Ian Fleming von einem Waffenkenner, der ihm einen Leserbrief schrieb."
+     },
+     {
+      "id": "g3",
+      "titel": "G3 und G36",
+      "typ": "waffe",
+      "wiki": "HK G3",
+      "kurz": "Das G3 von Heckler & Koch war ab 1959 das Standardgewehr der Bundeswehr. Ende der 1990er löste es das G36 mit viel Kunststoff ab.",
+      "frage": "Welche Firma baut G3 und G36?",
+      "antworten": [
+       "Heckler & Koch",
+       "Mauser",
+       "Glock"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "schwere",
+    "titel": "Panzer, Schiffe, Flugzeuge",
+    "themen": [
+     {
+      "id": "panzer",
+      "titel": "Die ersten Panzer",
+      "typ": "waffe",
+      "wiki": "Mark I (Panzer)",
+      "kurz": "Die Briten setzten 1916 an der Somme zum ersten Mal Panzer ein. Sie sollten Gräben und Stacheldraht überwinden, blieben aber oft liegen.",
+      "frage": "Woher kommt das Wort Tank?",
+      "antworten": [
+       "Ein Tarnname für Wasserbehälter",
+       "Vom Erfinder",
+       "Vom Treibstoff"
+      ],
+      "unbekannt": "Der Name Tank war Tarnung: Offiziell baute man Wassertanks."
+     },
+     {
+      "id": "tiger",
+      "titel": "Tiger und T-34",
+      "typ": "waffe",
+      "wiki": "T-34",
+      "kurz": "Der sowjetische T-34 war einfach, schräg gepanzert und wurde massenhaft gebaut. Der deutsche Tiger war stärker, aber teuer, schwer und anfällig.",
+      "frage": "Was war der Vorteil des T-34?",
+      "antworten": [
+       "Große Stückzahl und einfache Bauweise",
+       "Er konnte fliegen",
+       "Er war der schwerste Panzer"
+      ],
+      "unbekannt": "Vom T-34 entstanden Zehntausende, vom Tiger nur rund 1.350."
+     },
+     {
+      "id": "leopard2",
+      "titel": "Leopard 2",
+      "typ": "waffe",
+      "wiki": "Leopard 2",
+      "kurz": "Der Leopard 2 ist seit 1979 der Kampfpanzer der Bundeswehr. Er wiegt je nach Ausführung über 55 Tonnen und wird von vielen Ländern genutzt.",
+      "frage": "Seit wann nutzt die Bundeswehr den Leopard 2?",
+      "antworten": [
+       "1979",
+       "1955",
+       "1999"
+      ]
+     },
+     {
+      "id": "uboot",
+      "titel": "U-Boote",
+      "typ": "waffe",
+      "wiki": "U-Boot",
+      "kurz": "Deutsche U-Boote bedrohten in beiden Weltkriegen die Versorgung Englands. Im Zweiten Weltkrieg kamen rund drei Viertel der deutschen U-Boot-Fahrer ums Leben.",
+      "frage": "Was sollten die U-Boote unterbrechen?",
+      "antworten": [
+       "Die Versorgung Englands",
+       "Den Suezkanal",
+       "Den Funkverkehr"
+      ],
+      "unbekannt": "Alan Turings Arbeit an der Enigma half, U-Boote zu finden."
+     },
+     {
+      "id": "bismarck-schiff",
+      "titel": "Schlachtschiff Bismarck",
+      "typ": "waffe",
+      "wiki": "Bismarck (Schiff, 1939)",
+      "kurz": "Die Bismarck versenkte im Mai 1941 die britische Hood und wurde drei Tage später selbst versenkt. Von über 2.200 Mann überlebten rund 115.",
+      "frage": "Was machte die Bismarck manövrierunfähig?",
+      "antworten": [
+       "Ein Treffer am Ruder",
+       "Ein Eisberg",
+       "Treibstoffmangel"
+      ],
+      "unbekannt": "Ein alter Doppeldecker traf mit einem Torpedo ihr Ruder. Danach fuhr sie nur noch im Kreis."
+     },
+     {
+      "id": "spitfire",
+      "titel": "Spitfire und Me 109",
+      "typ": "waffe",
+      "wiki": "Supermarine Spitfire",
+      "kurz": "1940 kämpften in der Luftschlacht um England vor allem Spitfire und Hurricane gegen die Messerschmitt Bf 109. Es war Hitlers erste große Niederlage.",
+      "frage": "Welche Schlacht machte die Spitfire berühmt?",
+      "antworten": [
+       "Luftschlacht um England",
+       "Schlacht um Midway",
+       "Schlacht von Verdun"
+      ],
+      "unbekannt": "Die Bf 109 wurde zu großen Teilen in Augsburg und Regensburg entwickelt und gebaut."
+     },
+     {
+      "id": "stealth",
+      "titel": "Tarnkappenflugzeuge",
+      "typ": "waffe",
+      "wiki": "Lockheed F-117",
+      "kurz": "Tarnkappenflugzeuge lenken Radarstrahlen durch Form und Material ab. Die eckige F-117 flog schon ab 1981, zugegeben wurde sie erst 1988.",
+      "frage": "Wovor schützt Stealth vor allem?",
+      "antworten": [
+       "Vor Radar",
+       "Vor Regen",
+       "Vor Lärm"
+      ],
+      "unbekannt": "Eine wichtige Formel dafür stammt von einem sowjetischen Physiker, dessen Arbeit frei veröffentlicht war."
+     }
+    ]
+   },
+   {
+    "id": "raketen-bomben",
+    "titel": "Raketen und Atomwaffen",
+    "themen": [
+     {
+      "id": "v2",
+      "titel": "V2-Rakete",
+      "typ": "waffe",
+      "wiki": "Aggregat 4",
+      "kurz": "Die V2 flog ab 1944 als erste große Rakete und erreichte 1944 auch den Weltraum. Beim Bau im KZ Mittelbau-Dora starben mehr Menschen als durch ihre Einschläge.",
+      "frage": "Was baute Wernher von Braun später?",
+      "antworten": [
+       "Die Saturn V",
+       "Den Airbus",
+       "Das erste U-Boot"
+      ],
+      "unbekannt": "Ihr Konstrukteur Wernher von Braun baute später die Mondrakete Saturn V."
+     },
+     {
+      "id": "manhattan",
+      "titel": "Manhattan-Projekt",
+      "typ": "ereignis",
+      "wiki": "Manhattan-Projekt",
+      "kurz": "Das Manhattan-Projekt war das geheime US-Programm zum Bau der Atombombe unter Leitung von Robert Oppenheimer und General Groves. Am 16. Juli 1945 gelang in New Mexico der erste Test.",
+      "frage": "Wer leitete die Forschung in Los Alamos?",
+      "antworten": [
+       "Robert Oppenheimer",
+       "Albert Einstein",
+       "Otto Hahn"
+      ],
+      "unbekannt": "In Oak Ridge arbeiteten Zehntausende, von denen die meisten nicht wussten, woran."
+     },
+     {
+      "id": "hiroshima",
+      "titel": "Hiroshima und Nagasaki",
+      "typ": "ereignis",
+      "wiki": "Atombombenabwürfe auf Hiroshima und Nagasaki",
+      "kurz": "Am 6. und 9. August 1945 warfen die USA Atombomben auf zwei japanische Städte. Bis Ende 1945 starben schätzungsweise über 200.000 Menschen, viele an der Strahlung.",
+      "frage": "In welchem Jahr fielen die Bomben?",
+      "antworten": [
+       "1945",
+       "1939",
+       "1950"
+      ],
+      "unbekannt": "Ob die Abwürfe nötig waren, ist unter Historikern bis heute umstritten."
+     },
+     {
+      "id": "wettruesten",
+      "titel": "Atomares Wettrüsten",
+      "typ": "konzept",
+      "wiki": "Gleichgewicht des Schreckens",
+      "kurz": "Im Kalten Krieg hatten beide Seiten genug Atomwaffen, um einander sicher zu vernichten. Genau das sollte den Angriff verhindern: das Gleichgewicht des Schreckens.",
+      "frage": "Was tat Stanislaw Petrow?",
+      "antworten": [
+       "Er erkannte einen Fehlalarm",
+       "Er drückte den Knopf",
+       "Er floh in den Westen"
+      ],
+      "unbekannt": "1983 meldete ein sowjetisches Warnsystem falsch einen Angriff. Offizier Stanislaw Petrow hielt es für einen Fehler und behielt recht."
+     },
+     {
+      "id": "drohnen",
+      "titel": "Drohnen",
+      "typ": "waffe",
+      "wiki": "Unbemanntes Luftfahrzeug",
+      "kurz": "Drohnen fliegen ohne Pilot an Bord und reichen vom Spielzeug bis zum großen Militärflugzeug. Im Krieg in der Ukraine wurden auch kleine, billige Modelle entscheidend.",
+      "frage": "Welche Stadt sollte 1849 mit Ballons getroffen werden?",
+      "antworten": [
+       "Venedig",
+       "Paris",
+       "Berlin"
+      ],
+      "unbekannt": "Schon 1849 versuchte Österreich, Venedig mit unbemannten Ballons zu bombardieren."
+     }
+    ]
+   },
+   {
+    "id": "waffen-wissen",
+    "titel": "Recht, Regeln, Spuren",
+    "themen": [
+     {
+      "id": "waffenrecht",
+      "titel": "Waffenrecht",
+      "typ": "recht",
+      "wiki": "Waffengesetz (Deutschland)",
+      "kurz": "In Deutschland braucht man für scharfe Schusswaffen eine Erlaubnis, etwa als Jäger oder Sportschütze. Geprüft werden Alter, Zuverlässigkeit, Sachkunde und ein Bedürfnis.",
+      "frage": "Was muss man unter anderem nachweisen?",
+      "antworten": [
+       "Ein Bedürfnis",
+       "Einen Führerschein",
+       "Ein Eigenheim"
+      ],
+      "unbekannt": "Auch Springmesser und Schlagringe sind weitgehend verboten."
+     },
+     {
+      "id": "genfer",
+      "titel": "Genfer Konventionen",
+      "typ": "recht",
+      "wiki": "Genfer Konventionen",
+      "kurz": "Die Genfer Konventionen schützen Verwundete, Gefangene und Zivilisten im Krieg. Der Anstoß kam von Henry Dunant, der 1859 das Schlachtfeld von Solferino sah.",
+      "frage": "Wen schützen die Konventionen?",
+      "antworten": [
+       "Verwundete, Gefangene, Zivilisten",
+       "Nur Generäle",
+       "Nur Diplomaten"
+      ],
+      "unbekannt": "Dunant gründete das Rote Kreuz mit, ging aber selbst bankrott."
+     },
+     {
+      "id": "geaechtet",
+      "titel": "Verbotene Waffen",
+      "typ": "recht",
+      "wiki": "Chemische Waffe",
+      "kurz": "Biologische und chemische Waffen sind durch internationale Verträge verboten, viele Staaten verzichten auch auf Landminen. Giftgas prägte den Ersten Weltkrieg.",
+      "frage": "Welche Waffen sind weltweit geächtet?",
+      "antworten": [
+       "Chemische Waffen",
+       "Pfeil und Bogen",
+       "Segelschiffe"
+      ],
+      "unbekannt": "Der Chemiker Fritz Haber trieb den Gaskrieg voran. Seine Arbeit am Ammoniak ernährt heute zugleich Milliarden Menschen."
+     },
+     {
+      "id": "ballistik",
+      "titel": "Ballistik als Beweis",
+      "typ": "konzept",
+      "wiki": "Ballistik",
+      "kurz": "Jeder Lauf hinterlässt feine Spuren auf dem Geschoss. Ermittler vergleichen sie unter dem Mikroskop und ordnen so Kugeln einer Waffe zu.",
+      "frage": "Wo sucht man die Spuren?",
+      "antworten": [
+       "Auf dem Geschoss",
+       "Auf der Zielscheibe",
+       "Im Magazin"
+      ],
+      "unbekannt": "Bekannt wurde die Methode 1929 nach dem Valentinstag-Massaker in Chicago."
+     },
+     {
+      "id": "schusswaffen-arten",
+      "titel": "Pistole, Revolver, Gewehr",
+      "typ": "konzept",
+      "wiki": "Handfeuerwaffe",
+      "kurz": "Pistolen haben ein Magazin im Griff, Revolver eine drehbare Trommel, Gewehre einen langen Lauf und eine Schulterstütze. Flinten verschießen meist viele kleine Schrotkugeln.",
+      "frage": "Was verschießt eine Flinte meistens?",
+      "antworten": [
+       "Schrot",
+       "Pfeile",
+       "Raketen"
+      ],
+      "unbekannt": "Umgangssprachlich heißt alles Gewehr, Fachleute trennen Büchse und Flinte genau."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bundeswehr",
+  "titel": "Bundeswehr",
+  "slimely": "s02",
+  "kurse": []
+ },
+ {
+  "id": "geschichte",
+  "titel": "Geschichte und Menschen",
+  "slimely": "geschichte",
+  "kurse": []
+ },
+ {
+  "id": "politik",
+  "titel": "Politik und Konflikte",
+  "slimely": "reden",
+  "kurse": [
+   {
+    "id": "grundlagen-politik",
+    "titel": "Grundlagen",
+    "themen": [
+     {
+      "id": "links-rechts",
+      "titel": "Links und rechts",
+      "typ": "konzept",
+      "wiki": "Politisches Spektrum",
+      "kurz": "Die Begriffe stammen aus der französischen Nationalversammlung von 1789, wo die Lager links und rechts saßen. Links steht grob für mehr Gleichheit, rechts für mehr Ordnung und Tradition.",
+      "frage": "Woher kommen links und rechts?",
+      "antworten": [
+       "Von der Sitzordnung 1789",
+       "Von Parteifarben",
+       "Aus der Bibel"
+      ],
+      "unbekannt": "Viele Fragen passen nicht auf eine einzige Linie. Deshalb nutzen manche zwei Achsen."
+     },
+     {
+      "id": "liberal-konservativ",
+      "titel": "Liberal und konservativ",
+      "typ": "konzept",
+      "wiki": "Liberalismus",
+      "kurz": "Liberale betonen die Freiheit des Einzelnen, Konservative das Bewahren von Bewährtem. In den USA bedeutet liberal eher links.",
+      "frage": "Was heißt liberal in den USA meist?",
+      "antworten": [
+       "Eher links",
+       "Eher rechts",
+       "Unpolitisch"
+      ]
+     },
+     {
+      "id": "kapitalismus",
+      "titel": "Kapitalismus und Sozialismus",
+      "typ": "konzept",
+      "wiki": "Kapitalismus",
+      "kurz": "Im Kapitalismus gehören Firmen Privatleuten und der Markt bestimmt Preise. Im Sozialismus sollen wichtige Betriebe der Gemeinschaft gehören. Viele Länder mischen beides.",
+      "frage": "Wer bestimmt im Kapitalismus vor allem die Preise?",
+      "antworten": [
+       "Angebot und Nachfrage",
+       "Das Parlament",
+       "Die Gewerkschaften"
+      ]
+     },
+     {
+      "id": "marx",
+      "titel": "Karl Marx",
+      "typ": "person",
+      "wiki": "Karl Marx",
+      "kurz": "Karl Marx wurde 1818 in Trier geboren und sah Geschichte als Kampf der Klassen. 1848 veröffentlichte er mit Friedrich Engels das Kommunistische Manifest.",
+      "frage": "Wer unterstützte Marx mit Geld?",
+      "antworten": [
+       "Friedrich Engels",
+       "Der Zar",
+       "Otto von Bismarck"
+      ],
+      "unbekannt": "Er lebte lange von Geld seines Freundes Engels, dessen Familie Fabriken besaß."
+     },
+     {
+      "id": "demokratie",
+      "titel": "Demokratie und Autokratie",
+      "typ": "konzept",
+      "wiki": "Demokratie",
+      "kurz": "In einer Demokratie wählt das Volk frei und kann Regierungen abwählen, Gerichte und Presse sind unabhängig. In einer Autokratie hat eine Person oder Gruppe die Macht ohne echte Kontrolle.",
+      "frage": "Was gehört zur Demokratie?",
+      "antworten": [
+       "Abwählbare Regierungen",
+       "Eine Einheitspartei",
+       "Ein König"
+      ],
+      "unbekannt": "Im alten Athen durften Frauen, Sklaven und Zugezogene nicht abstimmen."
+     },
+     {
+      "id": "fehlschluesse",
+      "titel": "Diskutieren und Fehlschlüsse",
+      "typ": "konzept",
+      "wiki": "Strohmann-Argument",
+      "kurz": "Beim Strohmann verdreht man die Aussage des anderen und greift dann die verdrehte Fassung an. Beim Ad hominem greift man die Person statt des Arguments an.",
+      "frage": "Was macht man beim Strohmann?",
+      "antworten": [
+       "Die Aussage verdrehen",
+       "Eine Quelle nennen",
+       "Schweigen"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "streitfragen",
+    "titel": "Streitfragen",
+    "themen": [
+     {
+      "id": "migration",
+      "titel": "Migration",
+      "typ": "debatte",
+      "wiki": "Migration (Soziologie)",
+      "kurz": "Menschen ziehen aus vielen Gründen um: Arbeit, Familie, Krieg oder Verfolgung. Seit dem 12. Juni 2026 gelten in der EU neue gemeinsame Asylregeln.",
+      "frage": "Seit wann gelten die neuen EU-Asylregeln?",
+      "antworten": [
+       "Juni 2026",
+       "2015",
+       "1990"
+      ],
+      "unbekannt": "Zwischen 1820 und 1920 wanderten über fünf Millionen Deutsche in die USA aus."
+     },
+     {
+      "id": "tempolimit",
+      "titel": "Tempolimit",
+      "typ": "debatte",
+      "wiki": "Zulässige Höchstgeschwindigkeit im Straßenverkehr (Deutschland)",
+      "kurz": "Auf deutschen Autobahnen gilt eine Richtgeschwindigkeit von 130, aber kein allgemeines Limit. Befürworter nennen Sicherheit und Klima, Gegner Freiheit und geringen Nutzen.",
+      "frage": "Was gilt ohne Schild auf der Autobahn?",
+      "antworten": [
+       "Richtgeschwindigkeit 130",
+       "Höchstens 130",
+       "Mindestens 130"
+      ]
+     },
+     {
+      "id": "rente",
+      "titel": "Rente",
+      "typ": "debatte",
+      "wiki": "Gesetzliche Rentenversicherung (Deutschland)",
+      "kurz": "Bei der gesetzlichen Rente zahlen die Arbeitenden für die heutigen Rentner. Eine Kommission schlug im Juni 2026 vor, das Rentenalter an die Lebenserwartung zu koppeln.",
+      "frage": "Woran soll das Rentenalter laut Kommission gekoppelt werden?",
+      "antworten": [
+       "Lebenserwartung",
+       "Inflation",
+       "Kinderzahl"
+      ]
+     },
+     {
+      "id": "wehrpflicht",
+      "titel": "Wehrpflicht",
+      "typ": "debatte",
+      "wiki": "Wehrpflicht in Deutschland",
+      "kurz": "Die Pflicht zum Wehrdienst ist seit 2011 ausgesetzt. Seit Januar 2026 gilt ein neues Gesetz: Der Dienst bleibt freiwillig, 18-jährige Männer müssen aber einen Fragebogen beantworten.",
+      "frage": "Was gilt seit 2026?",
+      "antworten": [
+       "Freiwilliger Dienst mit Fragebogen",
+       "Volle Wehrpflicht",
+       "Die Bundeswehr ist abgeschafft"
+      ]
+     },
+     {
+      "id": "verbrenner",
+      "titel": "Verbrenner-Aus",
+      "typ": "debatte",
+      "wiki": "Verbrennungsmotor",
+      "kurz": "In der EU sollen Neuwagen ab 2035 kein CO2 mehr ausstoßen. Über eine Lockerung verhandeln Parlament und Mitgliedstaaten, Stand Dezember 2026.",
+      "frage": "Wen betrifft die Regel für 2035?",
+      "antworten": [
+       "Nur Neuwagen",
+       "Alle Autos",
+       "Nur Lastwagen"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "konflikte",
+    "titel": "Kriege und Konflikte",
+    "themen": [
+     {
+      "id": "kalter-krieg",
+      "titel": "Kalter Krieg",
+      "typ": "krieg",
+      "wiki": "Kalter Krieg",
+      "kurz": "Von etwa 1947 bis 1991 standen sich die USA und die Sowjetunion mit ihren Bündnissen gegenüber. Direkt gegeneinander kämpften sie nicht, dafür gab es Stellvertreterkriege.",
+      "frage": "Wer stand sich gegenüber?",
+      "antworten": [
+       "USA und Sowjetunion",
+       "China und Japan",
+       "England und Frankreich"
+      ]
+     },
+     {
+      "id": "kubakrise",
+      "titel": "Kubakrise",
+      "typ": "ereignis",
+      "wiki": "Kubakrise",
+      "kurz": "Im Oktober 1962 stationierte die Sowjetunion Atomraketen auf Kuba. 13 Tage stand die Welt am Rand eines Atomkriegs, dann zog Moskau die Raketen ab.",
+      "frage": "Was gaben die USA heimlich nach?",
+      "antworten": [
+       "Raketen in der Türkei",
+       "Den Panamakanal",
+       "Westberlin"
+      ],
+      "unbekannt": "Die USA zogen dafür später heimlich Raketen aus der Türkei ab."
+     },
+     {
+      "id": "vietnam",
+      "titel": "Vietnamkrieg",
+      "typ": "krieg",
+      "wiki": "Vietnamkrieg",
+      "kurz": "Die USA kämpften auf der Seite Südvietnams gegen den kommunistischen Norden. 1973 zogen sie ab, 1975 fiel Saigon und das Land wurde vereinigt.",
+      "frage": "Wann fiel Saigon?",
+      "antworten": [
+       "1975",
+       "1965",
+       "1985"
+      ]
+     },
+     {
+      "id": "korea",
+      "titel": "Koreakrieg",
+      "typ": "krieg",
+      "wiki": "Koreakrieg",
+      "kurz": "1950 griff Nordkorea den Süden an, die USA und China griffen ein. Seit 1953 gilt ein Waffenstillstand, einen Friedensvertrag gibt es bis heute nicht.",
+      "frage": "Was fehlt bis heute?",
+      "antworten": [
+       "Ein Friedensvertrag",
+       "Ein Waffenstillstand",
+       "Eine Grenze"
+      ]
+     },
+     {
+      "id": "afghanistan",
+      "titel": "Afghanistan",
+      "typ": "krieg",
+      "wiki": "Krieg in Afghanistan 2001–2021",
+      "kurz": "Nach dem 11. September 2001 stürzten die USA mit Verbündeten die Taliban. 2021 zogen die westlichen Truppen ab und die Taliban übernahmen wieder die Macht.",
+      "frage": "Wann übernahmen die Taliban wieder die Macht?",
+      "antworten": [
+       "2021",
+       "2011",
+       "2001"
+      ]
+     },
+     {
+      "id": "irak",
+      "titel": "Irakkrieg",
+      "typ": "krieg",
+      "wiki": "Irakkrieg",
+      "kurz": "2003 marschierten die USA mit Verbündeten im Irak ein und stürzten Saddam Hussein. Die als Grund genannten Massenvernichtungswaffen wurden nie gefunden.",
+      "frage": "Was wurde im Irak nie gefunden?",
+      "antworten": [
+       "Massenvernichtungswaffen",
+       "Erdöl",
+       "Saddam Hussein"
+      ]
+     },
+     {
+      "id": "jugoslawien",
+      "titel": "Zerfall Jugoslawiens",
+      "typ": "krieg",
+      "wiki": "Jugoslawienkriege",
+      "kurz": "Ab 1991 zerfiel Jugoslawien in mehreren Kriegen. In Srebrenica ermordeten bosnisch-serbische Truppen 1995 rund 8.000 Bosniaken, Gerichte stuften das als Völkermord ein.",
+      "frage": "Wie stuften Gerichte Srebrenica ein?",
+      "antworten": [
+       "Als Völkermord",
+       "Als Unfall",
+       "Als Gefecht"
+      ]
+     },
+     {
+      "id": "ukraine",
+      "titel": "Ukraine und Russland",
+      "typ": "krieg",
+      "wiki": "Russischer Überfall auf die Ukraine seit 2022",
+      "kurz": "2014 besetzte Russland die Krim, seit dem 24. Februar 2022 führt es einen großen Angriffskrieg gegen die Ukraine. Russland begründet das mit seiner Sicherheit, die UN-Vollversammlung verurteilte den Angriff.",
+      "frage": "Wann begann der große Angriff?",
+      "antworten": [
+       "Februar 2022",
+       "März 2014",
+       "August 1991"
+      ],
+      "unbekannt": "Die Seite zeigt nur den Hintergrund. Für den aktuellen Stand gehören Nachrichten dazu."
+     },
+     {
+      "id": "israel-gaza",
+      "titel": "Israel und Gaza",
+      "typ": "krieg",
+      "wiki": "Nahostkonflikt",
+      "kurz": "Juden und Palästinenser beanspruchen dasselbe Land, seit 1948 gab es viele Kriege. Am 7. Oktober 2023 griff die Hamas Israel an und tötete rund 1.200 Menschen, darauf folgte der Krieg in Gaza mit Zehntausenden Toten.",
+      "frage": "Wann wurde Israel gegründet?",
+      "antworten": [
+       "1948",
+       "1918",
+       "1967"
+      ],
+      "unbekannt": "Die Seite zeigt nur den Hintergrund. Für den aktuellen Stand gehören Nachrichten dazu."
+     }
+    ]
+   },
+   {
+    "id": "macht",
+    "titel": "Strategen und Geheimdienste",
+    "themen": [
+     {
+      "id": "sunzi",
+      "titel": "Sunzi: Die Kunst des Krieges",
+      "typ": "buch",
+      "wiki": "Die Kunst des Krieges (Sunzi)",
+      "kurz": "Das chinesische Buch ist rund 2.500 Jahre alt und rät, möglichst ohne Kampf zu gewinnen. Heute lesen es auch Manager und Trainer.",
+      "frage": "Was ist für Sunzi der beste Sieg?",
+      "antworten": [
+       "Einer ohne Kampf",
+       "Einer mit vielen Gefangenen",
+       "Einer in der Nacht"
+      ]
+     },
+     {
+      "id": "hannibal",
+      "titel": "Hannibal",
+      "typ": "person",
+      "wiki": "Hannibal",
+      "kurz": "Hannibal zog 218 vor Christus mit Elefanten über die Alpen gegen Rom. Bei Cannae schlug er ein größeres römisches Heer durch Umzingelung.",
+      "frage": "Womit überquerte er die Alpen?",
+      "antworten": [
+       "Mit Elefanten",
+       "Mit Schiffen",
+       "Mit Kamelen"
+      ]
+     },
+     {
+      "id": "geheimdienste",
+      "titel": "Geheimdienste",
+      "typ": "konzept",
+      "wiki": "Nachrichtendienst",
+      "kurz": "Die CIA arbeitet für die USA, der Mossad für Israel, der BND für Deutschland im Ausland. Der KGB war der Dienst der Sowjetunion.",
+      "frage": "Für welches Land arbeitet der Mossad?",
+      "antworten": [
+       "Israel",
+       "Iran",
+       "USA"
+      ],
+      "unbekannt": "Die CIA setzte in den 1960ern eine Katze als Abhörgerät ein. Das Projekt hieß Acoustic Kitty."
+     },
+     {
+      "id": "cambridge-five",
+      "titel": "Die Cambridge Five",
+      "typ": "ereignis",
+      "wiki": "Cambridge Five",
+      "kurz": "Fünf Briten aus gutem Haus spionierten jahrzehntelang für die Sowjetunion. Der bekannteste, Kim Philby, floh 1963 nach Moskau.",
+      "frage": "Für wen spionierten die Cambridge Five?",
+      "antworten": [
+       "Die Sowjetunion",
+       "Deutschland",
+       "Die USA"
+      ],
+      "unbekannt": "Philby leitete zeitweise ausgerechnet die britische Abwehr gegen sowjetische Spione."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "krimi",
+  "titel": "Kriminalfälle",
+  "slimely": "s02",
+  "kurse": [
+   {
+    "id": "coups",
+    "titel": "Große Coups",
+    "themen": [
+     {
+      "id": "kunstdiebstahl",
+      "titel": "Die großen Kunstdiebe",
+      "typ": "krimi",
+      "wiki": "Kunstdiebstahl",
+      "kurz": "1911 trug Vincenzo Peruggia die Mona Lisa einfach aus dem Louvre. 1990 raubten Täter in Boston 13 Werke aus dem Gardner-Museum, sie fehlen bis heute.",
+      "frage": "Wer stahl 1911 die Mona Lisa?",
+      "antworten": [
+       "Vincenzo Peruggia",
+       "Pablo Picasso",
+       "Arsène Lupin"
+      ]
+     },
+     {
+      "id": "gruenes-gewoelbe",
+      "titel": "Grünes Gewölbe",
+      "typ": "krimi",
+      "wiki": "Juwelendiebstahl im Grünen Gewölbe",
+      "kurz": "2019 stahlen Täter in Dresden Juwelen im Versicherungswert von über 113 Millionen Euro. Fünf Männer aus dem Remmo-Clan wurden 2023 verurteilt, ein Großteil der Beute kam zurück.",
+      "frage": "In welcher Stadt liegt das Grüne Gewölbe?",
+      "antworten": [
+       "Dresden",
+       "Berlin",
+       "Wien"
+      ]
+     },
+     {
+      "id": "goldmuenze",
+      "titel": "Die Goldmünze aus Berlin",
+      "typ": "krimi",
+      "wiki": "Big Maple Leaf",
+      "kurz": "2017 verschwand aus dem Bode-Museum die 100 Kilo schwere Goldmünze Big Maple Leaf. Die Täter fuhren sie mit einer Schubkarre über die Bahngleise.",
+      "frage": "Womit transportierten die Täter die Münze?",
+      "antworten": [
+       "Mit einer Schubkarre",
+       "Mit einem Hubschrauber",
+       "Mit einem Boot"
+      ],
+      "unbekannt": "Die Münze wurde nie gefunden und vermutlich eingeschmolzen."
+     },
+     {
+      "id": "postzugraub",
+      "titel": "Der große Postzugraub",
+      "typ": "krimi",
+      "wiki": "Postzugraub",
+      "kurz": "1963 stoppte eine Bande in England einen Postzug mit einem manipulierten Signal. Sie erbeutete rund 2,6 Millionen Pfund.",
+      "frage": "Was verriet die Bande?",
+      "antworten": [
+       "Fingerabdrücke",
+       "Ein Tagebuch",
+       "Ein Foto"
+      ],
+      "unbekannt": "Überführt wurden viele durch Fingerabdrücke im Versteck, auch auf einem Monopoly-Spiel."
+     },
+     {
+      "id": "db-cooper",
+      "titel": "D. B. Cooper",
+      "typ": "krimi",
+      "wiki": "D. B. Cooper",
+      "kurz": "1971 entführte ein Mann in den USA ein Flugzeug, bekam 200.000 Dollar und sprang mit dem Fallschirm ab. Er wurde nie identifiziert.",
+      "frage": "Wie verschwand D. B. Cooper?",
+      "antworten": [
+       "Mit dem Fallschirm",
+       "Mit einem Boot",
+       "Zu Fuß durch den Zoll"
+      ],
+      "unbekannt": "Ein Kind fand 1980 am Columbia River 5.800 Dollar aus der Beute."
+     }
+    ]
+   },
+   {
+    "id": "betrueger",
+    "titel": "Betrüger",
+    "themen": [
+     {
+      "id": "wirecard",
+      "titel": "Wirecard",
+      "typ": "krimi",
+      "wiki": "Wirecard",
+      "kurz": "Der DAX-Konzern Wirecard meldete 2020 Insolvenz an, weil 1,9 Milliarden Euro auf Konten nicht existierten. Vorstand Jan Marsalek floh.",
+      "frage": "Wie viel Geld fehlte?",
+      "antworten": [
+       "1,9 Milliarden Euro",
+       "19 Millionen Euro",
+       "190 Millionen Euro"
+      ],
+      "unbekannt": "Die Finanzaufsicht zeigte zuerst die Journalisten an, die den Betrug aufdeckten."
+     },
+     {
+      "id": "madoff",
+      "titel": "Bernie Madoff",
+      "typ": "krimi",
+      "wiki": "Bernard L. Madoff",
+      "kurz": "Bernie Madoff betrieb jahrzehntelang ein Schneeballsystem mit rund 65 Milliarden Dollar auf dem Papier. 2009 bekam er 150 Jahre Haft.",
+      "frage": "Wie hoch war Madoffs Strafe?",
+      "antworten": [
+       "150 Jahre",
+       "15 Jahre",
+       "5 Jahre"
+      ],
+      "unbekannt": "Der Analyst Harry Markopolos hatte die Aufsicht jahrelang vergeblich gewarnt."
+     },
+     {
+      "id": "hitler-tagebuecher",
+      "titel": "Hitler-Tagebücher",
+      "typ": "krimi",
+      "wiki": "Hitler-Tagebücher",
+      "kurz": "1983 veröffentlichte der Stern angebliche Tagebücher Hitlers. Geschrieben hatte sie der Fälscher Konrad Kujau, der Stern zahlte 9,3 Millionen Mark.",
+      "frage": "Was stand falsch auf dem Einband?",
+      "antworten": [
+       "FH statt AH",
+       "Das Jahr",
+       "Der Ort"
+      ],
+      "unbekannt": "Auf den Einbänden stand FH statt AH, weil Kujau die Buchstaben verwechselt hatte."
+     },
+     {
+      "id": "beltracchi",
+      "titel": "Der Kunstfälscher Beltracchi",
+      "typ": "krimi",
+      "wiki": "Wolfgang Beltracchi",
+      "kurz": "Wolfgang Beltracchi malte Bilder, die berühmte Künstler hätten malen können, und verkaufte sie als echt. 2011 wurde er zu sechs Jahren Haft verurteilt.",
+      "frage": "Was verriet Beltracchi?",
+      "antworten": [
+       "Die Farbe Titanweiß",
+       "Ein Rechtschreibfehler",
+       "Seine Unterschrift"
+      ],
+      "unbekannt": "Aufgeflogen ist er durch Titanweiß, das es zur Zeit des angeblichen Malers noch nicht gab."
+     },
+     {
+      "id": "koepenick",
+      "titel": "Hauptmann von Köpenick",
+      "typ": "krimi",
+      "wiki": "Hauptmann von Köpenick",
+      "kurz": "1906 zog sich der Schuster Wilhelm Voigt eine Uniform an, befahl Soldaten mitzukommen und nahm die Stadtkasse von Köpenick mit. Halb Deutschland lachte.",
+      "frage": "Welchen Beruf hatte Wilhelm Voigt?",
+      "antworten": [
+       "Schuster",
+       "Hauptmann",
+       "Bäcker"
+      ],
+      "unbekannt": "Kaiser Wilhelm II. begnadigte ihn 1908."
+     }
+    ]
+   },
+   {
+    "id": "deutsche-faelle",
+    "titel": "Fälle aus Deutschland",
+    "themen": [
+     {
+      "id": "dagobert",
+      "titel": "Dagobert",
+      "typ": "krimi",
+      "wiki": "Arno Funke",
+      "kurz": "Arno Funke erpresste von 1992 bis 1994 Karstadt und narrte die Polizei mit selbst gebauten Geräten. Gefasst wurde er in einer Berliner Telefonzelle.",
+      "frage": "Wen erpresste Dagobert?",
+      "antworten": [
+       "Karstadt",
+       "Die Deutsche Bank",
+       "Lufthansa"
+      ],
+      "unbekannt": "Eine Geldübergabe lief über eine präparierte Streusandkiste mit Loch zur Kanalisation."
+     },
+     {
+      "id": "gladbeck",
+      "titel": "Geiselnahme von Gladbeck",
+      "typ": "krimi",
+      "wiki": "Geiselnahme von Gladbeck",
+      "kurz": "Im August 1988 zogen zwei Bankräuber mit Geiseln 54 Stunden durch Deutschland. Journalisten interviewten die Täter live, das gilt bis heute als Versagen der Medien.",
+      "frage": "Wofür wurden die Medien kritisiert?",
+      "antworten": [
+       "Interviews mit den Tätern",
+       "Zu wenig Berichte",
+       "Falsche Namen"
+      ],
+      "unbekannt": "Der Pressekodex verbietet seitdem Interviews mit Tätern während der Tat."
+     },
+     {
+      "id": "raf",
+      "titel": "Rote Armee Fraktion",
+      "typ": "krimi",
+      "wiki": "Rote Armee Fraktion",
+      "kurz": "Die RAF war eine linksextreme Terrorgruppe, die über 30 Menschen ermordete. Höhepunkt war der Deutsche Herbst 1977, 1998 löste sie sich auf.",
+      "frage": "Wie nennt man die Zeit von 1977?",
+      "antworten": [
+       "Deutscher Herbst",
+       "Prager Frühling",
+       "Heißer Sommer"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "ungeloest",
+    "titel": "Ungelöst",
+    "themen": [
+     {
+      "id": "hinterkaifeck",
+      "titel": "Hinterkaifeck",
+      "typ": "krimi",
+      "wiki": "Hinterkaifeck",
+      "kurz": "1922 wurden auf einem Einödhof in Oberbayern sechs Menschen erschlagen. Der Täter wurde nie gefunden.",
+      "frage": "Was geschah nach der Tat auf dem Hof?",
+      "antworten": [
+       "Das Vieh wurde versorgt",
+       "Es brannte",
+       "Er wurde verkauft"
+      ],
+      "unbekannt": "Nach der Tat wurde offenbar noch tagelang das Vieh versorgt."
+     },
+     {
+      "id": "zodiac",
+      "titel": "Der Zodiac-Killer",
+      "typ": "krimi",
+      "wiki": "Zodiac-Killer",
+      "kurz": "In Nordkalifornien tötete ein Unbekannter 1968 und 1969 mindestens fünf Menschen und schickte Briefe mit Geheimschrift an Zeitungen. Er wurde nie überführt.",
+      "frage": "Wann wurde die berühmte Geheimschrift gelöst?",
+      "antworten": [
+       "2020",
+       "1970",
+       "1999"
+      ],
+      "unbekannt": "Eine seiner Geheimschriften knackten drei Hobbyforscher erst 2020."
+     },
+     {
+      "id": "jack-the-ripper",
+      "titel": "Jack the Ripper",
+      "typ": "krimi",
+      "wiki": "Jack the Ripper",
+      "kurz": "1888 ermordete ein Unbekannter im Londoner Stadtteil Whitechapel mindestens fünf Frauen. Es gibt Dutzende Verdächtige, aber keinen Beweis.",
+      "frage": "In welchem Stadtteil geschahen die Morde?",
+      "antworten": [
+       "Whitechapel",
+       "Chelsea",
+       "Soho"
+      ]
+     },
+     {
+      "id": "somerton",
+      "titel": "Der Somerton-Mann",
+      "typ": "krimi",
+      "wiki": "Tamam-Shud-Fall",
+      "kurz": "1948 lag ein unbekannter Toter am Strand von Adelaide, in der Tasche ein Zettel mit Tamám Shud, beendet. 2022 nannte ein Forscher ihn per DNA Carl Webb.",
+      "frage": "Was half bei der möglichen Identifizierung?",
+      "antworten": [
+       "DNA",
+       "Ein Pass",
+       "Ein Zeuge"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "ermittlung",
+    "titel": "So wird ermittelt",
+    "themen": [
+     {
+      "id": "dna",
+      "titel": "DNA als Beweis",
+      "typ": "konzept",
+      "wiki": "Genetischer Fingerabdruck",
+      "kurz": "Alec Jeffreys entdeckte 1984 den genetischen Fingerabdruck. Schon im ersten großen Fall entlastete er zuerst einen Unschuldigen.",
+      "frage": "Was war das Phantom von Heilbronn?",
+      "antworten": [
+       "Verunreinigte Wattestäbchen",
+       "Ein Geist",
+       "Eine Bande"
+      ],
+      "unbekannt": "Das Phantom von Heilbronn war kein Täter, sondern verunreinigte Wattestäbchen."
+     },
+     {
+      "id": "profiling",
+      "titel": "Profiling",
+      "typ": "konzept",
+      "wiki": "Fallanalyse (Kriminalistik)",
+      "kurz": "Fallanalytiker schließen aus Spuren und Verhalten auf den Täter. Es ist Teamarbeit mit Wahrscheinlichkeiten, kein Gedankenlesen wie im Film.",
+      "frage": "Womit arbeitet Profiling?",
+      "antworten": [
+       "Wahrscheinlichkeiten",
+       "Hellsehen",
+       "Lügendetektoren"
+      ]
+     },
+     {
+      "id": "mafia",
+      "titel": "Mafia",
+      "typ": "krimi",
+      "wiki": "Mafia",
+      "kurz": "Die Cosa Nostra stammt aus Sizilien, die ’Ndrangheta aus Kalabrien, die Camorra aus Neapel. 1992 ermordete die Mafia die Richter Falcone und Borsellino.",
+      "frage": "Woher stammt die ’Ndrangheta?",
+      "antworten": [
+       "Kalabrien",
+       "Sizilien",
+       "Neapel"
+      ]
+     },
+     {
+      "id": "cybercrime",
+      "titel": "Cybercrime",
+      "typ": "krimi",
+      "wiki": "WannaCry",
+      "kurz": "2017 verschlüsselte die Schadsoftware WannaCry weltweit Rechner und verlangte Lösegeld. Betroffen waren Krankenhäuser in Großbritannien und Anzeigen der Deutschen Bahn.",
+      "frage": "Was verlangte WannaCry?",
+      "antworten": [
+       "Lösegeld",
+       "Passwörter",
+       "Fotos"
+      ],
+      "unbekannt": "Der Brite Marcus Hutchins stoppte die Welle, indem er eine Internetadresse registrierte."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "katastrophen",
+  "titel": "Unfälle und Katastrophen",
+  "slimely": "s02",
+  "kurse": []
+ },
+ {
+  "id": "koerper",
+  "titel": "Körper und Training",
+  "slimely": "koerper",
+  "kurse": [
+   {
+    "id": "koerper",
+    "titel": "Der Mensch",
+    "themen": [
+     {
+      "id": "herz",
+      "titel": "Herz",
+      "typ": "technik",
+      "wiki": "Herz",
+      "kurz": "Das Herz schlägt rund 100.000 Mal am Tag. Die rechte Hälfte pumpt Blut in die Lunge, die linke in den ganzen Körper.",
+      "frage": "Wohin pumpt die rechte Herzhälfte?",
+      "antworten": [
+       "In die Lunge",
+       "Ins Gehirn",
+       "In die Beine"
+      ],
+      "unbekannt": "Es hat einen eigenen Taktgeber und kann auch außerhalb des Körpers kurz weiterschlagen."
+     },
+     {
+      "id": "gehirn",
+      "titel": "Gehirn",
+      "typ": "technik",
+      "wiki": "Gehirn",
+      "kurz": "Das Gehirn macht etwa 2 Prozent des Gewichts aus, verbraucht aber rund 20 Prozent der Energie. Es besteht aus Milliarden vernetzter Nervenzellen.",
+      "frage": "Wie viel Energie braucht das Gehirn?",
+      "antworten": [
+       "Rund 20 Prozent",
+       "Rund 2 Prozent",
+       "Rund 80 Prozent"
+      ],
+      "unbekannt": "Dass wir nur 10 Prozent des Gehirns nutzen, ist ein Mythos."
+     },
+     {
+      "id": "schlaf",
+      "titel": "Schlaf",
+      "typ": "konzept",
+      "wiki": "Schlaf",
+      "kurz": "Im Schlaf wechseln sich Leicht-, Tief- und Traumschlaf in Runden von etwa 90 Minuten ab. Dabei festigt das Gehirn, was man gelernt hat.",
+      "frage": "Was passiert im Schlaf mit Gelerntem?",
+      "antworten": [
+       "Es wird gefestigt",
+       "Es wird gelöscht",
+       "Nichts"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "psychologie",
+  "titel": "Psychologie",
+  "slimely": "ki",
+  "kurse": [
+   {
+    "id": "denken-falsch",
+    "titel": "Warum man darauf hereinfällt",
+    "themen": [
+     {
+      "id": "propaganda",
+      "titel": "Propaganda",
+      "typ": "konzept",
+      "wiki": "Propaganda",
+      "kurz": "Propaganda wiederholt einfache Botschaften, spricht Gefühle an und braucht einen Gegner. Edward Bernays machte daraus in den USA die moderne PR.",
+      "frage": "Was gehört zu Propaganda?",
+      "antworten": [
+       "Wiederholung",
+       "Quellenangaben",
+       "Zweifel zulassen"
+      ],
+      "unbekannt": "Bernays war der Neffe von Sigmund Freud."
+     },
+     {
+      "id": "denkfehler",
+      "titel": "Denkfehler",
+      "typ": "konzept",
+      "wiki": "Bestätigungsfehler",
+      "kurz": "Beim Bestätigungsfehler sucht man nur, was die eigene Meinung stützt. Deshalb hilft die Frage: Was müsste ich sehen, um meine Meinung zu ändern?",
+      "frage": "Was tut man beim Bestätigungsfehler?",
+      "antworten": [
+       "Nur Passendes suchen",
+       "Zu viel zweifeln",
+       "Alles vergessen"
+      ]
+     },
+     {
+      "id": "sekten",
+      "titel": "Sekten und Manipulation",
+      "typ": "konzept",
+      "wiki": "Peoples Temple",
+      "kurz": "Gruppen wie der Peoples Temple zogen Menschen mit Gemeinschaft an und isolierten sie dann. In Jonestown starben 1978 über 900 Mitglieder.",
+      "frage": "Was ist ein typisches Warnzeichen?",
+      "antworten": [
+       "Isolation von Freunden",
+       "Offene Kritik",
+       "Freier Austritt"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "technik",
   "titel": "Technik und Wissenschaft",
   "slimely": "ki",
@@ -874,6 +2318,122 @@
        "Masern"
       ],
       "unbekannt": "Das Wort Vakzin kommt vom lateinischen Wort für Kuh."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "natur",
+  "titel": "Natur und Weltall",
+  "slimely": "natur",
+  "kurse": [
+   {
+    "id": "erde",
+    "titel": "Erde und Tiere",
+    "themen": [
+     {
+      "id": "vulkane",
+      "titel": "Vulkane",
+      "typ": "technik",
+      "wiki": "Vulkan",
+      "kurz": "Vulkane entstehen meist dort, wo sich Erdplatten treffen oder trennen. 79 nach Christus begrub der Vesuv Pompeji unter Asche.",
+      "frage": "Welche Stadt begrub der Vesuv?",
+      "antworten": [
+       "Pompeji",
+       "Rom",
+       "Troja"
+      ],
+      "unbekannt": "In der Asche blieben Hohlräume von Körpern. Mit Gips ausgegossen zeigen sie die Menschen in ihrem letzten Moment."
+     },
+     {
+      "id": "dinosaurier",
+      "titel": "Dinosaurier",
+      "typ": "technik",
+      "wiki": "Dinosaurier",
+      "kurz": "Dinosaurier starben vor rund 66 Millionen Jahren aus, vermutlich durch einen Asteroideneinschlag in Mexiko. Vögel sind ihre lebenden Nachfahren.",
+      "frage": "Welche Tiere stammen von Dinosauriern ab?",
+      "antworten": [
+       "Vögel",
+       "Krokodile",
+       "Haie"
+      ],
+      "unbekannt": "Der Tyrannosaurus lebte zeitlich näher an uns als am Stegosaurus."
+     },
+     {
+      "id": "wale",
+      "titel": "Wale",
+      "typ": "technik",
+      "wiki": "Blauwal",
+      "kurz": "Der Blauwal ist das größte Tier, das je gelebt hat, bis über 30 Meter lang. Wale sind Säugetiere und atmen Luft.",
+      "frage": "Was sind Wale?",
+      "antworten": [
+       "Säugetiere",
+       "Fische",
+       "Reptilien"
+      ],
+      "unbekannt": "Ihre Vorfahren liefen auf vier Beinen an Land."
+     },
+     {
+      "id": "wetter",
+      "titel": "Wetter",
+      "typ": "technik",
+      "wiki": "Gewitter",
+      "kurz": "Wetter entsteht, weil die Sonne die Erde ungleich erwärmt und Luft in Bewegung kommt. In Gewittern lädt sich die Wolke auf, bis es blitzt.",
+      "frage": "Donner kommt 6 Sekunden nach dem Blitz. Wie weit ist das Gewitter weg?",
+      "antworten": [
+       "2 Kilometer",
+       "6 Kilometer",
+       "18 Kilometer"
+      ],
+      "unbekannt": "Zählt man die Sekunden zwischen Blitz und Donner und teilt durch drei, hat man die Entfernung in Kilometern."
+     }
+    ]
+   },
+   {
+    "id": "weltall",
+    "titel": "Weltall",
+    "themen": [
+     {
+      "id": "sonnensystem",
+      "titel": "Sonnensystem",
+      "typ": "technik",
+      "wiki": "Sonnensystem",
+      "kurz": "Um die Sonne kreisen acht Planeten, von Merkur bis Neptun. Pluto gilt seit 2006 als Zwergplanet.",
+      "frage": "Was ist Pluto seit 2006?",
+      "antworten": [
+       "Ein Zwergplanet",
+       "Ein Mond",
+       "Ein Komet"
+      ],
+      "unbekannt": "Auf der Venus dauert ein Tag länger als ein Jahr."
+     },
+     {
+      "id": "schwarze-loecher",
+      "titel": "Schwarze Löcher",
+      "typ": "technik",
+      "wiki": "Schwarzes Loch",
+      "kurz": "Ein Schwarzes Loch hat so viel Masse auf so kleinem Raum, dass nicht einmal Licht entkommt. Das erste Bild davon wurde 2019 gezeigt.",
+      "frage": "Was kann einem Schwarzen Loch nicht entkommen?",
+      "antworten": [
+       "Licht",
+       "Nur Planeten",
+       "Nur Sterne"
+      ]
+     },
+     {
+      "id": "urknall",
+      "titel": "Urknall",
+      "typ": "technik",
+      "wiki": "Urknall",
+      "kurz": "Das Universum begann vor rund 13,8 Milliarden Jahren und dehnt sich seitdem aus. Ein Beleg ist die Hintergrundstrahlung, die von überall kommt.",
+      "frage": "Wie alt ist das Universum ungefähr?",
+      "antworten": [
+       "13,8 Milliarden Jahre",
+       "4,5 Milliarden Jahre",
+       "100 Millionen Jahre"
+      ],
+      "unbekannt": "Die Theorie geht auf den Priester Georges Lemaître zurück."
      }
     ]
    }
@@ -1290,169 +2850,6 @@
   ]
  },
  {
-  "id": "natur",
-  "titel": "Natur, Körper, Weltall",
-  "slimely": "natur",
-  "kurse": [
-   {
-    "id": "koerper",
-    "titel": "Der Mensch",
-    "themen": [
-     {
-      "id": "herz",
-      "titel": "Herz",
-      "typ": "technik",
-      "wiki": "Herz",
-      "kurz": "Das Herz schlägt rund 100.000 Mal am Tag. Die rechte Hälfte pumpt Blut in die Lunge, die linke in den ganzen Körper.",
-      "frage": "Wohin pumpt die rechte Herzhälfte?",
-      "antworten": [
-       "In die Lunge",
-       "Ins Gehirn",
-       "In die Beine"
-      ],
-      "unbekannt": "Es hat einen eigenen Taktgeber und kann auch außerhalb des Körpers kurz weiterschlagen."
-     },
-     {
-      "id": "gehirn",
-      "titel": "Gehirn",
-      "typ": "technik",
-      "wiki": "Gehirn",
-      "kurz": "Das Gehirn macht etwa 2 Prozent des Gewichts aus, verbraucht aber rund 20 Prozent der Energie. Es besteht aus Milliarden vernetzter Nervenzellen.",
-      "frage": "Wie viel Energie braucht das Gehirn?",
-      "antworten": [
-       "Rund 20 Prozent",
-       "Rund 2 Prozent",
-       "Rund 80 Prozent"
-      ],
-      "unbekannt": "Dass wir nur 10 Prozent des Gehirns nutzen, ist ein Mythos."
-     },
-     {
-      "id": "schlaf",
-      "titel": "Schlaf",
-      "typ": "konzept",
-      "wiki": "Schlaf",
-      "kurz": "Im Schlaf wechseln sich Leicht-, Tief- und Traumschlaf in Runden von etwa 90 Minuten ab. Dabei festigt das Gehirn, was man gelernt hat.",
-      "frage": "Was passiert im Schlaf mit Gelerntem?",
-      "antworten": [
-       "Es wird gefestigt",
-       "Es wird gelöscht",
-       "Nichts"
-      ]
-     }
-    ]
-   },
-   {
-    "id": "erde",
-    "titel": "Erde und Tiere",
-    "themen": [
-     {
-      "id": "vulkane",
-      "titel": "Vulkane",
-      "typ": "technik",
-      "wiki": "Vulkan",
-      "kurz": "Vulkane entstehen meist dort, wo sich Erdplatten treffen oder trennen. 79 nach Christus begrub der Vesuv Pompeji unter Asche.",
-      "frage": "Welche Stadt begrub der Vesuv?",
-      "antworten": [
-       "Pompeji",
-       "Rom",
-       "Troja"
-      ],
-      "unbekannt": "In der Asche blieben Hohlräume von Körpern. Mit Gips ausgegossen zeigen sie die Menschen in ihrem letzten Moment."
-     },
-     {
-      "id": "dinosaurier",
-      "titel": "Dinosaurier",
-      "typ": "technik",
-      "wiki": "Dinosaurier",
-      "kurz": "Dinosaurier starben vor rund 66 Millionen Jahren aus, vermutlich durch einen Asteroideneinschlag in Mexiko. Vögel sind ihre lebenden Nachfahren.",
-      "frage": "Welche Tiere stammen von Dinosauriern ab?",
-      "antworten": [
-       "Vögel",
-       "Krokodile",
-       "Haie"
-      ],
-      "unbekannt": "Der Tyrannosaurus lebte zeitlich näher an uns als am Stegosaurus."
-     },
-     {
-      "id": "wale",
-      "titel": "Wale",
-      "typ": "technik",
-      "wiki": "Blauwal",
-      "kurz": "Der Blauwal ist das größte Tier, das je gelebt hat, bis über 30 Meter lang. Wale sind Säugetiere und atmen Luft.",
-      "frage": "Was sind Wale?",
-      "antworten": [
-       "Säugetiere",
-       "Fische",
-       "Reptilien"
-      ],
-      "unbekannt": "Ihre Vorfahren liefen auf vier Beinen an Land."
-     },
-     {
-      "id": "wetter",
-      "titel": "Wetter",
-      "typ": "technik",
-      "wiki": "Gewitter",
-      "kurz": "Wetter entsteht, weil die Sonne die Erde ungleich erwärmt und Luft in Bewegung kommt. In Gewittern lädt sich die Wolke auf, bis es blitzt.",
-      "frage": "Donner kommt 6 Sekunden nach dem Blitz. Wie weit ist das Gewitter weg?",
-      "antworten": [
-       "2 Kilometer",
-       "6 Kilometer",
-       "18 Kilometer"
-      ],
-      "unbekannt": "Zählt man die Sekunden zwischen Blitz und Donner und teilt durch drei, hat man die Entfernung in Kilometern."
-     }
-    ]
-   },
-   {
-    "id": "weltall",
-    "titel": "Weltall",
-    "themen": [
-     {
-      "id": "sonnensystem",
-      "titel": "Sonnensystem",
-      "typ": "technik",
-      "wiki": "Sonnensystem",
-      "kurz": "Um die Sonne kreisen acht Planeten, von Merkur bis Neptun. Pluto gilt seit 2006 als Zwergplanet.",
-      "frage": "Was ist Pluto seit 2006?",
-      "antworten": [
-       "Ein Zwergplanet",
-       "Ein Mond",
-       "Ein Komet"
-      ],
-      "unbekannt": "Auf der Venus dauert ein Tag länger als ein Jahr."
-     },
-     {
-      "id": "schwarze-loecher",
-      "titel": "Schwarze Löcher",
-      "typ": "technik",
-      "wiki": "Schwarzes Loch",
-      "kurz": "Ein Schwarzes Loch hat so viel Masse auf so kleinem Raum, dass nicht einmal Licht entkommt. Das erste Bild davon wurde 2019 gezeigt.",
-      "frage": "Was kann einem Schwarzen Loch nicht entkommen?",
-      "antworten": [
-       "Licht",
-       "Nur Planeten",
-       "Nur Sterne"
-      ]
-     },
-     {
-      "id": "urknall",
-      "titel": "Urknall",
-      "typ": "technik",
-      "wiki": "Urknall",
-      "kurz": "Das Universum begann vor rund 13,8 Milliarden Jahren und dehnt sich seitdem aus. Ein Beleg ist die Hintergrundstrahlung, die von überall kommt.",
-      "frage": "Wie alt ist das Universum ungefähr?",
-      "antworten": [
-       "13,8 Milliarden Jahre",
-       "4,5 Milliarden Jahre",
-       "100 Millionen Jahre"
-      ],
-      "unbekannt": "Die Theorie geht auf den Priester Georges Lemaître zurück."
-     }
-    ]
-   }
-  ]
- },
- {
   "id": "spiele",
   "titel": "Schach, Spiele, Sport",
   "slimely": "s03",
@@ -1759,6 +3156,12 @@
     ]
    }
   ]
+ },
+ {
+  "id": "videospiele",
+  "titel": "Videospiele",
+  "slimely": "s03",
+  "kurse": []
  },
  {
   "id": "kunst",
@@ -2690,9 +4093,449 @@
   ]
  },
  {
+  "id": "sprache",
+  "titel": "Sprachen und Dialekte",
+  "slimely": "reden",
+  "kurse": []
+ },
+ {
+  "id": "genuss",
+  "titel": "Genuss und Kennerwissen",
+  "slimely": "koerper",
+  "kurse": [
+   {
+    "id": "trinken",
+    "titel": "Trinken",
+    "themen": [
+     {
+      "id": "whisky",
+      "titel": "Whisky",
+      "typ": "genuss",
+      "wiki": "Whisky",
+      "kurz": "Whisky wird aus Getreide gebrannt und reift im Holzfass. Scotch muss mindestens drei Jahre in Schottland lagern. Alkohol macht abhängig und schadet der Gesundheit.",
+      "frage": "Wie lange muss Scotch mindestens reifen?",
+      "antworten": [
+       "Drei Jahre",
+       "Ein Jahr",
+       "Zwölf Jahre"
+      ],
+      "unbekannt": "Was im Fass verdunstet, heißt Angels’ Share, der Anteil der Engel."
+     },
+     {
+      "id": "rum",
+      "titel": "Rum",
+      "typ": "genuss",
+      "wiki": "Rum",
+      "kurz": "Rum entsteht aus Zuckerrohr, meist aus Melasse. Seine Geschichte ist eng mit Kolonien und Sklaverei in der Karibik verbunden. Alkohol macht abhängig und schadet der Gesundheit.",
+      "frage": "Woraus wird Rum gemacht?",
+      "antworten": [
+       "Zuckerrohr",
+       "Getreide",
+       "Trauben"
+      ],
+      "unbekannt": "Die britische Marine gab bis 1970 täglich Rum an Matrosen aus."
+     },
+     {
+      "id": "gin",
+      "titel": "Gin",
+      "typ": "genuss",
+      "wiki": "Gin",
+      "kurz": "Gin ist ein Schnaps, der nach Wacholder schmecken muss. Tonic enthielt Chinin und wurde in den Tropen gegen Malaria getrunken. Alkohol macht abhängig und schadet der Gesundheit.",
+      "frage": "Welche Zutat ist bei Gin Pflicht?",
+      "antworten": [
+       "Wacholder",
+       "Anis",
+       "Zimt"
+      ]
+     },
+     {
+      "id": "cognac",
+      "titel": "Cognac",
+      "typ": "genuss",
+      "wiki": "Cognac",
+      "kurz": "Cognac ist Weinbrand, der nur aus der Gegend um die französische Stadt Cognac kommen darf. VS, VSOP und XO stehen für das Alter. Alkohol macht abhängig und schadet der Gesundheit.",
+      "frage": "Woher muss Cognac kommen?",
+      "antworten": [
+       "Aus der Region Cognac",
+       "Aus ganz Frankreich",
+       "Aus Europa"
+      ],
+      "unbekannt": "Dass Weinbrand in Deutschland nicht Cognac heißen darf, geht auf den Versailler Vertrag zurück."
+     },
+     {
+      "id": "wein",
+      "titel": "Wein",
+      "typ": "genuss",
+      "wiki": "Wein",
+      "kurz": "Rotwein bekommt seine Farbe aus den Schalen, der Saft ist fast immer hell. In Deutschland ist Riesling die wichtigste Rebsorte. Alkohol macht abhängig und schadet der Gesundheit.",
+      "frage": "Woher kommt die Farbe im Rotwein?",
+      "antworten": [
+       "Aus den Schalen",
+       "Aus dem Saft",
+       "Aus dem Fass"
+      ],
+      "unbekannt": "Im 19. Jahrhundert zerstörte die Reblaus fast Europas gesamten Weinbau. Gerettet haben ihn amerikanische Wurzeln."
+     },
+     {
+      "id": "bier",
+      "titel": "Bier und Reinheitsgebot",
+      "typ": "genuss",
+      "wiki": "Reinheitsgebot",
+      "kurz": "1516 legte Bayern fest, dass Bier nur aus Wasser, Gerste und Hopfen bestehen darf. Hefe fehlte im Text. Alkohol macht abhängig und schadet der Gesundheit.",
+      "frage": "Welche Zutat fehlte 1516 im Text?",
+      "antworten": [
+       "Hefe",
+       "Hopfen",
+       "Wasser"
+      ],
+      "unbekannt": "Ein Grund war, dass Weizen für Brot übrig bleiben sollte."
+     }
+    ]
+   },
+   {
+    "id": "tabak",
+    "titel": "Tabak",
+    "themen": [
+     {
+      "id": "zigarren",
+      "titel": "Zigarren",
+      "typ": "genuss",
+      "wiki": "Zigarre",
+      "kurz": "Eine Zigarre besteht aus Einlage, Umblatt und Deckblatt. Berühmt sind Kuba, Nicaragua und die Dominikanische Republik. Rauchen verursacht Krebs, auch ohne Lungenzug.",
+      "frage": "Aus welchen drei Teilen besteht eine Zigarre?",
+      "antworten": [
+       "Einlage, Umblatt, Deckblatt",
+       "Filter, Papier, Tabak",
+       "Kopf, Hals, Fuß"
+      ],
+      "unbekannt": "Kennedy ließ sich 1.200 kubanische Zigarren besorgen, bevor er das Embargo unterschrieb."
+     },
+     {
+      "id": "zigaretten",
+      "titel": "Zigaretten",
+      "typ": "genuss",
+      "wiki": "Zigarette",
+      "kurz": "Zigaretten wurden mit der Bonsack-Maschine ab etwa 1880 zur Massenware. In Deutschland sterben jedes Jahr weit über 100.000 Menschen an den Folgen des Rauchens.",
+      "frage": "Für wen wurde Marlboro zuerst beworben?",
+      "antworten": [
+       "Frauen",
+       "Cowboys",
+       "Soldaten"
+      ],
+      "unbekannt": "Marlboro wurde zuerst als Marke für Frauen beworben."
+     }
+    ]
+   },
+   {
+    "id": "kennerwissen",
+    "titel": "Uhren, Düfte, Sneaker",
+    "themen": [
+     {
+      "id": "rolex",
+      "titel": "Uhrenmarken",
+      "typ": "genuss",
+      "wiki": "Rolex",
+      "kurz": "Rolex wurde 1905 in London von Hans Wilsdorf aus dem fränkischen Kulmbach gegründet und zog später nach Genf. Die Firma gehört heute einer Stiftung.",
+      "frage": "Woher stammte der Rolex-Gründer?",
+      "antworten": [
+       "Kulmbach",
+       "Genf",
+       "London"
+      ],
+      "unbekannt": "Die Mondastronauten trugen aber eine Omega Speedmaster."
+     },
+     {
+      "id": "parfum",
+      "titel": "Parfum",
+      "typ": "genuss",
+      "wiki": "Parfüm",
+      "kurz": "Ein Duft hat Kopf-, Herz- und Basisnote, die nacheinander hervortreten. Eau de Cologne heißt nach der Stadt Köln.",
+      "frage": "Nach welcher Stadt heißt Eau de Cologne?",
+      "antworten": [
+       "Köln",
+       "Paris",
+       "Grasse"
+      ],
+      "unbekannt": "Das erste Eau de Cologne schuf 1709 der Italiener Johann Maria Farina in Köln."
+     },
+     {
+      "id": "sneaker",
+      "titel": "Sneaker",
+      "typ": "genuss",
+      "wiki": "Adidas",
+      "kurz": "Adidas und Puma entstanden aus dem Streit der Brüder Adolf und Rudolf Dassler in Herzogenaurach. Aus einer Schuhfabrik wurden zwei Weltmarken.",
+      "frage": "Woher kommen Adidas und Puma?",
+      "antworten": [
+       "Herzogenaurach",
+       "Nürnberg",
+       "Boston"
+      ],
+      "unbekannt": "Die Stadt war so gespalten, dass man den Leuten zuerst auf die Schuhe schaute."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "netz",
+  "titel": "Memes und Netzkultur",
+  "slimely": "menschen",
+  "kurse": []
+ },
+ {
+  "id": "mythen",
+  "titel": "Verschwörungen und Rätsel",
+  "slimely": "weltall",
+  "kurse": [
+   {
+    "id": "theorien",
+    "titel": "Theorien im Check",
+    "themen": [
+     {
+      "id": "mondluege",
+      "titel": "War die Mondlandung gefälscht?",
+      "typ": "theorie",
+      "wiki": "Verschwörungstheorien zur Mondlandung",
+      "kurz": "Behauptet wird, die Landung sei im Studio gedreht. Dagegen sprechen 382 Kilo Mondgestein, Spiegel auf dem Mond und Fotos der Landeplätze aus der Umlaufbahn.",
+      "frage": "Was spricht für die echte Landung?",
+      "antworten": [
+       "Spiegel auf dem Mond",
+       "Die wehende Fahne",
+       "Fehlende Sterne"
+      ],
+      "unbekannt": "Auch die Sowjetunion verfolgte die Flüge mit und widersprach nie."
+     },
+     {
+      "id": "jfk",
+      "titel": "Attentat auf John F. Kennedy",
+      "typ": "ereignis",
+      "wiki": "Attentat auf John F. Kennedy",
+      "kurz": "Präsident Kennedy wurde am 22. November 1963 in Dallas erschossen. Eine Kommission nannte Lee Harvey Oswald als Einzeltäter, viele Amerikaner zweifeln daran.",
+      "frage": "In welcher Stadt geschah das Attentat?",
+      "antworten": [
+       "Dallas",
+       "Washington",
+       "New York"
+      ],
+      "unbekannt": "Oswald wurde zwei Tage später vor laufenden Kameras erschossen. Das heizte die Theorien an."
+     },
+     {
+      "id": "area51",
+      "titel": "Area 51",
+      "typ": "theorie",
+      "wiki": "Area 51",
+      "kurz": "Area 51 ist ein Testgelände der US-Luftwaffe in Nevada. Hier flog das geheime Spionageflugzeug U-2, das viele für ein UFO hielten.",
+      "frage": "Was wurde in Area 51 getestet?",
+      "antworten": [
+       "Spionageflugzeuge",
+       "Raumschiffe",
+       "Autos"
+      ],
+      "unbekannt": "Die CIA gab die Existenz erst 2013 offiziell zu."
+     },
+     {
+      "id": "elfter-september",
+      "titel": "11. September",
+      "typ": "theorie",
+      "wiki": "Terroranschläge am 11. September 2001",
+      "kurz": "Al-Qaida entführte 2001 vier Flugzeuge, fast 3.000 Menschen starben. Theorien behaupten eine Sprengung der Türme, Untersuchungen erklären den Einsturz mit Aufprall und Feuer.",
+      "frage": "Warum stürzten die Türme laut Untersuchung ein?",
+      "antworten": [
+       "Aufprall und Feuer",
+       "Sprengstoff",
+       "Ein Erdbeben"
+      ],
+      "unbekannt": "Stahl muss nicht schmelzen. Er verliert schon bei etwa 600 Grad rund die Hälfte seiner Festigkeit."
+     },
+     {
+      "id": "flache-erde",
+      "titel": "Flache Erde",
+      "typ": "theorie",
+      "wiki": "Flache Erde",
+      "kurz": "Schon die alten Griechen wussten, dass die Erde rund ist. Eratosthenes berechnete ihren Umfang vor über 2.200 Jahren mit Schatten.",
+      "frage": "Womit maß Eratosthenes die Erde?",
+      "antworten": [
+       "Mit Schatten",
+       "Mit einem Schiff",
+       "Mit einem Ballon"
+      ],
+      "unbekannt": "Dass man im Mittelalter allgemein an eine Scheibe glaubte, ist selbst ein Mythos."
+     },
+     {
+      "id": "phantomzeit",
+      "titel": "Phantomzeit",
+      "typ": "theorie",
+      "wiki": "Erfundenes Mittelalter",
+      "kurz": "Heribert Illig behauptete, fast 300 Jahre des Mittelalters seien erfunden und Karl der Große habe nie gelebt. Baumringe und überlieferte Sonnenfinsternisse widerlegen das.",
+      "frage": "Was widerlegt die Phantomzeit?",
+      "antworten": [
+       "Baumringe",
+       "Alte Münzen fehlen",
+       "Karls Tagebuch"
+      ]
+     },
+     {
+      "id": "bielefeld",
+      "titel": "Bielefeld gibt es nicht",
+      "typ": "theorie",
+      "wiki": "Bielefeldverschwörung",
+      "kurz": "Der Informatikstudent Achim Held veröffentlichte 1994 den Witz, dass es Bielefeld nicht gibt. Er parodiert, wie sich Verschwörungstheorien selbst absichern.",
+      "frage": "Was war die Bielefeldverschwörung am Anfang?",
+      "antworten": [
+       "Ein Witz",
+       "Ein Behördenfehler",
+       "Ein Buch"
+      ],
+      "unbekannt": "Die Stadt bot 2019 eine Million Euro für einen Beweis, dass es sie nicht gibt."
+     },
+     {
+      "id": "voegel",
+      "titel": "Vögel sind nicht echt",
+      "typ": "theorie",
+      "wiki": "Birds Aren’t Real",
+      "kurz": "Peter McIndoe behauptete ab 2017 zum Spaß, Vögel seien Drohnen der US-Regierung. Die Bewegung macht sich über echte Verschwörungstheorien lustig.",
+      "frage": "Was ist Birds Aren’t Real?",
+      "antworten": [
+       "Satire",
+       "Eine Sekte",
+       "Ein Forschungsprojekt"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "skandale",
+    "titel": "Echte Skandale",
+    "themen": [
+     {
+      "id": "watergate",
+      "titel": "Watergate",
+      "typ": "ereignis",
+      "wiki": "Watergate-Affäre",
+      "kurz": "1972 wurden Einbrecher in der Zentrale der Demokraten im Watergate-Gebäude ertappt. Die Spur führte ins Weiße Haus, Präsident Nixon trat 1974 zurück.",
+      "frage": "Welcher Präsident trat zurück?",
+      "antworten": [
+       "Richard Nixon",
+       "John F. Kennedy",
+       "Ronald Reagan"
+      ],
+      "unbekannt": "Der Informant Deep Throat gab sich erst 2005 zu erkennen: Mark Felt, damals Vizechef des FBI."
+     },
+     {
+      "id": "mkultra",
+      "titel": "MKUltra",
+      "typ": "ereignis",
+      "wiki": "MKULTRA",
+      "kurz": "Die CIA testete ab 1953 Drogen wie LSD zur Bewusstseinskontrolle, teils an ahnungslosen Menschen. 1975 kam das Programm an die Öffentlichkeit.",
+      "frage": "Welche Droge testete die CIA?",
+      "antworten": [
+       "LSD",
+       "Koffein",
+       "Aspirin"
+      ],
+      "unbekannt": "1973 ließ der CIA-Chef die meisten Akten vernichten."
+     },
+     {
+      "id": "nsa",
+      "titel": "NSA und Snowden",
+      "typ": "ereignis",
+      "wiki": "Globale Überwachungs- und Spionageaffäre",
+      "kurz": "Edward Snowden veröffentlichte 2013 Beweise für weltweite Überwachung durch die NSA. Sogar das Handy von Kanzlerin Merkel war betroffen.",
+      "frage": "Wer deckte die NSA-Überwachung auf?",
+      "antworten": [
+       "Edward Snowden",
+       "Julian Assange",
+       "Mark Felt"
+      ]
+     },
+     {
+      "id": "tabakluege",
+      "titel": "Die Tabaklüge",
+      "typ": "ereignis",
+      "wiki": "Tabakindustrie",
+      "kurz": "Tabakkonzerne wussten intern früh, dass Rauchen Krebs verursacht, und säten öffentlich Zweifel. 1998 verpflichteten sie sich in den USA zu Zahlungen von über 200 Milliarden Dollar.",
+      "frage": "Was taten die Konzerne öffentlich?",
+      "antworten": [
+       "Zweifel säen",
+       "Warnen",
+       "Den Verkauf stoppen"
+      ],
+      "unbekannt": "In einem internen Papier von 1969 steht, Zweifel sei ihr Produkt."
+     }
+    ]
+   },
+   {
+    "id": "raetsel",
+    "titel": "Ungelöste Rätsel",
+    "themen": [
+     {
+      "id": "voynich",
+      "titel": "Voynich-Manuskript",
+      "typ": "raetsel",
+      "wiki": "Voynich-Manuskript",
+      "kurz": "Das Buch aus dem 15. Jahrhundert ist in einer unbekannten Schrift geschrieben. Bis heute konnte es niemand überzeugend entziffern.",
+      "frage": "Was macht das Manuskript besonders?",
+      "antworten": [
+       "Eine unbekannte Schrift",
+       "Es ist aus Gold",
+       "Es ist das älteste Buch"
+      ],
+      "unbekannt": "Es zeigt Pflanzen, die niemand sicher bestimmen kann."
+     },
+     {
+      "id": "atlantis",
+      "titel": "Atlantis",
+      "typ": "raetsel",
+      "wiki": "Atlantis",
+      "kurz": "Die einzige alte Quelle für Atlantis ist Platon, um 360 vor Christus. Die meisten Fachleute halten die Insel für eine erfundene Lehrgeschichte.",
+      "frage": "Wer erzählte zuerst von Atlantis?",
+      "antworten": [
+       "Platon",
+       "Homer",
+       "Kolumbus"
+      ]
+     },
+     {
+      "id": "bermuda",
+      "titel": "Bermudadreieck",
+      "typ": "raetsel",
+      "wiki": "Bermudadreieck",
+      "kurz": "Zwischen Florida, Bermuda und Puerto Rico sollen besonders viele Schiffe verschwinden. Statistisch ist das Gebiet nicht gefährlicher als andere viel befahrene Meere.",
+      "frage": "Ist das Gebiet gefährlicher als andere?",
+      "antworten": [
+       "Nein",
+       "Ja, zehnmal",
+       "Nur im Winter"
+      ],
+      "unbekannt": "Den Namen gab es erst 1964, durch einen Zeitschriftenartikel."
+     },
+     {
+      "id": "djatlow",
+      "titel": "Djatlow-Pass",
+      "typ": "raetsel",
+      "wiki": "Unglück am Djatlow-Pass",
+      "kurz": "1959 starben neun Skiwanderer im Ural, nachdem sie ihr Zelt von innen aufgeschnitten hatten. Forscher zeigten 2021, dass eine kleine Lawine viele Spuren erklären kann.",
+      "frage": "Von wo wurde das Zelt aufgeschnitten?",
+      "antworten": [
+       "Von innen",
+       "Von außen",
+       "Gar nicht"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ueberleben",
+  "titel": "Überleben und Notfall",
+  "slimely": "natur",
+  "kurse": []
+ },
+ {
   "id": "deutschland",
   "titel": "Deutschland",
-  "slimely": "geschichte",
+  "slimely": "s04",
   "kurse": [
    {
     "id": "de-geschichte",
@@ -3361,1790 +5204,9 @@
   ]
  },
  {
-  "id": "politik",
-  "titel": "Politik und Konflikte",
-  "slimely": "reden",
-  "kurse": [
-   {
-    "id": "grundlagen-politik",
-    "titel": "Grundlagen",
-    "themen": [
-     {
-      "id": "links-rechts",
-      "titel": "Links und rechts",
-      "typ": "konzept",
-      "wiki": "Politisches Spektrum",
-      "kurz": "Die Begriffe stammen aus der französischen Nationalversammlung von 1789, wo die Lager links und rechts saßen. Links steht grob für mehr Gleichheit, rechts für mehr Ordnung und Tradition.",
-      "frage": "Woher kommen links und rechts?",
-      "antworten": [
-       "Von der Sitzordnung 1789",
-       "Von Parteifarben",
-       "Aus der Bibel"
-      ],
-      "unbekannt": "Viele Fragen passen nicht auf eine einzige Linie. Deshalb nutzen manche zwei Achsen."
-     },
-     {
-      "id": "liberal-konservativ",
-      "titel": "Liberal und konservativ",
-      "typ": "konzept",
-      "wiki": "Liberalismus",
-      "kurz": "Liberale betonen die Freiheit des Einzelnen, Konservative das Bewahren von Bewährtem. In den USA bedeutet liberal eher links.",
-      "frage": "Was heißt liberal in den USA meist?",
-      "antworten": [
-       "Eher links",
-       "Eher rechts",
-       "Unpolitisch"
-      ]
-     },
-     {
-      "id": "kapitalismus",
-      "titel": "Kapitalismus und Sozialismus",
-      "typ": "konzept",
-      "wiki": "Kapitalismus",
-      "kurz": "Im Kapitalismus gehören Firmen Privatleuten und der Markt bestimmt Preise. Im Sozialismus sollen wichtige Betriebe der Gemeinschaft gehören. Viele Länder mischen beides.",
-      "frage": "Wer bestimmt im Kapitalismus vor allem die Preise?",
-      "antworten": [
-       "Angebot und Nachfrage",
-       "Das Parlament",
-       "Die Gewerkschaften"
-      ]
-     },
-     {
-      "id": "marx",
-      "titel": "Karl Marx",
-      "typ": "person",
-      "wiki": "Karl Marx",
-      "kurz": "Karl Marx wurde 1818 in Trier geboren und sah Geschichte als Kampf der Klassen. 1848 veröffentlichte er mit Friedrich Engels das Kommunistische Manifest.",
-      "frage": "Wer unterstützte Marx mit Geld?",
-      "antworten": [
-       "Friedrich Engels",
-       "Der Zar",
-       "Otto von Bismarck"
-      ],
-      "unbekannt": "Er lebte lange von Geld seines Freundes Engels, dessen Familie Fabriken besaß."
-     },
-     {
-      "id": "demokratie",
-      "titel": "Demokratie und Autokratie",
-      "typ": "konzept",
-      "wiki": "Demokratie",
-      "kurz": "In einer Demokratie wählt das Volk frei und kann Regierungen abwählen, Gerichte und Presse sind unabhängig. In einer Autokratie hat eine Person oder Gruppe die Macht ohne echte Kontrolle.",
-      "frage": "Was gehört zur Demokratie?",
-      "antworten": [
-       "Abwählbare Regierungen",
-       "Eine Einheitspartei",
-       "Ein König"
-      ],
-      "unbekannt": "Im alten Athen durften Frauen, Sklaven und Zugezogene nicht abstimmen."
-     },
-     {
-      "id": "fehlschluesse",
-      "titel": "Diskutieren und Fehlschlüsse",
-      "typ": "konzept",
-      "wiki": "Strohmann-Argument",
-      "kurz": "Beim Strohmann verdreht man die Aussage des anderen und greift dann die verdrehte Fassung an. Beim Ad hominem greift man die Person statt des Arguments an.",
-      "frage": "Was macht man beim Strohmann?",
-      "antworten": [
-       "Die Aussage verdrehen",
-       "Eine Quelle nennen",
-       "Schweigen"
-      ]
-     }
-    ]
-   },
-   {
-    "id": "streitfragen",
-    "titel": "Streitfragen",
-    "themen": [
-     {
-      "id": "migration",
-      "titel": "Migration",
-      "typ": "debatte",
-      "wiki": "Migration (Soziologie)",
-      "kurz": "Menschen ziehen aus vielen Gründen um: Arbeit, Familie, Krieg oder Verfolgung. Seit dem 12. Juni 2026 gelten in der EU neue gemeinsame Asylregeln.",
-      "frage": "Seit wann gelten die neuen EU-Asylregeln?",
-      "antworten": [
-       "Juni 2026",
-       "2015",
-       "1990"
-      ],
-      "unbekannt": "Zwischen 1820 und 1920 wanderten über fünf Millionen Deutsche in die USA aus."
-     },
-     {
-      "id": "tempolimit",
-      "titel": "Tempolimit",
-      "typ": "debatte",
-      "wiki": "Zulässige Höchstgeschwindigkeit im Straßenverkehr (Deutschland)",
-      "kurz": "Auf deutschen Autobahnen gilt eine Richtgeschwindigkeit von 130, aber kein allgemeines Limit. Befürworter nennen Sicherheit und Klima, Gegner Freiheit und geringen Nutzen.",
-      "frage": "Was gilt ohne Schild auf der Autobahn?",
-      "antworten": [
-       "Richtgeschwindigkeit 130",
-       "Höchstens 130",
-       "Mindestens 130"
-      ]
-     },
-     {
-      "id": "rente",
-      "titel": "Rente",
-      "typ": "debatte",
-      "wiki": "Gesetzliche Rentenversicherung (Deutschland)",
-      "kurz": "Bei der gesetzlichen Rente zahlen die Arbeitenden für die heutigen Rentner. Eine Kommission schlug im Juni 2026 vor, das Rentenalter an die Lebenserwartung zu koppeln.",
-      "frage": "Woran soll das Rentenalter laut Kommission gekoppelt werden?",
-      "antworten": [
-       "Lebenserwartung",
-       "Inflation",
-       "Kinderzahl"
-      ]
-     },
-     {
-      "id": "wehrpflicht",
-      "titel": "Wehrpflicht",
-      "typ": "debatte",
-      "wiki": "Wehrpflicht in Deutschland",
-      "kurz": "Die Pflicht zum Wehrdienst ist seit 2011 ausgesetzt. Seit Januar 2026 gilt ein neues Gesetz: Der Dienst bleibt freiwillig, 18-jährige Männer müssen aber einen Fragebogen beantworten.",
-      "frage": "Was gilt seit 2026?",
-      "antworten": [
-       "Freiwilliger Dienst mit Fragebogen",
-       "Volle Wehrpflicht",
-       "Die Bundeswehr ist abgeschafft"
-      ]
-     },
-     {
-      "id": "verbrenner",
-      "titel": "Verbrenner-Aus",
-      "typ": "debatte",
-      "wiki": "Verbrennungsmotor",
-      "kurz": "In der EU sollen Neuwagen ab 2035 kein CO2 mehr ausstoßen. Über eine Lockerung verhandeln Parlament und Mitgliedstaaten, Stand Dezember 2026.",
-      "frage": "Wen betrifft die Regel für 2035?",
-      "antworten": [
-       "Nur Neuwagen",
-       "Alle Autos",
-       "Nur Lastwagen"
-      ]
-     }
-    ]
-   },
-   {
-    "id": "konflikte",
-    "titel": "Kriege und Konflikte",
-    "themen": [
-     {
-      "id": "kalter-krieg",
-      "titel": "Kalter Krieg",
-      "typ": "krieg",
-      "wiki": "Kalter Krieg",
-      "kurz": "Von etwa 1947 bis 1991 standen sich die USA und die Sowjetunion mit ihren Bündnissen gegenüber. Direkt gegeneinander kämpften sie nicht, dafür gab es Stellvertreterkriege.",
-      "frage": "Wer stand sich gegenüber?",
-      "antworten": [
-       "USA und Sowjetunion",
-       "China und Japan",
-       "England und Frankreich"
-      ]
-     },
-     {
-      "id": "kubakrise",
-      "titel": "Kubakrise",
-      "typ": "ereignis",
-      "wiki": "Kubakrise",
-      "kurz": "Im Oktober 1962 stationierte die Sowjetunion Atomraketen auf Kuba. 13 Tage stand die Welt am Rand eines Atomkriegs, dann zog Moskau die Raketen ab.",
-      "frage": "Was gaben die USA heimlich nach?",
-      "antworten": [
-       "Raketen in der Türkei",
-       "Den Panamakanal",
-       "Westberlin"
-      ],
-      "unbekannt": "Die USA zogen dafür später heimlich Raketen aus der Türkei ab."
-     },
-     {
-      "id": "vietnam",
-      "titel": "Vietnamkrieg",
-      "typ": "krieg",
-      "wiki": "Vietnamkrieg",
-      "kurz": "Die USA kämpften auf der Seite Südvietnams gegen den kommunistischen Norden. 1973 zogen sie ab, 1975 fiel Saigon und das Land wurde vereinigt.",
-      "frage": "Wann fiel Saigon?",
-      "antworten": [
-       "1975",
-       "1965",
-       "1985"
-      ]
-     },
-     {
-      "id": "korea",
-      "titel": "Koreakrieg",
-      "typ": "krieg",
-      "wiki": "Koreakrieg",
-      "kurz": "1950 griff Nordkorea den Süden an, die USA und China griffen ein. Seit 1953 gilt ein Waffenstillstand, einen Friedensvertrag gibt es bis heute nicht.",
-      "frage": "Was fehlt bis heute?",
-      "antworten": [
-       "Ein Friedensvertrag",
-       "Ein Waffenstillstand",
-       "Eine Grenze"
-      ]
-     },
-     {
-      "id": "afghanistan",
-      "titel": "Afghanistan",
-      "typ": "krieg",
-      "wiki": "Krieg in Afghanistan 2001–2021",
-      "kurz": "Nach dem 11. September 2001 stürzten die USA mit Verbündeten die Taliban. 2021 zogen die westlichen Truppen ab und die Taliban übernahmen wieder die Macht.",
-      "frage": "Wann übernahmen die Taliban wieder die Macht?",
-      "antworten": [
-       "2021",
-       "2011",
-       "2001"
-      ]
-     },
-     {
-      "id": "irak",
-      "titel": "Irakkrieg",
-      "typ": "krieg",
-      "wiki": "Irakkrieg",
-      "kurz": "2003 marschierten die USA mit Verbündeten im Irak ein und stürzten Saddam Hussein. Die als Grund genannten Massenvernichtungswaffen wurden nie gefunden.",
-      "frage": "Was wurde im Irak nie gefunden?",
-      "antworten": [
-       "Massenvernichtungswaffen",
-       "Erdöl",
-       "Saddam Hussein"
-      ]
-     },
-     {
-      "id": "jugoslawien",
-      "titel": "Zerfall Jugoslawiens",
-      "typ": "krieg",
-      "wiki": "Jugoslawienkriege",
-      "kurz": "Ab 1991 zerfiel Jugoslawien in mehreren Kriegen. In Srebrenica ermordeten bosnisch-serbische Truppen 1995 rund 8.000 Bosniaken, Gerichte stuften das als Völkermord ein.",
-      "frage": "Wie stuften Gerichte Srebrenica ein?",
-      "antworten": [
-       "Als Völkermord",
-       "Als Unfall",
-       "Als Gefecht"
-      ]
-     },
-     {
-      "id": "ukraine",
-      "titel": "Ukraine und Russland",
-      "typ": "krieg",
-      "wiki": "Russischer Überfall auf die Ukraine seit 2022",
-      "kurz": "2014 besetzte Russland die Krim, seit dem 24. Februar 2022 führt es einen großen Angriffskrieg gegen die Ukraine. Russland begründet das mit seiner Sicherheit, die UN-Vollversammlung verurteilte den Angriff.",
-      "frage": "Wann begann der große Angriff?",
-      "antworten": [
-       "Februar 2022",
-       "März 2014",
-       "August 1991"
-      ],
-      "unbekannt": "Die Seite zeigt nur den Hintergrund. Für den aktuellen Stand gehören Nachrichten dazu."
-     },
-     {
-      "id": "israel-gaza",
-      "titel": "Israel und Gaza",
-      "typ": "krieg",
-      "wiki": "Nahostkonflikt",
-      "kurz": "Juden und Palästinenser beanspruchen dasselbe Land, seit 1948 gab es viele Kriege. Am 7. Oktober 2023 griff die Hamas Israel an und tötete rund 1.200 Menschen, darauf folgte der Krieg in Gaza mit Zehntausenden Toten.",
-      "frage": "Wann wurde Israel gegründet?",
-      "antworten": [
-       "1948",
-       "1918",
-       "1967"
-      ],
-      "unbekannt": "Die Seite zeigt nur den Hintergrund. Für den aktuellen Stand gehören Nachrichten dazu."
-     }
-    ]
-   },
-   {
-    "id": "macht",
-    "titel": "Strategen und Geheimdienste",
-    "themen": [
-     {
-      "id": "sunzi",
-      "titel": "Sunzi: Die Kunst des Krieges",
-      "typ": "buch",
-      "wiki": "Die Kunst des Krieges (Sunzi)",
-      "kurz": "Das chinesische Buch ist rund 2.500 Jahre alt und rät, möglichst ohne Kampf zu gewinnen. Heute lesen es auch Manager und Trainer.",
-      "frage": "Was ist für Sunzi der beste Sieg?",
-      "antworten": [
-       "Einer ohne Kampf",
-       "Einer mit vielen Gefangenen",
-       "Einer in der Nacht"
-      ]
-     },
-     {
-      "id": "hannibal",
-      "titel": "Hannibal",
-      "typ": "person",
-      "wiki": "Hannibal",
-      "kurz": "Hannibal zog 218 vor Christus mit Elefanten über die Alpen gegen Rom. Bei Cannae schlug er ein größeres römisches Heer durch Umzingelung.",
-      "frage": "Womit überquerte er die Alpen?",
-      "antworten": [
-       "Mit Elefanten",
-       "Mit Schiffen",
-       "Mit Kamelen"
-      ]
-     },
-     {
-      "id": "geheimdienste",
-      "titel": "Geheimdienste",
-      "typ": "konzept",
-      "wiki": "Nachrichtendienst",
-      "kurz": "Die CIA arbeitet für die USA, der Mossad für Israel, der BND für Deutschland im Ausland. Der KGB war der Dienst der Sowjetunion.",
-      "frage": "Für welches Land arbeitet der Mossad?",
-      "antworten": [
-       "Israel",
-       "Iran",
-       "USA"
-      ],
-      "unbekannt": "Die CIA setzte in den 1960ern eine Katze als Abhörgerät ein. Das Projekt hieß Acoustic Kitty."
-     },
-     {
-      "id": "cambridge-five",
-      "titel": "Die Cambridge Five",
-      "typ": "ereignis",
-      "wiki": "Cambridge Five",
-      "kurz": "Fünf Briten aus gutem Haus spionierten jahrzehntelang für die Sowjetunion. Der bekannteste, Kim Philby, floh 1963 nach Moskau.",
-      "frage": "Für wen spionierten die Cambridge Five?",
-      "antworten": [
-       "Die Sowjetunion",
-       "Deutschland",
-       "Die USA"
-      ],
-      "unbekannt": "Philby leitete zeitweise ausgerechnet die britische Abwehr gegen sowjetische Spione."
-     }
-    ]
-   }
-  ]
- },
- {
-  "id": "mythen",
-  "titel": "Verschwörungen und Rätsel",
+  "id": "rekorde",
+  "titel": "Rekorde und Extreme",
   "slimely": "weltall",
-  "kurse": [
-   {
-    "id": "theorien",
-    "titel": "Theorien im Check",
-    "themen": [
-     {
-      "id": "mondluege",
-      "titel": "War die Mondlandung gefälscht?",
-      "typ": "theorie",
-      "wiki": "Verschwörungstheorien zur Mondlandung",
-      "kurz": "Behauptet wird, die Landung sei im Studio gedreht. Dagegen sprechen 382 Kilo Mondgestein, Spiegel auf dem Mond und Fotos der Landeplätze aus der Umlaufbahn.",
-      "frage": "Was spricht für die echte Landung?",
-      "antworten": [
-       "Spiegel auf dem Mond",
-       "Die wehende Fahne",
-       "Fehlende Sterne"
-      ],
-      "unbekannt": "Auch die Sowjetunion verfolgte die Flüge mit und widersprach nie."
-     },
-     {
-      "id": "jfk",
-      "titel": "Attentat auf John F. Kennedy",
-      "typ": "ereignis",
-      "wiki": "Attentat auf John F. Kennedy",
-      "kurz": "Präsident Kennedy wurde am 22. November 1963 in Dallas erschossen. Eine Kommission nannte Lee Harvey Oswald als Einzeltäter, viele Amerikaner zweifeln daran.",
-      "frage": "In welcher Stadt geschah das Attentat?",
-      "antworten": [
-       "Dallas",
-       "Washington",
-       "New York"
-      ],
-      "unbekannt": "Oswald wurde zwei Tage später vor laufenden Kameras erschossen. Das heizte die Theorien an."
-     },
-     {
-      "id": "area51",
-      "titel": "Area 51",
-      "typ": "theorie",
-      "wiki": "Area 51",
-      "kurz": "Area 51 ist ein Testgelände der US-Luftwaffe in Nevada. Hier flog das geheime Spionageflugzeug U-2, das viele für ein UFO hielten.",
-      "frage": "Was wurde in Area 51 getestet?",
-      "antworten": [
-       "Spionageflugzeuge",
-       "Raumschiffe",
-       "Autos"
-      ],
-      "unbekannt": "Die CIA gab die Existenz erst 2013 offiziell zu."
-     },
-     {
-      "id": "elfter-september",
-      "titel": "11. September",
-      "typ": "theorie",
-      "wiki": "Terroranschläge am 11. September 2001",
-      "kurz": "Al-Qaida entführte 2001 vier Flugzeuge, fast 3.000 Menschen starben. Theorien behaupten eine Sprengung der Türme, Untersuchungen erklären den Einsturz mit Aufprall und Feuer.",
-      "frage": "Warum stürzten die Türme laut Untersuchung ein?",
-      "antworten": [
-       "Aufprall und Feuer",
-       "Sprengstoff",
-       "Ein Erdbeben"
-      ],
-      "unbekannt": "Stahl muss nicht schmelzen. Er verliert schon bei etwa 600 Grad rund die Hälfte seiner Festigkeit."
-     },
-     {
-      "id": "flache-erde",
-      "titel": "Flache Erde",
-      "typ": "theorie",
-      "wiki": "Flache Erde",
-      "kurz": "Schon die alten Griechen wussten, dass die Erde rund ist. Eratosthenes berechnete ihren Umfang vor über 2.200 Jahren mit Schatten.",
-      "frage": "Womit maß Eratosthenes die Erde?",
-      "antworten": [
-       "Mit Schatten",
-       "Mit einem Schiff",
-       "Mit einem Ballon"
-      ],
-      "unbekannt": "Dass man im Mittelalter allgemein an eine Scheibe glaubte, ist selbst ein Mythos."
-     },
-     {
-      "id": "phantomzeit",
-      "titel": "Phantomzeit",
-      "typ": "theorie",
-      "wiki": "Erfundenes Mittelalter",
-      "kurz": "Heribert Illig behauptete, fast 300 Jahre des Mittelalters seien erfunden und Karl der Große habe nie gelebt. Baumringe und überlieferte Sonnenfinsternisse widerlegen das.",
-      "frage": "Was widerlegt die Phantomzeit?",
-      "antworten": [
-       "Baumringe",
-       "Alte Münzen fehlen",
-       "Karls Tagebuch"
-      ]
-     },
-     {
-      "id": "bielefeld",
-      "titel": "Bielefeld gibt es nicht",
-      "typ": "theorie",
-      "wiki": "Bielefeldverschwörung",
-      "kurz": "Der Informatikstudent Achim Held veröffentlichte 1994 den Witz, dass es Bielefeld nicht gibt. Er parodiert, wie sich Verschwörungstheorien selbst absichern.",
-      "frage": "Was war die Bielefeldverschwörung am Anfang?",
-      "antworten": [
-       "Ein Witz",
-       "Ein Behördenfehler",
-       "Ein Buch"
-      ],
-      "unbekannt": "Die Stadt bot 2019 eine Million Euro für einen Beweis, dass es sie nicht gibt."
-     },
-     {
-      "id": "voegel",
-      "titel": "Vögel sind nicht echt",
-      "typ": "theorie",
-      "wiki": "Birds Aren’t Real",
-      "kurz": "Peter McIndoe behauptete ab 2017 zum Spaß, Vögel seien Drohnen der US-Regierung. Die Bewegung macht sich über echte Verschwörungstheorien lustig.",
-      "frage": "Was ist Birds Aren’t Real?",
-      "antworten": [
-       "Satire",
-       "Eine Sekte",
-       "Ein Forschungsprojekt"
-      ]
-     }
-    ]
-   },
-   {
-    "id": "skandale",
-    "titel": "Echte Skandale",
-    "themen": [
-     {
-      "id": "watergate",
-      "titel": "Watergate",
-      "typ": "ereignis",
-      "wiki": "Watergate-Affäre",
-      "kurz": "1972 wurden Einbrecher in der Zentrale der Demokraten im Watergate-Gebäude ertappt. Die Spur führte ins Weiße Haus, Präsident Nixon trat 1974 zurück.",
-      "frage": "Welcher Präsident trat zurück?",
-      "antworten": [
-       "Richard Nixon",
-       "John F. Kennedy",
-       "Ronald Reagan"
-      ],
-      "unbekannt": "Der Informant Deep Throat gab sich erst 2005 zu erkennen: Mark Felt, damals Vizechef des FBI."
-     },
-     {
-      "id": "mkultra",
-      "titel": "MKUltra",
-      "typ": "ereignis",
-      "wiki": "MKULTRA",
-      "kurz": "Die CIA testete ab 1953 Drogen wie LSD zur Bewusstseinskontrolle, teils an ahnungslosen Menschen. 1975 kam das Programm an die Öffentlichkeit.",
-      "frage": "Welche Droge testete die CIA?",
-      "antworten": [
-       "LSD",
-       "Koffein",
-       "Aspirin"
-      ],
-      "unbekannt": "1973 ließ der CIA-Chef die meisten Akten vernichten."
-     },
-     {
-      "id": "nsa",
-      "titel": "NSA und Snowden",
-      "typ": "ereignis",
-      "wiki": "Globale Überwachungs- und Spionageaffäre",
-      "kurz": "Edward Snowden veröffentlichte 2013 Beweise für weltweite Überwachung durch die NSA. Sogar das Handy von Kanzlerin Merkel war betroffen.",
-      "frage": "Wer deckte die NSA-Überwachung auf?",
-      "antworten": [
-       "Edward Snowden",
-       "Julian Assange",
-       "Mark Felt"
-      ]
-     },
-     {
-      "id": "tabakluege",
-      "titel": "Die Tabaklüge",
-      "typ": "ereignis",
-      "wiki": "Tabakindustrie",
-      "kurz": "Tabakkonzerne wussten intern früh, dass Rauchen Krebs verursacht, und säten öffentlich Zweifel. 1998 verpflichteten sie sich in den USA zu Zahlungen von über 200 Milliarden Dollar.",
-      "frage": "Was taten die Konzerne öffentlich?",
-      "antworten": [
-       "Zweifel säen",
-       "Warnen",
-       "Den Verkauf stoppen"
-      ],
-      "unbekannt": "In einem internen Papier von 1969 steht, Zweifel sei ihr Produkt."
-     }
-    ]
-   },
-   {
-    "id": "raetsel",
-    "titel": "Ungelöste Rätsel",
-    "themen": [
-     {
-      "id": "voynich",
-      "titel": "Voynich-Manuskript",
-      "typ": "raetsel",
-      "wiki": "Voynich-Manuskript",
-      "kurz": "Das Buch aus dem 15. Jahrhundert ist in einer unbekannten Schrift geschrieben. Bis heute konnte es niemand überzeugend entziffern.",
-      "frage": "Was macht das Manuskript besonders?",
-      "antworten": [
-       "Eine unbekannte Schrift",
-       "Es ist aus Gold",
-       "Es ist das älteste Buch"
-      ],
-      "unbekannt": "Es zeigt Pflanzen, die niemand sicher bestimmen kann."
-     },
-     {
-      "id": "atlantis",
-      "titel": "Atlantis",
-      "typ": "raetsel",
-      "wiki": "Atlantis",
-      "kurz": "Die einzige alte Quelle für Atlantis ist Platon, um 360 vor Christus. Die meisten Fachleute halten die Insel für eine erfundene Lehrgeschichte.",
-      "frage": "Wer erzählte zuerst von Atlantis?",
-      "antworten": [
-       "Platon",
-       "Homer",
-       "Kolumbus"
-      ]
-     },
-     {
-      "id": "bermuda",
-      "titel": "Bermudadreieck",
-      "typ": "raetsel",
-      "wiki": "Bermudadreieck",
-      "kurz": "Zwischen Florida, Bermuda und Puerto Rico sollen besonders viele Schiffe verschwinden. Statistisch ist das Gebiet nicht gefährlicher als andere viel befahrene Meere.",
-      "frage": "Ist das Gebiet gefährlicher als andere?",
-      "antworten": [
-       "Nein",
-       "Ja, zehnmal",
-       "Nur im Winter"
-      ],
-      "unbekannt": "Den Namen gab es erst 1964, durch einen Zeitschriftenartikel."
-     },
-     {
-      "id": "djatlow",
-      "titel": "Djatlow-Pass",
-      "typ": "raetsel",
-      "wiki": "Unglück am Djatlow-Pass",
-      "kurz": "1959 starben neun Skiwanderer im Ural, nachdem sie ihr Zelt von innen aufgeschnitten hatten. Forscher zeigten 2021, dass eine kleine Lawine viele Spuren erklären kann.",
-      "frage": "Von wo wurde das Zelt aufgeschnitten?",
-      "antworten": [
-       "Von innen",
-       "Von außen",
-       "Gar nicht"
-      ]
-     }
-    ]
-   },
-   {
-    "id": "denken-falsch",
-    "titel": "Warum man darauf hereinfällt",
-    "themen": [
-     {
-      "id": "propaganda",
-      "titel": "Propaganda",
-      "typ": "konzept",
-      "wiki": "Propaganda",
-      "kurz": "Propaganda wiederholt einfache Botschaften, spricht Gefühle an und braucht einen Gegner. Edward Bernays machte daraus in den USA die moderne PR.",
-      "frage": "Was gehört zu Propaganda?",
-      "antworten": [
-       "Wiederholung",
-       "Quellenangaben",
-       "Zweifel zulassen"
-      ],
-      "unbekannt": "Bernays war der Neffe von Sigmund Freud."
-     },
-     {
-      "id": "denkfehler",
-      "titel": "Denkfehler",
-      "typ": "konzept",
-      "wiki": "Bestätigungsfehler",
-      "kurz": "Beim Bestätigungsfehler sucht man nur, was die eigene Meinung stützt. Deshalb hilft die Frage: Was müsste ich sehen, um meine Meinung zu ändern?",
-      "frage": "Was tut man beim Bestätigungsfehler?",
-      "antworten": [
-       "Nur Passendes suchen",
-       "Zu viel zweifeln",
-       "Alles vergessen"
-      ]
-     },
-     {
-      "id": "sekten",
-      "titel": "Sekten und Manipulation",
-      "typ": "konzept",
-      "wiki": "Peoples Temple",
-      "kurz": "Gruppen wie der Peoples Temple zogen Menschen mit Gemeinschaft an und isolierten sie dann. In Jonestown starben 1978 über 900 Mitglieder.",
-      "frage": "Was ist ein typisches Warnzeichen?",
-      "antworten": [
-       "Isolation von Freunden",
-       "Offene Kritik",
-       "Freier Austritt"
-      ]
-     }
-    ]
-   }
-  ]
- },
- {
-  "id": "krimi",
-  "titel": "Kriminalfälle",
-  "slimely": "s02",
-  "kurse": [
-   {
-    "id": "coups",
-    "titel": "Große Coups",
-    "themen": [
-     {
-      "id": "kunstdiebstahl",
-      "titel": "Die großen Kunstdiebe",
-      "typ": "krimi",
-      "wiki": "Kunstdiebstahl",
-      "kurz": "1911 trug Vincenzo Peruggia die Mona Lisa einfach aus dem Louvre. 1990 raubten Täter in Boston 13 Werke aus dem Gardner-Museum, sie fehlen bis heute.",
-      "frage": "Wer stahl 1911 die Mona Lisa?",
-      "antworten": [
-       "Vincenzo Peruggia",
-       "Pablo Picasso",
-       "Arsène Lupin"
-      ]
-     },
-     {
-      "id": "gruenes-gewoelbe",
-      "titel": "Grünes Gewölbe",
-      "typ": "krimi",
-      "wiki": "Juwelendiebstahl im Grünen Gewölbe",
-      "kurz": "2019 stahlen Täter in Dresden Juwelen im Versicherungswert von über 113 Millionen Euro. Fünf Männer aus dem Remmo-Clan wurden 2023 verurteilt, ein Großteil der Beute kam zurück.",
-      "frage": "In welcher Stadt liegt das Grüne Gewölbe?",
-      "antworten": [
-       "Dresden",
-       "Berlin",
-       "Wien"
-      ]
-     },
-     {
-      "id": "goldmuenze",
-      "titel": "Die Goldmünze aus Berlin",
-      "typ": "krimi",
-      "wiki": "Big Maple Leaf",
-      "kurz": "2017 verschwand aus dem Bode-Museum die 100 Kilo schwere Goldmünze Big Maple Leaf. Die Täter fuhren sie mit einer Schubkarre über die Bahngleise.",
-      "frage": "Womit transportierten die Täter die Münze?",
-      "antworten": [
-       "Mit einer Schubkarre",
-       "Mit einem Hubschrauber",
-       "Mit einem Boot"
-      ],
-      "unbekannt": "Die Münze wurde nie gefunden und vermutlich eingeschmolzen."
-     },
-     {
-      "id": "postzugraub",
-      "titel": "Der große Postzugraub",
-      "typ": "krimi",
-      "wiki": "Postzugraub",
-      "kurz": "1963 stoppte eine Bande in England einen Postzug mit einem manipulierten Signal. Sie erbeutete rund 2,6 Millionen Pfund.",
-      "frage": "Was verriet die Bande?",
-      "antworten": [
-       "Fingerabdrücke",
-       "Ein Tagebuch",
-       "Ein Foto"
-      ],
-      "unbekannt": "Überführt wurden viele durch Fingerabdrücke im Versteck, auch auf einem Monopoly-Spiel."
-     },
-     {
-      "id": "db-cooper",
-      "titel": "D. B. Cooper",
-      "typ": "krimi",
-      "wiki": "D. B. Cooper",
-      "kurz": "1971 entführte ein Mann in den USA ein Flugzeug, bekam 200.000 Dollar und sprang mit dem Fallschirm ab. Er wurde nie identifiziert.",
-      "frage": "Wie verschwand D. B. Cooper?",
-      "antworten": [
-       "Mit dem Fallschirm",
-       "Mit einem Boot",
-       "Zu Fuß durch den Zoll"
-      ],
-      "unbekannt": "Ein Kind fand 1980 am Columbia River 5.800 Dollar aus der Beute."
-     }
-    ]
-   },
-   {
-    "id": "betrueger",
-    "titel": "Betrüger",
-    "themen": [
-     {
-      "id": "wirecard",
-      "titel": "Wirecard",
-      "typ": "krimi",
-      "wiki": "Wirecard",
-      "kurz": "Der DAX-Konzern Wirecard meldete 2020 Insolvenz an, weil 1,9 Milliarden Euro auf Konten nicht existierten. Vorstand Jan Marsalek floh.",
-      "frage": "Wie viel Geld fehlte?",
-      "antworten": [
-       "1,9 Milliarden Euro",
-       "19 Millionen Euro",
-       "190 Millionen Euro"
-      ],
-      "unbekannt": "Die Finanzaufsicht zeigte zuerst die Journalisten an, die den Betrug aufdeckten."
-     },
-     {
-      "id": "madoff",
-      "titel": "Bernie Madoff",
-      "typ": "krimi",
-      "wiki": "Bernard L. Madoff",
-      "kurz": "Bernie Madoff betrieb jahrzehntelang ein Schneeballsystem mit rund 65 Milliarden Dollar auf dem Papier. 2009 bekam er 150 Jahre Haft.",
-      "frage": "Wie hoch war Madoffs Strafe?",
-      "antworten": [
-       "150 Jahre",
-       "15 Jahre",
-       "5 Jahre"
-      ],
-      "unbekannt": "Der Analyst Harry Markopolos hatte die Aufsicht jahrelang vergeblich gewarnt."
-     },
-     {
-      "id": "hitler-tagebuecher",
-      "titel": "Hitler-Tagebücher",
-      "typ": "krimi",
-      "wiki": "Hitler-Tagebücher",
-      "kurz": "1983 veröffentlichte der Stern angebliche Tagebücher Hitlers. Geschrieben hatte sie der Fälscher Konrad Kujau, der Stern zahlte 9,3 Millionen Mark.",
-      "frage": "Was stand falsch auf dem Einband?",
-      "antworten": [
-       "FH statt AH",
-       "Das Jahr",
-       "Der Ort"
-      ],
-      "unbekannt": "Auf den Einbänden stand FH statt AH, weil Kujau die Buchstaben verwechselt hatte."
-     },
-     {
-      "id": "beltracchi",
-      "titel": "Der Kunstfälscher Beltracchi",
-      "typ": "krimi",
-      "wiki": "Wolfgang Beltracchi",
-      "kurz": "Wolfgang Beltracchi malte Bilder, die berühmte Künstler hätten malen können, und verkaufte sie als echt. 2011 wurde er zu sechs Jahren Haft verurteilt.",
-      "frage": "Was verriet Beltracchi?",
-      "antworten": [
-       "Die Farbe Titanweiß",
-       "Ein Rechtschreibfehler",
-       "Seine Unterschrift"
-      ],
-      "unbekannt": "Aufgeflogen ist er durch Titanweiß, das es zur Zeit des angeblichen Malers noch nicht gab."
-     },
-     {
-      "id": "koepenick",
-      "titel": "Hauptmann von Köpenick",
-      "typ": "krimi",
-      "wiki": "Hauptmann von Köpenick",
-      "kurz": "1906 zog sich der Schuster Wilhelm Voigt eine Uniform an, befahl Soldaten mitzukommen und nahm die Stadtkasse von Köpenick mit. Halb Deutschland lachte.",
-      "frage": "Welchen Beruf hatte Wilhelm Voigt?",
-      "antworten": [
-       "Schuster",
-       "Hauptmann",
-       "Bäcker"
-      ],
-      "unbekannt": "Kaiser Wilhelm II. begnadigte ihn 1908."
-     }
-    ]
-   },
-   {
-    "id": "deutsche-faelle",
-    "titel": "Fälle aus Deutschland",
-    "themen": [
-     {
-      "id": "dagobert",
-      "titel": "Dagobert",
-      "typ": "krimi",
-      "wiki": "Arno Funke",
-      "kurz": "Arno Funke erpresste von 1992 bis 1994 Karstadt und narrte die Polizei mit selbst gebauten Geräten. Gefasst wurde er in einer Berliner Telefonzelle.",
-      "frage": "Wen erpresste Dagobert?",
-      "antworten": [
-       "Karstadt",
-       "Die Deutsche Bank",
-       "Lufthansa"
-      ],
-      "unbekannt": "Eine Geldübergabe lief über eine präparierte Streusandkiste mit Loch zur Kanalisation."
-     },
-     {
-      "id": "gladbeck",
-      "titel": "Geiselnahme von Gladbeck",
-      "typ": "krimi",
-      "wiki": "Geiselnahme von Gladbeck",
-      "kurz": "Im August 1988 zogen zwei Bankräuber mit Geiseln 54 Stunden durch Deutschland. Journalisten interviewten die Täter live, das gilt bis heute als Versagen der Medien.",
-      "frage": "Wofür wurden die Medien kritisiert?",
-      "antworten": [
-       "Interviews mit den Tätern",
-       "Zu wenig Berichte",
-       "Falsche Namen"
-      ],
-      "unbekannt": "Der Pressekodex verbietet seitdem Interviews mit Tätern während der Tat."
-     },
-     {
-      "id": "raf",
-      "titel": "Rote Armee Fraktion",
-      "typ": "krimi",
-      "wiki": "Rote Armee Fraktion",
-      "kurz": "Die RAF war eine linksextreme Terrorgruppe, die über 30 Menschen ermordete. Höhepunkt war der Deutsche Herbst 1977, 1998 löste sie sich auf.",
-      "frage": "Wie nennt man die Zeit von 1977?",
-      "antworten": [
-       "Deutscher Herbst",
-       "Prager Frühling",
-       "Heißer Sommer"
-      ]
-     }
-    ]
-   },
-   {
-    "id": "ungeloest",
-    "titel": "Ungelöst",
-    "themen": [
-     {
-      "id": "hinterkaifeck",
-      "titel": "Hinterkaifeck",
-      "typ": "krimi",
-      "wiki": "Hinterkaifeck",
-      "kurz": "1922 wurden auf einem Einödhof in Oberbayern sechs Menschen erschlagen. Der Täter wurde nie gefunden.",
-      "frage": "Was geschah nach der Tat auf dem Hof?",
-      "antworten": [
-       "Das Vieh wurde versorgt",
-       "Es brannte",
-       "Er wurde verkauft"
-      ],
-      "unbekannt": "Nach der Tat wurde offenbar noch tagelang das Vieh versorgt."
-     },
-     {
-      "id": "zodiac",
-      "titel": "Der Zodiac-Killer",
-      "typ": "krimi",
-      "wiki": "Zodiac-Killer",
-      "kurz": "In Nordkalifornien tötete ein Unbekannter 1968 und 1969 mindestens fünf Menschen und schickte Briefe mit Geheimschrift an Zeitungen. Er wurde nie überführt.",
-      "frage": "Wann wurde die berühmte Geheimschrift gelöst?",
-      "antworten": [
-       "2020",
-       "1970",
-       "1999"
-      ],
-      "unbekannt": "Eine seiner Geheimschriften knackten drei Hobbyforscher erst 2020."
-     },
-     {
-      "id": "jack-the-ripper",
-      "titel": "Jack the Ripper",
-      "typ": "krimi",
-      "wiki": "Jack the Ripper",
-      "kurz": "1888 ermordete ein Unbekannter im Londoner Stadtteil Whitechapel mindestens fünf Frauen. Es gibt Dutzende Verdächtige, aber keinen Beweis.",
-      "frage": "In welchem Stadtteil geschahen die Morde?",
-      "antworten": [
-       "Whitechapel",
-       "Chelsea",
-       "Soho"
-      ]
-     },
-     {
-      "id": "somerton",
-      "titel": "Der Somerton-Mann",
-      "typ": "krimi",
-      "wiki": "Tamam-Shud-Fall",
-      "kurz": "1948 lag ein unbekannter Toter am Strand von Adelaide, in der Tasche ein Zettel mit Tamám Shud, beendet. 2022 nannte ein Forscher ihn per DNA Carl Webb.",
-      "frage": "Was half bei der möglichen Identifizierung?",
-      "antworten": [
-       "DNA",
-       "Ein Pass",
-       "Ein Zeuge"
-      ]
-     }
-    ]
-   },
-   {
-    "id": "ermittlung",
-    "titel": "So wird ermittelt",
-    "themen": [
-     {
-      "id": "dna",
-      "titel": "DNA als Beweis",
-      "typ": "konzept",
-      "wiki": "Genetischer Fingerabdruck",
-      "kurz": "Alec Jeffreys entdeckte 1984 den genetischen Fingerabdruck. Schon im ersten großen Fall entlastete er zuerst einen Unschuldigen.",
-      "frage": "Was war das Phantom von Heilbronn?",
-      "antworten": [
-       "Verunreinigte Wattestäbchen",
-       "Ein Geist",
-       "Eine Bande"
-      ],
-      "unbekannt": "Das Phantom von Heilbronn war kein Täter, sondern verunreinigte Wattestäbchen."
-     },
-     {
-      "id": "profiling",
-      "titel": "Profiling",
-      "typ": "konzept",
-      "wiki": "Fallanalyse (Kriminalistik)",
-      "kurz": "Fallanalytiker schließen aus Spuren und Verhalten auf den Täter. Es ist Teamarbeit mit Wahrscheinlichkeiten, kein Gedankenlesen wie im Film.",
-      "frage": "Womit arbeitet Profiling?",
-      "antworten": [
-       "Wahrscheinlichkeiten",
-       "Hellsehen",
-       "Lügendetektoren"
-      ]
-     },
-     {
-      "id": "mafia",
-      "titel": "Mafia",
-      "typ": "krimi",
-      "wiki": "Mafia",
-      "kurz": "Die Cosa Nostra stammt aus Sizilien, die ’Ndrangheta aus Kalabrien, die Camorra aus Neapel. 1992 ermordete die Mafia die Richter Falcone und Borsellino.",
-      "frage": "Woher stammt die ’Ndrangheta?",
-      "antworten": [
-       "Kalabrien",
-       "Sizilien",
-       "Neapel"
-      ]
-     },
-     {
-      "id": "cybercrime",
-      "titel": "Cybercrime",
-      "typ": "krimi",
-      "wiki": "WannaCry",
-      "kurz": "2017 verschlüsselte die Schadsoftware WannaCry weltweit Rechner und verlangte Lösegeld. Betroffen waren Krankenhäuser in Großbritannien und Anzeigen der Deutschen Bahn.",
-      "frage": "Was verlangte WannaCry?",
-      "antworten": [
-       "Lösegeld",
-       "Passwörter",
-       "Fotos"
-      ],
-      "unbekannt": "Der Brite Marcus Hutchins stoppte die Welle, indem er eine Internetadresse registrierte."
-     }
-    ]
-   }
-  ]
- },
- {
-  "id": "genuss",
-  "titel": "Genuss und Kennerwissen",
-  "slimely": "koerper",
-  "kurse": [
-   {
-    "id": "trinken",
-    "titel": "Trinken",
-    "themen": [
-     {
-      "id": "whisky",
-      "titel": "Whisky",
-      "typ": "genuss",
-      "wiki": "Whisky",
-      "kurz": "Whisky wird aus Getreide gebrannt und reift im Holzfass. Scotch muss mindestens drei Jahre in Schottland lagern. Alkohol macht abhängig und schadet der Gesundheit.",
-      "frage": "Wie lange muss Scotch mindestens reifen?",
-      "antworten": [
-       "Drei Jahre",
-       "Ein Jahr",
-       "Zwölf Jahre"
-      ],
-      "unbekannt": "Was im Fass verdunstet, heißt Angels’ Share, der Anteil der Engel."
-     },
-     {
-      "id": "rum",
-      "titel": "Rum",
-      "typ": "genuss",
-      "wiki": "Rum",
-      "kurz": "Rum entsteht aus Zuckerrohr, meist aus Melasse. Seine Geschichte ist eng mit Kolonien und Sklaverei in der Karibik verbunden. Alkohol macht abhängig und schadet der Gesundheit.",
-      "frage": "Woraus wird Rum gemacht?",
-      "antworten": [
-       "Zuckerrohr",
-       "Getreide",
-       "Trauben"
-      ],
-      "unbekannt": "Die britische Marine gab bis 1970 täglich Rum an Matrosen aus."
-     },
-     {
-      "id": "gin",
-      "titel": "Gin",
-      "typ": "genuss",
-      "wiki": "Gin",
-      "kurz": "Gin ist ein Schnaps, der nach Wacholder schmecken muss. Tonic enthielt Chinin und wurde in den Tropen gegen Malaria getrunken. Alkohol macht abhängig und schadet der Gesundheit.",
-      "frage": "Welche Zutat ist bei Gin Pflicht?",
-      "antworten": [
-       "Wacholder",
-       "Anis",
-       "Zimt"
-      ]
-     },
-     {
-      "id": "cognac",
-      "titel": "Cognac",
-      "typ": "genuss",
-      "wiki": "Cognac",
-      "kurz": "Cognac ist Weinbrand, der nur aus der Gegend um die französische Stadt Cognac kommen darf. VS, VSOP und XO stehen für das Alter. Alkohol macht abhängig und schadet der Gesundheit.",
-      "frage": "Woher muss Cognac kommen?",
-      "antworten": [
-       "Aus der Region Cognac",
-       "Aus ganz Frankreich",
-       "Aus Europa"
-      ],
-      "unbekannt": "Dass Weinbrand in Deutschland nicht Cognac heißen darf, geht auf den Versailler Vertrag zurück."
-     },
-     {
-      "id": "wein",
-      "titel": "Wein",
-      "typ": "genuss",
-      "wiki": "Wein",
-      "kurz": "Rotwein bekommt seine Farbe aus den Schalen, der Saft ist fast immer hell. In Deutschland ist Riesling die wichtigste Rebsorte. Alkohol macht abhängig und schadet der Gesundheit.",
-      "frage": "Woher kommt die Farbe im Rotwein?",
-      "antworten": [
-       "Aus den Schalen",
-       "Aus dem Saft",
-       "Aus dem Fass"
-      ],
-      "unbekannt": "Im 19. Jahrhundert zerstörte die Reblaus fast Europas gesamten Weinbau. Gerettet haben ihn amerikanische Wurzeln."
-     },
-     {
-      "id": "bier",
-      "titel": "Bier und Reinheitsgebot",
-      "typ": "genuss",
-      "wiki": "Reinheitsgebot",
-      "kurz": "1516 legte Bayern fest, dass Bier nur aus Wasser, Gerste und Hopfen bestehen darf. Hefe fehlte im Text. Alkohol macht abhängig und schadet der Gesundheit.",
-      "frage": "Welche Zutat fehlte 1516 im Text?",
-      "antworten": [
-       "Hefe",
-       "Hopfen",
-       "Wasser"
-      ],
-      "unbekannt": "Ein Grund war, dass Weizen für Brot übrig bleiben sollte."
-     }
-    ]
-   },
-   {
-    "id": "tabak",
-    "titel": "Tabak",
-    "themen": [
-     {
-      "id": "zigarren",
-      "titel": "Zigarren",
-      "typ": "genuss",
-      "wiki": "Zigarre",
-      "kurz": "Eine Zigarre besteht aus Einlage, Umblatt und Deckblatt. Berühmt sind Kuba, Nicaragua und die Dominikanische Republik. Rauchen verursacht Krebs, auch ohne Lungenzug.",
-      "frage": "Aus welchen drei Teilen besteht eine Zigarre?",
-      "antworten": [
-       "Einlage, Umblatt, Deckblatt",
-       "Filter, Papier, Tabak",
-       "Kopf, Hals, Fuß"
-      ],
-      "unbekannt": "Kennedy ließ sich 1.200 kubanische Zigarren besorgen, bevor er das Embargo unterschrieb."
-     },
-     {
-      "id": "zigaretten",
-      "titel": "Zigaretten",
-      "typ": "genuss",
-      "wiki": "Zigarette",
-      "kurz": "Zigaretten wurden mit der Bonsack-Maschine ab etwa 1880 zur Massenware. In Deutschland sterben jedes Jahr weit über 100.000 Menschen an den Folgen des Rauchens.",
-      "frage": "Für wen wurde Marlboro zuerst beworben?",
-      "antworten": [
-       "Frauen",
-       "Cowboys",
-       "Soldaten"
-      ],
-      "unbekannt": "Marlboro wurde zuerst als Marke für Frauen beworben."
-     }
-    ]
-   },
-   {
-    "id": "kennerwissen",
-    "titel": "Uhren, Düfte, Sneaker",
-    "themen": [
-     {
-      "id": "rolex",
-      "titel": "Uhrenmarken",
-      "typ": "genuss",
-      "wiki": "Rolex",
-      "kurz": "Rolex wurde 1905 in London von Hans Wilsdorf aus dem fränkischen Kulmbach gegründet und zog später nach Genf. Die Firma gehört heute einer Stiftung.",
-      "frage": "Woher stammte der Rolex-Gründer?",
-      "antworten": [
-       "Kulmbach",
-       "Genf",
-       "London"
-      ],
-      "unbekannt": "Die Mondastronauten trugen aber eine Omega Speedmaster."
-     },
-     {
-      "id": "parfum",
-      "titel": "Parfum",
-      "typ": "genuss",
-      "wiki": "Parfüm",
-      "kurz": "Ein Duft hat Kopf-, Herz- und Basisnote, die nacheinander hervortreten. Eau de Cologne heißt nach der Stadt Köln.",
-      "frage": "Nach welcher Stadt heißt Eau de Cologne?",
-      "antworten": [
-       "Köln",
-       "Paris",
-       "Grasse"
-      ],
-      "unbekannt": "Das erste Eau de Cologne schuf 1709 der Italiener Johann Maria Farina in Köln."
-     },
-     {
-      "id": "sneaker",
-      "titel": "Sneaker",
-      "typ": "genuss",
-      "wiki": "Adidas",
-      "kurz": "Adidas und Puma entstanden aus dem Streit der Brüder Adolf und Rudolf Dassler in Herzogenaurach. Aus einer Schuhfabrik wurden zwei Weltmarken.",
-      "frage": "Woher kommen Adidas und Puma?",
-      "antworten": [
-       "Herzogenaurach",
-       "Nürnberg",
-       "Boston"
-      ],
-      "unbekannt": "Die Stadt war so gespalten, dass man den Leuten zuerst auf die Schuhe schaute."
-     }
-    ]
-   }
-  ]
- },
- {
-  "id": "waffen",
-  "titel": "Waffenkunde",
-  "slimely": "s02",
-  "kurse": [
-   {
-    "id": "klingen",
-    "titel": "Klingen und Stangenwaffen",
-    "themen": [
-     {
-      "id": "schwert",
-      "titel": "Schwert",
-      "typ": "waffe",
-      "wiki": "Schwert",
-      "kurz": "Ein Schwert hat zwei Schneiden und war im Mittelalter teuer, ein Zeichen von Rang. Ein typisches Einhandschwert wog nur etwas mehr als ein Kilo.",
-      "frage": "Wie schwer war ein übliches Einhandschwert?",
-      "antworten": [
-       "Etwas über 1 Kilo",
-       "Rund 5 Kilo",
-       "Rund 10 Kilo"
-      ],
-      "unbekannt": "Dass Ritterschwerter plump und zehn Kilo schwer waren, ist ein Mythos."
-     },
-     {
-      "id": "gladius",
-      "titel": "Gladius",
-      "typ": "waffe",
-      "wiki": "Gladius (Waffe)",
-      "kurz": "Der Gladius war das Kurzschwert der römischen Legionäre. Er war vor allem zum Stechen gedacht, dicht hinter dem großen Schild.",
-      "frage": "Wovon kommt das Wort Gladiator?",
-      "antworten": [
-       "Vom Gladius",
-       "Von der Arena",
-       "Von einem Kaiser"
-      ],
-      "unbekannt": "Das Wort Gladiator kommt von dieser Waffe."
-     },
-     {
-      "id": "katana",
-      "titel": "Katana",
-      "typ": "waffe",
-      "wiki": "Katana",
-      "kurz": "Das Katana ist das gebogene Langschwert der Samurai mit nur einer Schneide. Die Krümmung entsteht beim Härten, weil Rücken und Schneide unterschiedlich schnell abkühlen.",
-      "frage": "Wodurch entsteht die Krümmung?",
-      "antworten": [
-       "Beim Härten",
-       "Durch Biegen über das Knie",
-       "Beim Schleifen"
-      ],
-      "unbekannt": "Japan verbot 1876 fast allen, öffentlich Schwerter zu tragen."
-     },
-     {
-      "id": "saebel",
-      "titel": "Säbel und Degen",
-      "typ": "waffe",
-      "wiki": "Säbel",
-      "kurz": "Der Säbel ist gebogen und einschneidig, ideal für Reiter. Der Degen ist gerade und schlank und wurde später zur Duellwaffe.",
-      "frage": "Für wen war der Säbel vor allem gedacht?",
-      "antworten": [
-       "Reiter",
-       "Bogenschützen",
-       "Seeleute im Mast"
-      ]
-     },
-     {
-      "id": "dolch",
-      "titel": "Dolch und Messer",
-      "typ": "waffe",
-      "wiki": "Dolch",
-      "kurz": "Der Dolch ist eine der ältesten Waffen, schon in der Steinzeit gab es ihn aus Feuerstein. Im Mittelalter trug man ihn als letzte Reserve am Gürtel.",
-      "frage": "Woraus war die Dolchklinge von Ötzi?",
-      "antworten": [
-       "Feuerstein",
-       "Bronze",
-       "Eisen"
-      ],
-      "unbekannt": "Ötzi hatte einen Dolch mit Klinge aus Feuerstein dabei."
-     },
-     {
-      "id": "hellebarde",
-      "titel": "Hellebarde und Speer",
-      "typ": "waffe",
-      "wiki": "Hellebarde",
-      "kurz": "Die Hellebarde verbindet Axt, Spitze und Haken an einer langen Stange. Damit konnten Fußsoldaten sogar Ritter vom Pferd holen.",
-      "frage": "Wer trägt heute noch Hellebarden?",
-      "antworten": [
-       "Die Schweizergarde",
-       "Die Fremdenlegion",
-       "Die Royal Guard"
-      ],
-      "unbekannt": "Die Schweizergarde im Vatikan trägt sie bis heute."
-     },
-     {
-      "id": "ruestung",
-      "titel": "Rüstung",
-      "typ": "waffe",
-      "wiki": "Rüstung",
-      "kurz": "Eine Plattenrüstung wog meist 20 bis 25 Kilo, gut verteilt am Körper. Damit konnte man laufen, aufstehen und aufs Pferd steigen.",
-      "frage": "Welche Stadt war berühmt für Rüstungen?",
-      "antworten": [
-       "Augsburg",
-       "Hamburg",
-       "Weimar"
-      ],
-      "unbekannt": "Augsburg war im 16. Jahrhundert berühmt für seine Plattner, die Rüstungsschmiede."
-     }
-    ]
-   },
-   {
-    "id": "fernwaffen",
-    "titel": "Bogen, Armbrust, Belagerung",
-    "themen": [
-     {
-      "id": "langbogen",
-      "titel": "Englischer Langbogen",
-      "typ": "waffe",
-      "wiki": "Englischer Langbogen",
-      "kurz": "Der Langbogen war etwa mannshoch und meist aus Eibe. 1415 halfen Bogenschützen den Engländern bei Azincourt gegen ein größeres französisches Heer.",
-      "frage": "In welcher Schlacht wurde der Langbogen berühmt?",
-      "antworten": [
-       "Azincourt",
-       "Waterloo",
-       "Cannae"
-      ],
-      "unbekannt": "Skelette von Bogenschützen zeigen verformte Schultern und Arme vom jahrelangen Üben."
-     },
-     {
-      "id": "kompositbogen",
-      "titel": "Bogen der Reitervölker",
-      "typ": "waffe",
-      "wiki": "Kompositbogen",
-      "kurz": "Der Kompositbogen besteht aus Holz, Horn und Sehnen. Er war kurz genug für den Sattel und machte Hunnen und Mongolen so gefährlich.",
-      "frage": "Woraus besteht ein Kompositbogen?",
-      "antworten": [
-       "Holz, Horn und Sehnen",
-       "Nur Eisen",
-       "Bambus und Seide"
-      ]
-     },
-     {
-      "id": "armbrust",
-      "titel": "Armbrust",
-      "typ": "waffe",
-      "wiki": "Armbrust",
-      "kurz": "Eine Armbrust hält die Spannung mechanisch, deshalb lernt man sie schneller als den Bogen. Sie schießt aber langsamer.",
-      "frage": "Wer wollte die Armbrust 1139 verbieten?",
-      "antworten": [
-       "Die Kirche",
-       "Der Kaiser von China",
-       "Die Hanse"
-      ],
-      "unbekannt": "1139 verbot ein Konzil ihren Einsatz gegen Christen. Gehalten hat sich kaum jemand daran."
-     },
-     {
-      "id": "trebuchet",
-      "titel": "Blide",
-      "typ": "waffe",
-      "wiki": "Blide",
-      "kurz": "Die Blide, auch Trebuchet, wirft mit einem Gegengewicht schwere Steine gegen Burgmauern. Sie war die stärkste Belagerungswaffe vor den Kanonen.",
-      "frage": "Was treibt eine Blide an?",
-      "antworten": [
-       "Ein Gegengewicht",
-       "Schießpulver",
-       "Gespannte Seile allein"
-      ]
-     }
-    ]
-   },
-   {
-    "id": "pulver",
-    "titel": "Schwarzpulver und frühe Feuerwaffen",
-    "themen": [
-     {
-      "id": "schwarzpulver",
-      "titel": "Schießpulver",
-      "typ": "waffe",
-      "wiki": "Schwarzpulver",
-      "kurz": "Schießpulver wurde in China erfunden und kam im 13. Jahrhundert nach Europa. Es veränderte Burgen, Heere und am Ende die ganze Gesellschaft.",
-      "frage": "Wo wurde Schießpulver erfunden?",
-      "antworten": [
-       "China",
-       "Italien",
-       "Ägypten"
-      ],
-      "unbekannt": "Chinesische Alchemisten suchten der Überlieferung nach eigentlich ein Mittel für langes Leben."
-     },
-     {
-      "id": "kanone",
-      "titel": "Kanonen",
-      "typ": "waffe",
-      "wiki": "Kanone",
-      "kurz": "Kanonen machten ab dem 15. Jahrhundert hohe Burgmauern wertlos. 1453 schossen osmanische Riesengeschütze die Mauern von Konstantinopel sturmreif.",
-      "frage": "Welche Stadt fiel 1453 auch wegen Kanonen?",
-      "antworten": [
-       "Konstantinopel",
-       "Rom",
-       "Wien"
-      ],
-      "unbekannt": "Danach baute man Festungen niedrig, dick und sternförmig."
-     },
-     {
-      "id": "muskete",
-      "titel": "Muskete",
-      "typ": "waffe",
-      "wiki": "Muskete",
-      "kurz": "Musketen waren Vorderlader mit glattem Lauf und trafen auf weite Strecken schlecht. Deshalb schossen Soldaten in dichten Reihen gleichzeitig.",
-      "frage": "Warum schoss man in Reihen?",
-      "antworten": [
-       "Einzelne Schüsse trafen schlecht",
-       "Zum Marschieren",
-       "Wegen der Uniformen"
-      ],
-      "unbekannt": "Das Bajonett ersetzte die Pike, weil es das Gewehr zum Spieß machte."
-     },
-     {
-      "id": "steinschloss",
-      "titel": "Steinschloss",
-      "typ": "waffe",
-      "wiki": "Steinschlosspistole",
-      "kurz": "Beim Steinschloss schlägt ein Feuerstein Funken und zündet so das Pulver. Es war rund 200 Jahre lang Standard, auch bei Piraten und Duellen.",
-      "frage": "Was erzeugt beim Steinschloss den Funken?",
-      "antworten": [
-       "Feuerstein",
-       "Ein Streichholz",
-       "Strom"
-      ],
-      "unbekannt": "Aus dieser Zeit kommt die Redewendung, die Flinte ins Korn zu werfen."
-     }
-    ]
-   },
-   {
-    "id": "handfeuer",
-    "titel": "Berühmte Handfeuerwaffen",
-    "themen": [
-     {
-      "id": "colt",
-      "titel": "Colt und Revolver",
-      "typ": "waffe",
-      "wiki": "Colt Single Action Army",
-      "kurz": "Samuel Colt ließ 1836 einen Revolver mit drehbarer Trommel patentieren. Der Peacemaker von 1873 wurde zum Symbol des Wilden Westens.",
-      "frage": "Was dreht sich beim Revolver?",
-      "antworten": [
-       "Die Trommel",
-       "Der Lauf",
-       "Der Griff"
-      ],
-      "unbekannt": "Colt setzte früh auf austauschbare Serienteile, lange vor Fords Fließband."
-     },
-     {
-      "id": "winchester",
-      "titel": "Winchester",
-      "typ": "waffe",
-      "wiki": "Winchester-Repetiergewehr",
-      "kurz": "Die Winchester ist ein Gewehr mit Unterhebel, das mehrere Schüsse nacheinander erlaubt. Das Modell 73 gilt als das Gewehr, das den Westen gewann.",
-      "frage": "Woran erkennt man eine Winchester?",
-      "antworten": [
-       "Am Unterhebel",
-       "Am Trommelmagazin",
-       "Am Zielfernrohr"
-      ],
-      "unbekannt": "Die Witwe Sarah Winchester baute jahrzehntelang an einem verwinkelten Haus in Kalifornien."
-     },
-     {
-      "id": "mauser98",
-      "titel": "Mauser 98",
-      "typ": "waffe",
-      "wiki": "Mauser Modell 98",
-      "kurz": "Das Gewehr 98 wurde 1898 im Kaiserreich eingeführt. Sein Zylinderverschluss war so gut, dass viele Jagdgewehre ihn bis heute nachahmen.",
-      "frage": "Welcher Teil machte das Mauser 98 zum Vorbild?",
-      "antworten": [
-       "Der Verschluss",
-       "Der Riemen",
-       "Das Holz"
-      ]
-     },
-     {
-      "id": "luger",
-      "titel": "Luger P08",
-      "typ": "waffe",
-      "wiki": "Parabellumpistole",
-      "kurz": "Die Pistole 08 von Georg Luger fällt durch ihren Kniegelenkverschluss auf, der beim Schuss nach oben knickt. Im deutschen Heer war sie ab 1908 eingeführt.",
-      "frage": "Woran erkennt man die Luger?",
-      "antworten": [
-       "Am Kniegelenkverschluss",
-       "An der Trommel",
-       "Am Holzschaft"
-      ],
-      "unbekannt": "Der Name Parabellum kommt vom lateinischen Spruch: Wenn du Frieden willst, bereite den Krieg vor."
-     },
-     {
-      "id": "maxim",
-      "titel": "Maxim-Maschinengewehr",
-      "typ": "waffe",
-      "wiki": "Maxim-Maschinengewehr",
-      "kurz": "Hiram Maxim baute 1884 das erste vollautomatische Maschinengewehr, das den eigenen Rückstoß nutzt. Im Ersten Weltkrieg machten solche Waffen Sturmangriffe zum Massensterben.",
-      "frage": "In welchem Krieg prägte das Maschinengewehr die Schützengräben?",
-      "antworten": [
-       "Im Ersten Weltkrieg",
-       "Im Siebenjährigen Krieg",
-       "Im Kalten Krieg"
-      ],
-      "unbekannt": "Maxim war fast taub, vermutlich durch seine eigenen Versuche."
-     },
-     {
-      "id": "thompson",
-      "titel": "Thompson-Maschinenpistole",
-      "typ": "waffe",
-      "wiki": "Thompson-Maschinenpistole",
-      "kurz": "Die Tommy Gun mit dem runden Trommelmagazin wurde durch Gangster der Prohibition berühmt. Gedacht war sie für das Militär im Grabenkrieg.",
-      "frage": "Wodurch wurde die Tommy Gun berühmt?",
-      "antworten": [
-       "Durch Gangster der 1920er",
-       "Durch Cowboys",
-       "Durch die Olympischen Spiele"
-      ]
-     },
-     {
-      "id": "ak47",
-      "titel": "AK-47",
-      "typ": "waffe",
-      "wiki": "AK-47",
-      "kurz": "Michail Kalaschnikow entwickelte die AK-47 in der Sowjetunion, eingeführt wurde sie 1949. Sie gilt als einfach und robust und ist die meistverbreitete Schusswaffe der Welt.",
-      "frage": "Auf welcher Flagge ist eine AK-47?",
-      "antworten": [
-       "Mosambik",
-       "Kuba",
-       "Vietnam"
-      ],
-      "unbekannt": "Sie ist sogar auf der Flagge von Mosambik zu sehen."
-     },
-     {
-      "id": "m16",
-      "titel": "M16",
-      "typ": "waffe",
-      "wiki": "M16 (Gewehr)",
-      "kurz": "Das M16 ist das US-Gegenstück zur AK-47, entworfen von Eugene Stoner. Es war leicht und aus Aluminium und Kunststoff, hatte in Vietnam aber zuerst viele Störungen.",
-      "frage": "Wo fiel das M16 zuerst durch Störungen auf?",
-      "antworten": [
-       "In Vietnam",
-       "In Korea",
-       "In der Normandie"
-      ]
-     },
-     {
-      "id": "glock",
-      "titel": "Glock",
-      "typ": "waffe",
-      "wiki": "Glock-Pistole",
-      "kurz": "Der Österreicher Gaston Glock hatte vorher keine Pistole gebaut, als er 1982 den Auftrag des Bundesheers gewann. Das Griffstück aus Kunststoff war damals eine Sensation.",
-      "frage": "Aus welchem Land kommt die Glock?",
-      "antworten": [
-       "Österreich",
-       "Schweiz",
-       "USA"
-      ],
-      "unbekannt": "Er stellte vorher unter anderem Vorhangstangen und Messer her."
-     },
-     {
-      "id": "walther-ppk",
-      "titel": "Walther PPK",
-      "typ": "waffe",
-      "wiki": "Walther PP",
-      "kurz": "Die kleine Walther PPK kam 1931 auf den Markt, gedacht für Polizisten in Zivil. Weltberühmt wurde sie als Dienstwaffe von James Bond.",
-      "frage": "Wer machte die PPK weltberühmt?",
-      "antworten": [
-       "James Bond",
-       "Al Capone",
-       "Sherlock Holmes"
-      ],
-      "unbekannt": "Den Tipp bekam Autor Ian Fleming von einem Waffenkenner, der ihm einen Leserbrief schrieb."
-     },
-     {
-      "id": "g3",
-      "titel": "G3 und G36",
-      "typ": "waffe",
-      "wiki": "HK G3",
-      "kurz": "Das G3 von Heckler & Koch war ab 1959 das Standardgewehr der Bundeswehr. Ende der 1990er löste es das G36 mit viel Kunststoff ab.",
-      "frage": "Welche Firma baut G3 und G36?",
-      "antworten": [
-       "Heckler & Koch",
-       "Mauser",
-       "Glock"
-      ]
-     }
-    ]
-   },
-   {
-    "id": "schwere",
-    "titel": "Panzer, Schiffe, Flugzeuge",
-    "themen": [
-     {
-      "id": "panzer",
-      "titel": "Die ersten Panzer",
-      "typ": "waffe",
-      "wiki": "Mark I (Panzer)",
-      "kurz": "Die Briten setzten 1916 an der Somme zum ersten Mal Panzer ein. Sie sollten Gräben und Stacheldraht überwinden, blieben aber oft liegen.",
-      "frage": "Woher kommt das Wort Tank?",
-      "antworten": [
-       "Ein Tarnname für Wasserbehälter",
-       "Vom Erfinder",
-       "Vom Treibstoff"
-      ],
-      "unbekannt": "Der Name Tank war Tarnung: Offiziell baute man Wassertanks."
-     },
-     {
-      "id": "tiger",
-      "titel": "Tiger und T-34",
-      "typ": "waffe",
-      "wiki": "T-34",
-      "kurz": "Der sowjetische T-34 war einfach, schräg gepanzert und wurde massenhaft gebaut. Der deutsche Tiger war stärker, aber teuer, schwer und anfällig.",
-      "frage": "Was war der Vorteil des T-34?",
-      "antworten": [
-       "Große Stückzahl und einfache Bauweise",
-       "Er konnte fliegen",
-       "Er war der schwerste Panzer"
-      ],
-      "unbekannt": "Vom T-34 entstanden Zehntausende, vom Tiger nur rund 1.350."
-     },
-     {
-      "id": "leopard2",
-      "titel": "Leopard 2",
-      "typ": "waffe",
-      "wiki": "Leopard 2",
-      "kurz": "Der Leopard 2 ist seit 1979 der Kampfpanzer der Bundeswehr. Er wiegt je nach Ausführung über 55 Tonnen und wird von vielen Ländern genutzt.",
-      "frage": "Seit wann nutzt die Bundeswehr den Leopard 2?",
-      "antworten": [
-       "1979",
-       "1955",
-       "1999"
-      ]
-     },
-     {
-      "id": "uboot",
-      "titel": "U-Boote",
-      "typ": "waffe",
-      "wiki": "U-Boot",
-      "kurz": "Deutsche U-Boote bedrohten in beiden Weltkriegen die Versorgung Englands. Im Zweiten Weltkrieg kamen rund drei Viertel der deutschen U-Boot-Fahrer ums Leben.",
-      "frage": "Was sollten die U-Boote unterbrechen?",
-      "antworten": [
-       "Die Versorgung Englands",
-       "Den Suezkanal",
-       "Den Funkverkehr"
-      ],
-      "unbekannt": "Alan Turings Arbeit an der Enigma half, U-Boote zu finden."
-     },
-     {
-      "id": "bismarck-schiff",
-      "titel": "Schlachtschiff Bismarck",
-      "typ": "waffe",
-      "wiki": "Bismarck (Schiff, 1939)",
-      "kurz": "Die Bismarck versenkte im Mai 1941 die britische Hood und wurde drei Tage später selbst versenkt. Von über 2.200 Mann überlebten rund 115.",
-      "frage": "Was machte die Bismarck manövrierunfähig?",
-      "antworten": [
-       "Ein Treffer am Ruder",
-       "Ein Eisberg",
-       "Treibstoffmangel"
-      ],
-      "unbekannt": "Ein alter Doppeldecker traf mit einem Torpedo ihr Ruder. Danach fuhr sie nur noch im Kreis."
-     },
-     {
-      "id": "spitfire",
-      "titel": "Spitfire und Me 109",
-      "typ": "waffe",
-      "wiki": "Supermarine Spitfire",
-      "kurz": "1940 kämpften in der Luftschlacht um England vor allem Spitfire und Hurricane gegen die Messerschmitt Bf 109. Es war Hitlers erste große Niederlage.",
-      "frage": "Welche Schlacht machte die Spitfire berühmt?",
-      "antworten": [
-       "Luftschlacht um England",
-       "Schlacht um Midway",
-       "Schlacht von Verdun"
-      ],
-      "unbekannt": "Die Bf 109 wurde zu großen Teilen in Augsburg und Regensburg entwickelt und gebaut."
-     },
-     {
-      "id": "stealth",
-      "titel": "Tarnkappenflugzeuge",
-      "typ": "waffe",
-      "wiki": "Lockheed F-117",
-      "kurz": "Tarnkappenflugzeuge lenken Radarstrahlen durch Form und Material ab. Die eckige F-117 flog schon ab 1981, zugegeben wurde sie erst 1988.",
-      "frage": "Wovor schützt Stealth vor allem?",
-      "antworten": [
-       "Vor Radar",
-       "Vor Regen",
-       "Vor Lärm"
-      ],
-      "unbekannt": "Eine wichtige Formel dafür stammt von einem sowjetischen Physiker, dessen Arbeit frei veröffentlicht war."
-     }
-    ]
-   },
-   {
-    "id": "raketen-bomben",
-    "titel": "Raketen und Atomwaffen",
-    "themen": [
-     {
-      "id": "v2",
-      "titel": "V2-Rakete",
-      "typ": "waffe",
-      "wiki": "Aggregat 4",
-      "kurz": "Die V2 flog ab 1944 als erste große Rakete und erreichte 1944 auch den Weltraum. Beim Bau im KZ Mittelbau-Dora starben mehr Menschen als durch ihre Einschläge.",
-      "frage": "Was baute Wernher von Braun später?",
-      "antworten": [
-       "Die Saturn V",
-       "Den Airbus",
-       "Das erste U-Boot"
-      ],
-      "unbekannt": "Ihr Konstrukteur Wernher von Braun baute später die Mondrakete Saturn V."
-     },
-     {
-      "id": "manhattan",
-      "titel": "Manhattan-Projekt",
-      "typ": "ereignis",
-      "wiki": "Manhattan-Projekt",
-      "kurz": "Das Manhattan-Projekt war das geheime US-Programm zum Bau der Atombombe unter Leitung von Robert Oppenheimer und General Groves. Am 16. Juli 1945 gelang in New Mexico der erste Test.",
-      "frage": "Wer leitete die Forschung in Los Alamos?",
-      "antworten": [
-       "Robert Oppenheimer",
-       "Albert Einstein",
-       "Otto Hahn"
-      ],
-      "unbekannt": "In Oak Ridge arbeiteten Zehntausende, von denen die meisten nicht wussten, woran."
-     },
-     {
-      "id": "hiroshima",
-      "titel": "Hiroshima und Nagasaki",
-      "typ": "ereignis",
-      "wiki": "Atombombenabwürfe auf Hiroshima und Nagasaki",
-      "kurz": "Am 6. und 9. August 1945 warfen die USA Atombomben auf zwei japanische Städte. Bis Ende 1945 starben schätzungsweise über 200.000 Menschen, viele an der Strahlung.",
-      "frage": "In welchem Jahr fielen die Bomben?",
-      "antworten": [
-       "1945",
-       "1939",
-       "1950"
-      ],
-      "unbekannt": "Ob die Abwürfe nötig waren, ist unter Historikern bis heute umstritten."
-     },
-     {
-      "id": "wettruesten",
-      "titel": "Atomares Wettrüsten",
-      "typ": "konzept",
-      "wiki": "Gleichgewicht des Schreckens",
-      "kurz": "Im Kalten Krieg hatten beide Seiten genug Atomwaffen, um einander sicher zu vernichten. Genau das sollte den Angriff verhindern: das Gleichgewicht des Schreckens.",
-      "frage": "Was tat Stanislaw Petrow?",
-      "antworten": [
-       "Er erkannte einen Fehlalarm",
-       "Er drückte den Knopf",
-       "Er floh in den Westen"
-      ],
-      "unbekannt": "1983 meldete ein sowjetisches Warnsystem falsch einen Angriff. Offizier Stanislaw Petrow hielt es für einen Fehler und behielt recht."
-     },
-     {
-      "id": "drohnen",
-      "titel": "Drohnen",
-      "typ": "waffe",
-      "wiki": "Unbemanntes Luftfahrzeug",
-      "kurz": "Drohnen fliegen ohne Pilot an Bord und reichen vom Spielzeug bis zum großen Militärflugzeug. Im Krieg in der Ukraine wurden auch kleine, billige Modelle entscheidend.",
-      "frage": "Welche Stadt sollte 1849 mit Ballons getroffen werden?",
-      "antworten": [
-       "Venedig",
-       "Paris",
-       "Berlin"
-      ],
-      "unbekannt": "Schon 1849 versuchte Österreich, Venedig mit unbemannten Ballons zu bombardieren."
-     }
-    ]
-   },
-   {
-    "id": "waffen-wissen",
-    "titel": "Recht, Regeln, Spuren",
-    "themen": [
-     {
-      "id": "waffenrecht",
-      "titel": "Waffenrecht",
-      "typ": "recht",
-      "wiki": "Waffengesetz (Deutschland)",
-      "kurz": "In Deutschland braucht man für scharfe Schusswaffen eine Erlaubnis, etwa als Jäger oder Sportschütze. Geprüft werden Alter, Zuverlässigkeit, Sachkunde und ein Bedürfnis.",
-      "frage": "Was muss man unter anderem nachweisen?",
-      "antworten": [
-       "Ein Bedürfnis",
-       "Einen Führerschein",
-       "Ein Eigenheim"
-      ],
-      "unbekannt": "Auch Springmesser und Schlagringe sind weitgehend verboten."
-     },
-     {
-      "id": "genfer",
-      "titel": "Genfer Konventionen",
-      "typ": "recht",
-      "wiki": "Genfer Konventionen",
-      "kurz": "Die Genfer Konventionen schützen Verwundete, Gefangene und Zivilisten im Krieg. Der Anstoß kam von Henry Dunant, der 1859 das Schlachtfeld von Solferino sah.",
-      "frage": "Wen schützen die Konventionen?",
-      "antworten": [
-       "Verwundete, Gefangene, Zivilisten",
-       "Nur Generäle",
-       "Nur Diplomaten"
-      ],
-      "unbekannt": "Dunant gründete das Rote Kreuz mit, ging aber selbst bankrott."
-     },
-     {
-      "id": "geaechtet",
-      "titel": "Verbotene Waffen",
-      "typ": "recht",
-      "wiki": "Chemische Waffe",
-      "kurz": "Biologische und chemische Waffen sind durch internationale Verträge verboten, viele Staaten verzichten auch auf Landminen. Giftgas prägte den Ersten Weltkrieg.",
-      "frage": "Welche Waffen sind weltweit geächtet?",
-      "antworten": [
-       "Chemische Waffen",
-       "Pfeil und Bogen",
-       "Segelschiffe"
-      ],
-      "unbekannt": "Der Chemiker Fritz Haber trieb den Gaskrieg voran. Seine Arbeit am Ammoniak ernährt heute zugleich Milliarden Menschen."
-     },
-     {
-      "id": "ballistik",
-      "titel": "Ballistik als Beweis",
-      "typ": "konzept",
-      "wiki": "Ballistik",
-      "kurz": "Jeder Lauf hinterlässt feine Spuren auf dem Geschoss. Ermittler vergleichen sie unter dem Mikroskop und ordnen so Kugeln einer Waffe zu.",
-      "frage": "Wo sucht man die Spuren?",
-      "antworten": [
-       "Auf dem Geschoss",
-       "Auf der Zielscheibe",
-       "Im Magazin"
-      ],
-      "unbekannt": "Bekannt wurde die Methode 1929 nach dem Valentinstag-Massaker in Chicago."
-     },
-     {
-      "id": "schusswaffen-arten",
-      "titel": "Pistole, Revolver, Gewehr",
-      "typ": "konzept",
-      "wiki": "Handfeuerwaffe",
-      "kurz": "Pistolen haben ein Magazin im Griff, Revolver eine drehbare Trommel, Gewehre einen langen Lauf und eine Schulterstütze. Flinten verschießen meist viele kleine Schrotkugeln.",
-      "frage": "Was verschießt eine Flinte meistens?",
-      "antworten": [
-       "Schrot",
-       "Pfeile",
-       "Raketen"
-      ],
-      "unbekannt": "Umgangssprachlich heißt alles Gewehr, Fachleute trennen Büchse und Flinte genau."
-     }
-    ]
-   }
-  ]
+  "kurse": []
  }
 ]

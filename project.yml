@@ -6,6 +6,9 @@ options:
 packages:
   SmartlyCore:
     path: SmartlyCore
+  # Rechnet die Vorlesestimme. Die Bibliothek holt tools/onnx.sh.
+  Onnx:
+    path: Packages/Onnx
 targets:
   Smartly:
     type: application
@@ -25,17 +28,29 @@ targets:
       - path: Content
         type: folder
         buildPhase: resources
+      # Beide Ordner holt tools/pakete.sh, sie sind zu groß für Git.
+      - path: Wissen
+        type: folder
+        buildPhase: resources
+        optional: true
+      - path: Stimme
+        type: folder
+        buildPhase: resources
+        optional: true
     dependencies:
       - package: SmartlyCore
+      - package: Onnx
+        product: OnnxRuntimeBindings
     info:
       path: App/Info.plist
       properties:
         CFBundleDisplayName: Smartly
-        CFBundleShortVersionString: "0.1"
+        CFBundleShortVersionString: "0.2"
         CFBundleVersion: "1"
         CFBundleDevelopmentRegion: de
         UIAppFonts: [Saira-400.ttf, Saira-500.ttf, Saira-600.ttf]
         UILaunchScreen: {}
+        UIBackgroundModes: [audio]
         UIUserInterfaceStyle: Light
         UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
     settings:
