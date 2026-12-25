@@ -5,6 +5,13 @@ import SwiftUI
 struct SmartlyApp: App {
     @State private var modell = AppModell()
 
+    init() {
+        // SwiftUI bietet für die Titel der Navigationsleiste keine eigene Schrift an.
+        let leiste = UINavigationBar.appearance()
+        if let gross = UIFont(name: "Saira-SemiBold", size: 32) { leiste.largeTitleTextAttributes = [.font: UIFontMetrics(forTextStyle: .largeTitle).scaledFont(for: gross)] }
+        if let klein = UIFont(name: "Saira-SemiBold", size: 17) { leiste.titleTextAttributes = [.font: UIFontMetrics(forTextStyle: .headline).scaledFont(for: klein)] }
+    }
+
     var body: some Scene {
         WindowGroup {
             if let inhalte = modell.inhalte {

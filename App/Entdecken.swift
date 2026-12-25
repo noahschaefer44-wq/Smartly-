@@ -71,7 +71,7 @@ struct EntdeckenAnsicht: View {
                                     Text(b.titel).font(.saira(.subheadline, fett: true)).multilineTextAlignment(.center)
                                     Text("\(b.kurse.flatMap(\.themen).count + inhalte.kataloge(in: b.id).flatMap(\.eintraege).count) Themen").font(.saira(.footnote)).foregroundStyle(Farbe.leise)
                                 }
-                                .padding(12).frame(maxWidth: .infinity, minHeight: 152)
+                                .padding(12).frame(maxWidth: .infinity, minHeight: 168, maxHeight: .infinity)
                                 .background(Farbe.flaeche, in: .rect(cornerRadius: 18))
                             }
                         }
