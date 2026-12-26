@@ -425,6 +425,15 @@ public final class Archiv: Sendable {
     }
 }
 
+extension Archiv {
+    /// Übersichtsseiten wie „VW Golf“ haben oft keine Maße, ihre Generationen schon.
+    public func genauer(als nr: Int) -> [Seitenkopf] {
+        guard koepfe.indices.contains(nr) else { return [] }
+        let k = koepfe[nr], anfang = k.titel.replacingOccurrences(of: "-Klasse", with: "") + " "
+        return seiten(in: k.rubrik).filter { $0.nr != nr && $0.titel.hasPrefix(anfang) }
+    }
+}
+
 /// Zwei Seiten nebeneinander: gemeinsame Angaben aus dem Steckbrief zuerst.
 public struct Vergleich: Sendable {
     public struct Zeile: Hashable, Sendable {

@@ -25,3 +25,16 @@ def mach(fs):
     return dict(breite=B,hoehe=H,laender=aus)
 o=dict(laender=mach(L),bezirke=mach(R));json.dump(o,open('/home/claude/smartly-/Content/deutschland.json','w'),ensure_ascii=False,separators=(',',':'))
 print(H,[(l['name'],l['kontinent'],l['kontinent'] in S) for k in o.values() for l in k['laender']]);print([t for t in reg if t.startswith('Regierungsbezirk')][:60])
+A1,A2,A3,A4=1.340264,-0.081106,0.000893,0.003796;MM=math.sqrt(3)/2
+def ee(lon,lat):
+    t=math.asin(MM*math.sin(math.radians(lat)));t2=t*t;t6=t2**3
+    return math.radians(lon)*math.cos(t)/(MM*(A1+3*A2*t2+t6*(7*A3+9*A4*t2))),t*(A1+A2*t2+t6*(A3+A4*t2))
+XM=ee(180,0)[0];YM=ee(0,90)[1];HW=round(10000*YM/XM)
+def w(lon,lat): x,y=ee(lon,lat);return (x/XM+1)/2*10000*20,(1-y/YM)/2*HW*20
+u=[]
+for f in L:
+    g=shape(f['geometry'])
+    for q in ([g] if isinstance(g,Polygon) else g.geoms):
+        z=Polygon([w(*c[:2]) for c in q.exterior.coords])
+        if z.area>60: u.append([v for x,y in list(z.simplify(3).exterior.coords)[:-1] for v in (round(x),round(y))])
+o['umriss']=u;json.dump(o,open('/home/claude/smartly-/Content/deutschland.json','w'),ensure_ascii=False,separators=(',',':'));print(len(u),sum(map(len,u))//2)

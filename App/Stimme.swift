@@ -2,6 +2,7 @@ import AVFoundation
 import MediaPlayer
 import OnnxRuntimeBindings
 import SmartlyCore
+import OSLog
 import SwiftUI
 
 /// Neuronale Stimme, die ganz auf dem iPhone rechnet: Supertonic 3 von Supertone.
@@ -138,6 +139,7 @@ final class Hoerer: NSObject, AVSpeechSynthesizerDelegate {
     @ObservationIgnored private let dehner = AVAudioUnitTimePitch()
     /// Bis hierhin spricht das Modell selbst schneller. Darüber wird der fertige Ton gestrafft, sonst verschluckt es Silben.
     private static let modellTempo = 1.15
+    private static let protokoll = Logger(subsystem: "app.smartly.lernen", category: "Stimme")
     @ObservationIgnored private var arbeit: Task<Void, Never>?
     @ObservationIgnored private var lauf = 0
     @ObservationIgnored private var offen = 0
@@ -223,6 +225,7 @@ final class Hoerer: NSObject, AVSpeechSynthesizerDelegate {
                         try await StimmMotor.gemeinsam.sprich(self.stuecke[i], stimme: self.stimme, tempo: 1.05 * min(self.tempo, Self.modellTempo)) { wache.lebt }
                     } onCancel: { wache.stopp() }
                     guard l == self.lauf else { return }
+                    if self.laedt { Self.protokoll.notice("Erster Satz fertig: \(Double(b.frameLength) / StimmMotor.rate, format: .fixed(precision: 1)) s Ton") }
                     self.laedt = false
                     self.offen += 1
                     let nr = i
@@ -234,6 +237,7 @@ final class Hoerer: NSObject, AVSpeechSynthesizerDelegate {
                 } catch {
                     guard l == self.lauf, !Task.isCancelled else { return }
                     self.laedt = false
+                    Self.protokoll.error("Eigene Stimme geht nicht: \(error)")
                     self.sprichMitIOS(l)
                     return
                 }

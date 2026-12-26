@@ -2,7 +2,7 @@ import SmartlyCore
 import SwiftUI
 
 struct VergleichAnsicht: View {
-    let links: Int
+    @State var links: Int
     @State var rechts: Int?
     @Environment(\.archiv) private var archiv
     @State private var waehlt = false
@@ -25,6 +25,8 @@ struct VergleichAnsicht: View {
                             }
                         }
                     }
+                    if let a, a.werte.isEmpty { generationen(archiv, links) { links = $0 } }
+                    if let b, let r = rechts, b.werte.isEmpty { generationen(archiv, r) { rechts = $0 } }
                     if let a, let b, let rechts {
                         let v = Vergleich(a, b)
                         if let m = v.masse {
@@ -46,7 +48,7 @@ struct VergleichAnsicht: View {
         }
         .background(.white)
         .navigationTitle("Vergleich").navigationBarTitleDisplayMode(.inline)
-        .task(id: archiv == nil) { a = archiv?.artikel(links) }
+        .task(id: links) { a = archiv?.artikel(links) }
         .task(id: rechts) { b = rechts.flatMap { archiv?.artikel($0) } }
         .sheet(isPresented: $waehlt) { SeitenWahl(rubrik: archiv.map { $0.koepfe[links].rubrik }) { rechts = $0 } }
     }
@@ -62,6 +64,24 @@ struct VergleichAnsicht: View {
         .frame(maxWidth: .infinity, alignment: .leading)
     }
 
+    /// Für „VW Golf“ gibt es keine Maße, für „VW Golf IV“ schon.
+    @ViewBuilder private func generationen(_ archiv: Archiv, _ nr: Int, _ waehle: @escaping (Int) -> Void) -> some View {
+        let g = archiv.genauer(als: nr)
+        if !g.isEmpty {
+            VStack(alignment: .leading, spacing: 8) {
+                Text("Welcher \(archiv.koepfe[nr].titel)?").font(.saira(.body, fett: true))
+                ScrollView(.horizontal, showsIndicators: false) {
+                    HStack(spacing: 8) {
+                        ForEach(g.prefix(14)) { k in
+                            Button(k.titel.replacingOccurrences(of: archiv.koepfe[nr].titel + " ", with: "")) { waehle(k.nr) }
+                                .font(.saira(.subheadline, fett: true)).padding(.horizontal, 14).frame(minHeight: 44).background(Farbe.flaeche, in: .capsule)
+                        }
+                    }
+                }
+            }
+        }
+    }
+
     private func tabelle(_ v: Vergleich) -> some View {
         VStack(spacing: 0) {
             ForEach(v.zeilen, id: \.self) { z in
@@ -75,7 +95,7 @@ struct VergleichAnsicht: View {
                 .padding(.vertical, 9).accessibilityElement(children: .combine)
                 Divider()
             }
-            if v.zeilen.isEmpty { Text("Die beiden Steckbriefe haben keine gemeinsamen Angaben.").foregroundStyle(Farbe.leise) }
+            if v.zeilen.isEmpty { Text("Die beiden Steckbriefe haben keine gemeinsamen Angaben. Bei Übersichtsseiten hilft es, eine einzelne Generation zu wählen.").foregroundStyle(Farbe.leise) }
         }
     }
 }

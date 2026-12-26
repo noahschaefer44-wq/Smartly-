@@ -21,6 +21,7 @@ struct ArtikelAnsicht: View {
                         if !a.bilder.isEmpty { Galerie(bilder: a.bilder, vollbild: $vollbild) }
                         StufenWahl()
                         eigenes(archiv)
+                        if let i = inhalte.insider[k.titel] { insider(i, auto: archiv.bereich(von: nr) == "autos") }
                         ArtikelText(artikel: a, stufe: stufe, vollbild: $vollbild)
                         if !a.steckbrief.isEmpty { steckbrief(a) }
                         if !a.auffaellig.isEmpty, stufe != .profi { Block(titel: "Weiter hinten im Artikel") { Text(a.auffaellig) }.padding(.top, 12) }
@@ -71,6 +72,20 @@ struct ArtikelAnsicht: View {
                 if z.count == 2, let f = inhalte.eintrag(z[0], z[1]) { kurzfassung(f.eintrag.text, f.eintrag.profi, .eintrag(z[0], z[1])) }
             }
         }
+    }
+
+    private func insider(_ p: [Punkt], auto: Bool) -> some View {
+        VStack(alignment: .leading, spacing: 16) {
+            ForEach(p, id: \.self) { x in
+                VStack(alignment: .leading, spacing: 4) {
+                    Text(x.titel).font(.saira(.title3, fett: true)).accessibilityAddTraits(.isHeader)
+                    Text(x.text)
+                }
+            }
+            Text(auto ? "Gesammeltes Erfahrungswissen, nicht aus dem Wikipedia-Artikel. Vor einem Kauf das Auto selbst prüfen lassen." : "Eigener Text, nicht aus dem Wikipedia-Artikel.")
+                .font(.saira(.footnote)).foregroundStyle(Farbe.leise)
+        }
+        .padding(.leading, 16).overlay(alignment: .leading) { Rectangle().fill(Farbe.orange).frame(width: 3) }
     }
 
     private func kurzfassung(_ kurz: String, _ mehr: String?, _ ziel: Ziel) -> some View {
@@ -192,6 +207,7 @@ extension Seitenwissen {
                 }
             }
         }
+        texte += (inhalte.insider[kopf.titel] ?? []).map { $0.titel + ": " + $0.text }
         if !a.steckbrief.isEmpty { texte.append("Steckbrief: " + a.steckbrief.prefix(14).map { $0.joined(separator: " ") }.joined(separator: "; ")) }
         texte += a.bausteine.compactMap { b in
             switch b {
@@ -273,8 +289,9 @@ struct Galerie: View {
                 LazyHStack(spacing: 8) {
                     ForEach(bilder.indices, id: \.self) { i in
                         Button { vollbild = i } label: {
-                            Archivbild(bild: bilder[i]).frame(maxWidth: .infinity, maxHeight: .infinity)
-                                .background(Farbe.flaeche).clipShape(.rect(cornerRadius: 16))
+                            // Fotos im üblichen Format füllen die Fläche, Hochformat und Zeichnungen bleiben ganz sichtbar.
+                            let b = bilder[i], form = Double(b.breite) / Double(max(1, b.hoehe)), foto = (1.15...2.1).contains(form) && !b.datei.lowercased().contains(".svg")
+                            Farbe.flaeche.overlay { Archivbild(bild: b).aspectRatio(contentMode: foto ? .fill : .fit) }.clipShape(.rect(cornerRadius: 16))
                         }
                         .containerRelativeFrame(.horizontal) { b, _ in b - (bilder.count > 1 ? 32 : 0) }
                         .id(i)

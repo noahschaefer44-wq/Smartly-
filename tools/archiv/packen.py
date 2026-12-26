@@ -20,10 +20,35 @@ else:
 neuwahl={page[i][0]:(b,r) for b,r,_,c in pickle.load(open('wahl.pkl','rb')) for i in c}
 for m in M:
     if m['t'] in neuwahl: m['b'],m['r']=neuwahl[m['t']]
+def unten2(p):
+    q=p[:1200]
+    for _ in range(3): q=re.sub(r'\s*\([^()]*\)','',q)
+    q=re.sub(r'\s*\[[^\]]*\]','',q);q=re.sub(r'\s+',' ',q);q=re.split(r'(?<=[a-zäöüß]{3})[.!?] (?=[A-ZÄÖÜ])',q)[0]
+    m=re.search(r'\b(ist|war|sind|waren|bezeichnet(?: man)?|heißt|nennt man|bilden|bildet|versteht man)\b\s+(?:(?:heute|auch|man|ursprünglich|eigentlich|seit \d+|unter anderem|in der [A-ZÄÖÜ]\w+|im engeren Sinne|allgemein)\s+)*(?:(ein(?:e[rnms]?)?|der|die|das|den|dem)\s+)?',q)
+    if not m: return ''
+    r=q[m.end():];art=m[2] or ''
+    prae=re.match(r'(von|vom|durch|im|in|aus|mit|für|nach|auf|an|am|bei|zum|zur|zwischen|seit|als|unter|über)\b',r)
+    beste=''
+    for e in re.finditer(r'(?=[,;:]|\s(?:der|die|das|des|und|oder|welche[rs]?|mit|von|vom|für|zur|zum|aus|wurde|wird|bei|durch|im|in|zwischen|sowie|als|auf|an|am|nach|über|gegen|unter|ist|war|dass|um|zu)\s|$)',r):
+        t=r[:e.start()].strip()
+        if len(t)>96: break
+        w=t.split(' ')[-1] if t else ''
+        if len(t)<4 or not re.match(r'[A-ZÄÖÜ0-9]',w): continue
+        if prae and not re.search(r'[a-zäöüß]+(e|er|es|en)\s+[A-ZÄÖÜ][\w-]+$',t[len(prae[0]):]): continue
+        beste=t
+        nach=r[e.start():]
+        if len(t)>38 or re.match(r', (?:(?:bei|in|mit|für|aus|von|auf|zu|durch|an|über|unter|nach|um) )?(der|die|das|den|dem|deren|dessen|welche\w*|wo|wobei|somit|bestehend|mehr|wie|also|genauer|insbesondere)\b| und [a-zäöü]|, [a-zäöü]+t\b',nach): break
+    t=beste.strip(' ,;.')
+    if not t: return ''
+    if art in('der','die','das'): t=art+' '+t
+    elif art in('einer','eines','eine') and re.match(r'(der|des) ',t): t=art+' '+t
+    return t[0].upper()+t[1:]
 # --- Steckbrief ergänzen und Werte neu lesen
 from ziehen import werte
 roh=[open(f'teil/t{i}.bin','rb') for i in range(18)]
 for m in M:
+    f=roh[m['shard']];f.seek(m['pos']);an=re.search(rb'\["p","((?:[^"\\\\]|\\\\.)*)"\]',f.read(min(m['n'],9000)))
+    if an: m['unten']=unten2(json.loads(b'"'+an[1]+b'"'))
     m['steck']=[x for x in m['steck'] if x[0] not in('Flagge','Wappen','Logo','Karte')]
     if len(m['steck'])<9 and m['b'] in('waffen','bundeswehr','technik','natur','autos','rekorde'):
         f=roh[m['shard']];f.seek(m['pos']);bl=json.loads(f.read(m['n']))

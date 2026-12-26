@@ -33,7 +33,7 @@ struct RoutenAnsicht: View {
     var body: some View {
         if let r = inhalte.routen.first(where: { $0.id == id }) {
             VStack(spacing: 0) {
-                RoutenKarte(karte: inhalte.welt, route: r, stelle: stelle, weg: weg)
+                RoutenKarte(karte: inhalte.welt, route: r, stelle: stelle, deutsch: inhalte.deutschland.umriss, weg: weg)
                     .overlay(alignment: .top) { Rectangle().fill(Farbe.linie).frame(height: 1) }
                 TabView(selection: $stelle) {
                     ForEach(r.orte.indices, id: \.self) { i in
@@ -71,6 +71,8 @@ private struct RoutenKarte: View, Animatable {
     let karte: Weltkarte
     let route: Route
     let stelle: Int
+    /// Grenzen der Bundesländer im Maß der Weltkarte, zwanzigfach
+    let deutsch: [[Int]]
     var weg: Double
     var animatableData: Double { get { weg } set { weg = newValue } }
 
@@ -94,11 +96,28 @@ private struct RoutenKarte: View, Animatable {
                 ctx.fill(fl, with: .color(Farbe.flaeche), style: .init(eoFill: true))
                 ctx.stroke(fl, with: .color(Color(white: 0.8)), lineWidth: 1)
             }
+            if f > 1.2 {
+                var laender = Path()
+                for r in deutsch {
+                    laender.move(to: CGPoint(x: Double(r[0]) / 20 * f + v.x, y: Double(r[1]) / 20 * f + v.y))
+                    for i in stride(from: 2, to: r.count, by: 2) { laender.addLine(to: CGPoint(x: Double(r[i]) / 20 * f + v.x, y: Double(r[i + 1]) / 20 * f + v.y)) }
+                    laender.closeSubpath()
+                }
+                ctx.stroke(laender, with: .color(Color(white: 0.8)), lineWidth: 1)
+            }
             var linie = Path()
             linie.move(to: ort(0))
             for i in 1..<max(1, stelle + 1) where i < p.count {
-                let (a, b) = (ort(i - 1), ort(i)), t = i == stelle ? weg : 1
-                linie.addLine(to: CGPoint(x: a.x + (b.x - a.x) * t, y: a.y + (b.y - a.y) * t))
+                let (a, b) = (ort(i - 1), ort(i)), t = i == stelle ? weg : 1, rund = karte.breite * f
+                if abs(route.orte[i].laenge - route.orte[i - 1].laenge) > 180 {
+                    // Über die Datumsgrenze: links hinaus und rechts wieder herein, oder umgekehrt
+                    let r: CGFloat = b.x > a.x ? -1 : 1
+                    linie.addLine(to: CGPoint(x: a.x + (b.x + r * rund - a.x) * t, y: a.y + (b.y - a.y) * t))
+                    if t > 0.5 { linie.move(to: CGPoint(x: a.x - r * rund, y: a.y)); linie.addLine(to: CGPoint(x: a.x - r * rund + (b.x - a.x + r * rund) * t, y: a.y + (b.y - a.y) * t)) }
+                    if t == 1 { linie.move(to: b) }
+                } else {
+                    linie.addLine(to: CGPoint(x: a.x + (b.x - a.x) * t, y: a.y + (b.y - a.y) * t))
+                }
             }
             ctx.stroke(linie, with: .color(Farbe.slimely), style: .init(lineWidth: 4, lineCap: .round, lineJoin: .round))
             for i in p.indices {
@@ -106,6 +125,14 @@ private struct RoutenKarte: View, Animatable {
                 let k = Path(ellipseIn: CGRect(x: o.x - r, y: o.y - r, width: r * 2, height: r * 2))
                 ctx.fill(k, with: .color(i == stelle ? Farbe.orange : da ? Farbe.text : .white))
                 ctx.stroke(k, with: .color(da ? .white : Farbe.leise), lineWidth: 2)
+            }
+            var belegt = [CGRect(x: ort(stelle).x - 20, y: ort(stelle).y - 20, width: 190, height: 40)]
+            for i in p.indices where i < stelle && route.orte[i].name != route.orte[stelle].name {
+                let n = ctx.resolve(Text(route.orte[i].name).font(.saira(.footnote)).foregroundStyle(Farbe.leise)), q = n.measure(in: CGSize(width: 150, height: 20))
+                let r = CGRect(x: min(max(4, ort(i).x - q.width / 2), g.width - q.width - 4), y: ort(i).y + 8, width: q.width, height: q.height)
+                guard !belegt.contains(where: { $0.intersects(r) }) else { continue }
+                belegt.append(r)
+                ctx.draw(n, in: r)
             }
             let o = ort(stelle), links = o.x > g.width * 0.6
             let t = ctx.resolve(Text(route.orte[stelle].name).font(.saira(.subheadline, fett: true)).foregroundStyle(Farbe.text))
@@ -149,6 +176,7 @@ struct DeutschlandAnsicht: View {
                 }
                 for l in (bezirke ? k.bezirke : k.laender).laender {
                     let kurz = l.name.replacingOccurrences(of: "Mecklenburg-Vorpommern", with: "Meckl.-Vorp.").replacingOccurrences(of: "Nordrhein-Westfalen", with: "NRW").replacingOccurrences(of: "Schleswig-Holstein", with: "Schl.-Holst.").replacingOccurrences(of: "Baden-Württemberg", with: "Baden-Württ.")
+                        .replacingOccurrences(of: "franken", with: "fr.").replacingOccurrences(of: "bayern", with: "b.").replacingOccurrences(of: "Oberpfalz", with: "Oberpf.").replacingOccurrences(of: "Karlsruhe", with: "Karlsr.").replacingOccurrences(of: "Darmstadt", with: "Darmst.")
                     ctx.draw(Text(kurz).font(.saira(.caption2, fett: l == wahl)).foregroundStyle(Farbe.text), at: CGPoint(x: Double(l.mitte[0]) * f + dx, y: Double(l.mitte[1]) * f))
                 }
             }

@@ -82,7 +82,7 @@ struct EntdeckenAnsicht: View {
                                 VStack(spacing: 4) {
                                     Slimely(name: b.slimely).frame(height: 76)
                                     Text(b.titel).font(.saira(.subheadline, fett: true)).multilineTextAlignment(.center)
-                                    Text("\(b.kurse.flatMap(\.themen).count + inhalte.kataloge(in: b.id).flatMap(\.eintraege).count + (archiv?.anzahl(in: b.id) ?? 0)) Seiten").monospacedDigit().font(.saira(.footnote)).foregroundStyle(Farbe.leise)
+                                    Text(Zahlen.schreibe(Double(b.kurse.flatMap(\.themen).count + inhalte.kataloge(in: b.id).flatMap(\.eintraege).count + (archiv?.anzahl(in: b.id) ?? 0))) + " Seiten").monospacedDigit().font(.saira(.footnote)).foregroundStyle(Farbe.leise)
                                 }
                                 .padding(12).frame(maxWidth: .infinity, minHeight: 168, maxHeight: .infinity)
                                 .background(Farbe.flaeche, in: .rect(cornerRadius: 18))
@@ -141,44 +141,54 @@ struct BereichAnsicht: View {
 
     var body: some View {
         if let b = inhalte.bereiche.first(where: { $0.id == id }) {
+            let kataloge = inhalte.kataloge(in: id)
             ScrollView {
-                VStack(spacing: 0) {
-                    Slimely(name: b.slimely).frame(height: 140).padding(.bottom, 8)
-                    ForEach(b.kurse) { k in
-                        let geschafft = modell.stand.geschafft(k.themen)
-                        NavigationLink(value: Ziel.kurs(k.id)) {
-                            VStack(alignment: .leading, spacing: 0) {
-                                Zeile(titel: k.titel, unten: "\(geschafft) von \(k.themen.count) Themen", fertig: geschafft == k.themen.count)
-                                ProgressView(value: Double(geschafft), total: Double(k.themen.count)).tint(Farbe.slimely)
-                                    .accessibilityHidden(true)
-                            }
-                        }
-                    }
-                    let kataloge = inhalte.kataloge(in: id)
+                VStack(spacing: 36) {
+                    Slimely(name: b.slimely).frame(height: 110)
                     if !kataloge.isEmpty {
-                        Block(titel: "Nachschlagen") {
+                        Block(titel: "Selbst geschrieben") {
                             VStack(spacing: 0) {
                                 ForEach(kataloge) { k in
-                                    NavigationLink(value: Ziel.katalog(k.id)) { Zeile(titel: k.titel, unten: "\(k.eintraege.count) Einträge") }
+                                    NavigationLink(value: Ziel.katalog(k.id)) { Zeile(titel: k.titel, unten: k.gruppen.prefix(3).map(\.titel).joined(separator: ", ")) }
                                     Divider()
                                 }
                             }
                         }
-                        .padding(.top, 32)
                     }
-                    VStack(spacing: 0) {
-                        if inhalte.routen.contains(where: { $0.bereich == id }) {
-                            NavigationLink(value: Ziel.routen(id)) { Zeile(titel: "Routen auf der Karte", unten: inhalte.routen.filter { $0.bereich == id }.prefix(2).map(\.titel).joined(separator: ", ")) }
-                        }
-                        if id == "deutschland" { NavigationLink(value: Ziel.deutschland) { Zeile(titel: "Karte", unten: "Bundesländer und Regierungsbezirke") } }
-                    }
-                    .padding(.top, 16)
-                    VStack(spacing: 32) { ArchivImBereich(bereich: id) }.padding(.top, 32).padding(.bottom, 24)
+                    karten
+                    ArchivImBereich(bereich: id)
+                    if !b.kurse.isEmpty { Block(titel: "Kurse") { kurse(b) } }
                 }
-                .padding(.horizontal, 24)
+                .padding(.horizontal, 24).padding(.bottom, 24)
             }
             .background(.white)
             .navigationTitle(b.titel)
+        }
+    }
+
+    @ViewBuilder private var karten: some View {
+        let routen = inhalte.routen.filter { $0.bereich == id }
+        if !routen.isEmpty || id == "deutschland" {
+            Block(titel: "Auf der Karte") {
+                VStack(spacing: 0) {
+                    if !routen.isEmpty { NavigationLink(value: Ziel.routen(id)) { Zeile(titel: "Routen", unten: routen.prefix(2).map(\.titel).joined(separator: ", ")) } }
+                    if id == "deutschland" { NavigationLink(value: Ziel.deutschland) { Zeile(titel: "Deutschland", unten: "Bundesländer und Regierungsbezirke") } }
+                }
+            }
+        }
+    }
+
+    private func kurse(_ b: Bereich) -> some View {
+        VStack(spacing: 0) {
+            ForEach(b.kurse) { k in
+                let geschafft = modell.stand.geschafft(k.themen)
+                NavigationLink(value: Ziel.kurs(k.id)) {
+                    VStack(alignment: .leading, spacing: 0) {
+                        Zeile(titel: k.titel, unten: "\(geschafft) von \(k.themen.count) Themen", fertig: geschafft == k.themen.count)
+                        ProgressView(value: Double(geschafft), total: Double(k.themen.count)).tint(Farbe.slimely).accessibilityHidden(true)
+                    }
+                }
+            }
         }
     }
 }

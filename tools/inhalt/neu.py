@@ -6,7 +6,7 @@ def slug(t):
     return re.sub(r'[^a-z0-9]+','-',t).strip('-')[:40].strip('-')
 fertig=set()
 for f in sorted(glob.glob(N+'*.txt')):
-    if os.path.basename(f) in('mythen.txt','aussprache.txt'): continue
+    if os.path.basename(f) in('mythen.txt','aussprache.txt','insider.txt'): continue
     k=None
     def weg():
         if k: json.dump(k,open(C+f"kataloge/{k['id']}.json",'w'),ensure_ascii=False,indent=1);fertig.add(k['id'])
@@ -29,6 +29,10 @@ for i,z in enumerate(open(N+'mythen.txt')):
     a,b,s,x=z.rstrip('\n').split('|');m.append(dict(id=slug(s),aussage=s,wahr=a=='W',erklaerung=x,bereich=b))
 json.dump(m,open(C+'mythen.json','w'),ensure_ascii=False,indent=1)
 json.dump(dict(z.strip().split('=') for z in open(N+'aussprache.txt') if '=' in z),open(C+'aussprache.json','w'),ensure_ascii=False,indent=0)
+x={}
+for z in open(N+'insider.txt'):
+    a,b,c=z.rstrip('\n').split('|');x.setdefault(a,[]).append(dict(titel=b,text=c))
+json.dump(x,open(C+'insider.json','w'),ensure_ascii=False,indent=1)
 # Bereiche
 B=json.load(open(C+'themen.json'));I={b['id']:b for b in B}
 def neu(i,t,s):

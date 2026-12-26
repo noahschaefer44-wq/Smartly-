@@ -104,7 +104,7 @@ struct WeltAnsicht: View {
     @Binding var auswahl: Weltkarte.Land?
     let ortGetippt: (Int) -> Void
     @State private var zoom = 1.0
-    @State private var mitte = CGPoint(x: 0.5, y: 0.45)
+    @State private var mitte = CGPoint(x: 0.48, y: 0.42)
     @State private var beginn: (zoom: Double, mitte: CGPoint)?
     @State private var flaechen: [(land: Weltkarte.Land, pfad: Path)] = []
 
@@ -130,9 +130,15 @@ struct WeltAnsicht: View {
                     ctx.stroke(Path(ellipseIn: CGRect(x: p.x - 4, y: p.y - 4, width: 8, height: 8)), with: .color(.white), lineWidth: 1.5)
                 }
                 if zoom > 2.2 {
-                    for l in flaechen where l.pfad.boundingRect.width * f > 60 {
+                    // Große Länder zuerst, was sich überschneiden würde, bleibt weg.
+                    var belegt: [CGRect] = []
+                    for l in flaechen.filter({ $0.pfad.boundingRect.width * f > 44 }).sorted(by: { ($0.land.id == auswahl?.id ? 1 : 0, $0.land.ew) > ($1.land.id == auswahl?.id ? 1 : 0, $1.land.ew) }) {
                         let p = CGPoint(x: Double(l.land.mitte[0]) * f + versatz.x, y: Double(l.land.mitte[1]) * f + versatz.y)
-                        ctx.draw(Text(l.land.name).font(.saira(.footnote, fett: true)).foregroundStyle(Farbe.text), at: p)
+                        let t = ctx.resolve(Text(l.land.name).font(.saira(.footnote, fett: true)).foregroundStyle(Farbe.text)), m = t.measure(in: CGSize(width: 200, height: 40))
+                        let r = CGRect(x: p.x - m.width / 2, y: p.y - m.height / 2, width: m.width, height: m.height)
+                        guard r.intersects(CGRect(origin: .zero, size: g.size)), !belegt.contains(where: { $0.insetBy(dx: -4, dy: -2).intersects(r) }) else { continue }
+                        belegt.append(r)
+                        ctx.draw(t, in: r)
                     }
                 }
             }

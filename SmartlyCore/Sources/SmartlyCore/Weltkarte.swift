@@ -61,7 +61,9 @@ public struct Weltkarte: Codable, Sendable {
 public struct Deutschlandkarte: Codable, Sendable {
     public let laender: Weltkarte
     public let bezirke: Weltkarte
-    public static let leer = Deutschlandkarte(laender: .leer, bezirke: .leer)
+    /// Dieselben Ländergrenzen im Maß der Weltkarte, zwanzigfach vergrößert
+    public let umriss: [[Int]]
+    public static let leer = Deutschlandkarte(laender: .leer, bezirke: .leer, umriss: [])
 }
 
 /// Weg mit Stationen, etwa der Raub der Mona Lisa
