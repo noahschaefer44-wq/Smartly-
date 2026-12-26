@@ -7,6 +7,9 @@ on:
         type: choice
         options: [macos-26, macos-26-intel]
         default: macos-26
+      nur:
+        description: Nur bestimmte Fotos, zum Beispiel 28|29|32
+        default: ""
 
 permissions:
   contents: read
@@ -25,12 +28,14 @@ jobs:
             -destination 'generic/platform=iOS Simulator' -derivedDataPath build CODE_SIGNING_ALLOWED=NO ARCHS=$(uname -m) \
             build | tee build.log | grep -E "error:|warning: .*App/|BUILD"
       - name: Fotografieren
+        env:
+          NUR: ${{ inputs.nur }}
         run: |
           id=$(xcrun simctl list devices available -j | python3 -c "import json,sys; d=json.load(sys.stdin)['devices']; print([x['udid'] for k,v in sorted(d.items()) if 'iOS' in k for x in v if x['name']=='iPhone 17 Pro'][-1])")
           xcrun simctl boot "$id"; xcrun simctl bootstatus "$id" -b
           xcrun simctl install "$id" build/Build/Products/Debug-iphonesimulator/Smartly.app
           mkdir fotos
-          foto() { name=$1; shift; echo "$name $(date +%T)"; timeout 40 xcrun simctl terminate "$id" app.smartly.lernen || true; timeout 120 xcrun simctl launch "$id" app.smartly.lernen "$@" || true; sleep 8; timeout 60 xcrun simctl io "$id" screenshot "fotos/$name.png" || true; }
+          foto() { name=$1; shift; if [ -n "$NUR" ] && ! echo "$name" | grep -qE "^($NUR|00)"; then return 0; fi; echo "$name $(date +%T)"; timeout 40 xcrun simctl terminate "$id" app.smartly.lernen || true; timeout 120 xcrun simctl launch "$id" app.smartly.lernen "$@" || true; sleep 8; timeout 60 xcrun simctl io "$id" screenshot "fotos/$name.png" || true; }
           foto 00-aufwaermen
           foto 01-heute; foto 02-entdecken -tab 1; foto 03-spielen -tab 3; foto 05-ich -tab 4
           foto 06-autos -zeige bereich:autos; foto 07-koerper -zeige bereich:koerper
@@ -40,10 +45,11 @@ jobs:
           foto 18-rangliste -zeige rangliste:auto-stark; foto 19-panzer -zeige rangliste:panzer
           foto 20-mythen -zeige mythen; foto 21-testosteron -zeige eintrag:doping:testosteron; foto 22-frau -zeige katalog:frau
           foto 23-ecke -zeige eintrag:doping:testosteron -ecke YES -eckmodus gegenseite -eckfrage "Ich finde das gut"; foto 24-dialekt -zeige katalog:bairisch
-          foto 25-dienstgrade -zeige katalog:verwendungen; foto 26-eschede -zeige eintrag:unfaelle:eschede; foto 27-queen -zeige thema:queen; foto 28-a-klasse -zeige thema:a-klasse
+          foto 25-dienstgrade -zeige katalog:verwendungen; foto 26-eschede -zeige eintrag:unfaelle:eschede; foto 27-queen -zeige thema:queen
           foto 30-route -zeige route:gladbeck -station 4; foto 31-magellan -zeige route:magellan -station 6; foto 32-deutschland -zeige deutschland -bezirke YES
           foto 29-hoeren -zeige eintrag:unfaelle:titanic -hoeren YES
-          sleep 25; timeout 60 xcrun simctl io "$id" screenshot fotos/29-hoeren.png || true
+          for i in 1 2 3; do sleep 8; timeout 60 xcrun simctl io "$id" screenshot "fotos/29-hoeren-$i.png" || true; done
+          foto 28-a-klasse -zeige thema:a-klasse; sleep 12; timeout 60 xcrun simctl io "$id" screenshot fotos/28-a-klasse-2.png || true
           xcrun simctl spawn "$id" log show --last 40m --predicate 'subsystem == "app.smartly.lernen"' --style compact 2>/dev/null | tail -60 > fotos/log.txt || true
           sips -Z 1100 fotos/*.png >/dev/null
           cp ~/Library/Logs/DiagnosticReports/Smartly* fotos/ 2>/dev/null || true

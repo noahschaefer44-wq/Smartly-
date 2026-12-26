@@ -1,3 +1,4 @@
+import OSLog
 import RealityKit
 import SmartlyCore
 import SwiftUI
@@ -206,10 +207,14 @@ struct AutoAnsicht: View {
 
 @MainActor
 final class AutoModell {
+    private static let protokoll = Logger(subsystem: "app.smartly.lernen", category: "Modelle")
     private var flaechen: [(teil: ModelEntity, original: [any RealityKit.Material])] = []
 
     func laden(_ name: String, teile: [String]) async -> Entity? {
-        guard let e = try? await Entity(named: name, in: .main) else { return nil }
+        let start = Date()
+        let e: Entity
+        do { e = try await Entity(named: name, in: .main) } catch { Self.protokoll.error("\(name) lädt nicht: \(error)"); return nil }
+        Self.protokoll.notice("\(name) geladen in \(Date().timeIntervalSince(start), format: .fixed(precision: 1)) s")
         flaechen = []
         for t in teile { if let x = e.findEntity(named: t) { sammle(x) } }
         let wurzel = Entity()

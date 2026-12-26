@@ -176,7 +176,7 @@ struct DeutschlandAnsicht: View {
                 }
                 for l in (bezirke ? k.bezirke : k.laender).laender {
                     let kurz = l.name.replacingOccurrences(of: "Mecklenburg-Vorpommern", with: "Meckl.-Vorp.").replacingOccurrences(of: "Nordrhein-Westfalen", with: "NRW").replacingOccurrences(of: "Schleswig-Holstein", with: "Schl.-Holst.").replacingOccurrences(of: "Baden-Württemberg", with: "Baden-Württ.")
-                        .replacingOccurrences(of: "franken", with: "fr.").replacingOccurrences(of: "bayern", with: "b.").replacingOccurrences(of: "Oberpfalz", with: "Oberpf.").replacingOccurrences(of: "Karlsruhe", with: "Karlsr.").replacingOccurrences(of: "Darmstadt", with: "Darmst.")
+                        .replacingOccurrences(of: "franken", with: "fr.").replacingOccurrences(of: "bayern", with: "b.").replacingOccurrences(of: "Oberpfalz", with: "Oberpf.").replacingOccurrences(of: "Karlsruhe", with: "Karlsr.").replacingOccurrences(of: "Darmstadt", with: "Darmst.").replacingOccurrences(of: "Düsseldorf", with: "Düsseld.").replacingOccurrences(of: "Schwaben", with: "Schwab.").replacingOccurrences(of: "Tübingen", with: "Tüb.").replacingOccurrences(of: "Arnsberg", with: "Arnsb.").replacingOccurrences(of: "Detmold", with: "Detm.").replacingOccurrences(of: "Freiburg", with: "Freib.")
                     ctx.draw(Text(kurz).font(.saira(.caption2, fett: l == wahl)).foregroundStyle(Farbe.text), at: CGPoint(x: Double(l.mitte[0]) * f + dx, y: Double(l.mitte[1]) * f))
                 }
             }
@@ -192,7 +192,7 @@ struct DeutschlandAnsicht: View {
             if let w = wahl, let s = archiv?.koepfe.first(where: { $0.titel == w.kontinent }) {
                 VStack(spacing: 0) { Divider(); SeitenZeile(kopf: s) }.padding(.horizontal, 20)
             } else {
-                Text(bezirke ? "Regierungsbezirke gibt es nur noch in vier Bundesländern." : "Tipp ein Bundesland an.").font(.saira(.subheadline)).foregroundStyle(Farbe.leise).frame(minHeight: 60)
+                Text(bezirke ? "Regierungsbezirke gibt es nur noch in vier Bundesländern." : "Tipp ein Bundesland an.").font(.saira(.subheadline)).foregroundStyle(Farbe.leise).multilineTextAlignment(.center).padding(.horizontal, 24).frame(minHeight: 60)
             }
             Text("© EuroGeographics für die Verwaltungsgrenzen").font(.saira(.caption2)).foregroundStyle(Farbe.leise)
         }

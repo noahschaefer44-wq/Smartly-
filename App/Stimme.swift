@@ -188,6 +188,7 @@ final class Hoerer: NSObject, AVSpeechSynthesizerDelegate {
     func springe(_ n: Int) { ab(min(max(0, stelle + n), max(0, stuecke.count - 1))) }
 
     func stopp() {
+        if titel != nil { Self.protokoll.notice("Vorlesen beendet bei Satz \(self.stelle + 1)") }
         lauf += 1
         arbeit?.cancel()
         spieler.stop()
@@ -247,6 +248,7 @@ final class Hoerer: NSObject, AVSpeechSynthesizerDelegate {
 
     private func gespielt(_ n: Int, _ l: Int) {
         guard l == lauf else { return }
+        Self.protokoll.notice("Satz \(n + 1) von \(self.stuecke.count) gesprochen")
         offen -= 1
         if n + 1 < stuecke.count { stelle = n + 1; melde() } else { stopp() }
     }
