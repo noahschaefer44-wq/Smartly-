@@ -246,6 +246,7 @@ public final class Archiv: Sendable {
     public typealias Entpacker = @Sendable (Data) -> Data?
 
     public let koepfe: [Seitenkopf]
+    private let nachTitel: [String: Int]
     public let rubriken: [Rubrik]
     public let ranglisten: [Rangliste]
     public let stand: String
@@ -280,6 +281,7 @@ public final class Archiv: Sendable {
         texte = try Data(contentsOf: ordner.appendingPathComponent("texte.bin"), options: .mappedIfSafe)
         bilder = try (0..<bei.pakete).map { try Data(contentsOf: ordner.appendingPathComponent("bilder-\($0).bin"), options: .mappedIfSafe) }
         koepfe = try Self.register(Data(contentsOf: ordner.appendingPathComponent("register.tsv")))
+        nachTitel = Dictionary(koepfe.map { ($0.titel, $0.nr) }) { a, _ in a }
 
         var r = [[Int]](repeating: [], count: rubriken.count), j: [Int: [Int]] = [:], l: [String: [Int]] = [:]
         for k in koepfe {
@@ -426,6 +428,11 @@ public final class Archiv: Sendable {
 }
 
 extension Archiv {
+    public func kopf(titel: String) -> Seitenkopf? { nachTitel[titel].map { koepfe[$0] } }
+    /// Ausführliche eigene Seiten eines Bereichs, die bekanntesten zuerst
+    public func topseiten(in bereich: String, _ i: Inhalte) -> [Seitenkopf] {
+        i.top.filter(\.value.ausfuehrlich).keys.compactMap(kopf(titel:)).filter { self.bereich(von: $0.nr) == bereich }.sorted { ($0.rang, $1.titel) > ($1.rang, $0.titel) }
+    }
     /// Übersichtsseiten wie „VW Golf“ haben oft keine Maße, ihre Generationen schon.
     public func genauer(als nr: Int) -> [Seitenkopf] {
         guard koepfe.indices.contains(nr) else { return [] }

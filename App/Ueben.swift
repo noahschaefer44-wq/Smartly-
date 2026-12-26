@@ -15,6 +15,10 @@ struct UebenAnsicht: View {
                     Divider()
                     NavigationLink(value: Ziel.sprungspiel) { Zeile(titel: "Sprungspiel", unten: "Von einem Thema zum anderen, mit möglichst wenigen Denksprüngen", slimely: "weltall") }
                     Divider()
+                    NavigationLink(value: Ziel.schach) { Zeile(titel: "Schach gegen Slimely", unten: "Drei Stufen, mit Zugvorschlag und Zurücknehmen", slimely: "s03") }
+                    Divider()
+                    NavigationLink(value: Ziel.modelle) { Zeile(titel: "Zum Drehen", unten: "Autos, Flugzeuge, Panzer, Herz und mehr in 3D", slimely: "s01") }
+                    Divider()
                     NavigationLink(value: Ziel.partien) { Zeile(titel: "Schach nachspielen", unten: "Eröffnungen und die Opernpartie", slimely: "s03") }
                     Divider()
                     NavigationLink(value: Ziel.katalog("strategien")) { Zeile(titel: "Strategien", unten: "Catan, Monopoly, Schach, Debatte und mehr", slimely: "s03") }

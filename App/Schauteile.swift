@@ -187,8 +187,15 @@ struct AutoAnsicht: View {
             .realityViewCameraControls(.orbit)
             .id(nr)
             .frame(height: 280)
+            .background(namen[nr].hasPrefix("m") ? Farbe.flaeche : .white, in: .rect(cornerRadius: 20))
             .accessibilityLabel("Drehbares 3D-Modell: \(inhalte.modelle[namen[nr]]?.titel ?? namen[nr])")
-            Text(inhalte.modelle[namen[nr]]?.titel ?? namen[nr]).font(.saira(.subheadline, fett: true))
+            if namen.count > 1 || !namen[nr].hasPrefix("m") { Text(inhalte.modelle[namen[nr]]?.titel ?? namen[nr]).font(.saira(.subheadline, fett: true)) }
+            if !(inhalte.modelle[namen[nr]]?.lack ?? []).isEmpty { farbwahl }
+        }
+        .onChange(of: lack) { auto.lackiere(lack.map { Self.lacke[$0].farbe }) }
+    }
+
+    private var farbwahl: some View {
             HStack(spacing: 4) {
                 Button("Original") { lack = nil }.font(.saira(.footnote, fett: lack == nil)).frame(minHeight: 44)
                 ForEach(Self.lacke.indices, id: \.self) { i in
@@ -200,8 +207,6 @@ struct AutoAnsicht: View {
                     .accessibilityLabel(Self.lacke[i].name).accessibilityAddTraits(lack == i ? .isSelected : [])
                 }
             }
-        }
-        .onChange(of: lack) { auto.lackiere(lack.map { Self.lacke[$0].farbe }) }
     }
 }
 
@@ -213,7 +218,10 @@ final class AutoModell {
     func laden(_ name: String, teile: [String]) async -> Entity? {
         let start = Date()
         let e: Entity
-        do { e = try await Entity(named: name, in: .main) } catch { Self.protokoll.error("\(name) lädt nicht: \(error)"); return nil }
+        do {
+            // Große Modelle liegen beim Archiv, die ersten vier direkt in der App.
+            if let url = Bundle.main.url(forResource: "Wissen/" + name, withExtension: "usdz") { e = try await Entity(contentsOf: url) } else { e = try await Entity(named: name, in: .main) }
+        } catch { Self.protokoll.error("\(name) lädt nicht: \(error)"); return nil }
         Self.protokoll.notice("\(name) geladen in \(Date().timeIntervalSince(start), format: .fixed(precision: 1)) s")
         flaechen = []
         for t in teile { if let x = e.findEntity(named: t) { sammle(x) } }

@@ -52,7 +52,7 @@
   "id": "man-muss-zwei-bis-drei-liter-wasser-extr",
   "aussage": "Man muss zwei bis drei Liter Wasser extra am Tag trinken",
   "wahr": false,
-  "erklaerung": "Etwa ein Drittel des Wassers steckt im Essen. Für Gesunde reicht als Regel der Durst, bei Hitze und Sport mehr.",
+  "erklaerung": "Für Erwachsene reichen meist etwa 1,5 Liter Getränke, bei Hitze und Sport mehr. Nur Ältere spüren Durst oft zu schwach.",
   "bereich": "koerper"
  },
  {
@@ -71,9 +71,9 @@
  },
  {
   "id": "frauen-haben-mehr-testosteron-als-oestra",
-  "aussage": "Frauen haben mehr Testosteron als Östradiol im Blut",
+  "aussage": "Frauen haben ähnlich viel Testosteron wie Östradiol im Blut",
   "wahr": true,
-  "erklaerung": "Mengenmäßig stimmt das vor den Wechseljahren an den meisten Tagen. Östradiol wirkt nur in viel kleineren Mengen.",
+  "erklaerung": "Vor den Wechseljahren liegt je nach Zyklustag mal das eine, mal das andere vorn. Östradiol wirkt nur in viel kleineren Mengen.",
   "bereich": "koerper"
  },
  {
@@ -106,7 +106,7 @@
  },
  {
   "id": "knoechelknacken-fuehrt-zu-arthrose",
-  "aussage": "Knöchelknacken führt zu Arthrose",
+  "aussage": "Fingerknacken führt zu Arthrose",
   "wahr": false,
   "erklaerung": "Es knackt eine Gasblase in der Gelenkflüssigkeit. Der Arzt Donald Unger knackte 60 Jahre nur links und fand keinen Unterschied.",
   "bereich": "koerper"
@@ -183,9 +183,9 @@
  },
  {
   "id": "auf-der-venus-dauert-ein-tag-laenger-als",
-  "aussage": "Auf der Venus dauert ein Tag länger als ein Jahr",
+  "aussage": "Die Venus braucht für eine Drehung um sich selbst länger als für einen Umlauf um die Sonne",
   "wahr": true,
-  "erklaerung": "Sie dreht sich in 243 Erdtagen einmal um sich, braucht für die Sonne aber nur 225.",
+  "erklaerung": "Eine Drehung dauert 243 Erdtage, ein Umlauf nur 225. Von Mittag zu Mittag sind es aber nur 117.",
   "bereich": "natur"
  },
  {
@@ -206,7 +206,7 @@
   "id": "ein-blitz-schlaegt-nie-zweimal-am-selben",
   "aussage": "Ein Blitz schlägt nie zweimal am selben Ort ein",
   "wahr": false,
-  "erklaerung": "Das Empire State Building trifft es etwa 20-mal im Jahr.",
+  "erklaerung": "Das Empire State Building trifft es etwa 25-mal im Jahr.",
   "bereich": "natur"
  },
  {
@@ -241,7 +241,7 @@
   "id": "marie-antoinette-sagte-dann-sollen-sie-k",
   "aussage": "Marie Antoinette sagte: Dann sollen sie Kuchen essen",
   "wahr": false,
-  "erklaerung": "Der Satz stand schon in einem Buch von Rousseau, da war sie noch ein Kind in Wien.",
+  "erklaerung": "Rousseau schrieb den Satz schon um 1766 einer „großen Prinzessin“ zu, da war sie noch ein Kind in Wien.",
   "bereich": "geschichte"
  },
  {
@@ -262,7 +262,7 @@
   "id": "die-pyramiden-wurden-von-sklaven-gebaut",
   "aussage": "Die Pyramiden wurden von Sklaven gebaut",
   "wahr": false,
-  "erklaerung": "Funde von Gräbern und Lohnlisten sprechen für bezahlte und gut versorgte Arbeiter, dazu Bauern im Pflichtdienst.",
+  "erklaerung": "Funde von Gräbern und Versorgungslisten sprechen für gut verpflegte Arbeiter und Fachleute, dazu wohl Bauern im Pflichtdienst.",
   "bereich": "geschichte"
  },
  {
@@ -316,16 +316,16 @@
  },
  {
   "id": "ein-samuraischwert-ist-aus-gefaltetem-st",
-  "aussage": "Ein Samuraischwert ist aus gefaltetem Stahl, weil der Rohstoff schlecht war",
+  "aussage": "Samuraischwerter wurden gefaltet, um ungleichmäßigen Stahl zu verbessern",
   "wahr": true,
-  "erklaerung": "Falten verteilte Verunreinigungen im japanischen Eisensand. Ab einer gewissen Zahl macht mehr Falten den Stahl nicht besser.",
+  "erklaerung": "Der Stahl aus dem Ofen enthielt Schlacke und war ungleichmäßig. Ab einer gewissen Zahl macht mehr Falten ihn nicht besser.",
   "bereich": "waffen"
  },
  {
   "id": "ein-schalldaempfer-macht-eine-pistole-la",
   "aussage": "Ein Schalldämpfer macht eine Pistole lautlos",
   "wahr": false,
-  "erklaerung": "Er senkt den Knall um etwa 20 bis 35 Dezibel. Das schont die Ohren, ist aber oft noch laut wie eine Kreissäge.",
+  "erklaerung": "Er senkt den Knall um etwa 20 bis 30 Dezibel. Das schont die Ohren, ist aber oft noch lauter als eine Kreissäge.",
   "bereich": "waffen"
  },
  {
@@ -402,14 +402,14 @@
   "id": "elektroautos-brennen-haeufiger-als-benzi",
   "aussage": "Elektroautos brennen häufiger als Benziner",
   "wahr": false,
-  "erklaerung": "Zahlen aus Norwegen und Schweden zeigen das Gegenteil. Brennt ein Akku, ist er aber schwerer zu löschen.",
+  "erklaerung": "Zahlen aus Norwegen und Schweden zeigen das Gegenteil. Die E-Autos sind dort aber meist jünger. Ein brennender Akku ist schwerer zu löschen.",
   "bereich": "autos"
  },
  {
   "id": "mercedes-ist-nach-einem-maedchen-benannt",
   "aussage": "Mercedes ist nach einem Mädchen benannt",
   "wahr": true,
-  "erklaerung": "Mercédès Jellinek, die Tochter des Händlers Emil Jellinek, der ab 1900 Rennwagen bei Daimler bestellte.",
+  "erklaerung": "Mercédès Jellinek, Tochter des Händlers Emil Jellinek, der 1900 bei Daimler gleich 36 Wagen bestellte.",
   "bereich": "autos"
  },
  {
@@ -430,7 +430,7 @@
   "id": "unser-geld-ist-durch-gold-gedeckt",
   "aussage": "Unser Geld ist durch Gold gedeckt",
   "wahr": false,
-  "erklaerung": "Seit 1971 nicht mehr. Es hat Wert, weil der Staat es annimmt und alle darauf vertrauen.",
+  "erklaerung": "Der Euro war es nie, die D-Mark bis 1971 nur über den Dollar. Geld hat Wert, weil der Staat es annimmt und alle darauf vertrauen.",
   "bereich": "geld"
  },
  {
@@ -451,7 +451,7 @@
   "id": "die-meisten-profi-fonds-schlagen-den-mar",
   "aussage": "Die meisten Profi-Fonds schlagen den Markt auf lange Sicht nicht",
   "wahr": true,
-  "erklaerung": "Über 15 Jahre bleiben je nach Markt rund 80 bis 90 Prozent hinter ihrem Index.",
+  "erklaerung": "In den USA blieben über 15 Jahre je nach Fondsart rund 85 bis 95 Prozent hinter ihrem Index.",
   "bereich": "geld"
  },
  {
@@ -462,31 +462,24 @@
   "bereich": "technik"
  },
  {
-  "id": "heisses-wasser-kann-unter-umstaenden-sch",
-  "aussage": "Heißes Wasser kann unter Umständen schneller gefrieren als kaltes",
-  "wahr": true,
-  "erklaerung": "Mpemba-Effekt, nach einem Schüler aus Tansania. Er tritt nicht immer auf, und warum genau, ist umstritten.",
-  "bereich": "technik"
- },
- {
   "id": "die-linke-gehirnhaelfte-ist-logisch-die",
   "aussage": "Die linke Gehirnhälfte ist logisch, die rechte kreativ",
   "wahr": false,
   "erklaerung": "Einige Aufgaben wie Sprache sitzen eher auf einer Seite. Für alles Komplexe arbeiten beide zusammen.",
-  "bereich": "technik"
+  "bereich": "psychologie"
  },
  {
   "id": "handystrahlung-verursacht-nachweislich-h",
   "aussage": "Handystrahlung verursacht nachweislich Hirntumoren",
   "wahr": false,
-  "erklaerung": "Große Studien finden keinen Anstieg, auch nicht trotz Milliarden Handys. Die WHO-Krebsagentur stufte sie 2011 als „möglicherweise“ ein, in dieselbe Gruppe wie eingelegtes Gemüse.",
+  "erklaerung": "Große Studien finden keinen Anstieg, trotz Milliarden Handys. Die WHO-Krebsagentur stufte sie 2011 als „möglicherweise krebserregend“ ein, in dieselbe Gruppe wie asiatisch eingelegtes Gemüse.",
   "bereich": "technik"
  },
  {
   "id": "das-erste-computerproblem-mit-einem-bug",
-  "aussage": "Das erste Computerproblem mit einem „Bug“ war eine echte Motte",
+  "aussage": "1947 war ein „Bug“ im Computer eine echte Motte",
   "wahr": true,
-  "erklaerung": "1947 klebten Techniker sie in Harvard ins Logbuch. Das Wort für Fehler gab es aber schon vorher.",
+  "erklaerung": "Techniker klebten sie in Harvard ins Logbuch. Das Wort für Fehler gab es aber schon vorher.",
   "bereich": "technik"
  },
  {
@@ -498,7 +491,7 @@
  },
  {
   "id": "in-atomkraftwerken-macht-am-ende-eine-da",
-  "aussage": "In Atomkraftwerken macht am Ende eine Dampfturbine den Strom",
+  "aussage": "In Atomkraftwerken treibt am Ende eine Dampfturbine den Generator an",
   "wahr": true,
   "erklaerung": "Die Kernspaltung kocht nur Wasser. Der Rest funktioniert wie im Kohlekraftwerk.",
   "bereich": "technik"
@@ -533,9 +526,9 @@
  },
  {
   "id": "polizisten-muessen-sich-als-polizisten-z",
-  "aussage": "Polizisten müssen sich als Polizisten zu erkennen geben, wenn man fragt",
+  "aussage": "Verdeckte Ermittler müssen zugeben, dass sie Polizisten sind, wenn man fragt",
   "wahr": false,
-  "erklaerung": "Verdeckte Ermittler dürfen lügen. Das kommt aus Filmen.",
+  "erklaerung": "Sie dürfen lügen, das Gegenteil kommt aus Filmen. Bei Kontrollen müssen Polizisten sich etwa in Bayern auf Verlangen ausweisen.",
   "bereich": "deutschland"
  },
  {
@@ -556,14 +549,14 @@
   "id": "man-muss-24-stunden-warten-bis-man-jeman",
   "aussage": "Man muss 24 Stunden warten, bis man jemanden als vermisst melden kann",
   "wahr": false,
-  "erklaerung": "Bei Kindern oder Gefahr sofort. Eine Wartezeit gibt es nicht.",
+  "erklaerung": "Eine Wartezeit gibt es nicht. Bei Erwachsenen braucht es Anzeichen für Gefahr, bei Kindern nicht.",
   "bereich": "krimi"
  },
  {
   "id": "fingerabdruecke-wurden-schon-vor-dna-tes",
-  "aussage": "Fingerabdrücke wurden schon vor DNA-Tests falsch zugeordnet und brachten Unschuldige in Haft",
+  "aussage": "Falsch zugeordnete Fingerabdrücke brachten schon Unschuldige in Haft",
   "wahr": true,
-  "erklaerung": "2004 hielt das FBI den Anwalt Brandon Mayfield für den Täter von Madrid. Der Abdruck gehörte jemand anderem.",
+  "erklaerung": "2004 hielt das FBI den Anwalt Brandon Mayfield für einen Täter von Madrid, zwei Wochen lang. Der Abdruck gehörte jemand anderem.",
   "bereich": "krimi"
  },
  {
@@ -612,7 +605,7 @@
   "id": "man-kann-menschen-erinnerungen-einpflanz",
   "aussage": "Man kann Menschen Erinnerungen einpflanzen",
   "wahr": true,
-  "erklaerung": "Elizabeth Loftus brachte ein Viertel ihrer Testpersonen dazu, sich an ein Verlorengehen im Kaufhaus zu erinnern, das es nie gab.",
+  "erklaerung": "Elizabeth Loftus ließ 1995 ein Viertel von 24 Testpersonen an ein erfundenes Verlorengehen im Kaufhaus glauben. Wie leicht das geht, ist umstritten.",
   "bereich": "psychologie"
  },
  {
@@ -673,9 +666,9 @@
  },
  {
   "id": "frankenstein-ist-der-name-des-doktors-ni",
-  "aussage": "Frankenstein ist der Name des Doktors, nicht des Monsters",
+  "aussage": "Frankenstein ist der Name des Erschaffers, nicht des Monsters",
   "wahr": true,
-  "erklaerung": "Das Wesen hat bei Mary Shelley keinen Namen. Sie begann den Roman mit 18.",
+  "erklaerung": "Victor Frankenstein ist Student, sein Wesen hat keinen Namen. Mary Shelley begann den Roman mit 18.",
   "bereich": "kunst"
  },
  {
@@ -701,23 +694,23 @@
  },
  {
   "id": "bier-auf-wein-das-lass-sein",
-  "aussage": "Bier auf Wein, das lass sein",
+  "aussage": "Bier auf Wein gibt einen schlimmeren Kater als Wein auf Bier",
   "wahr": false,
-  "erklaerung": "Forscher in Witten ließen 2019 beide Reihenfolgen trinken. Der Kater hing nur davon ab, wie viel.",
+  "erklaerung": "Forscher in Witten ließen 2019 beide Reihenfolgen trinken: gleicher Kater. Es zählte eher, wie betrunken man sich fühlte.",
   "bereich": "genuss"
  },
  {
   "id": "honig-wird-praktisch-nicht-schlecht",
   "aussage": "Honig wird praktisch nicht schlecht",
   "wahr": true,
-  "erklaerung": "Zu wenig Wasser und zu viel Säure für Bakterien. In ägyptischen Gräbern fand man jahrtausendealten.",
+  "erklaerung": "Zu wenig Wasser und zu viel Säure für Bakterien. Essbarer Honig aus Pharaonengräbern ist aber nicht belegt. Nichts für Babys.",
   "bereich": "genuss"
  },
  {
   "id": "je-schaerfer-eine-chili-desto-schaerfer",
-  "aussage": "Je schärfer eine Chili, desto schärfer sind die Kerne",
+  "aussage": "Das Schärfste an der Chili sind die Kerne",
   "wahr": false,
-  "erklaerung": "Die Schärfe sitzt in den weißen Häutchen, an denen die Kerne hängen.",
+  "erklaerung": "Die Schärfe entsteht in den hellen Häutchen, an denen die Kerne hängen.",
   "bereich": "genuss"
  },
  {
@@ -759,7 +752,7 @@
   "id": "eskimos-haben-hundert-woerter-fuer-schne",
   "aussage": "Eskimos haben hundert Wörter für Schnee",
   "wahr": false,
-  "erklaerung": "Es sind wenige Wortstämme, an die beliebig viel angehängt werden kann. So kommt Deutsch auch auf Neuschnee, Pulverschnee und Schneematsch.",
+  "erklaerung": "Je nach Sprache zählten Forscher rund 40 bis 50. Vieles sind Zusammensetzungen, wie bei uns Neuschnee, Pulverschnee und Schneematsch.",
   "bereich": "sprache"
  },
  {
@@ -780,7 +773,7 @@
   "id": "bei-erfrierungen-soll-man-mit-schnee-ein",
   "aussage": "Bei Erfrierungen soll man mit Schnee einreiben",
   "wahr": false,
-  "erklaerung": "Das zerstört noch mehr Gewebe. Langsam in warmem Wasser auftauen, aber nur, wenn es nicht wieder einfrieren kann.",
+  "erklaerung": "Das zerstört noch mehr Gewebe. Zügig in 37 bis 39 Grad warmem Wasser auftauen, aber nur, wenn es nicht wieder einfrieren kann.",
   "bereich": "ueberleben"
  },
  {
@@ -883,9 +876,9 @@
  },
  {
   "id": "mit-einer-ungueltigen-stimme-protestiert",
-  "aussage": "Mit einer ungültigen Stimme protestiert man wirksam",
+  "aussage": "Eine ungültige Stimme kostet die Parteien Sitze",
   "wahr": false,
-  "erklaerung": "Sie zählt zur Wahlbeteiligung, verändert aber keine Sitze. Den Parteien nützt oder schadet sie nicht direkt.",
+  "erklaerung": "Sie zählt zur Wahlbeteiligung, aber nicht bei der Verteilung der Sitze. Dort zählen nur gültige Stimmen.",
   "bereich": "politik"
  },
  {

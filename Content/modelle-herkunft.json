@@ -9,7 +9,8 @@
    "Object_11",
    "Object_12",
    "Object_13"
-  ]
+  ],
+  "seite": "Mercedes-Benz Baureihe 123"
  },
  "W176": {
   "titel": "Mercedes-AMG A 45 (W176)",
@@ -30,6 +31,637 @@
   "lack": [
    "defaultMaterial_5",
    "defaultMaterial_6"
-  ]
+  ],
+  "seite": "Mercedes-Benz Baureihe 177"
+ },
+ "m00": {
+  "titel": "1976 Volkswagen Golf GTI Mk1",
+  "seite": "VW Golf I",
+  "urheber": "Ddiaz Design",
+  "lizenz": "CC Attribution-NonCommercial-ShareAlike",
+  "quelle": "https://sketchfab.com/3d-models/1fc46cb37bd748e3bb9355fcedaf3817",
+  "lack": [
+   "v_Chassis7_Mesh_M_CarPaint_Max_v_M_CarPaint_Max1_0",
+   "v_DoorL4_Mesh_002_M_CarPaint_Max_v_M_CarPaint_Max1_0",
+   "v_DoorR4_Mesh_004_M_CarPaint_Max_v_M_CarPaint_Max1_0",
+   "v_Interior5_Mesh_007_M_CarPaint_Max_v_M_CarPaint_Max1_0",
+   "v_Boot6_Mesh_009_M_CarPaint_Max_001_v_M_CarPaint_Max1_0",
+   "v_BumperChassisF6_Mesh_010_M_CarPaint_Max_002_v_M_CarPaint_Max1_0",
+   "v_BumperChassisR6_Mesh_011_M_LightGlass_Clear_Low3_v_M_CarPaint_Max1_0",
+   "v_FenderFL6_Mesh_015_M_CarPaint_Trim_PlasticSmoothBlack_Max1_v_M_CarPaint_Max1_0",
+   "v_FenderFR6_Mesh_016_M_CarPaint_Trim_PlasticSmoothBlack_Max_002_v_M_CarPaint_Max1_0",
+   "v_FendersR6_Mesh_019_M_CarPaint_Trim_PlasticSmoothBlack_Max_003_v_M_CarPaint_Max1_0",
+   "v_Hood6_Mesh_023_M_CarPaint_Max_007_v_M_CarPaint_Max1_0",
+   "v_Roof6_Mesh_028_M_CarPaint_Max_008_v_M_CarPaint_Max1_0",
+   "v_Skirts6_Mesh_029_M_CarPaint_Max_009_v_M_CarPaint_Max1_0"
+  ],
+  "geaendert": "Texturen verkleinert"
+ },
+ "m01": {
+  "titel": "68 VW Beetle Bumblebee Skin GMOD",
+  "seite": "VW Käfer",
+  "urheber": "Pipogame",
+  "lizenz": "CC Attribution",
+  "quelle": "https://sketchfab.com/3d-models/c0755aa173044afbaf2998ba389d4461",
+  "lack": [],
+  "geaendert": "Texturen verkleinert"
+ },
+ "m02": {
+  "titel": "VW T1",
+  "seite": "VW T1",
+  "urheber": "joop.hermans",
+  "lizenz": "CC Attribution",
+  "quelle": "https://sketchfab.com/3d-models/ca63758a97804d81bdcb5e15cb369b77",
+  "lack": [],
+  "geaendert": "Texturen verkleinert"
+ },
+ "m03": {
+  "titel": "Porsche 911 (930) Turbo 1975",
+  "seite": "Porsche 930",
+  "urheber": "Lexyc16",
+  "lizenz": "CC Attribution",
+  "quelle": "https://sketchfab.com/3d-models/de1ffd344c41481892511f7fd332c136",
+  "lack": [],
+  "geaendert": "Texturen verkleinert"
+ },
+ "m05": {
+  "titel": "2015 Porsche 918 Spyder",
+  "seite": "Porsche 918",
+  "urheber": "Ddiaz Design",
+  "lizenz": "CC Attribution-NonCommercial-ShareAlike",
+  "quelle": "https://sketchfab.com/3d-models/f6d03ef13bf243c8b632ca7bacd8c0f3",
+  "lack": [
+   "p_Kit1_Paint_Geo_lodA_Kit1_Paint_Geo_lodA_Porsche_918SpyderRewardRecycled_2015Paint_Material_p_Porsche_918SpyderRewardRecycled_2015Paint_Material1_0"
+  ],
+  "geaendert": "Texturen verkleinert"
+ },
+ "m06": {
+  "titel": "Porsche Carrera GT Concept 2000 Replica",
+  "seite": "Porsche Carrera GT",
+  "urheber": "ᗩᒪE᙭. Kᗩ.🚗",
+  "lizenz": "CC Attribution-NonCommercial",
+  "quelle": "https://sketchfab.com/3d-models/a4ee4d4177794a93b29382fce4010d52",
+  "lack": [],
+  "geaendert": "Texturen verkleinert"
+ },
+ "m07": {
+  "titel": "1990 BMW E30 M3 Sport Evolution",
+  "seite": "BMW E30 (M3)",
+  "urheber": "Ddiaz Design",
+  "lizenz": "CC Attribution-NonCommercial-ShareAlike",
+  "quelle": "https://sketchfab.com/3d-models/ab2574c2d1414062bedc6a5457443757",
+  "lack": [],
+  "geaendert": "Texturen verkleinert"
+ },
+ "m08": {
+  "titel": "[FREE] BMW M3 E30",
+  "seite": "BMW E30",
+  "urheber": "Martin Trafas",
+  "lizenz": "CC Attribution",
+  "quelle": "https://sketchfab.com/3d-models/ac3c7013434e403e8faff87948caf422",
+  "lack": [
+   "Object_0"
+  ],
+  "geaendert": "Texturen verkleinert"
+ },
+ "m09": {
+  "titel": "BMW M3 E46",
+  "seite": "BMW E46",
+  "urheber": "Lexyc16",
+  "lizenz": "CC Attribution-NonCommercial",
+  "quelle": "https://sketchfab.com/3d-models/a067132c75f5456daa4f60c4001337d7",
+  "lack": [
+   "Object_20"
+  ],
+  "geaendert": "Texturen verkleinert"
+ },
+ "m10": {
+  "titel": "BMW I8",
+  "seite": "BMW i8",
+  "urheber": "iSteven",
+  "lizenz": "CC Attribution-NonCommercial",
+  "quelle": "https://sketchfab.com/3d-models/4b143b95aec045bf8912d99662f8d580",
+  "lack": [
+   "mesh_001_paint_0"
+  ],
+  "geaendert": "Texturen verkleinert"
+ },
+ "m11": {
+  "titel": "1981 BMW M1",
+  "seite": "BMW M1",
+  "urheber": "OUTPISTON",
+  "lizenz": "CC Attribution-NonCommercial-ShareAlike",
+  "quelle": "https://sketchfab.com/3d-models/b9fd013a8fb446b6bef84f6861ce9bbd",
+  "lack": [],
+  "geaendert": "Texturen verkleinert"
+ },
+ "m12": {
+  "titel": "2021 Audi R8 Green Hell Edition",
+  "seite": "Audi R8",
+  "urheber": "Ddiaz Design",
+  "lizenz": "CC Attribution-NonCommercial-ShareAlike",
+  "quelle": "https://sketchfab.com/3d-models/8ab3e0f5f18b46508fd9caefbf0f9b33",
+  "lack": [
+   "r_Paint_Geo_lodA_Paint_Geo_lodA_Audi_R8V10GreenHell_2020Paint_Material_r_Audi_R8V10GreenHell_2020Paint_Material1_0"
+  ],
+  "geaendert": "Texturen verkleinert"
+ },
+ "m13": {
+  "titel": "1982 Audi Quattro B2",
+  "seite": "Audi quattro",
+  "urheber": "OUTPISTON",
+  "lizenz": "CC Attribution-NonCommercial-ShareAlike",
+  "quelle": "https://sketchfab.com/3d-models/a6eff52559b04aeaa99a6305a0ef8029",
+  "lack": [],
+  "geaendert": "Texturen verkleinert"
+ },
+ "m14": {
+  "titel": "Mercedes 300SL Gullwing (no interior)",
+  "seite": "Mercedes-Benz W 198",
+  "urheber": "Thomas Kole",
+  "lizenz": "CC Attribution",
+  "quelle": "https://sketchfab.com/3d-models/2f830dc8508340f8bd167f3153684b08",
+  "lack": [],
+  "geaendert": "Texturen verkleinert"
+ },
+ "m15": {
+  "titel": "2020 Mercedes-Benz G-Class AMG G 63",
+  "seite": "Mercedes-Benz G-Klasse",
+  "urheber": "Ddiaz Design",
+  "lizenz": "CC Attribution-NonCommercial-ShareAlike",
+  "quelle": "https://sketchfab.com/3d-models/64db1862be754722bbf4f23695bf06a5",
+  "lack": [
+   "M_Paint_Geo_lodA_Paint_Geo_lodA_MercedesAMG_G63SUVRewardRecycled_2020Paint_Material_M_MercedesAMG_G63SUVRewardRecycled_2020Paint_Material1_0"
+  ],
+  "geaendert": "Texturen verkleinert"
+ },
+ "m16": {
+  "titel": "2010 Mercedes SLS AMG",
+  "seite": "Mercedes-Benz SLS AMG",
+  "urheber": "Dave Love SketchFab",
+  "lizenz": "CC Attribution",
+  "quelle": "https://sketchfab.com/3d-models/fa3fd5eeea674f37bb03283f2c53d563",
+  "lack": [
+   "Object_7"
+  ],
+  "geaendert": "Texturen verkleinert"
+ },
+ "m17": {
+  "titel": "1987 Ferrari F40",
+  "seite": "Ferrari F40",
+  "urheber": "Ddiaz Design",
+  "lizenz": "CC Attribution",
+  "quelle": "https://sketchfab.com/3d-models/80b0cdeb364b4223a006f3be12f16dc4",
+  "lack": [
+   "F_Kit0_Paint_Geo_lodA_Kit0_Paint_Geo_lodA_Ferrari_F40RewardRecycled_1987Paint_Material_F_Ferrari_F40RewardRecycled_1987Paint_Material1_0"
+  ],
+  "geaendert": "Texturen verkleinert"
+ },
+ "m18": {
+  "titel": "Lamborghini Aventador LP750-4 SV",
+  "seite": "Lamborghini Aventador",
+  "urheber": "Hari Prasath R",
+  "lizenz": "CC Attribution",
+  "quelle": "https://sketchfab.com/3d-models/fec3fec276d240f6b8a660e2a7874435",
+  "lack": [],
+  "geaendert": "Texturen verkleinert"
+ },
+ "m19": {
+  "titel": "1989 Lamborghini Countach 25th Anniversary",
+  "seite": "Lamborghini Countach",
+  "urheber": "Ddiaz Design",
+  "lizenz": "CC Attribution",
+  "quelle": "https://sketchfab.com/3d-models/75acd9a580574e128c0886d2bc5a2b21",
+  "lack": [
+   "c_Chassis6_Mesh_M_CarPaint_Max_c_M_CarPaint_Max_008_0",
+   "c_Interior5_Mesh_004_M_Interior_Max1_c_M_CarPaint_Max_008_0",
+   "c_AnimatedHeadLightL5_Mesh_006_M_LGlass_InnerClear_Low_007_c_M_CarPaint_Max_008_0",
+   "c_AnimatedHeadLightR5_Mesh_007_M_LGlass_InnerClear_Low_008_c_M_CarPaint_Max_008_0",
+   "c_Boot6_Mesh_008_M_Engine_Max_002_c_M_CarPaint_Max_008_0",
+   "c_BumperF6_Mesh_011_M_CarPaint_Max_004_c_M_CarPaint_Max_008_0",
+   "c_BumperR6_Mesh_012_M_Opaque_PlasticRoughBlack_Max_013_c_M_CarPaint_Max_008_0",
+   "c_DoorL6_Mesh_013_M_Opaque_PlasticRoughBlack_Max_009_c_M_CarPaint_Max_008_0",
+   "c_DoorR6_Mesh_014_M_Opaque_PlasticRoughBlack_Max_010_c_M_CarPaint_Max_008_0",
+   "c_FenderFL6_Mesh_016_M_CarPaint_Max_008_c_M_CarPaint_Max_008_0",
+   "c_FenderFR6_Mesh_017_M_CarPaint_Max_009_c_M_CarPaint_Max_008_0",
+   "c_FendersR6_Mesh_020_M_Opaque_AluminumBlackRough_Max_009_c_M_CarPaint_Max_008_0",
+   "c_Hood6_Mesh_021_M_CarPaint_Max_011_c_M_CarPaint_Max_008_0",
+   "c_MirrorBaseL6_Mesh_022_M_CarPaint_Max_012_c_M_CarPaint_Max_008_0",
+   "c_MirrorBaseR6_Mesh_023_M_CarPaint_Max_013_c_M_CarPaint_Max_008_0",
+   "c_MirrorL1_Mesh_024_M_Opaque_PlasticRoughBlack_Max_013_c_M_CarPaint_Max_008_0",
+   "c_MirrorR1_Mesh_025_M_Opaque_PlasticRoughBlack_Max_014_c_M_CarPaint_Max_008_0",
+   "c_Skirts6_Mesh_026_M_GrilleA_Max_004_c_M_CarPaint_Max_008_0",
+   "c_Spoiler6_Mesh_027_M_Opaque_PlasticRoughBlack_Max_018_c_M_CarPaint_Max_008_0",
+   "c_TailLightL6_Mesh_030_M_Badge_Max_013_c_M_CarPaint_Max_008_0",
+   "c_TailLightR6_Mesh_031_M_LBucket_Max_015_c_M_CarPaint_Max_008_0"
+  ],
+  "geaendert": "Texturen verkleinert"
+ },
+ "m20": {
+  "titel": "2022 Bugatti Chiron Super Sport",
+  "seite": "Bugatti Chiron",
+  "urheber": "Ddiaz Design",
+  "lizenz": "CC Attribution-NonCommercial-ShareAlike",
+  "quelle": "https://sketchfab.com/3d-models/6a7520f6853f433eb200ed10fef96f94",
+  "lack": [
+   "cs_Kit1_Paint_Geo_lodA_Kit1_Paint_Geo_lodA_Bugatti_ChironSuperSport_2022Paint_Material_cs_Bugatti_ChironSuperSport_2022Paint_Material1_0"
+  ],
+  "geaendert": "Texturen verkleinert"
+ },
+ "m21": {
+  "titel": "2021 Koenigsegg Jesko Absolut",
+  "seite": "Koenigsegg Jesko",
+  "urheber": "Ddiaz Design",
+  "lizenz": "CC Attribution",
+  "quelle": "https://sketchfab.com/3d-models/f93822254a23482e9113df079b6d6475",
+  "lack": [
+   "body_Kit2_Paint_Geo_lodABody_lodA_Koenigsegg_JeskoAbsolut_2021Paint_Material_0"
+  ],
+  "geaendert": "Texturen verkleinert"
+ },
+ "m22": {
+  "titel": "McLaren F1",
+  "seite": "McLaren F1",
+  "urheber": "ᗩᒪE᙭. Kᗩ.🚗",
+  "lizenz": "CC Attribution-NonCommercial",
+  "quelle": "https://sketchfab.com/3d-models/d96ebc208df54311964cad24f83e1656",
+  "lack": [],
+  "geaendert": "Texturen verkleinert"
+ },
+ "m23": {
+  "titel": "1969 Ford Mustang Mach-1 428 Cobra Jet",
+  "seite": "Ford Mustang",
+  "urheber": "Ddiaz Design",
+  "lizenz": "CC Attribution-NonCommercial-ShareAlike",
+  "quelle": "https://sketchfab.com/3d-models/679cdf81b9854759860b0afe9d1e4012",
+  "lack": [],
+  "geaendert": "Texturen verkleinert"
+ },
+ "m24": {
+  "titel": "Ford Model T v2 Downloadable",
+  "seite": "Ford Modell T",
+  "urheber": "Libau Media",
+  "lizenz": "CC Attribution",
+  "quelle": "https://sketchfab.com/3d-models/028ff3c03a284216801eb05623c5b2a3",
+  "lack": [],
+  "geaendert": "Texturen verkleinert"
+ },
+ "m25": {
+  "titel": "Toyota Supra (A80) 1993",
+  "seite": "Toyota Supra",
+  "urheber": "Lexyc16",
+  "lizenz": "CC Attribution-NonCommercial",
+  "quelle": "https://sketchfab.com/3d-models/dd897d7823784bc5893c183c1328e8cb",
+  "lack": [
+   "Object_10"
+  ],
+  "geaendert": "Texturen verkleinert"
+ },
+ "m26": {
+  "titel": "Nissan Skyline R34 GT-R",
+  "seite": "Nissan Skyline",
+  "urheber": "Lexyc16",
+  "lizenz": "CC Attribution",
+  "quelle": "https://sketchfab.com/3d-models/ff8fb2251dfa4bb9979e7022c5a6666c",
+  "lack": [
+   "Object_0"
+  ],
+  "geaendert": "Texturen verkleinert"
+ },
+ "m27": {
+  "titel": "Mazda RX-7 FD",
+  "seite": "Mazda RX-7",
+  "urheber": "Lexyc16",
+  "lizenz": "CC Attribution",
+  "quelle": "https://sketchfab.com/3d-models/d35ff630df614771b82e7b2f59035b1e",
+  "lack": [
+   "Object_3",
+   "Object_4"
+  ],
+  "geaendert": "Texturen verkleinert"
+ },
+ "m28": {
+  "titel": "1981 DMC DeLorean",
+  "seite": "DeLorean DMC-12",
+  "urheber": "Ddiaz Design",
+  "lizenz": "CC Attribution-NonCommercial-ShareAlike",
+  "quelle": "https://sketchfab.com/3d-models/e5fdfab39dd648d78a9f5614d6833a4f",
+  "lack": [],
+  "geaendert": "Texturen verkleinert"
+ },
+ "m29": {
+  "titel": "tesla model s",
+  "seite": "Tesla Model S",
+  "urheber": "amogusstrikesback2",
+  "lizenz": "CC Attribution",
+  "quelle": "https://sketchfab.com/3d-models/40de2b7bb85849eb998b7529d7cb29d9",
+  "lack": [],
+  "geaendert": "Texturen verkleinert"
+ },
+ "m30": {
+  "titel": "Trabant",
+  "seite": "Trabant 601",
+  "urheber": "Declan McCulloch",
+  "lizenz": "CC Attribution",
+  "quelle": "https://sketchfab.com/3d-models/b2506c44e3004c998ce656cd07527124",
+  "lack": [],
+  "geaendert": "Texturen verkleinert"
+ },
+ "m31": {
+  "titel": "Leopard 2A4M Main Battle Tank",
+  "seite": "Leopard 2",
+  "urheber": "Muhamad Mirza Arrafi",
+  "lizenz": "CC Attribution",
+  "quelle": "https://sketchfab.com/3d-models/80b589fc9c0b4720888b40d01d6e5153",
+  "lack": [],
+  "geaendert": "Texturen verkleinert"
+ },
+ "m32": {
+  "titel": "Tiger I (Late prod.)",
+  "seite": "Panzerkampfwagen VI Tiger",
+  "urheber": "42manako",
+  "lizenz": "CC Attribution-NonCommercial",
+  "quelle": "https://sketchfab.com/3d-models/a7cfd0f629934c35acfc2ae721fedc0c",
+  "lack": [],
+  "geaendert": "Texturen verkleinert"
+ },
+ "m33": {
+  "titel": "T-34 85 Tank",
+  "seite": "T-34",
+  "urheber": "Julian",
+  "lizenz": "CC Attribution",
+  "quelle": "https://sketchfab.com/3d-models/ca24cc254922473a91ec213aebd83292",
+  "lack": [],
+  "geaendert": "Texturen verkleinert"
+ },
+ "m34": {
+  "titel": "M1A1 Abrams Main Battle Tank",
+  "seite": "M1 Abrams",
+  "urheber": "Muhamad Mirza Arrafi",
+  "lizenz": "CC Attribution",
+  "quelle": "https://sketchfab.com/3d-models/1529f5d842cb4f578aa8cb672524f044",
+  "lack": [],
+  "geaendert": "Texturen verkleinert"
+ },
+ "m35": {
+  "titel": "SPz Puma",
+  "seite": "Puma (Schützenpanzer)",
+  "urheber": "42manako",
+  "lizenz": "CC Attribution",
+  "quelle": "https://sketchfab.com/3d-models/8e7d946d4b3d4fdeaf458a3fc4226e1b",
+  "lack": [],
+  "geaendert": "Texturen verkleinert"
+ },
+ "m36": {
+  "titel": "Eurofighter Typhoon EF-2000",
+  "seite": "Eurofighter Typhoon",
+  "urheber": "andertan",
+  "lizenz": "CC Attribution",
+  "quelle": "https://sketchfab.com/3d-models/84c33660f1824d14babc9267967af865",
+  "lack": [],
+  "geaendert": "Texturen verkleinert"
+ },
+ "m37": {
+  "titel": "Lockheed Martin F35 Lightning II",
+  "seite": "Lockheed Martin F-35",
+  "urheber": "andertan",
+  "lizenz": "CC Attribution",
+  "quelle": "https://sketchfab.com/3d-models/db911de503c74285a8d506951df786d6",
+  "lack": [],
+  "geaendert": "Texturen verkleinert"
+ },
+ "m38": {
+  "titel": "Lockheed SR-71 \"Blackbird\"",
+  "seite": "Lockheed SR-71",
+  "urheber": "KOG_THORNS",
+  "lizenz": "CC Attribution",
+  "quelle": "https://sketchfab.com/3d-models/e2400e6119f5414c89e075654a82d30a",
+  "lack": [],
+  "geaendert": "Texturen verkleinert"
+ },
+ "m39": {
+  "titel": "A-10 Thunderbolt II - Free",
+  "seite": "Fairchild-Republic A-10",
+  "urheber": "bohmerang",
+  "lizenz": "CC Attribution-NonCommercial-ShareAlike",
+  "quelle": "https://sketchfab.com/3d-models/f297968397534b59bd41fe989497ffcb",
+  "lack": [],
+  "geaendert": "Texturen verkleinert"
+ },
+ "m40": {
+  "titel": "Supermarine Spitfire Mk.IIa",
+  "seite": "Supermarine Spitfire",
+  "urheber": "barking_dogo",
+  "lizenz": "CC Attribution",
+  "quelle": "https://sketchfab.com/3d-models/a49be5ab6d624e75b55231948a31b1b3",
+  "lack": [],
+  "geaendert": "Texturen verkleinert"
+ },
+ "m41": {
+  "titel": "BF 109 F-2 Messerschmitt",
+  "seite": "Messerschmitt Bf 109",
+  "urheber": "GRIP420",
+  "lizenz": "CC Attribution",
+  "quelle": "https://sketchfab.com/3d-models/e48914913f2140158bee87495916d64e",
+  "lack": [],
+  "geaendert": "Texturen verkleinert"
+ },
+ "m42": {
+  "titel": "KMS Bismarck Battleship",
+  "seite": "Bismarck (Schiff, 1940)",
+  "urheber": "Muhamad Mirza Arrafi",
+  "lizenz": "CC Attribution",
+  "quelle": "https://sketchfab.com/3d-models/b6e5641126a248f39e37a0bf60663fe0",
+  "lack": [],
+  "geaendert": "Texturen verkleinert"
+ },
+ "m43": {
+  "titel": "AK-47",
+  "seite": "Kalaschnikow",
+  "urheber": "Lokeig",
+  "lizenz": "CC Attribution-NonCommercial",
+  "quelle": "https://sketchfab.com/3d-models/384565b1779c450b90397232163e4e6d",
+  "lack": [],
+  "geaendert": "Texturen verkleinert"
+ },
+ "m44": {
+  "titel": "HK MP5 SMG",
+  "seite": "HK MP5",
+  "urheber": "Daniel Zamary",
+  "lizenz": "CC Attribution",
+  "quelle": "https://sketchfab.com/3d-models/fad0226e1dcf4af180f707a5509d3a4e",
+  "lack": [],
+  "geaendert": "Texturen verkleinert"
+ },
+ "m45": {
+  "titel": "Concorde free with interior",
+  "seite": "Concorde",
+  "urheber": "Zihan Chi",
+  "lizenz": "CC Attribution",
+  "quelle": "https://sketchfab.com/3d-models/16bd3e8a17b345caace9449331709f2e",
+  "lack": [],
+  "geaendert": "Texturen verkleinert"
+ },
+ "m46": {
+  "titel": "Airbus A380",
+  "seite": "Airbus A380",
+  "urheber": "Brout",
+  "lizenz": "CC Attribution",
+  "quelle": "https://sketchfab.com/3d-models/98d21f9c8104445f814cef47ef992889",
+  "lack": [],
+  "geaendert": "Texturen verkleinert"
+ },
+ "m47": {
+  "titel": "Air France Boeing 747-400",
+  "seite": "Boeing 747",
+  "urheber": "zairiq zairiq",
+  "lizenz": "CC Attribution",
+  "quelle": "https://sketchfab.com/3d-models/58113c1d27984d90bd1f49cb1ff90db4",
+  "lack": [],
+  "geaendert": "Texturen verkleinert"
+ },
+ "m48": {
+  "titel": "Saturn V Rocket - Nasa",
+  "seite": "Saturn (Rakete)",
+  "urheber": "dannzjs",
+  "lizenz": "CC Attribution",
+  "quelle": "https://sketchfab.com/3d-models/9b61dbd396334aca8faac51f9ef63f2e",
+  "lack": [],
+  "geaendert": "Texturen verkleinert"
+ },
+ "m49": {
+  "titel": "Orbiter Space Shuttle OV-103 Discovery",
+  "seite": "Space Shuttle",
+  "urheber": "The Smithsonian Institution",
+  "lizenz": "CC0 Public Domain",
+  "quelle": "https://sketchfab.com/3d-models/5f7176a2ae284d6b99fc970c9d265c04",
+  "lack": [],
+  "geaendert": "Texturen verkleinert"
+ },
+ "m50": {
+  "titel": "ISS",
+  "seite": "Internationale Raumstation",
+  "urheber": "uperesito",
+  "lizenz": "CC Attribution",
+  "quelle": "https://sketchfab.com/3d-models/813f5b296e584c26bf386ca39de6c3d4",
+  "lack": [],
+  "geaendert": "Texturen verkleinert"
+ },
+ "m51": {
+  "titel": "\"James Webb Space Telescope\"",
+  "seite": "James-Webb-Weltraumteleskop",
+  "urheber": "ExplorNova Studio",
+  "lizenz": "CC Attribution",
+  "quelle": "https://sketchfab.com/3d-models/f9e4b03e63624e7aa050a798b63bc9c4",
+  "lack": [],
+  "geaendert": "Texturen verkleinert"
+ },
+ "m52": {
+  "titel": "Realistic Human Heart",
+  "seite": "Herz",
+  "urheber": "neshallads",
+  "lizenz": "CC Attribution",
+  "quelle": "https://sketchfab.com/3d-models/3f8072336ce94d18b3d0d055a1ece089",
+  "lack": [],
+  "geaendert": "Texturen verkleinert"
+ },
+ "m53": {
+  "titel": "Human brain, Cerebrum & Brainstem",
+  "seite": "Gehirn",
+  "urheber": "FrankJohansson",
+  "lizenz": "CC Attribution",
+  "quelle": "https://sketchfab.com/3d-models/0aa0e33c5c854d1bab7bac9e1c7acaec",
+  "lack": [],
+  "geaendert": "Texturen verkleinert"
+ },
+ "m54": {
+  "titel": "Female Human Skeleton - ZBrush - Anatomy Study",
+  "seite": "Skelett",
+  "urheber": "Ruslan Gadzhiev",
+  "lizenz": "CC Attribution",
+  "quelle": "https://sketchfab.com/3d-models/5f28b52cab3e439490727e0aede55a6b",
+  "lack": [],
+  "geaendert": "Texturen verkleinert"
+ },
+ "m55": {
+  "titel": "Tyrannosaurus Rex - AMNH [Quick Scan]",
+  "seite": "Tyrannosaurus",
+  "urheber": "Thomas Flynn",
+  "lizenz": "CC Attribution-NonCommercial",
+  "quelle": "https://sketchfab.com/3d-models/135a235bd3d743fbad55ab0919df23db",
+  "lack": [],
+  "geaendert": "Texturen verkleinert"
+ },
+ "m56": {
+  "titel": "Great White Shark",
+  "seite": "Weißer Hai",
+  "urheber": "Mateus Schwaab",
+  "lizenz": "CC Attribution",
+  "quelle": "https://sketchfab.com/3d-models/e4f107a6d87b424fb165aba9a53d0665",
+  "lack": [],
+  "geaendert": "Texturen verkleinert"
+ },
+ "m57": {
+  "titel": "Rome's Colosseum",
+  "seite": "Kolosseum",
+  "urheber": "eyesCloud3D",
+  "lizenz": "CC Attribution",
+  "quelle": "https://sketchfab.com/3d-models/4577eb4b21ac48ecba43e7944b4e1baf",
+  "lack": [],
+  "geaendert": "Texturen verkleinert"
+ },
+ "m58": {
+  "titel": "( FREE ) La tour Eiffel",
+  "seite": "Eiffelturm",
+  "urheber": "SDC PERFORMANCE™️",
+  "lizenz": "CC Attribution",
+  "quelle": "https://sketchfab.com/3d-models/8553f94d06e24cb4b0fde1080f281674",
+  "lack": [],
+  "geaendert": "Texturen verkleinert"
+ },
+ "m59": {
+  "titel": "Moon 🌘",
+  "seite": "Mond",
+  "urheber": "matousekfoto",
+  "lizenz": "CC Attribution",
+  "quelle": "https://sketchfab.com/3d-models/5a917c638c1344d7af7e34e5d4122f72",
+  "lack": [],
+  "geaendert": "Texturen verkleinert"
+ },
+ "m60": {
+  "titel": "Animal cell - Downloadable",
+  "seite": "Zelle (Biologie)",
+  "urheber": "Lauri Purhonen",
+  "lizenz": "CC Attribution",
+  "quelle": "https://sketchfab.com/3d-models/ddc40bb0900544959f02d3ff83c32615",
+  "lack": [],
+  "geaendert": "Texturen verkleinert"
+ },
+ "m61": {
+  "titel": "DNA Stick and Ball Molecular Model",
+  "seite": "Desoxyribonukleinsäure",
+  "urheber": "S.Duce",
+  "lizenz": "CC Attribution",
+  "quelle": "https://sketchfab.com/3d-models/a8d959ad7f6649a784ae9a874ade7826",
+  "lack": [],
+  "geaendert": "Texturen verkleinert"
+ },
+ "m62": {
+  "titel": "Turbine | Turbofan Engine | Jet Engine",
+  "seite": "Turbinen-Strahltriebwerk",
+  "urheber": "blenderbirb",
+  "lizenz": "CC Attribution",
+  "quelle": "https://sketchfab.com/3d-models/74c6aceed86b4a41aaad3b93afc3e262",
+  "lack": [],
+  "geaendert": "Texturen verkleinert"
+ },
+ "m63": {
+  "titel": "Basic Turbo Charger",
+  "seite": "Turbolader",
+  "urheber": "Angus Whitburn",
+  "lizenz": "CC Attribution",
+  "quelle": "https://sketchfab.com/3d-models/414dd8615bb24b798807fd187cedfe73",
+  "lack": [],
+  "geaendert": "Texturen verkleinert"
  }
 }

@@ -105,7 +105,7 @@ public enum Pruefung {
 
         doppelt(i.routen.map(\.id), "Routen")
         for r in i.routen where r.orte.count < 2 || r.orte.contains(where: { abs($0.breite) > 90 || abs($0.laenge) > 180 }) { f.append("Route \(r.id): Orte prüfen") }
-        for (t, p) in i.insider where p.isEmpty || p.contains(where: { $0.text.isEmpty }) { f.append("Insiderwissen \(t): leer") }
+        for (t, p) in i.top where p.abschnitte.isEmpty || p.abschnitte.contains(where: { $0.text.isEmpty || $0.titel.isEmpty }) || (p.ausfuehrlich && p.quellen.isEmpty) { f.append("Top-Seite \(t): leer oder ohne Quelle") }
         doppelt(i.mythen.map(\.id), "Mythen")
         let bereiche = Set(i.bereiche.map(\.id))
         for b in i.mythen.map(\.bereich) + i.routen.map(\.bereich) where !bereiche.contains(b) { f.append("Bereich „\(b)“ fehlt") }

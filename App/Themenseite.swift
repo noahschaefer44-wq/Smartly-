@@ -20,6 +20,7 @@ struct Themenseite: View {
                     if let a = artikel, !a.bilder.isEmpty, s?.modelle == nil, t.werkzeug != .motor { Galerie(bilder: a.bilder, vollbild: $vollbild) } else { Medienkopf(thema: t) }
                     StufenWahl()
                     Text(t.kurz).font(.saira(.title3))
+                    if let n = nummer, let x = archiv.flatMap({ inhalte.top[$0.koepfe[n].titel] }) { TopText(seite: x, auto: inhalte.bereich(von: id)?.id == "autos") }
                     if let u = t.unbekannt, s?.unbekannt == nil { Block(titel: "Kaum bekannt") { Text(u) } }
                     if let s { abschnitte(t, s) }
                     if stufe == .profi, inhalte.profi[id] != nil {

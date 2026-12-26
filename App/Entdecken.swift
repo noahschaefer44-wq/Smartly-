@@ -134,8 +134,44 @@ struct ThemenZeile: View {
     }
 }
 
+struct TopListe: View {
+    let bereich: String
+    @Environment(\.inhalte) private var inhalte
+    @Environment(\.archiv) private var archiv
+    var body: some View {
+        ScrollView {
+            LazyVStack(spacing: 0) { ForEach(archiv?.topseiten(in: bereich, inhalte) ?? []) { SeitenZeile(kopf: $0) } }.padding(.horizontal, 24)
+        }
+        .background(.white)
+        .navigationTitle("Top-Seiten").navigationBarTitleDisplayMode(.inline)
+    }
+}
+
+/// Alle drehbaren Modelle nach Bereichen
+struct ModellListe: View {
+    @Environment(\.inhalte) private var inhalte
+    @Environment(\.archiv) private var archiv
+    var body: some View {
+        ScrollView {
+            LazyVStack(alignment: .leading, spacing: 32) {
+                if let archiv {
+                    let k = inhalte.modelle.values.compactMap { $0.seite.flatMap(archiv.kopf(titel:)) }
+                    ForEach(inhalte.bereiche) { b in
+                        let hier = k.filter { archiv.bereich(von: $0.nr) == b.id }.sorted { $0.titel < $1.titel }
+                        if !hier.isEmpty { Block(titel: b.titel) { VStack(spacing: 0) { ForEach(hier) { SeitenZeile(kopf: $0) } } } }
+                    }
+                }
+            }
+            .padding(24)
+        }
+        .background(.white)
+        .navigationTitle("Zum Drehen").navigationBarTitleDisplayMode(.inline)
+    }
+}
+
 struct BereichAnsicht: View {
     let id: String
+    @Environment(\.archiv) private var archiv
     @Environment(\.inhalte) private var inhalte
     @Environment(AppModell.self) private var modell
 
@@ -145,6 +181,10 @@ struct BereichAnsicht: View {
             ScrollView {
                 VStack(spacing: 36) {
                     Slimely(name: b.slimely).frame(height: 110)
+                    if let archiv {
+                        let n = archiv.topseiten(in: id, inhalte).count
+                        if n > 0 { NavigationLink(value: Ziel.top(id)) { Zeile(titel: "Top-Seiten", unten: "\(n) ausführlich recherchiert, mit Hintergründen und Streitpunkten", slimely: b.slimely) } }
+                    }
                     if !kataloge.isEmpty {
                         Block(titel: "Selbst geschrieben") {
                             VStack(spacing: 0) {

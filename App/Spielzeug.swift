@@ -192,8 +192,6 @@ struct PartieAnsicht: View {
     let partie: Partie
     @State private var nr = 0
 
-    private static let figuren: [Character: String] = ["k": "♚", "q": "♛", "r": "♜", "b": "♝", "n": "♞", "p": "♟"]
-
     var body: some View {
         let brett = Brett(partie, bis: nr)
         VStack(alignment: .leading, spacing: 12) {
@@ -224,13 +222,19 @@ struct PartieAnsicht: View {
         let markiert = b.letzter.map { $0.von == i || $0.nach == i } ?? false
         return ZStack {
             Rectangle().fill(markiert ? Farbe.slimely.opacity(0.55) : dunkel ? Color(white: 0.72) : Farbe.flaeche)
-            if let f = b.felder[i], let z = Self.figuren[Character(f.lowercased())] {
-                // Der Zusatz U+FE0E verhindert, dass iOS den Bauern als Emoji zeichnet.
-                Text(z + "\u{FE0E}").font(.system(size: 34)).minimumScaleFactor(0.4)
-                    .foregroundStyle(f.isUppercase ? .white : Farbe.text)
-                    .shadow(color: f.isUppercase ? .black.opacity(0.9) : .clear, radius: 0.8)
-            }
+            if let f = b.felder[i], let n = Array("pnbrqk").firstIndex(of: Character(f.lowercased())) { Schachfigur(figur: Int8(n + 1) * (f.isUppercase ? 1 : -1)) }
         }
         .aspectRatio(1, contentMode: .fit)
+    }
+}
+
+struct Schachfigur: View {
+    let figur: Int8
+    static let namen = ["", "Bauer", "Springer", "Läufer", "Turm", "Dame", "König"]
+    var body: some View {
+        // Der Zusatz U+FE0E verhindert, dass iOS den Bauern als Emoji zeichnet.
+        Text(["", "♟", "♞", "♝", "♜", "♛", "♚"][Int(abs(figur))] + "\u{FE0E}").font(.system(size: 34)).minimumScaleFactor(0.4)
+            .foregroundStyle(figur > 0 ? .white : Farbe.text)
+            .shadow(color: figur > 0 ? .black.opacity(0.9) : .clear, radius: 0.8)
     }
 }

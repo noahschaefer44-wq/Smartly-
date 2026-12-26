@@ -18,10 +18,14 @@ struct ArtikelAnsicht: View {
                 LazyVStack(alignment: .leading, spacing: 20) {
                     kopfzeile(k, archiv)
                     if let a = artikel {
+                        if let m = inhalte.modell(seite: k.titel) { AutoAnsicht(namen: [m]) }
                         if !a.bilder.isEmpty { Galerie(bilder: a.bilder, vollbild: $vollbild) }
                         StufenWahl()
                         eigenes(archiv)
-                        if let i = inhalte.insider[k.titel] { insider(i, auto: archiv.bereich(von: nr) == "autos") }
+                        if let t = inhalte.top[k.titel] {
+                            TopText(seite: t, auto: archiv.bereich(von: nr) == "autos")
+                            Text("Aus der Wikipedia").font(.saira(.title2, fett: true)).padding(.top, 12).accessibilityAddTraits(.isHeader)
+                        }
                         ArtikelText(artikel: a, stufe: stufe, vollbild: $vollbild)
                         if !a.steckbrief.isEmpty { steckbrief(a) }
                         if !a.auffaellig.isEmpty, stufe != .profi { Block(titel: "Weiter hinten im Artikel") { Text(a.auffaellig) }.padding(.top, 12) }
@@ -72,20 +76,6 @@ struct ArtikelAnsicht: View {
                 if z.count == 2, let f = inhalte.eintrag(z[0], z[1]) { kurzfassung(f.eintrag.text, f.eintrag.profi, .eintrag(z[0], z[1])) }
             }
         }
-    }
-
-    private func insider(_ p: [Punkt], auto: Bool) -> some View {
-        VStack(alignment: .leading, spacing: 16) {
-            ForEach(p, id: \.self) { x in
-                VStack(alignment: .leading, spacing: 4) {
-                    Text(x.titel).font(.saira(.title3, fett: true)).accessibilityAddTraits(.isHeader)
-                    Text(x.text)
-                }
-            }
-            Text(auto ? "Gesammeltes Erfahrungswissen, nicht aus dem Wikipedia-Artikel. Vor einem Kauf das Auto selbst prüfen lassen." : "Eigener Text, nicht aus dem Wikipedia-Artikel.")
-                .font(.saira(.footnote)).foregroundStyle(Farbe.leise)
-        }
-        .padding(.leading, 16).overlay(alignment: .leading) { Rectangle().fill(Farbe.orange).frame(width: 3) }
     }
 
     private func kurzfassung(_ kurz: String, _ mehr: String?, _ ziel: Ziel) -> some View {
@@ -177,12 +167,39 @@ struct ArtikelAnsicht: View {
 
     private func hoertext(_ k: Seitenkopf) -> [String] {
         guard let a = artikel else { return [] }
+        // Ausführliche eigene Seiten werden statt des Wikipedia-Textes vorgelesen, sonst dauert es zu lange.
+        if let t = inhalte.top[k.titel], t.ausfuehrlich { return [k.titel + "."] + t.zeigt(stufe).flatMap { [$0.titel + ".", $0.text] } }
         return [k.titel + "."] + a.auswahl(stufe).compactMap { b in
             switch b {
             case .bild, .tabelle: nil
             case let .titel(_, t): t + "."
             default: b.text
             }
+        }
+    }
+}
+
+/// Der eigene, recherchierte Text einer Seite. Wie viel davon erscheint, bestimmt die Stufe.
+struct TopText: View {
+    let seite: Topseite
+    var auto = false
+    @AppStorage("stufe") private var stufe = Stufe.mittel
+
+    var body: some View {
+        let p = seite.zeigt(stufe), rest = seite.abschnitte.count - p.count
+        VStack(alignment: .leading, spacing: 22) {
+            ForEach(Array(p.enumerated()), id: \.offset) { n, x in
+                VStack(alignment: .leading, spacing: 5) {
+                    Text(x.titel).font(.saira(.title3, fett: true)).accessibilityAddTraits(.isHeader)
+                    Text(x.text).font(.saira(n == 0 && seite.ausfuehrlich ? .title3 : .body)).textSelection(.enabled)
+                }
+            }
+            if rest > 0 {
+                Button(rest == 1 ? "Noch ein Abschnitt" : "Noch \(rest) Abschnitte") { withAnimation(.snappy) { stufe = stufe == .einstieg ? .mittel : .profi } }
+                    .font(.saira(.subheadline, fett: true)).padding(.horizontal, 16).frame(minHeight: 44).background(Farbe.flaeche, in: .capsule)
+            }
+            if auto { Text("Schwachstellen treffen nicht jedes Auto. Vor einem Kauf das Auto selbst prüfen lassen.").font(.saira(.footnote)).foregroundStyle(Farbe.leise) }
+            if stufe != .einstieg { QuellenZeile(quellen: seite.quellen) }
         }
     }
 }
@@ -207,7 +224,7 @@ extension Seitenwissen {
                 }
             }
         }
-        texte += (inhalte.insider[kopf.titel] ?? []).map { $0.titel + ": " + $0.text }
+        texte += (inhalte.top[kopf.titel]?.abschnitte ?? []).map { $0.titel + ": " + $0.text }
         if !a.steckbrief.isEmpty { texte.append("Steckbrief: " + a.steckbrief.prefix(14).map { $0.joined(separator: " ") }.joined(separator: "; ")) }
         texte += a.bausteine.compactMap { b in
             switch b {

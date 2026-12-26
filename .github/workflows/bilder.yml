@@ -35,7 +35,7 @@ jobs:
           xcrun simctl boot "$id"; xcrun simctl bootstatus "$id" -b
           xcrun simctl install "$id" build/Build/Products/Debug-iphonesimulator/Smartly.app
           mkdir fotos
-          foto() { name=$1; shift; if [ -n "$NUR" ] && ! echo "$name" | grep -qE "^($NUR|00)"; then return 0; fi; echo "$name $(date +%T)"; timeout 40 xcrun simctl terminate "$id" app.smartly.lernen || true; timeout 120 xcrun simctl launch "$id" app.smartly.lernen "$@" || true; sleep 8; timeout 60 xcrun simctl io "$id" screenshot "fotos/$name.png" || true; }
+          foto() { name=$1; shift; if [ -n "$NUR" ] && ! echo "$name" | grep -qE "^($NUR|00)"; then return 0; fi; echo "$name $(date +%T)"; timeout 40 xcrun simctl terminate "$id" app.smartly.lernen || true; timeout 120 xcrun simctl launch "$id" app.smartly.lernen "$@" || true; sleep ${WARTEN:-8}; timeout 60 xcrun simctl io "$id" screenshot "fotos/$name.png" || true; }
           foto 00-aufwaermen
           foto 01-heute; foto 02-entdecken -tab 1; foto 03-spielen -tab 3; foto 05-ich -tab 4
           foto 06-autos -zeige bereich:autos; foto 07-koerper -zeige bereich:koerper
@@ -47,10 +47,13 @@ jobs:
           foto 23-ecke -zeige eintrag:doping:testosteron -ecke YES -eckmodus gegenseite -eckfrage "Ich finde das gut"; foto 24-dialekt -zeige katalog:bairisch
           foto 25-dienstgrade -zeige katalog:verwendungen; foto 26-eschede -zeige eintrag:unfaelle:eschede; foto 27-queen -zeige thema:queen
           foto 30-route -zeige route:gladbeck -station 4; foto 31-magellan -zeige route:magellan -station 6; foto 32-deutschland -zeige deutschland -bezirke YES
+          foto 40-schach -zeige schach -schachprobe YES; foto 41-modelle -zeige modelle; foto 42-top -zeige top:autos
+          for z in "50-golf1|VW Golf I" "51-m3|BMW E30 (M3)" "52-carrera|Porsche Carrera GT" "53-leopard|Leopard 2" "54-eurofighter|Eurofighter Typhoon" "55-herz|Herz" "56-zelle|Zelle (Biologie)" "57-saturn|Saturn (Rakete)" "58-trex|Tyrannosaurus" "59-tesla|Tesla Model S" "60-t1|VW T1" "61-iss|Internationale Raumstation" "62-ak|Kalaschnikow" "63-skelett|Skelett" "64-jwst|James-Webb-Weltraumteleskop" "65-f40|Ferrari F40" "66-concorde|Concorde"; do foto "${z%%|*}" -tab 1 -artikel "${z#*|}"; done
+          foto 70-einstein -tab 1 -artikel "Albert Einstein" -stufe profi; foto 71-hai -tab 1 -artikel "Weißer Hai"
           foto 29-hoeren -zeige eintrag:unfaelle:titanic -hoeren YES
           for i in 1 2 3; do sleep 8; timeout 60 xcrun simctl io "$id" screenshot "fotos/29-hoeren-$i.png" || true; done
           foto 28-a-klasse -zeige thema:a-klasse; sleep 12; timeout 60 xcrun simctl io "$id" screenshot fotos/28-a-klasse-2.png || true
-          xcrun simctl spawn "$id" log show --last 40m --predicate 'subsystem == "app.smartly.lernen"' --style compact 2>/dev/null | tail -60 > fotos/log.txt || true
+          xcrun simctl spawn "$id" log show --last 40m --predicate 'subsystem == "app.smartly.lernen"' --style compact 2>/dev/null | tail -120 > fotos/log.txt || true
           sips -Z 1100 fotos/*.png >/dev/null
           cp ~/Library/Logs/DiagnosticReports/Smartly* fotos/ 2>/dev/null || true
       - uses: actions/upload-artifact@v4

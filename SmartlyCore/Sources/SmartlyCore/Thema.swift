@@ -262,12 +262,23 @@ public struct Lied: Codable, Hashable, Identifiable, Sendable {
     public var id: String { thema + titel }
 }
 
+/// Selbst recherchierter Text zu einer Seite im Verzeichnis, das Wichtigste zuerst
+public struct Topseite: Codable, Hashable, Sendable {
+    public let abschnitte: [Punkt]
+    public let quellen: [Quelle]
+    /// Ausführliche Seiten haben mindestens sechs Abschnitte, die übrigen nur ein paar Hinweise.
+    public var ausfuehrlich: Bool { abschnitte.count >= 6 }
+    public func zeigt(_ s: Stufe) -> ArraySlice<Punkt> { abschnitte.prefix(!ausfuehrlich || s == .profi ? 99 : s == .mittel ? 5 : 2) }
+}
+
 public struct Automodell: Codable, Hashable, Sendable {
     public let titel: String
     public let urheber: String
     public let lizenz: String
     public let quelle: String
     public let geaendert: String
+    /// Titel im Verzeichnis, auf dessen Seite das Modell steht
+    public let seite: String?
     /// Namen der Teile im Modell, die umlackiert werden
     public let lack: [String]
 }
@@ -291,8 +302,8 @@ public struct Inhalte: Sendable {
     public let welt: Weltkarte
     public let deutschland: Deutschlandkarte
     public let routen: [Route]
-    /// Schwachstellen, Kauftipps und Hintergründe, je Titel im Verzeichnis
-    public let insider: [String: [Punkt]]
+    /// Je Titel im Verzeichnis
+    public let top: [String: Topseite]
     public let mythen: [Mythos]
     /// Wie die Stimme Namen und Fremdwörter sprechen soll
     public let aussprache: [String: String]
@@ -331,7 +342,7 @@ public struct Inhalte: Sendable {
             welt: try datei(Weltkarte.self, "welt.json"),
             deutschland: try datei(Deutschlandkarte.self, "deutschland.json"),
             routen: try datei([Route].self, "routen.json"),
-            insider: try datei([String: [Punkt]].self, "insider.json"),
+            top: try datei([String: Topseite].self, "top.json"),
             mythen: try datei([Mythos].self, "mythen.json"),
             aussprache: try datei([String: String].self, "aussprache.json"))
     }
@@ -339,7 +350,7 @@ public struct Inhalte: Sendable {
     private init(bereiche: [Bereich], spruenge: [Sprung], vertiefungen: [Vertiefung], seiten: [Seite], debatten: [Debatte], lieder: [Lied],
                  partien: [Partie], europa: Europakarte, motorTeile: [String: String], modelle: [String: Automodell],
                  kataloge: [Katalog], begriffe: [String: [Punkt]], profi: [String: String],
-                 welt: Weltkarte, deutschland: Deutschlandkarte, routen: [Route], insider: [String: [Punkt]], mythen: [Mythos], aussprache: [String: String]) {
+                 welt: Weltkarte, deutschland: Deutschlandkarte, routen: [Route], top: [String: Topseite], mythen: [Mythos], aussprache: [String: String]) {
         self.bereiche = bereiche
         self.spruenge = spruenge
         self.vertiefungen = Dictionary(vertiefungen.map { ($0.id, $0) }) { a, _ in a }
@@ -356,7 +367,7 @@ public struct Inhalte: Sendable {
         self.welt = welt
         self.deutschland = deutschland
         self.routen = routen
-        self.insider = insider
+        self.top = top
         self.mythen = mythen
         self.aussprache = aussprache
         themen = bereiche.flatMap { $0.kurse.flatMap(\.themen) }
@@ -370,9 +381,11 @@ public struct Inhalte: Sendable {
     /// Platzhalter, bis die App die echten Inhalte geladen hat.
     public static let leer = Inhalte(bereiche: [], spruenge: [], vertiefungen: [], seiten: [], debatten: [], lieder: [], partien: [],
                                      europa: .init(breite: 1, hoehe: 1, stand: "", laender: []), motorTeile: [:], modelle: [:], kataloge: [], begriffe: [:], profi: [:],
-                                     welt: .leer, deutschland: .leer, routen: [], insider: [:], mythen: [], aussprache: [:])
+                                     welt: .leer, deutschland: .leer, routen: [], top: [:], mythen: [], aussprache: [:])
 
     public func thema(_ id: String) -> Thema? { nachId[id] }
+    /// Kennung des 3D-Modells zu einer Seite im Verzeichnis
+    public func modell(seite: String) -> String? { modelle.first { $0.value.seite == seite }?.key }
     public func bereich(von id: String) -> Bereich? { ort[id]?.0 }
     public func kurs(von id: String) -> Kurs? { ort[id]?.1 }
     public func debatten(zu id: String) -> [Debatte] { debatten.filter { $0.thema == id } }

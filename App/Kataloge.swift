@@ -58,6 +58,11 @@ struct EintragAnsicht: View {
     @State private var artikel: Artikel?
     @State private var vollbild: Int?
 
+    private var topseite: Topseite? {
+        guard let archiv, let n = archiv.nummer(eigen: "k:\(katalog)/\(id)") else { return nil }
+        return inhalte.top[archiv.koepfe[n].titel]
+    }
+
     var body: some View {
         if let k = inhalte.kataloge.first(where: { $0.id == katalog }), let i = k.eintraege.firstIndex(where: { $0.id == id }) {
             let e = k.eintraege[i]
@@ -85,6 +90,7 @@ struct EintragAnsicht: View {
                     }
                     if stufe != .einstieg { ForEach(e.abschnitte ?? [], id: \.self) { p in Block(titel: p.titel) { Text(p.text) } } }
                     if e.pro != nil || e.contra != nil { fuerUndWider(e) }
+                    if let x = topseite { TopText(seite: x) }
                     if stufe != .einstieg, !k.hatPoster || stufe == .profi, let a = artikel { ausWikipedia(a) }
                     if ["stoffe", "doping", "drogen", "mann", "frau", "seele"].contains(katalog) {
                         Text("Nur zum Verstehen, kein ärztlicher Rat. Bei Beschwerden oder Überdosis: 112. Der Giftnotruf und jede Apotheke helfen auch.")
