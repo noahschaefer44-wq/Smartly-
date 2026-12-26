@@ -168,7 +168,7 @@ struct ArtikelAnsicht: View {
     private func hoertext(_ k: Seitenkopf) -> [String] {
         guard let a = artikel else { return [] }
         // Ausführliche eigene Seiten werden statt des Wikipedia-Textes vorgelesen, sonst dauert es zu lange.
-        if let t = inhalte.top[k.titel], t.ausfuehrlich { return [k.titel + "."] + t.zeigt(stufe).flatMap { [$0.titel + ".", $0.text] } }
+        if let t = inhalte.top[k.titel], t.ausfuehrlich { return [k.titel + "."] + t.zeigt(stufe).enumerated().flatMap { $0 == 0 ? [$1.text] : [$1.titel + ".", $1.text] } }
         return [k.titel + "."] + a.auswahl(stufe).compactMap { b in
             switch b {
             case .bild, .tabelle: nil
@@ -190,7 +190,8 @@ struct TopText: View {
         VStack(alignment: .leading, spacing: 22) {
             ForEach(Array(p.enumerated()), id: \.offset) { n, x in
                 VStack(alignment: .leading, spacing: 5) {
-                    Text(x.titel).font(.saira(.title3, fett: true)).accessibilityAddTraits(.isHeader)
+                    // Der erste Abschnitt ist die Einleitung und braucht keine Überschrift.
+                    if n > 0 || !seite.ausfuehrlich { Text(x.titel).font(.saira(.title3, fett: true)).accessibilityAddTraits(.isHeader) }
                     Text(x.text).font(.saira(n == 0 && seite.ausfuehrlich ? .title3 : .body)).textSelection(.enabled)
                 }
             }

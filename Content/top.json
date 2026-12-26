@@ -913,8 +913,8 @@
 "text": "Der M3 entstand, damit BMW in der Deutschen Tourenwagen-Meisterschaft starten durfte, und war dort sehr erfolgreich. Er hat breitere Kotflügel und einen eigenen Vierzylinder. Das M3 Cabrio wurde nur 786-mal gebaut. Gute Autos sind heute entsprechend teuer."
 },
 {
-"titel": "Motoren M10, M20, M42",
-"text": "Die frühen Vierzylinder sind M10, die Sechszylinder M20. Beim M20 kann der Zylinderkopf zwischen dem fünften und sechsten Zylinder reißen, bräunlicher Schleim am Öldeckel ist ein Warnzeichen. Der Zahnriemen will früh gewechselt werden. Er hält den Motor am Leben, also verlang einen Beleg."
+"titel": "Motoren M10, M20, M40",
+"text": "Die frühen Vierzylinder sind M10, die Sechszylinder M20. Beim M20 kann der Zylinderkopf zwischen dem fünften und sechsten Zylinder reißen, bräunlicher Schleim am Öldeckel ist ein Warnzeichen. Beim späteren Vierzylinder M40 ist der Zahnriemen sehr früh fällig, laut AUTO BILD alle 40.000 Kilometer oder vier Jahre. Verlang einen Beleg."
 },
 {
 "titel": "Rost zuerst",
@@ -998,7 +998,7 @@
 },
 {
 "titel": "Sechszylinder M54",
-"text": "Der M54 gilt als bester Motor der Reihe, etwa im 330i mit 231 PS. Er verbraucht aber gern Öl, und Ansaugklappenventil DISA, Kurbelgehäuseentlüftung, Sensoren und VANOS-Dichtungen machen Ärger. Schau nach dem Ölstand und frag, wie oft nachgefüllt wurde."
+"text": "Der M54, etwa im 330i mit 231 PS, gilt als haltbar, auch 300.000 Kilometer sind drin. Er verbraucht aber gern Öl, und Ansaugklappenventil DISA, Kurbelgehäuseentlüftung, Sensoren und VANOS-Dichtungen machen Ärger. Schau nach dem Ölstand und frag, wie oft nachgefüllt wurde."
 },
 {
 "titel": "Vierzylinder mit Haken",
@@ -1087,11 +1087,11 @@
 },
 {
 "titel": "Kaufen",
-"text": "B47, B48, B58: Die neueren Baukastenmotoren gelten als deutlich besser. Beim B48 auf Kühlmittelverlust achten, beim B47 vereinzelt auf den Turbo. Der Sechszylinder B58 im 340i ist der Liebling. Sein voller Klang und seine Kraft machen den Aufpreis für viele lohnend."
+"text": "B47, B48, B58: Die neueren Baukastenmotoren gelten als deutlich besser. Beim B48 auf Kühlmittelverlust achten, beim B47 vereinzelt auf den Turbo. Der Sechszylinder B58 im 340i gilt bei regelmäßiger Wartung als sehr standfest, größere Schwachstellen sind nicht bekannt."
 },
 {
 "titel": "Rückrufe",
-"text": "Genannt werden eine fehlerhafte Nockenwelle mit Folgen für den Bremskraftverstärker, eine Kraftstoffpumpe, die den Motor ausgehen lassen kann, und Brandgefahr am Abgasrückführungsmodul der Diesel. Fahrgestellnummer prüfen. Offene Rückrufe erledigt die Vertragswerkstatt, also frag dort vor dem Kauf nach."
+"text": "Genannt werden eine Aktion an der Vakuumpumpe mit Folgen für den Bremskraftverstärker, eine Kraftstoffpumpe, die den Motor ausgehen lassen kann, und Brandgefahr am Abgasrückführungsmodul der Diesel. Fahrgestellnummer prüfen. Offene Rückrufe erledigt die Vertragswerkstatt, also frag dort vor dem Kauf nach."
 },
 {
 "titel": "Stellschrauben",
@@ -1131,7 +1131,7 @@
 },
 {
 "titel": "Rückrufe",
-"text": "Gemeldet wurden Gurtschloss-Sensorik, Knieairbag, Kopfstützen, beim Plug-in-Hybrid die Hochvoltbatterie, der Anlasser und bei neueren Autos ein Brandrisiko am Startergenerator. Kurz mit der Fahrgestellnummer prüfen lassen. Frag den Verkäufer nach einem Nachweis, dass alles erledigt ist."
+"text": "Gemeldet wurden Airbags und Gurtstraffer, Knieairbag, Kopfstützen, beim Plug-in-Hybrid die Hochvoltbatterie, der Anlasser und bei neueren Autos ein Brandrisiko am Startergenerator. Kurz mit der Fahrgestellnummer prüfen lassen. Frag den Verkäufer nach einem Nachweis, dass alles erledigt ist."
 },
 {
 "titel": "Sondermodelle weit weg",
@@ -1167,7 +1167,7 @@
 },
 {
 "titel": "Schwachstelle Nabe",
-"text": "Bei leistungsgesteigerten Autos kann die Schraube versagen, die das Steuerrad der Nockenwellen auf der Kurbelwelle hält. Bei serienmäßigem Motor gilt der S55 als unauffällig. Gechippte Exemplare sind deshalb heikel. Frag deshalb offen nach Softwaretuning und lass es im Zweifel prüfen."
+"text": "Bei leistungsgesteigerten Autos kann die Schraube versagen, die das Zahnrad der Steuerkette auf der Kurbelwelle hält. Bei serienmäßigem Motor gilt der S55 als unauffällig. Gechippte Exemplare sind deshalb heikel. Frag deshalb offen nach Softwaretuning und lass es im Zweifel prüfen."
 },
 {
 "titel": "Fahrwerk und Bremse",
@@ -1422,7 +1422,7 @@
 },
 {
 "titel": "Motoren zum Meiden",
-"text": "Ein Ratgeber rät von N47-Diesel, N20-Benziner, N53 und dem frühen V8 N63 ab, vor allem wegen Steuerketten, Injektoren und Ventilschaftdichtungen. Beim V8 kann die Kettenführung brechen und den Motor zerstören. Frag deshalb immer zuerst, welcher Motor wirklich unter der Haube steckt."
+"text": "Ein Ratgeber rät von N47-Diesel, N20-Benziner, N53 und dem frühen V8 N63 ab, vor allem wegen Steuerketten, Hochdruckpumpe und Ventilschaftdichtungen. Beim V8 kann sich die Kette längen, bis hin zum Motorschaden. Frag deshalb immer zuerst, welcher Motor wirklich unter der Haube steckt."
 },
 {
 "titel": "Besser",
@@ -1673,7 +1673,7 @@
 },
 {
 "titel": "Letzte Jahre",
-"text": "In Wolfsburg endete die Fertigung 1974, Emden baute die Limousine bis Anfang 1978. Danach kamen die Autos aus Mexiko, bis 1985 offiziell auch nach Deutschland. Die späten Exemplare mit 1600i-Einspritzer haben Hydrostößel, also ein sich selbst einstellendes Ventilspiel. Technisch sind sie damit ein gutes Stück weiter als der alte 1200er mit 34 PS."
+"text": "In Wolfsburg endete die Fertigung 1974, Emden baute die Limousine bis Anfang 1978. Danach kamen die Autos aus Mexiko, bis 1985 offiziell auch nach Deutschland. Die späten Exemplare mit 1600i-Einspritzer haben Hydrostößel, also ein sich selbst einstellendes Ventilspiel, gelten laut auto zeitung aber als etwas anfälliger als der alte 1200er mit 34 PS."
 }
 ],
 "quellen": [
@@ -2089,11 +2089,16 @@
 },
 {
 "id": "2",
+"titel": "Wikipedia: VW Polo V",
+"url": "https://de.wikipedia.org/wiki/VW_Polo_V"
+},
+{
+"id": "3",
 "titel": "Wikipedia: VW Polo III",
 "url": "https://de.wikipedia.org/wiki/VW_Polo_III"
 },
 {
-"id": "3",
+"id": "4",
 "titel": "carwiki: EA111-Motoren",
 "url": "https://carwiki.de/vw-ea111-motor"
 }
@@ -2210,15 +2215,15 @@
 },
 {
 "titel": "VR6 und Vierzylinder",
-"text": "Beim VR6 kann ab etwa 160.000 km die Steuerkette rasseln, wenn noch der erste Spanner drin ist. Eine Ölpumpe mit zu hohem Druck kann den Verschleiß beschleunigen. Bei den 16V deutet blauer Rauch beim Kaltstart auf Ventilführungen. 1995 gab es einen Rückruf zum Kühlerlüfter beim VR6 mit Klimaanlage."
+"text": "Beim VR6 kann die Steuerkette rasseln, vor allem wenn noch der erste Kettenspanner drin ist. Lass vor dem Kauf den Öldruck prüfen, denn eine defekte Ölpumpe beschleunigt den Verschleiß am Spanner. Bei den 16V deutet blauer Rauch beim Kaltstart auf verschlissene Ventilführungen."
 },
 {
 "titel": "Rost und Karosserie",
-"text": "Kritisch sind Schweller mit verstopften Abläufen, der Bereich um den Tankstutzen, umgebördelte Radläufe, Türunterkanten und Scheibenrahmen. Nasse Fußräume kommen von Türdichtungen oder dem Wärmetauscher. Eigene Blechteile und Innenausstattung sind knapp, Technik aus Golf und Passat bekommt man leichter."
+"text": "auto motor und sport hält Rost für kein großes Thema, weil Bleche verzinkt sind. Ansehen solltest du trotzdem Schweller mit verstopften Abläufen, der Bereich um den Tankstutzen, umgebördelte Radläufe, Türunterkanten und Scheibenrahmen. Nasse Fußräume kommen von Türdichtungen oder dem Wärmetauscher. Eigene Blechteile und Innenausstattung sind knapp, Technik aus Golf und Passat bekommt man leichter."
 },
 {
 "titel": "Kaufen",
-"text": "Teste Heckspoiler, Fensterheber, Schiebedach und Zentralverriegelung, der Spoiler klemmt gern. Ein defekter Zündanlassschalter verhindert oft den Start. Viele Autos wurden umgebaut, achte auf Originalzustand und eingetragene Änderungen, sonst wird es mit dem H-Kennzeichen schwierig. Zahnriemen spätestens nach fünf Jahren wechseln."
+"text": "Teste Heckspoiler, Fensterheber, Schiebedach und Zentralverriegelung, der Spoiler klemmt gern. Ein defekter Zündanlassschalter verhindert oft den Start. Viele Autos wurden umgebaut, achte auf Originalzustand und eingetragene Änderungen, sonst wird es mit dem H-Kennzeichen schwierig. Den Zahnriemen nach Plan wechseln."
 }
 ],
 "quellen": [
@@ -2229,6 +2234,16 @@
 },
 {
 "id": "1",
+"titel": "auto motor und sport: Corrado Kaufberatung",
+"url": "https://www.auto-motor-und-sport.de/oldtimer/vw-corrado-kaufberatung-golf-macht-auf-sport-coupe/"
+},
+{
+"id": "2",
+"titel": "auto zeitung: Corrado Kaufberatung",
+"url": "https://www.autozeitung.de/vw-corrado-kaufberatung-classic-cars-206290.html"
+},
+{
+"id": "3",
 "titel": "carwiki: VW Corrado Probleme",
 "url": "https://carwiki.de/vw-corrado-probleme/"
 }
@@ -2258,7 +2273,7 @@
 },
 {
 "titel": "Kaufen",
-"text": "Vernunftwahl sind laut auto motor und sport eher die einfacheren Motoren wie V8 und Diesel-V6, die Ratgeber sind sich beim Benziner-V6 nicht einig. Prüf elektrische Heckklappe, Standheizung, Parksensoren und Rost an Zierleisten und Alutüren nach Unfällen. Rückrufe lassen sich über die Fahrgestellnummer abfragen. Plane Reparaturbudget ein."
+"text": "Vernunftwahl sind laut auto motor und sport eher die einfacheren Motoren wie V8 und Diesel-V6, vom Benziner-V6 rät carwiki ab. Prüf elektrische Heckklappe, Standheizung, Parksensoren und Rost an Zierleisten und Alutüren nach Unfällen. Rückrufe lassen sich über die Fahrgestellnummer abfragen. Plane Reparaturbudget ein."
 }
 ],
 "quellen": [
@@ -2358,7 +2373,7 @@
 "abschnitte": [
 {
 "titel": "Warum er zählt",
-"text": "Von 1979 bis 1992 gebaut, das erste wirklich eigenständig entwickelte Bulli-Modell und die letzte Transporter-Generation mit Heckmotor und Heckantrieb. Breiter, kantiger, mit Zahnstangenlenkung und doppelten Querlenkern vorn fuhr er deutlich erwachsener. Für Camper-Fans ist er bis heute der Sweetspot."
+"text": "Von 1979 bis 1992 gebaut, das erste wirklich eigenständig entwickelte Bulli-Modell und die letzte Transporter-Generation mit Heckmotor und Heckantrieb. Breiter, kantiger, mit Zahnstangenlenkung und doppelten Querlenkern vorn fuhr er deutlich erwachsener. Viele Camper-Fans sehen in ihm bis heute die beste Mischung aus alt und alltagstauglich."
 },
 {
 "titel": "Luft und Wasser",
@@ -2374,7 +2389,7 @@
 },
 {
 "titel": "Kaufen",
-"text": "Teuer werden Seitenwände, verrostete hintere Längslenker und ausgeschlagene Gelenke der Vorderachse. Hakelt die Schaltung, sind meist die Lager des Gestänges verschlissen. Elektrik macht wenig Ärger, weil wenig drin ist. Fußmatten hochheben, Faltenbalg beim Hochdach auf Löcher und Schimmel prüfen."
+"text": "Teuer werden Seitenwände, durchgerostete Schwingen der Hinterachse und ausgeschlagene Gelenke der Vorderachse, auch Lenkgelenke und Lenkgetriebe verschleißen. Eine undichte Scheibendichtung lässt den Frontrahmen rosten. Fußmatten hochheben, Faltenbalg beim Hochdach auf Löcher und Schimmel prüfen."
 },
 {
 "titel": "Südafrika",
@@ -2651,7 +2666,7 @@
 },
 {
 "titel": "TÜV",
-"text": "Bei den 12- bis 13-Jährigen bleiben laut AUTO BILD 62,5 Prozent ohne Mängel, der Schnitt liegt bei 56 Prozent. Rost, Lenkung, Antriebswellen und Licht sind unauffällig, das Fahrwerk altert. Robust in der Karosserie, teuer in der Technik, so reden Kenner."
+"text": "Bei den 12- bis 13-Jährigen bleiben laut AUTO BILD 62,5 Prozent ohne Mängel, der Schnitt liegt bei 56 Prozent. Rost, Lenkung, Antriebswellen und Licht sind unauffällig, das Fahrwerk altert. Die Karosserie gilt damit als robust, teuer wird es eher bei der Technik."
 },
 {
 "titel": "Kaufen",
@@ -2780,7 +2795,7 @@
 },
 {
 "titel": "Magnetic Ride",
-"text": "Die Dämpfer enthalten eine magnetorheologische Flüssigkeit: Ein Magnetfeld ändert, wie zäh sie ist, und damit sofort die Härte. Beim V10 war das Serie. Undichte Exemplare quietschen, ölen und lenken unpräzise. Manche Besitzer wechseln auf ein konventionelles Gewindefahrwerk, Puristen lehnen das ab."
+"text": "Die Dämpfer enthalten eine magnetorheologische Flüssigkeit: Ein Magnetfeld ändert, wie zäh sie ist, und damit sofort die Härte. Beim V10 war das Serie. Undichte Exemplare quietschen, ölen und lenken unpräzise. Als Auswege nennt BAR-TEK, die Dämpfer aufzuarbeiten oder auf ein konventionelles Gewindefahrwerk umzubauen."
 },
 {
 "titel": "Kaufen",
@@ -2817,7 +2832,7 @@
 },
 {
 "titel": "C6 mit V10",
-"text": "2008 bis 2010 gab es einen 5,0-Liter-V10 mit zwei Turbos und 580 PS, eng verwandt mit den V10 von Audi und Lamborghini. Er ist der Exot der Reihe. Fans schwärmen vom Klang, andere fürchten die Wartung: Für manche Arbeiten muss der Motor abgesenkt werden."
+"text": "2008 bis 2010 gab es einen 5,0-Liter-V10 mit zwei Turbos und 580 PS, eng verwandt mit den V10 von Audi und Lamborghini. Er ist der Exot der Reihe. Fans schwärmen vom Klang, andere fürchten die Wartung, weil schon der Tausch billiger Teile aufwendig sein kann."
 },
 {
 "titel": "C5 Schwachstellen",
@@ -3030,7 +3045,7 @@
 },
 {
 "titel": "Motor",
-"text": "Block aus Alusil, einer Aluminium-Silizium-Legierung, die Kolben laufen ohne Laufbuchsen direkt darauf. 1986 kam der 944 S mit 16 Ventilen, dann der S2 mit 3 Litern, damals dem größten Reihenvierzylinder in einem Serienauto. 211 PS aus Saugrohr und viel Drehmoment."
+"text": "Block aus Alusil, einer Aluminium-Silizium-Legierung, die Kolben laufen ohne Laufbuchsen direkt darauf. 1986 kam der 944 S mit 16 Ventilen, dann der S2 mit 3 Litern, damals dem größten Reihenvierzylinder in einem Serienauto. Er holt ohne Turbo 211 PS und viel Drehmoment."
 },
 {
 "titel": "Turbo",
@@ -3042,7 +3057,7 @@
 },
 {
 "titel": "Fahrgefühl",
-"text": "Getriebe an der Hinterachse gleicht den Motor vorn aus. Viele Fans halten ihn für das ausgewogenste Auto der Marke seiner Zeit, 911-Anhänger vermissen den Boxerklang. Wer beides fährt, merkt: Der 944 verzeiht mehr."
+"text": "Getriebe an der Hinterachse gleicht den Motor vorn aus. Viele Fans halten ihn für das ausgewogenste Auto der Marke seiner Zeit, 911-Anhänger vermissen den Boxerklang. Dafür gilt der 944 als gutmütiger als der Elfer mit Heckmotor."
 },
 {
 "titel": "Kaufen",
@@ -3199,7 +3214,7 @@
 },
 {
 "titel": "Schwachstellen 9PA",
-"text": "Die V8 verlieren Kühlmittel und Öl, der VR6 hat Kettenprobleme, ab rund 150.000 km macht das Automatik-Allradpaket Ärger. Das Kardanwellen-Mittellager verschleißt früh. Verstopfte Abläufe fluten Steuergeräte, dazu Rost an Schwellern, Türen und Heckklappe und viele Abgasteile."
+"text": "Bei den V8 können die Kühlmittelrohre aus Kunststoff mit dem Alter lecken, der VR6 hat Kettenprobleme, ab rund 150.000 km macht das Automatik-Allradpaket Ärger. Das Kardanwellen-Mittellager verschleißt früh. Verstopfte Abläufe lassen Wasser ein, das Steuergeräte beschädigt. Dazu Rost an Schwellern, Türen und Heckklappe sowie teure Schäden an der Abgasanlage."
 },
 {
 "titel": "Schwachstellen 958",
@@ -3207,7 +3222,7 @@
 },
 {
 "titel": "Unterhalt",
-"text": "Günstig in der Anschaffung heißt nicht günstig im Betrieb: Reifen und Bremsen verschleißen schnell, Keramikbremsen kosten ein Vermögen, ein Ersatzgetriebe beim ersten Modell über 3.000 Euro. Kenner sagen, der teuerste Cayenne ist der billige."
+"text": "Günstig in der Anschaffung heißt nicht günstig im Betrieb: Reifen und Bremsen verschleißen schnell, Keramikbremsen kosten ein Vermögen, ein Ersatzgetriebe beim ersten Modell über 3.000 Euro. Ein sehr billiger Cayenne kann dich deshalb am Ende am meisten kosten."
 },
 {
 "titel": "Kaufen",
@@ -3289,7 +3304,7 @@
 },
 {
 "titel": "Astra F, G und H",
-"text": "Beim F nennt autoscout24 Rost und Undichtigkeiten, beim G defekte Abgasrückführungsventile und knackende Lenksäulen, beim H ausgeschlagene Spurstangenköpfe, Lenkgetriebeverschleiß und Ärger mit der Klimaanlage. Die 1,9-CDTI-Diesel im H gelten dort als problemlos, solange niemand am Chip gedreht hat."
+"text": "Beim F nennt autoscout24 Rost und Undichtigkeiten, beim G defekte Abgasrückführungsventile und knackende Lenksäulen, beim H ausgeschlagene Spurstangenköpfe, Lenkgetriebeverschleiß und Ärger mit der Klimaanlage. Vom Chiptuning der CDTI-Diesel im H wird dort abgeraten, weil die Haltbarkeit leidet."
 },
 {
 "titel": "Astra J",
@@ -3346,7 +3361,7 @@
 },
 {
 "titel": "Corsa F",
-"text": "Bei der HU schlägt er sich besser als der Durchschnitt, nur Bremsscheiben und Blinker fallen auf. Kritik gibt es an Lack- und Spaltmaßen, instabiler Software und vielen Rückrufen, auch zu Lenkung, Motorausfall und Brandgefahr."
+"text": "Bei der HU besteht er häufiger als der Durchschnitt, auffällig sind Abblendlicht, Blinker und verschlissene Bremsscheiben. Kritik gibt es an Lack- und Spaltmaßen, instabiler Software und vielen Rückrufen, auch zu Lenkung, Motorausfall und Brandgefahr."
 },
 {
 "titel": "Sportversionen",
@@ -3488,7 +3503,7 @@
 },
 {
 "titel": "451 und 453",
-"text": "Beim 451 (ab 2007) nennt AUTO BILD Ärger mit Getriebe, Riemen und Kupplung sowie klappernde Lenkung. Beim 453 (ab 2014) fallen Pedalsensoren, Lambdasonden, Magnetventile und beim 0.9er Turboschäden auf. Zum 453 sind 15 Rückrufe beim KBA hinterlegt."
+"text": "Beim 451 (ab 2007) fallen laut AUTO BILD ältere Autos mit Ölverlust auf. Beim 453 (ab 2014) fallen Pedalsensoren, Lambdasonden, Magnetventile und beim 0.9er Turboschäden auf. Zum 453 sind 15 Rückrufe beim KBA hinterlegt."
 },
 {
 "titel": "TÜV",
@@ -3538,7 +3553,7 @@
 },
 {
 "titel": "Octavia II",
-"text": "Laut AUTO BILD die Generation mit den meisten Problemen: Licht und flackernde Xenonscheinwerfer, DSG und Steuerkette bei TSI-Motoren, verkokte Abgasrückführung und Bremsscheiben. Wer ihn kauft, sollte bei TSI auf Kettenrasseln hören."
+"text": "Laut AUTO BILD die Generation mit den meisten Problemen: Licht und flackernde Xenonscheinwerfer, DSG und Steuerkette bei TSI-Motoren, verkokte Abgasrückführung und Rückrufe, etwa wegen ABS-Ausfalls. Wer ihn kauft, sollte bei TSI auf Kettenrasseln hören."
 },
 {
 "titel": "Octavia III",
@@ -3639,7 +3654,7 @@
 },
 {
 "titel": "Stückzahl und Spekulation",
-"text": "Geplant waren 450 Autos, am Ende wurden es 1.315. Die frühen erkennst du an den Schiebefenstern. Nach Enzos Tod 1988 schossen die Preise hoch. Seitdem regelt Ferrari bei den großen Nachfolgern den Weiterverkauf schon im Kaufvertrag. Von den Rennversionen LM und Competizione gibt es nur ungefähr zehn."
+"text": "Geplant waren 450 Autos, am Ende wurden es 1.315. Die frühen erkennst du an den Schiebefenstern. Nach Enzos Tod 1988 schossen die Preise hoch. Um Spekulanten zu bremsen, legt Ferrari Käufern der späteren Topmodelle schon beim Kauf fest, was beim Weiterverkauf gilt. Von den Rennversionen LM und Competizione gibt es nur ungefähr zehn."
 }
 ],
 "quellen": [
@@ -3659,7 +3674,7 @@
 "abschnitte": [
 {
 "titel": "Warum er zählt",
-"text": "Der 250 GTO ist so etwas wie die Blaue Mauritius unter den Autos. Nur 36 Stück entstanden, alle gibt es noch, und bei Verkäufen fallen regelmäßig Rekorde. Gebaut wurde er von 1962 bis 1964 als Rennwagen mit Nummernschild, viele Fahrer reisten auf eigener Achse zum Rennen an."
+"text": "Der 250 GTO ist so etwas wie die Blaue Mauritius unter den Autos. Nur 36 Stück entstanden, alle gibt es noch, und bei Verkäufen fallen regelmäßig Rekorde. Gebaut wurde er von 1962 bis 1964 für die Rennstrecke, trug aber ein Nummernschild, und mancher Fahrer fuhr damit selbst zum Rennen."
 },
 {
 "titel": "Der Trick im Namen",
@@ -3674,12 +3689,12 @@
 "text": "Kenner reden über Fahrgestellnummern wie über Personen. 1964 entstanden drei neue Autos mit überarbeiteter Karosserie, vier ältere wurden umkarossiert. Deshalb zählt bei jedem Exemplar die Geschichte: welche Rennen, welche Unfälle, welche Teile noch original sind."
 },
 {
-"titel": "Die Scheune in Ohio",
+"titel": "Die Wiese in Ohio",
 "text": "Chassis 3589 diente jahrelang einer High School in Texas für Paraden und Fahrübungen und ging 1972 für 6.500 Dollar weg. Danach stand es auf einem Trailer im Gras in Ohio, und der Besitzer ließ Interessenten lange abblitzen. Das erzählt man gern, wenn jemand von verpassten Chancen spricht."
 },
 {
 "titel": "Streit um die Form",
-"text": "Ein Gericht in Bologna stufte die Karosserie 2019 als Kunstwerk ein, das nicht nachgebaut werden darf. 2020 entschied das EU-Markenamt anders herum in einer anderen Frage: Ferraris Formmarke wurde für Fahrzeuge weitgehend gelöscht, weil sie nicht genutzt worden war. Urheberrecht und Marke sind also zwei Paar Schuhe."
+"text": "Ein Gericht in Bologna stufte die Karosserie 2019 als Kunstwerk ein, das nicht nachgebaut werden darf. 2020 verlor Ferrari beim EU-Markenamt in einer anderen Frage: Ferraris Formmarke wurde für Fahrzeuge weitgehend gelöscht, weil sie nicht genutzt worden war. Urheberrecht und Marke sind also zwei Paar Schuhe."
 }
 ],
 "quellen": [
@@ -3707,11 +3722,11 @@
 },
 {
 "titel": "P400, S und SV",
-"text": "Der P400 gilt als die reinste Form, der S als der bessere Fahrer. Am begehrtesten ist der SV mit breiterem Heck und überarbeiteter Hinterachse, ihm fehlen die „Wimpern“ um die Scheinwerfer. Weil diese Umbauten leicht nachzumachen sind, muss die Fahrgestellnummer belegen, dass ein SV wirklich einer ist."
+"text": "Auf den ersten P400 folgte der stärkere S. Am begehrtesten ist der SV mit breiterem Heck und überarbeiteter Hinterachse, ihm fehlen die „Wimpern“ um die Scheinwerfer. Weil diese Umbauten leicht nachzumachen sind, muss die Fahrgestellnummer belegen, dass ein SV wirklich einer ist."
 },
 {
 "titel": "Gemeinsames Öl",
-"text": "Motor und Getriebe teilen sich beim P400 und S das Öl. Abrieb aus den Zahnrädern landet also im Motor, weshalb Ölzustand und Wechselhistorie entscheidend sind. Erst der SV bekam getrennte Ölkreise. Für die meisten größeren Arbeiten muss der Motor raus."
+"text": "Motor und Getriebe teilen sich beim P400 und S das Öl. Abrieb aus den Zahnrädern landet also im Motor, weshalb Ölzustand und Wechselhistorie entscheidend sind. Getrennte Ölkreise gab es erst beim SV, und selbst dort erst ab Herbst 1971 als Option. Für die meisten größeren Arbeiten muss der Motor raus."
 },
 {
 "titel": "Gebraucht prüfen",
@@ -3725,11 +3740,16 @@
 "quellen": [
 {
 "id": "0",
+"titel": "Supercar Nostalgia: Miura P400 SV",
+"url": "https://supercarnostalgia.com/blog/lamborghini-miura-p400-sv"
+},
+{
+"id": "1",
 "titel": "Wikipedia: Lamborghini Miura",
 "url": "https://de.wikipedia.org/wiki/Lamborghini_Miura"
 },
 {
-"id": "1",
+"id": "2",
 "titel": "Goodwood: Miura Buyer’s Guide",
 "url": "https://insurance.goodwood.com/buyers-guide/lamborghini-miura/"
 }
@@ -3779,7 +3799,7 @@
 "abschnitte": [
 {
 "titel": "Warum er zählt",
-"text": "Der Veyron war VWs Beweisstück: 1.001 PS, über 400 km/h und trotzdem ein Auto, mit dem man im Stau stehen kann. Seit ihm heißt diese Liga Hypercar. Entwickelt wurde er in Wolfsburg, gebaut bei Molsheim im Elsass, wo Ettore Bugattis Marke zu Hause war."
+"text": "Der Veyron war VWs Beweisstück: 1.001 PS, über 400 km/h und trotzdem ein Auto, mit dem man im Stau stehen kann. Entwickelt wurde er in Wolfsburg, gebaut bei Molsheim im Elsass, wo Ettore Bugattis Marke zu Hause war."
 },
 {
 "titel": "Der W16",
@@ -3907,7 +3927,7 @@
 },
 {
 "titel": "Die Türen",
-"text": "Sein Markenzeichen heißt Dihedral Synchro-Helix: Die Tür schwenkt nach außen und dreht sich dabei nach oben, so passt sie auch in enge Lücken besser. Dazu lässt sich das Dachteil herausnehmen und vorn verstauen. Beides war gezielt als Erkennungszeichen für eine unbekannte Marke gedacht."
+"text": "Sein Markenzeichen heißt Dihedral Synchro-Helix: Die Tür schwenkt nach außen und dreht sich dabei nach oben, so passt sie auch in enge Lücken besser. Dazu lässt sich das Dachteil herausnehmen und vorn verstauen. Gerade die Türen sollten der unbekannten Marke ein Alleinstellungsmerkmal geben."
 },
 {
 "titel": "Rekord und Geist",
@@ -4003,7 +4023,7 @@
 },
 {
 "titel": "Import in die USA",
-"text": "In den USA durften viele Jahre lang fast keine Skyline zugelassen werden. Erst wenn ein Auto 25 Jahre alt ist, entfallen die dortigen Sicherheits- und Abgasvorschriften. Der erste R32 wurde 2014 einfuhrfähig, und seitdem treibt jeder neue Jahrgang die Nachfrage weltweit an."
+"text": "In den USA durften viele Jahre lang fast keine Skyline zugelassen werden. Erst wenn ein Auto 25 Jahre alt ist, muss es die dortigen Sicherheitsvorschriften nicht mehr erfüllen. Der erste R32 wurde 2014 einfuhrfähig, und seitdem treibt jeder neue Jahrgang die Nachfrage weltweit an."
 }
 ],
 "quellen": [
@@ -4040,7 +4060,7 @@
 },
 {
 "titel": "Die Sache mit der Startautomatik",
-"text": "Die Launch Control, ein Programm für den perfekten Start, konnte bei häufiger Nutzung das Getriebe beschädigen. Ein US-Besitzer bekam 2009 den Schaden von rund 20.000 Dollar nicht ersetzt, weil er dafür die Stabilitätskontrolle abgeschaltet hatte. Nissan sagte, Missbrauch sei nicht gedeckt."
+"text": "Die Launch Control, ein Programm für den perfekten Start, konnte bei häufiger Nutzung das Getriebe beschädigen. Ein US-Besitzer eines 2009er Modells blieb auf rund 20.000 Dollar Getriebeschaden sitzen, weil er dafür die Stabilitätskontrolle abgeschaltet hatte. Nissan erklärte, erst Missbrauch koste die Garantie, nicht schon das Benutzen."
 },
 {
 "titel": "Gebraucht prüfen",
@@ -4134,7 +4154,7 @@
 },
 {
 "titel": "Varianten",
-"text": "Ab 1995 gab es den NSX-T mit herausnehmbarem Dachteil. Die leichteren Type R blieben Japan vorbehalten. Seit dem Facelift 2002 fehlen die Klappscheinwerfer. Die Automatik hatte weniger Leistung und verkaufte sich vor allem in den USA, sie gilt heute als die günstigere Wahl."
+"text": "Ab 1995 gab es den NSX-T mit herausnehmbarem Dachteil. Die leichteren Type R blieben Japan vorbehalten. Seit dem Facelift 2002 fehlen die Klappscheinwerfer. Die Automatik hatte weniger Leistung und ist gebraucht meist etwas billiger als der Schalter."
 },
 {
 "titel": "Gebraucht prüfen",
@@ -4182,7 +4202,7 @@
 },
 {
 "titel": "Technik prüfen",
-"text": "Die Motoren sind zäh. Achte auf Öl hinten am Ventildeckel, tickende Hydrostößel, den Zahnriemenwechsel und festsitzende hintere Bremssättel bei Standautos. Ausgeschlagene Fahrwerksbuchsen klappern. Die Plastikheckscheibe im alten Verdeck reißt gern."
+"text": "Die Motoren sind zäh. Achte auf Öl hinten am Ventildeckel, den Zahnriemenwechsel und festsitzende hintere Bremssättel bei Standautos. Die Plastikheckscheibe im alten Verdeck reißt gern."
 },
 {
 "titel": "Importe und Sondermodelle",
@@ -4218,7 +4238,7 @@
 },
 {
 "titel": "FN2 und die Fans",
-"text": "Ab 2007 kam der Nachfolger mit dem K20Z4 und 201 PS. Europa bekam einen eigenen Dreitürer, Japan die Limousine FD2. Unter Fans wird gern gestritten, welcher der echtere Type R ist. Den Europäer gab es bis Ende 2010, dann machte die Euro-5-Abgasnorm Schluss."
+"text": "Ab 2007 trennten sich die Wege: Europa bekam einen eigenen Dreitürer mit dem K20Z4 und 201 PS, Japan die Limousine FD2. Unter Fans wird gern gestritten, welcher der echtere Type R ist. Den Europäer gab es bis Ende 2010, dann machte die Euro-5-Abgasnorm Schluss."
 },
 {
 "titel": "EP3 gebraucht prüfen",
@@ -4266,7 +4286,7 @@
 },
 {
 "titel": "Gebraucht prüfen",
-"text": "Viele Autos wurden getunt und hart gefahren, eine lückenlose Historie ist mehr wert als Zubehör. Das Sechsganggetriebe gilt als zäh, herausspringende Gänge sind trotzdem ein Alarmzeichen. Klopfen am Fahrwerk kommt meist von Koppelstangen, Buchsen oder Domlagern."
+"text": "Viele Autos wurden getunt und hart gefahren, eine lückenlose Historie ist mehr wert als Zubehör. Kracht das Sechsganggetriebe beim Hochschalten oder springt ein Gang heraus, ist das ein Alarmzeichen. Klopfen am Fahrwerk kommt meist von Koppelstangen, Buchsen oder Domlagern."
 }
 ],
 "quellen": [
@@ -4346,7 +4366,7 @@
 },
 {
 "titel": "Streitpunkt",
-"text": "Puristen halten den AE86 für überschätzt: wenig Leistung, hinten Starrachse, Kultpreis. Fans antworten, genau das Schlichte mache ihn zum Fahrschulauto für Können. Als Nachfolger im Geist gilt der Toyota 86, gemeinsam mit Subaru entwickelt und dort als BRZ verkauft."
+"text": "Skeptiker halten den AE86 für überschätzt: wenig Leistung, hinten Starrachse, Kultpreis. Fans antworten, gerade an so einem schlichten Auto lerne man richtig fahren. Als Nachfolger im Geist gilt der Toyota 86, gemeinsam mit Subaru entwickelt und dort als BRZ verkauft."
 }
 ],
 "quellen": [
@@ -4386,11 +4406,11 @@
 },
 {
 "titel": "1964 ½",
-"text": "Die ersten Autos vor September 1964 zählen offiziell schon zum Modelljahr 1965, haben aber kleineren Grill und den 4,3-Liter-V8. Sammler nennen sie 64 ½. Wer mit Kennern redet, sagt nicht einfach Baujahr, sondern Modelljahr, denn das ist in den USA etwas anderes."
+"text": "Die ersten Autos vor September 1964 zählen offiziell schon zum Modelljahr 1965, haben aber einen etwas kleineren Grill, und ihr V8 hat 4,3 statt 4,7 Liter. Sammler nennen sie 64 ½. Wer mit Kennern redet, sagt nicht einfach Baujahr, sondern Modelljahr, denn das ist in den USA etwas anderes."
 },
 {
 "titel": "Streit um den Namen",
-"text": "Puristen nörgeln über jeden neuen Ableger, besonders seit der Elektro-SUV Mach-E den Namen trägt. Ford verteidigt damit eine Marke, die seit 2018 bei zehn Millionen gebauten Autos liegt. Und V8 gegen Vierzylinder-Turbo bleibt der ewige Stammtischkrieg."
+"text": "Puristen nörgeln über jeden neuen Ableger, besonders seit der Elektro-SUV Mach-E den Namen trägt. Für Ford ist der Name viel wert, 2018 lief der zehnmillionste Mustang vom Band. Und V8 gegen Vierzylinder-Turbo bleibt der ewige Stammtischkrieg."
 }
 ],
 "quellen": [
@@ -4414,7 +4434,7 @@
 },
 {
 "titel": "Die Zutaten",
-"text": "Fast immer gleich: Karosserie aus glasfaserverstärktem Kunststoff, ein großer V8, Blattfedern quer zur Fahrtrichtung und ein abnehmbares Dachteil. Erfolgreich wurde die frühe C1 erst, als statt des Sechszylinders der Small-Block-V8 kam. Zora Arkus-Duntov machte daraus ein Sportgerät und heißt ebenfalls Vater der Corvette."
+"text": "Typisch sind eine Karosserie aus glasfaserverstärktem Kunststoff, ein großer V8, ein abnehmbares Dachteil und von der C2 bis zur C7 eine quer liegende Blattfeder. Erfolgreich wurde die frühe C1 erst, als statt des Sechszylinders der Small-Block-V8 kam. Zora Arkus-Duntov machte daraus ein Sportgerät und heißt ebenfalls Vater der Corvette."
 },
 {
 "titel": "C8, der Bruch",
@@ -4467,7 +4487,7 @@
 },
 {
 "titel": "T/A und R/T",
-"text": "R/T steht für Road/Track, also Straße und Strecke. Den T/A gab es nur 1970 als Homologationsmodell für die Trans-Am-Serie, mit GFK-Haube, großer Lufthutze und Auspuff, der vor den Hinterrädern seitlich endet. Sammler prüfen genau, ob ein R/T wirklich einer ist."
+"text": "R/T steht für Road/Track, also Straße und Strecke. Den T/A gab es nur 1970 als Homologationsmodell für die Trans-Am-Serie, mit eigenem 5,6-Liter-V8, drei Doppelvergasern und GFK-Haube mit großer Lufthutze. Sammler prüfen genau, ob ein R/T wirklich einer ist."
 },
 {
 "titel": "Der Abstieg",
@@ -4503,7 +4523,7 @@
 "abschnitte": [
 {
 "titel": "Warum er zählt",
-"text": "Die Tin Lizzie machte das Auto für normale Leute bezahlbar. Gebaut von 1908 bis 1927, rund 15 Millionen Stück, das meistverkaufte Auto, bis der VW Käfer es 1972 überholte. Mit ihr kam das angetriebene Fließband in den Autobau, und das veränderte die Industrie überhaupt."
+"text": "Die Tin Lizzie machte das Auto für normale Leute bezahlbar. Gebaut von 1908 bis 1927, rund 15 Millionen Stück, das meistverkaufte Auto, bis der VW Käfer es 1972 überholte. Mit ihr kam das angetriebene Fließband in den Autobau, und das veränderte die ganze Industrie."
 },
 {
 "titel": "Schwarz und Fließband",
@@ -4511,7 +4531,7 @@
 },
 {
 "titel": "So fährst du ihn",
-"text": "Vergiss alles Gewohnte. Drei Pedale: Kupplung mit zwei Gängen, Rückwärtsgang und Fußbremse, die auf ein Band im Getriebe wirkt. Gas gibst du nicht mit dem Fuß, die Zündung stellst du von Hand nach. Vorderradbremsen gibt es keine."
+"text": "Vergiss alles Gewohnte. Von den drei Pedalen schaltet eines die zwei Vorwärtsgänge, eines den Rückwärtsgang, und das dritte bremst über ein Band im Getriebe. Gas gibst du nicht mit dem Fuß, die Zündung stellst du von Hand nach. Vorderradbremsen gibt es keine."
 },
 {
 "titel": "Technik ohne Pumpen",
@@ -4636,7 +4656,7 @@
 },
 {
 "titel": "TÜV-Befunde",
-"text": "Im TÜV-Report 2025 hatte das Model 3 in zwei Altersklassen die höchste Mängelquote, bei der ersten Prüfung fielen 14,2 Prozent mit erheblichen Mängeln durch, der Schnitt lag bei 6,4. Auffällig waren Bremsen, Achsteile und Licht. Antrieb und Akku machen dort selten Ärger."
+"text": "Im TÜV-Report 2025 hatte das Model 3 in zwei Altersklassen die höchste Mängelquote, bei der ersten Prüfung fielen 14,2 Prozent mit erheblichen Mängeln durch, der Schnitt lag bei 6,4. Auffällig waren Bremsen, Achsteile und Licht."
 },
 {
 "titel": "Warum die Bremsen rosten",
@@ -4728,7 +4748,7 @@
 },
 {
 "titel": "Gebraucht prüfen",
-"text": "Rost ist der Hauptfeind, das Blech ist dünn. Sieh dir Schweißstellen genau an, denn viele Autos wurden mehrfach geflickt, um durch die Prüfung zu kommen. Lenkung ohne Servo ist schwergängig und das Fahrwerk weich, beides ist normal und kein Defekt."
+"text": "Rost ist der Hauptfeind. Sieh dir Schweißstellen genau an, denn viele Autos wurden mehrfach geflickt, um durch die Prüfung zu kommen. Lenkung ohne Servo ist schwergängig und das Fahrwerk weich, beides ist normal und kein Defekt."
 },
 {
 "titel": "Streitpunkt",
@@ -4764,7 +4784,7 @@
 },
 {
 "titel": "De Gaulle",
-"text": "Beim Attentat von Petit-Clamart am 22. August 1962 fuhr die DS des Präsidenten trotz zerschossenem Hinterreifen weiter. Das hat ihren Mythos mitbegründet, der Film Der Schakal stellt die Szene nach. Man sagt gern, die Federung habe de Gaulle gerettet, und genau das half ihr dabei."
+"text": "Beim Attentat von Petit-Clamart am 22. August 1962 fuhr die DS des Präsidenten trotz zerschossenem Hinterreifen weiter. Das hat ihren Mythos mitbegründet, der Film Der Schakal stellt die Szene nach. Die Federung hielt den Wagen in Fahrt und trug so wesentlich dazu bei, dass de Gaulle überlebte."
 },
 {
 "titel": "LHS und LHM",
@@ -4772,11 +4792,11 @@
 },
 {
 "titel": "Gebraucht prüfen",
-"text": "Rost in Schwellern, Dachrinnen und Türen ist gefährlich, weil die angeschraubten Außenbleche die tragende Struktur verdecken. Nimm die hinteren Kotflügel ab, das geht leicht. Beim Motor auf Kettenrasseln und undichte Simmerringe achten, beim Getriebe auf sauberes Schalten."
+"text": "Rost in Schwellern, Dachrinnen und Türen ist gefährlich, weil die angeschraubten Außenbleche die tragende Struktur verdecken. Nimm die hinteren Kotflügel ab, das geht leicht. Beim Motor auf Kettenrasseln und undichte Nockenwellendichtungen achten, beim Getriebe auf sauberes Schalten."
 },
 {
 "titel": "ID gegen DS",
-"text": "Die ID ab 1957 ist die vereinfachte, günstigere Schwester mit gleicher Karosserie. Ganz oben steht die Pallas, ganz selten das Werkscabriolet. Im Deutschen streiten manche, ob es der oder die DS heißt. Damals sagten alle der, heute setzt sich die Göttin durch."
+"text": "Die ID ab 1957 ist die vereinfachte, günstigere Schwester mit gleicher Karosserie. Ganz oben steht die Pallas, ganz selten das Werkscabriolet. Im Deutschen streiten manche, ob es der oder die DS heißt. Damals sagten fast alle der, heute setzt sich die Göttin durch."
 }
 ],
 "quellen": [
@@ -4844,7 +4864,7 @@
 },
 {
 "titel": "Allradtechnik",
-"text": "Ein Mitteldifferenzial mit Viskokupplung nach Ferguson verteilt die Kraft, hinten sperrt ein Torsen-Differenzial. Beides sorgt dafür, dass Grip dort landet, wo er gebraucht wird. Beim 8V gingen 56 Prozent nach vorn, beim 16V mehr nach hinten."
+"text": "Ein Mitteldifferenzial mit Viskokupplung nach Ferguson verteilt die Kraft, hinten sperrt ein Torsen-Differenzial. Beides sorgt dafür, dass Grip dort landet, wo er gebraucht wird. Beim 8V gingen 56 Prozent nach vorn, beim 16V dann 53 Prozent nach hinten."
 },
 {
 "titel": "Rost und Risse",
@@ -4860,17 +4880,22 @@
 },
 {
 "titel": "Streitpunkt",
-"text": "Frühe Autos hatten Qualitätsprobleme, manche Kenner schieben das auf das alte Werk Lingotto, aus dem die Produktion 1981 auszog. Unter Fans wird gestritten, ob der rohe frühe 8V oder der späte Evo der bessere Integrale ist. Preislich liegt der Evo vorn."
+"text": "Frühe Autos hatten Qualitätsprobleme, manche Kenner schieben das auf das alte Werk Lingotto, aus dem die Produktion 1981 auszog. Unter Fans wird gestritten, ob der rohe frühe 8V oder der späte Evo der bessere Integrale ist."
 }
 ],
 "quellen": [
 {
 "id": "0",
+"titel": "Supercar Nostalgia: Delta HF Integrale 16v",
+"url": "https://supercarnostalgia.com/blog/lancia-delta-hf-integrale-16v"
+},
+{
+"id": "1",
 "titel": "Wikipedia: Lancia Delta (831)",
 "url": "https://de.wikipedia.org/wiki/Lancia_Delta_(831)"
 },
 {
-"id": "1",
+"id": "2",
 "titel": "Hagerty: Integrale buyer’s guide",
 "url": "https://www.hagerty.com/media/?p=6469"
 }
@@ -4888,7 +4913,7 @@
 },
 {
 "titel": "Zweitakter",
-"text": "Vorn quer sitzt ein luftgekühlter Zweizylinder mit knapp 600 Kubikzentimetern, das Öl kommt mit ins Benzin. Ab 1974 reichte ein Mischverhältnis von 1 zu 50. Eine Benzinpumpe gibt es nicht, der Tank liegt im Motorraum und der Sprit läuft von selbst. Gemessen wird mit einem Peilstab."
+"text": "Vorn quer sitzt ein luftgekühlter Zweizylinder mit knapp 600 Kubikzentimetern, das Öl kommt mit ins Benzin. Ab 1974 reichte ein Mischverhältnis von 1 zu 50. Eine Benzinpumpe gibt es nicht, der Tank liegt im Motorraum und der Sprit läuft von selbst. Wie viel noch drin ist, misst du mit einem Peilstab."
 },
 {
 "titel": "Fahren",
@@ -4953,7 +4978,7 @@
 },
 {
 "titel": "Streitpunkt",
-"text": "Die einen sehen ehrliche Mobilität ohne Ballast, die anderen Verzicht bei Sicherheit und Geräuschdämmung. Gebraucht sind Dacias oft vergleichsweise teuer. Rechne deshalb nach, ob ein besser ausgestatteter Kleinwagen für dasselbe Geld mehr bietet."
+"text": "Die einen sehen ehrliche Mobilität ohne Ballast, die anderen Verzicht bei Sicherheit und Geräuschdämmung. Rechne beim Gebrauchtkauf nach, ob ein besser ausgestatteter Kleinwagen für dasselbe Geld mehr bietet."
 }
 ],
 "quellen": [
@@ -5076,7 +5101,7 @@
 },
 {
 "titel": "So arbeitet er",
-"text": "Die drei Flanken des Läufers bilden drei Kammern, die jeweils ansaugen, verdichten, zünden und ausstoßen. Pro Umdrehung der Exzenterwelle, die die Kraft abgibt, gibt es einen Arbeitstakt, beim Viertakt-Kolbenmotor nur alle zwei Umdrehungen pro Zylinder. Ventile braucht er nicht, Schlitze steuern."
+"text": "Die drei Flanken des Läufers bilden drei Kammern, die jeweils ansaugen, verdichten, zünden und ausstoßen. Jeder Läufer liefert pro Umdrehung der Exzenterwelle, die die Kraft abgibt, einen Arbeitstakt, beim Viertakt-Kolbenmotor nur alle zwei Umdrehungen pro Zylinder. Ventile braucht er nicht, Schlitze steuern."
 },
 {
 "titel": "Wankel und Paschke",
@@ -8348,7 +8373,7 @@
 },
 {
 "titel": "Er wusste nicht, was er fand",
-"text": "Ziel der ersten Reise war die chinesische Stadt Quinsay. Kuba hielt er für das asiatische Festland. Offenbar hat er bis zu seinem Tod 1506 nicht erkannt, dass es ein neuer Kontinent war. Diese Einsicht vertrat erst Amerigo Vespucci, und nach ihm wurde Amerika benannt. Festland betrat Kolumbus erst auf der vierten Reise im heutigen Honduras."
+"text": "Ziel der ersten Reise war die chinesische Stadt Quinsay. Kuba hielt er für das asiatische Festland. Offenbar hat er bis zu seinem Tod 1506 nicht erkannt, dass es ein neuer Kontinent war. Diese Einsicht vertrat erst Amerigo Vespucci, und nach ihm wurde Amerika benannt. Das Festland erreichte er erst auf der dritten Reise 1498, an der Küste des heutigen Venezuela."
 },
 {
 "titel": "Gold und Sklaven",
@@ -8827,6 +8852,11 @@
 "id": "1",
 "titel": "gesund.bund.de: UV-Schutz und Hautkrebsprävention",
 "url": "https://gesund.bund.de/uv-schutz-hautkrebspraevention"
+},
+{
+"id": "2",
+"titel": "KBV: Überprüfung des Hautkrebsscreenings (Oktober 2026)",
+"url": "https://www.kbv.de/praxis/tools-und-services/praxisnachrichten/2026/10-29/ueberpruefung-von-hautkrebsscreening-und-gesundheitsuntersuchung-hat-begonnen"
 }
 ]
 },
@@ -8961,6 +8991,11 @@
 "id": "1",
 "titel": "gesundheit.gv.at: Akne-Behandlung",
 "url": "https://www.gesundheit.gv.at/krankheiten/haut-haare-naegel/akne/behandlung.html"
+},
+{
+"id": "2",
+"titel": "Rote-Hand-Brief zu Retinoiden (2019)",
+"url": "https://www.akdae.de/Arzneimittelsicherheit/RHB/Archiv/2019/20190904.pdf"
 }
 ]
 },
@@ -9174,11 +9209,11 @@
 },
 {
 "titel": "Abkürzungen",
-"text": "Anabolika lassen Muskeln tatsächlich schneller wachsen, das ist kein Mythos, sondern der Grund, warum sie verboten sind. Der Preis trifft Herz, Leber, Hormonachse und Psyche. Wer sein Können an Menschen im Netz misst, sollte wissen, dass nicht jeder, der sich natural nennt, es ist. Das lässt sich von außen aber nicht beweisen, und niemand sollte ohne Beleg beschuldigt werden."
+"text": "Hinter auffällig schnellem Zuwachs stecken manchmal Anabolika. Sie schaden Herz, Leber, Hormonachse und Psyche, und manches davon bleibt auch nach dem Absetzen. Wer sein Können an Menschen im Netz misst, sollte wissen, dass nicht jeder, der sich natural nennt, es ist. Das lässt sich von außen aber nicht beweisen, und niemand sollte ohne Beleg beschuldigt werden."
 },
 {
 "titel": "Abbinden mit Manschette",
-"text": "Beim japanischen KAATSU wird der Blutabfluss gedrosselt, der Muskel ermüdet dann schon mit wenig Gewicht. Das ist vor allem für Ältere und Untrainierte interessant, die nicht schwer heben können. Trotzdem ist eine Arterienstauung mit Gurten aus dem Keller keine gute Idee: Wer Thrombosen hatte, Gefäß- oder Herzprobleme hat, lässt das nur fachlich angeleitet zu."
+"text": "Beim japanischen KAATSU wird der Blutabfluss gedrosselt, der Muskel ermüdet dann schon mit wenig Gewicht. Das ist vor allem für Ältere und Untrainierte interessant, die nicht schwer heben können. Selbst abbinden mit irgendwelchen Gurten ist riskant. Das gehört in fachliche Hände, und wer schon eine Thrombose hatte oder Gefäß- oder Herzprobleme hat, fragt vorher den Arzt."
 }
 ],
 "quellen": [
@@ -9359,7 +9394,7 @@
 },
 {
 "titel": "Nieren und Pulver",
-"text": "Gesunde verkraften eiweißreiches Essen nach verbreiteter Einschätzung, wer eine Nierenkrankheit hat, soll die Menge aber ärztlich absprechen. Ein anderes Risiko wird unterschätzt: Sportpräparate können verunreinigt sein. Die Verbraucherzentrale verweist auf eine Untersuchung von 2025, bei der etwa 35 Prozent von 200 Produkten verbotene Substanzen enthielten, vor allem Booster, Fatburner und Muskelaufbaumittel."
+"text": "Gesunde verkraften eiweißreiches Essen nach verbreiteter Einschätzung, wer eine Nierenkrankheit hat, soll die Menge aber ärztlich absprechen. Ein anderes Risiko wird unterschätzt: In Sportpräparaten können Dopingstoffe stecken. In einer australischen Untersuchung von 2025 traf das auf etwa 35 Prozent von 200 online angebotenen Produkten zu. Nur bei gut der Hälfte davon standen die Stoffe auch auf dem Etikett."
 },
 {
 "titel": "Geprüft heißt nicht geprüft",
@@ -9405,11 +9440,11 @@
 },
 {
 "titel": "Haarausfall?",
-"text": "Das Gerücht stammt im Kern von einer einzigen Studie an Rugbyspielern, die höhere Werte von DHT fand, dem Hormon hinter erblichem Haarausfall. Sie wurde nicht wiederholt, die Werte blieben im Normalbereich, und Haare wurden gar nicht gezählt. Zwölf weitere Untersuchungen sahen keinen Testosteronanstieg. Die Autoren einer Übersicht sagen: Dass Kreatin Haarausfall macht, hat keine Studie gezeigt."
+"text": "Das Gerücht stammt im Kern von einer einzigen Studie an Rugbyspielern, die höhere Werte von DHT fand, dem Hormon hinter erblichem Haarausfall. Sie wurde lange nicht wiederholt, die Werte blieben im Normalbereich, und Haare wurden gar nicht gezählt. Von zwölf weiteren Untersuchungen fanden zehn keinen Anstieg des Testosterons, zwei nur einen kleinen ohne Bedeutung. 2025 wurden Haare dann wirklich gezählt: Nach zwölf Wochen gab es keinen Unterschied zu Placebo, auch beim DHT nicht. Die Studie war klein, und Autoren haben Verbindungen zu Herstellern."
 },
 {
 "titel": "Wasser und Fett",
-"text": "Am Anfang lagert mancher etwas Wasser ein, in längeren Studien stieg das Körperwasser im Verhältnis zur Muskelmasse aber meist nicht. Fettmasse nahm in Studien von einer Woche bis zwei Jahren nicht zu. Die oft gepredigte Ladephase ist nicht nötig, sie füllt die Speicher nur schneller. Bei Übersichten zu Präparaten lohnt trotzdem der Blick, wer sie bezahlt hat."
+"text": "Am Anfang lagert mancher etwas Wasser ein, in längeren Studien stieg das Körperwasser im Verhältnis zur Muskelmasse aber meist nicht. Fettmasse nahm in Studien von einer Woche bis zwei Jahren nicht zu. Gewicht, das in den ersten Tagen dazukommt, ist also eher Wasser als neuer Muskel. Bei Übersichten zu Präparaten lohnt trotzdem der Blick, wer sie bezahlt hat."
 },
 {
 "titel": "Vegetarier, Frauen, Junge",
@@ -9426,6 +9461,11 @@
 "id": "1",
 "titel": "Antonio u. a.: Common questions about creatine (PMC)",
 "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7871530"
+},
+{
+"id": "2",
+"titel": "Lak u. a.: Does creatine cause hair loss? (2025)",
+"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12020143/"
 }
 ]
 },
@@ -9437,7 +9477,7 @@
 },
 {
 "titel": "Von außen, Achse aus",
-"text": "Spritzt oder schmiert jemand Testosteron ohne Mangel, meldet das Gehirn den Hoden: nichts mehr zu tun. Die eigene Produktion und die Spermienbildung gehen zurück, die Hoden schrumpfen. Nach dem Absetzen dauert die Erholung oft lange und gelingt nicht immer. Müdigkeit, Lustlosigkeit und depressive Stimmung in dieser Phase treiben viele zurück zum Mittel."
+"text": "Führt jemand Testosteron ohne Mangel zu, meldet das Gehirn den Hoden: nichts mehr zu tun. Die eigene Produktion und die Spermienbildung gehen zurück, die Hoden schrumpfen. Nach dem Absetzen dauert die Erholung oft lange und gelingt nicht immer. Müdigkeit, Lustlosigkeit und depressive Stimmung in dieser Phase treiben viele zurück zum Mittel."
 },
 {
 "titel": "Als Therapie",
@@ -9457,7 +9497,7 @@
 },
 {
 "titel": "Recht und Sport",
-"text": "Testosteron ist verschreibungspflichtig und im Sport seit 1984 verboten. Weil es körpereigen ist, ist der Nachweis knifflig, Labore schauen etwa auf das Verhältnis zum spiegelbildlichen Epitestosteron. Nach dem Anti-Doping-Gesetz sind Handel und Verabreichen zu Dopingzwecken strafbar, auch Erwerb und Besitz in nicht geringer Menge, und das gilt nicht nur für Profis."
+"text": "Testosteron ist verschreibungspflichtig und im Sport seit Jahrzehnten verboten. Weil der Körper es auch selbst bildet, prüfen Labore etwa das Verhältnis zum spiegelbildlichen Epitestosteron. Nach dem Anti-Doping-Gesetz sind Handel und Verabreichen zu Dopingzwecken strafbar, auch Erwerb und Besitz in nicht geringer Menge, und das gilt nicht nur für Profis."
 }
 ],
 "quellen": [
@@ -9549,7 +9589,7 @@
 },
 {
 "titel": "Wie viel bringt es?",
-"text": "Überraschend umstritten. In einem Doppelblindversuch mit 48 gut trainierten Amateurradfahrern stiegen unter EPO Spitzenleistung und Sauerstoffaufnahme im Labortest. Beim Rennen den Mont Ventoux hinauf war dagegen kaum ein Unterschied zu Placebo messbar. Kritisch bleibt: Das waren keine Profis, und Teams dopten über lange Zeit und anders. Die Praxis hält den Nutzen für groß."
+"text": "Überraschend umstritten. In einem Doppelblindversuch mit 48 gut trainierten Amateurradfahrern stiegen unter EPO Spitzenleistung und Sauerstoffaufnahme im Labortest. Beim Rennen den Mont Ventoux hinauf war dagegen kaum ein Unterschied zu Placebo messbar. Das waren allerdings keine Profis, deshalb lässt sich das Ergebnis nicht einfach auf den Spitzensport übertragen. Sicher ist dagegen das Risiko für Herz und Gefäße."
 },
 {
 "titel": "Festina und danach",
@@ -9557,7 +9597,7 @@
 },
 {
 "titel": "Nachweis heute",
-"text": "Der Urintest erwischt EPO nur kurz, oft etwa zwei Tage, weshalb unangekündigte Kontrollen so wichtig sind. Deshalb überwacht man zusätzlich Blutwerte über Jahre im biologischen Pass: Springt das Profil unnatürlich, ist das ein Indiz, auch ohne gefundenen Stoff. Ein hoher Wert allein beweist nichts, denn Höhe, Krankheit und Veranlagung verändern das Blutbild ebenfalls."
+"text": "Kontrolliert wird mit Urin- und Blutproben, auch unangekündigt im Training. Proben werden eingefroren und Jahre später mit besseren Methoden erneut untersucht. Zusätzlich verfolgt man Blutwerte über Jahre im biologischen Pass: Springt das Profil unnatürlich, ist das ein Indiz, auch ohne gefundenen Stoff. Ein hoher Wert allein beweist nichts, denn Höhe, Krankheit und Veranlagung verändern das Blutbild ebenfalls."
 },
 {
 "titel": "Recht in Deutschland",
@@ -9591,11 +9631,11 @@
 "abschnitte": [
 {
 "titel": "Warum es zählt",
-"text": "Blutdoping will dasselbe wie EPO, mehr Sauerstofftransport, nur per Transfusion. Sportler bekommen rote Blutkörperchen zurück, die vorher ihnen selbst oder jemand anderem abgenommen wurden. Verboten ist das seit 1988. Die Methode ist seit den 1970ern bekannt und eng mit den großen Radsportskandalen verbunden, weil sich Eigenblut so schwer nachweisen lässt."
+"text": "Blutdoping will dasselbe wie EPO, mehr Sauerstofftransport, nur per Transfusion. Sportler bekommen rote Blutkörperchen zurück, die vorher ihnen selbst oder jemand anderem abgenommen wurden. Verboten ist das seit 1988. Die Methode ist seit den 1970ern bekannt und eng mit den großen Radsportskandalen verbunden, weil Teams und Ärzte dort systematisch damit arbeiteten."
 },
 {
 "titel": "Der Effekt",
-"text": "Mehr Hämoglobin heißt mehr Sauerstoff zu den Muskeln und eine höhere maximale Sauerstoffaufnahme. Auch die größere Blutmenge hilft beim Puffern und beim Kühlen. Berichtet werden Leistungsgewinne bis etwa 5 Prozent. Im Spitzensport, wo Sekunden entscheiden, ist das gewaltig, für einen Hobbyläufer steht es in keinem Verhältnis zum Risiko."
+"text": "Mehr Hämoglobin heißt mehr Sauerstoff zu den Muskeln und eine höhere maximale Sauerstoffaufnahme. Auch die größere Blutmenge hilft beim Puffern und beim Kühlen. Berichtet werden Leistungsgewinne bis etwa 5 Prozent. Dem stehen Risiken gegenüber, die bis zum Tod reichen, und zwar für Profis genauso wie für Hobbyläufer."
 },
 {
 "titel": "Warum es gefährlich ist",
@@ -9607,7 +9647,7 @@
 },
 {
 "titel": "Wie man es erwischt",
-"text": "Fremdblut verrät sich, weil zwei Menschen kaum dieselben Merkmale auf den Blutzellen haben, ein Verfahren von 2003 erkennt schon kleine Anteile. Eigenblut ist die harte Nuss, denn es ist ja der eigene Stoff. Hier setzt der biologische Blutpass an, der Veränderungen im Verlauf bewertet. Bestraft wird dann anhand eines Musters, was juristisch immer wieder angegriffen wird."
+"text": "Fremdblut verrät sich, weil zwei Menschen kaum dieselben Merkmale auf den Blutzellen haben, ein Verfahren von 2003 erkennt schon kleine Anteile. Bei Eigenblut setzt der biologische Blutpass an, der Veränderungen der Werte über Jahre bewertet. Bestraft wird dann anhand eines Musters, was juristisch immer wieder angegriffen wird."
 },
 {
 "titel": "Höhe als legaler Verwandter",
@@ -9640,7 +9680,7 @@
 },
 {
 "titel": "DDR, Staatsplan 14.25",
-"text": "Die DDR organisierte Doping als geheimes Staatsprogramm, vor allem mit Anabolika wie Oral-Turinabol. Rund 12.000 Sportler waren betroffen, viele minderjährig, manche erfuhren nie, was die angeblichen Vitamintabletten waren. Mädchen und Frauen wurden gezielt Androgene gegeben, weil bei ihnen der Leistungssprung besonders groß war. Folgen waren Vermännlichung, Leberschäden, Zyklusstörungen und Wachstumsstopp."
+"text": "Die DDR organisierte Doping als geheimes Staatsprogramm, vor allem mit Anabolika wie Oral-Turinabol. Rund 12.000 Sportler waren betroffen, viele minderjährig, manche erfuhren nie, was die angeblichen Vitamintabletten waren. Mädchen und Frauen bekamen gezielt Androgene, weil bei ihnen der Leistungssprung besonders groß war. Folgen waren Vermännlichung, Leberschäden, Zyklusstörungen und Wachstumsstopp."
 },
 {
 "titel": "Was danach kam",
@@ -9652,7 +9692,7 @@
 },
 {
 "titel": "Wie viel die Tests taugen",
-"text": "Ein negativer Test beweist keine Sauberkeit, Armstrong und Festina zeigen das. Nachweisfenster sind kurz, neue Stoffe unbekannt. Antworten darauf sind Kontrollen im Training, Meldepflichten zum Aufenthaltsort, eingefrorene Proben für spätere Nachtests und der biologische Pass. Kritiker halten den Aufwand und den Eingriff in die Privatsphäre für unverhältnismäßig, Befürworter halten die Abschreckung für unverzichtbar."
+"text": "Ein negativer Test beweist keine Sauberkeit, Armstrong und Festina zeigen das. Kontrollen kommen neuen Stoffen oft erst hinterher. Antworten darauf sind Kontrollen im Training, Meldepflichten zum Aufenthaltsort, eingefrorene Proben für spätere Nachtests und der biologische Pass. Kritiker halten den Aufwand und den Eingriff in die Privatsphäre für unverhältnismäßig, Befürworter halten die Abschreckung für unverzichtbar."
 },
 {
 "titel": "Freigeben?",
@@ -9690,7 +9730,7 @@
 "abschnitte": [
 {
 "titel": "Warum sie zählen",
-"text": "SARMs werden als sanfte Alternative zu Anabolika verkauft: Muskeln ja, Nebenwirkungen nein. Genau dieses Versprechen ist nicht belegt. Sie docken an denselben Rezeptor wie Testosteron, teils stärker. Keines ist als Arzneimittel zugelassen, angeboten werden sie trotzdem online, oft als Nahrungsergänzung oder mit dem Etikett nur für Forschung."
+"text": "SARMs werden als sanfte Alternative zu Anabolika verkauft: Muskeln ja, Nebenwirkungen nein. Genau dieses Versprechen ist nicht belegt. Sie docken an denselben Rezeptor wie Testosteron und greifen damit auch in den Hormonhaushalt ein. Keiner dieser Stoffe ist als Arzneimittel zugelassen, angeboten werden sie trotzdem online, oft als Nahrungsergänzung oder mit dem Etikett nur für Forschung."
 },
 {
 "titel": "Die Idee dahinter",
@@ -9698,7 +9738,7 @@
 },
 {
 "titel": "Was die FDA meldet",
-"text": "Die US-Behörde FDA warnt vor Herzinfarkt und Schlaganfall, Leberschäden bis zum akuten Leberversagen, Psychosen, Schlafstörungen, Unfruchtbarkeit, geschrumpften Hoden und Fehlgeburten. Sie rechnet mit vielen ungemeldeten Fällen und nennt gezielt Werbung an Jugendliche durch Influencer. Gelbe Augen, dunkler Urin oder Brustschmerz sind Grund für sofortige Hilfe, bei Brustschmerz 112."
+"text": "Die US-Behörde FDA warnt vor Herzinfarkt und Schlaganfall, vor Leberschäden bis zum akuten Leberversagen, Psychosen, Schlafstörungen, Unfruchtbarkeit, geschrumpften Hoden und Fehlgeburten. Sie rechnet mit vielen ungemeldeten Fällen und nennt gezielt Werbung an Jugendliche durch Influencer. Gelbe Augen, dunkler Urin oder Brustschmerz sind Grund für sofortige Hilfe, bei Brustschmerz 112."
 },
 {
 "titel": "Was drin ist",
@@ -9706,7 +9746,7 @@
 },
 {
 "titel": "Sport und Nachweis",
-"text": "Die WADA führt SARMs auf der Verbotsliste, seit 2008 lassen sie sich im Urin nachweisen. Beim Giro 2020 wurde ein Fahrer positiv auf Enobosarm getestet, 2022 sperrte die NFL den Footballer DeAndre Hopkins wegen Ostarine. Auch in verunreinigten Präparaten können solche Stoffe stecken, ein Kaderathlet haftet trotzdem."
+"text": "Die WADA führt SARMs auf der Verbotsliste, seit 2008 werden sie in Dopingtests erfasst. Beim Giro 2020 wurde ein Fahrer positiv auf Enobosarm getestet, 2022 sperrte die NFL den Footballer DeAndre Hopkins wegen Ostarine. Auch in verunreinigten Präparaten können solche Stoffe stecken, ein Kaderathlet haftet trotzdem."
 },
 {
 "titel": "Recht",
@@ -9739,7 +9779,7 @@
 },
 {
 "titel": "Warum das Herz rast",
-"text": "Der Stoff regt auch Rezeptoren an, die mit den Bronchien nichts zu tun haben. Folgen sind schneller Puls, Zittern, Kopfschmerzen und leicht erhöhte Temperatur. In der Analyse eines Giftnotrufs aus Sydney mit 63 Fällen mussten 84 Prozent ins Krankenhaus, oft mit abgesacktem Blutdruck, Kaliummangel und einem Eiweiß im Blut, das Herzmuskelschaden anzeigt. Eine Person starb."
+"text": "Der Stoff regt auch Rezeptoren an, die mit den Bronchien nichts zu tun haben. Folgen sind Herzrasen, Zittern und Kopfschmerzen, bei Missbrauch auch lebensgefährliche Zustände. In der Analyse eines Giftnotrufs aus Sydney mit 63 Fällen mussten 84 Prozent ins Krankenhaus, oft mit abgesacktem Blutdruck, Kaliummangel und einem Eiweiß im Blut, das Herzmuskelschaden anzeigt. Eine Person starb."
 },
 {
 "titel": "Notfall",
@@ -9819,7 +9859,7 @@
 },
 {
 "titel": "Wirkung im Körper",
-"text": "Nikotin dockt an Rezeptoren für den Botenstoff Acetylcholin an. In kleinen Mengen putscht es auf, in mittleren entspannt es, in hohen ist es stark giftig, weil es Nervenschaltstellen blockiert. Die Hälfte ist im Blut schon nach ein bis zwei Stunden abgebaut, deshalb meldet sich das Verlangen so schnell wieder. Übelkeit und Erbrechen zeigen ein Zuviel an."
+"text": "Nikotin dockt an Rezeptoren für den Botenstoff Acetylcholin an. Die Gefäße verengen sich, Puls und Blutdruck steigen, dabei kann es anregen oder entspannen. In hohen Mengen ist es stark giftig, weil es Nervenschaltstellen blockiert. Die Hälfte ist im Blut schon nach ein bis zwei Stunden abgebaut, deshalb meldet sich das Verlangen so schnell wieder. Übelkeit und Erbrechen zeigen ein Zuviel an."
 },
 {
 "titel": "Warum es so festhält",
@@ -9880,7 +9920,7 @@
 },
 {
 "titel": "Nachweis und Anti-Aging",
-"text": "Im Blut lässt sich zugeführtes Wachstumshormon seit 1999 mit einem an der Charité entwickelten Verfahren nachweisen, im Sport ist es verboten. Für Anti-Aging gibt es keinen Beleg eines langfristigen Nutzens. Wer für Jugendlichkeit Hormone spritzt, betreibt ein Experiment an sich selbst mit offenem Ausgang."
+"text": "Im Blut lässt sich zugeführtes Wachstumshormon seit 1999 mit einem Verfahren deutscher Hormonforscher nachweisen, im Sport ist es verboten. Für Anti-Aging gibt es keinen Beleg eines langfristigen Nutzens. Wer für Jugendlichkeit Hormone spritzt, betreibt ein Experiment an sich selbst mit offenem Ausgang."
 }
 ],
 "quellen": [
@@ -9900,7 +9940,7 @@
 "abschnitte": [
 {
 "titel": "Warum es zählt",
-"text": "Ethanol ist der Alkohol in Bier, Wein und Schnaps und chemisch ein Nervengift und Lebergift, gleichzeitig ein Stück Kultur, gerade in Bayern. Die Deutsche Gesellschaft für Ernährung sagt seit 2024 klar: Eine risikofreie Menge gibt es nicht, am besten lässt man es. Auch die alte Idee vom gesunden Glas Rotwein weist sie zurück."
+"text": "Ethanol ist der Alkohol in Bier, Wein und Schnaps und für den Körper ein Nerven- und Zellgift, gleichzeitig ein Stück Kultur, gerade in Bayern. Die Deutsche Gesellschaft für Ernährung sagt seit 2024 klar: Eine risikofreie Menge gibt es nicht, am besten lässt man es. Auch die alte Idee vom gesunden Glas Rotwein weist sie zurück."
 },
 {
 "titel": "Weg durch den Körper",
@@ -9916,7 +9956,7 @@
 },
 {
 "titel": "Vergiftung erkennen",
-"text": "Nicht ansprechbar, unregelmäßige Atmung, kalte Haut, Erbrechen im Dämmerzustand: 112, sofort. Der Würgereflex ist abgeschwächt, Betroffene können an Erbrochenem ersticken. Atmet die Person, leg sie in die stabile Seitenlage, halte sie warm und bleib dabei. Rausch ausschlafen lassen und allein weggehen ist der klassische tödliche Fehler."
+"text": "Nicht ansprechbar, unregelmäßige Atmung, kalte Haut, Erbrechen im Dämmerzustand: 112, sofort. Der Würgereflex ist abgeschwächt, Betroffene können an Erbrochenem ersticken. Atmet die Person normal, leg sie in die stabile Seitenlage, halte sie warm und bleib dabei. Atmet sie nicht normal, beginne mit der Wiederbelebung. Jemanden allein seinen Rausch ausschlafen zu lassen, kann tödlich enden."
 },
 {
 "titel": "Entzug und Hilfe",
@@ -10004,7 +10044,7 @@
 },
 {
 "titel": "Wirkung",
-"text": "MDMA lässt Nervenzellen viel Serotonin und Noradrenalin ausschütten, auch etwas Dopamin. Das macht wach, offen und nah. Puls, Blutdruck und Körpertemperatur steigen, die Pupillen werden groß, der Kiefer mahlt. Hunger, Durst und Schmerz meldet der Körper schwächer, deshalb tanzen Leute weit über ihre Grenze."
+"text": "MDMA lässt Nervenzellen viel Serotonin und Noradrenalin ausschütten, auch etwas Dopamin. Das verändert Stimmung und Nähegefühl und überlastet zugleich den Körper: Puls, Blutdruck und Körpertemperatur steigen, die Pupillen werden groß, der Kiefer mahlt. Hunger, Durst und Schmerz meldet der Körper schwächer, deshalb tanzen Leute weit über ihre Grenze."
 },
 {
 "titel": "Hitze und Wasser",
@@ -10012,7 +10052,7 @@
 },
 {
 "titel": "Wer besonders gefährdet ist",
-"text": "Höher ist das Risiko bei Herzschwäche, Bluthochdruck, Diabetes, Epilepsie und grünem Star. Besonders riskant ist die Kombination mit MAO-Hemmern, die etwa in manchen Antidepressiva und Parkinsonmitteln stecken. Todesfälle durch MDMA allein sind selten, aber es gibt sie, und Mischkonsum macht sie wahrscheinlicher."
+"text": "Höher ist das Risiko bei Herzschwäche, Bluthochdruck, Diabetes, Epilepsie und grünem Star. Ungefährlich ist es aber auch für alle anderen nicht. Lebensgefährlich kann es werden, wenn jemand MAO-Hemmer nimmt, die in manchen Antidepressiva und Parkinsonmitteln stecken: Zu viel Serotonin kann zum Tod führen. Todesfälle durch MDMA allein sind selten, aber es gibt sie, und Mischkonsum macht sie wahrscheinlicher."
 },
 {
 "titel": "Die Tage danach",
@@ -10020,7 +10060,7 @@
 },
 {
 "titel": "Therapie und Recht",
-"text": "Bei Traumafolgestörungen zeigten Studien mit MDMA-gestützter Therapie Hinweise auf Nutzen. Die US-Behörde FDA lehnte 2024 die Zulassung trotzdem ab, unter anderem wegen offener Fragen zur Dauer der Wirkung. In Deutschland bleibt Besitz strafbar. Länder dürfen aber Modellprojekte zum Drug-Checking erlauben, also Analyse mit Beratung."
+"text": "Bei Traumafolgestörungen zeigten Studien mit MDMA-gestützter Therapie Hinweise auf Nutzen. Die US-Behörde FDA lehnte 2024 die Zulassung trotzdem ab, unter anderem wegen methodischer Mängel und offener Fragen zur Dauer der Wirkung. In Deutschland bleibt Besitz strafbar. Länder dürfen aber Modellprojekte zum Drug-Checking erlauben, also Analyse mit Beratung."
 }
 ],
 "quellen": [
@@ -10053,7 +10093,7 @@
 },
 {
 "titel": "Körperlich wenig, psychisch viel",
-"text": "LSD gilt nicht als süchtig machend, ein Tod allein durch Überdosis ist beim Menschen nicht bekannt. Harmlos ist es deshalb nicht. Möglich sind Horrortrips mit Panik, Unfälle durch Fehleinschätzungen und eine ausgelöste Psychose. Bei ungünstigen Voraussetzungen, etwa einer psychischen Vorbelastung, ist das Risiko höher."
+"text": "LSD gilt nicht als süchtig machend, ein Tod allein durch die Giftwirkung ist beim Menschen nicht gesichert. Harmlos ist es deshalb nicht: Nach sehr hohen Mengen kam es zu Koma und Atemstillstand. Möglich sind Horrortrips mit Panik, Unfälle durch Fehleinschätzungen und eine ausgelöste Psychose. Bei ungünstigen Voraussetzungen, etwa einer psychischen Vorbelastung, ist das Risiko höher."
 },
 {
 "titel": "Wenn es kippt",
@@ -10092,7 +10132,7 @@
 },
 {
 "titel": "Unfälle und Übergriffe",
-"text": "Wer weggetreten ist, spürt Verletzungen schlecht und kann in Wasser, Verkehr oder Kälte schnell in Lebensgefahr geraten, auch das Risiko für Raub und sexuelle Gewalt steigt. Bewusstlosigkeit, Erbrechen im Dämmerzustand, unregelmäßige Atmung: 112, stabile Seitenlage, dabeibleiben. In vielen Notfällen waren zusätzlich Alkohol oder andere Drogen im Spiel."
+"text": "Wer weggetreten ist, spürt Verletzungen schlecht und kann in Wasser, Verkehr oder Kälte schnell in Lebensgefahr geraten, auch das Risiko für Raub und sexuelle Gewalt steigt. Bewusstlosigkeit, Erbrechen im Dämmerzustand oder unregelmäßige Atmung: 112 und dabeibleiben, bei normaler Atmung stabile Seitenlage, sonst Wiederbelebung. In vielen Notfällen waren zusätzlich Alkohol oder andere Drogen im Spiel."
 },
 {
 "titel": "Gedächtnis und Abhängigkeit",
@@ -10132,7 +10172,7 @@
 },
 {
 "titel": "Das Gegenmittel",
-"text": "Naloxon verdrängt Opioide vom Rezeptor und kann die Atmung rasch zurückbringen, es gibt es auch als Nasenspray. Es wirkt aber nur etwa 30 Minuten, kürzer als viele Opioide. Danach kann die Vergiftung zurückkommen, deshalb auch bei wacher Person den Rettungsdienst. Bei Abhängigen löst es Entzug aus."
+"text": "Naloxon verdrängt Opioide vom Rezeptor und kann die Atmung rasch zurückbringen, auch als Nasenspray. Den Weg für ein rezeptfreies Spray hat der Bundesrat im September 2025 freigemacht. Naloxon wirkt aber nur etwa 30 Minuten, kürzer als viele Opioide. Danach kann die Vergiftung zurückkommen, deshalb auch bei wacher Person den Rettungsdienst. Bei Abhängigen löst es Entzug aus."
 },
 {
 "titel": "Pflaster und Wärme",
@@ -10156,6 +10196,11 @@
 },
 {
 "id": "2",
+"titel": "Pharmazeutische Zeitung: Naloxon-Nasenspray ohne Rezept",
+"url": "https://www.pharmazeutische-zeitung.de/otc-switch-erfolgt-159193/"
+},
+{
+"id": "3",
 "titel": "Wikipedia: Opioide",
 "url": "https://de.wikipedia.org/wiki/Opioide"
 }
@@ -10173,7 +10218,7 @@
 },
 {
 "titel": "Toleranz",
-"text": "Mit der Zeit wirkt dieselbe Menge schwächer. Die Gewöhnung an Rausch und Atemdämpfung kommt anders schnell als an Nebenwirkungen wie Verstopfung, und die Atemwirkung gewöhnt sich schwächer als die Schmerzwirkung. Nach einer Pause lässt die Toleranz wieder nach. Genau dann, etwa nach Entzug oder langer Pause, sind Überdosen besonders wahrscheinlich."
+"text": "Mit der Zeit wirkt dieselbe Menge schwächer. An die Schmerzlinderung gewöhnt sich der Körper schneller als an die Atemdämpfung. Wer deshalb immer mehr nimmt, kommt dem Atemstillstand näher. Nach einer Pause lässt die Toleranz wieder nach. Genau dann, etwa nach Entzug oder langer Pause, sind Überdosen besonders wahrscheinlich."
 },
 {
 "titel": "Chronische Schmerzen",
@@ -10230,7 +10275,7 @@
 },
 {
 "titel": "Das Verbot 2026",
-"text": "Seit April 2026 dürfen Kinder und Jugendliche Lachgas weder kaufen noch besitzen, niemand darf es ihnen geben. Verkauf über Automaten und Onlineversand an Privatleute sind verboten, auch große Kartuschen sind eingeschränkt. Gewerbliche und medizinische Nutzung bleibt erlaubt, Sahnesiphons mit kleinen Kapseln auch."
+"text": "Seit April 2026 dürfen Kinder und Jugendliche Lachgas weder kaufen noch besitzen, niemand darf es ihnen geben. Verkauf über Automaten und Onlineversand an Privatleute sind verboten, größere Kartuschen fallen für alle unter das Verbot. Gewerbliche und medizinische Nutzung bleibt erlaubt, ebenso kleine Kapseln für Schlagsahne, die Erwachsene in begrenzter Zahl kaufen dürfen."
 }
 ],
 "quellen": [
@@ -10260,15 +10305,15 @@
 "abschnitte": [
 {
 "titel": "Warum es zählt",
-"text": "Methamphetamin, als Crystal Meth bekannt, gehört zu den Drogen, die am schnellsten abhängig machen. Es unterdrückt Müdigkeit, Hunger und Schmerz und gibt für Stunden das Gefühl, alles zu schaffen. Der Stoff hat eine deutsche Vorgeschichte: Als Pervitin wurde er ab 1938 verkauft und im Krieg massenhaft an Soldaten ausgegeben."
+"text": "Methamphetamin, als Crystal Meth bekannt, gehört zu den Drogen, die am schnellsten abhängig machen. Es schaltet die Warnsignale Müdigkeit, Hunger und Schmerz ab, sodass Menschen weit über ihre Grenzen gehen und danach zusammenbrechen. Der Stoff hat eine deutsche Vorgeschichte: Als Pervitin wurde er ab 1938 verkauft und im Krieg massenhaft an Soldaten ausgegeben."
 },
 {
 "titel": "Wirkung im Gehirn",
-"text": "Der Stoff löst eine enorme Dopaminausschüttung aus und wirkt lange, die Halbwertszeit liegt bei rund zehn Stunden. Daher bleiben Menschen tagelang wach. Typisch ist sinnloses Wiederholen, etwa stundenlanges Sortieren oder Zerlegen von Dingen. Wird geraucht oder gespritzt, flutet er besonders schnell an und bindet besonders rasch."
+"text": "Der Stoff löst eine enorme Dopaminausschüttung aus und wirkt lange, die Halbwertszeit liegt bei rund zehn Stunden. Daher bleiben Menschen tagelang wach. Typisch ist sinnloses Wiederholen, etwa stundenlanges Sortieren oder Zerlegen von Dingen. Je schneller der Stoff im Gehirn ankommt, desto größer ist die Suchtgefahr."
 },
 {
 "titel": "Warum der Körper leidet",
-"text": "Schlaf und Essen fallen aus, die Körpertemperatur steigt, das Herz kann aus dem Takt geraten. Kiefer pressen, Haut juckt, als krabbele etwas darauf, Entzündungen entstehen durch Kratzen, das Immunsystem schwächelt. Auch Nervenschäden gehören zur bekannten Liste. In der Schwangerschaft steigt das Risiko für Fehlbildungen beim Kind."
+"text": "Schlaf und Essen fallen aus, die Körpertemperatur steigt, das Herz kann aus dem Takt geraten. Der Kiefer presst, die Haut juckt, als krabbele etwas darauf, Entzündungen entstehen durch Kratzen, das Immunsystem schwächelt. Auch Nervenschäden gehören zur bekannten Liste. In der Schwangerschaft steigt das Risiko für Fehlbildungen beim Kind."
 },
 {
 "titel": "Psychose",
@@ -10316,7 +10361,7 @@
 },
 {
 "titel": "Gefährliche Mischung",
-"text": "Zusammen mit Alkohol, Opioiden oder anderen dämpfenden Mitteln steigt das Risiko für Atemstillstand stark. Nicht weckbar, flache Atmung, bläuliche Lippen: 112, stabile Seitenlage. Ein Gegenmittel gibt es in der Klinik, es wirkt nur vorübergehend, deshalb wird weiter überwacht."
+"text": "Zusammen mit Alkohol, Opioiden oder anderen dämpfenden Mitteln steigt das Risiko für Atemstillstand stark. Nicht weckbar, flache Atmung, bläuliche Lippen: 112. Atmet die Person normal, stabile Seitenlage, sonst Wiederbelebung. Ein Gegenmittel gibt es in der Klinik, es wirkt nur vorübergehend, deshalb wird weiter überwacht."
 },
 {
 "titel": "Wer aufpassen muss",
@@ -10340,11 +10385,11 @@
 "abschnitte": [
 {
 "titel": "Warum es zählt",
-"text": "Kokain wird aus den Blättern des Kokastrauchs gewonnen und gilt vielen als Droge der Leistungsfähigen. Der Körper sieht das anders: Schon beim ersten Mal kann das Herz streiken, und das Abhängigkeitspotenzial ist stark. 1884 war es eine Sensation, weil Carl Koller damit die örtliche Betäubung am Auge entdeckte."
+"text": "Kokain wird aus den Blättern des Kokastrauchs gewonnen und gilt vielen als Droge der Leistungsfähigen. Der Körper sieht das anders: Schon beim ersten Mal kann ein Herzinfarkt drohen, und das Abhängigkeitspotenzial ist stark. 1884 war es eine Sensation, weil Carl Koller damit die örtliche Betäubung am Auge entdeckte."
 },
 {
 "titel": "Wirkung",
-"text": "Kokain verhindert, dass Dopamin, Noradrenalin und Serotonin wieder aufgenommen werden. Sie stauen sich, und man fühlt sich innerhalb von Sekunden bis Minuten wach, groß und unbesiegbar. Der Rausch ist kurz, danach kommt oft ein Absturz mit Niedergeschlagenheit. Daraus entsteht das schnelle Nachlegen."
+"text": "Kokain verhindert, dass Dopamin, Noradrenalin und Serotonin wieder aufgenommen werden. Sie stauen sich, und man überschätzt sich und wird unruhig, reizbar oder misstrauisch. Der Rausch ist kurz, danach kommt oft ein Absturz mit Niedergeschlagenheit. Viele greifen dann sofort wieder zu, und so entsteht schnell eine Abhängigkeit."
 },
 {
 "titel": "Herz und Gefäße",
@@ -13957,7 +14002,7 @@
 },
 {
 "titel": "Entstanden für einen Tischrechner",
-"text": "Der Intel 4004 von 1971 war eine Auftragsarbeit für die japanische Rechnerfirma Busicom. Eine universelle CPU war gar nicht das Ziel. Als Busicom Geldprobleme bekam, bot Intel die Sache so an, dass es den Chip selbst vermarkten durfte. Federico Faggin brachte den Entwurf zur Reife. Der 4004 rechnete mit 4 Bit und höchstens 740 Kilohertz."
+"text": "Der Intel 4004 von 1971 war eine Auftragsarbeit für die japanische Rechnerfirma Busicom. Eine universelle CPU war gar nicht das Ziel. Als Busicom in Geldnot war, bekam Intel das Angebot, den Entwurf zurückzukaufen, und vermarktete den Chip danach selbst. Federico Faggin brachte den Entwurf zur Reife. Der 4004 rechnete mit 4 Bit und höchstens 740 Kilohertz."
 },
 {
 "titel": "Nanometer als Etikett",
@@ -14009,7 +14054,7 @@
 },
 {
 "titel": "Wo die Netze sich treffen",
-"text": "Netze tauschen Daten an Internetknoten aus. Der DE-CIX in Frankfurt gehört zu den größten der Welt, dort hängen weit mehr als hundert Netze zusammen. Zwischen Kontinenten liegt Glasfaser auf dem Meeresboden. Wer keinen direkten Weg zu allen hat, kauft sich bei einem größeren Anbieter ein. Die Wolke besteht also aus Kabeln, Gebäuden und Verträgen."
+"text": "Netze tauschen Daten an Internetknoten aus. Der DE-CIX in Frankfurt gehört zu den größten der Welt, dort sind Netze zu Hunderten zusammengeschaltet. Zwischen Kontinenten liegt Glasfaser auf dem Meeresboden. Wer keinen direkten Weg zu allen hat, kauft sich bei einem größeren Anbieter ein. Die Wolke besteht also aus Kabeln, Gebäuden und Verträgen."
 },
 {
 "titel": "Wie zentral ist das Ganze",
@@ -14053,7 +14098,7 @@
 },
 {
 "titel": "Preissturz und offene Punkte",
-"text": "Innerhalb von drei Jahrzehnten fiel der Herstellungspreis auf rund ein Hundertstel. Streit gibt es um die Rohstoffe: Cobalt, Nickel und Kupfer sind teuer, umweltbelastend im Abbau und geopolitisch heikel. Geforscht wird an Kathoden aus organischem Material und an leitfähigen Polymeren statt Metallfolien. Wann davon etwas in Serie geht, ist offen."
+"text": "Zwischen 1991 und 2018 fielen die Preise der Zellen um rund 97 Prozent. Streit gibt es um die Rohstoffe: Cobalt, Nickel und Kupfer sind teuer, umweltbelastend im Abbau und geopolitisch heikel. Geforscht wird an Kathoden aus organischem Material und an leitfähigen Polymeren statt Metallfolien. Wann davon etwas in Serie geht, ist offen."
 }
 ],
 "quellen": [
@@ -14194,7 +14239,7 @@
 },
 {
 "titel": "Rostfrei heißt legiert",
-"text": "Der wichtigste rostbeständige Stahl enthält Chrom und Nickel. Er entstand auch aus einem Industrieproblem: Wasserstoff drang in Reaktorwände ein, holte den Kohlenstoff heraus und ließ sie platzen. Man entwickelte daraufhin Stähle, die ihre Festigkeit aus anderen Elementen beziehen und chemisch beständiger sind."
+"text": "Der wichtigste rostbeständige Stahl enthält Chrom und Nickel. Das Chrom bildet an der Oberfläche eine hauchdünne Oxidschicht, die das Metall darunter abschirmt. Die Chemie hat solche Legierungen mit vorangetrieben: Beim Herstellen von Ammoniak entzog Wasserstoff den Reaktorwänden den Kohlenstoff, bis sie platzten. Gesucht waren deshalb Stähle, deren Festigkeit nicht am Kohlenstoff hängt."
 },
 {
 "titel": "Der Weltmeister im Recycling",
@@ -14301,7 +14346,7 @@
 },
 {
 "titel": "Der meiste Schub geht außen vorbei",
-"text": "Moderne Verkehrsjets sind Mantelstromtriebwerke, auch Turbofan. Vorn sitzt ein großes Gebläse, und ein Großteil der Luft strömt am heißen Kern vorbei. Viel Luft etwas zu beschleunigen ist sparsamer als wenig Luft stark. Schon 2001 lag das Verhältnis außen zu innen bei zivilen Maschinen bei bis zu 9 zu 1. Die Triebwerke sind eher riesige Propeller im Rohr."
+"text": "Moderne Verkehrsjets sind Mantelstromtriebwerke, auch Turbofan. Vorn sitzt ein großes Gebläse, und ein Großteil der Luft strömt am heißen Kern vorbei. Viel Luft etwas zu beschleunigen ist sparsamer als wenig Luft stark. Schon 2001 lag das Verhältnis außen zu innen bei zivilen Maschinen bei bis zu 9 zu 1, neuere gehen noch darüber. Die Triebwerke sind eher riesige Propeller im Rohr."
 },
 {
 "titel": "Leiser durch den Mantel",
@@ -14411,7 +14456,7 @@
 },
 {
 "titel": "Es ist gerade nicht alles relativ",
-"text": "Der Name führt in die Irre. Relativ sind Dinge wie Gleichzeitigkeit, Zeitspannen und Längen. Absolut ist dagegen die Lichtgeschwindigkeit: Jeder misst denselben Wert, egal wie er sich bewegt. Und die Naturgesetze gelten für alle gleich bewegten Beobachter gleich. Aus der Theorie lässt sich also nicht ableiten, dass jede Meinung gleich viel gilt."
+"text": "Der Name führt in die Irre. Relativ sind Dinge wie Gleichzeitigkeit, Zeitspannen und Längen. Absolut ist dagegen die Lichtgeschwindigkeit: Jeder misst denselben Wert, egal wie er sich bewegt. Und die Naturgesetze sehen für alle gleichförmig, also ohne Beschleunigung, bewegten Beobachter gleich aus. Aus der Theorie lässt sich also nicht ableiten, dass jede Meinung gleich viel gilt."
 },
 {
 "titel": "Die Zwillinge",
@@ -14468,7 +14513,7 @@
 },
 {
 "titel": "Verschränkung und Bell",
-"text": "Zwei verschränkte Teilchen liefern zusammenpassende Messergebnisse, auch weit voneinander entfernt. John Bell zeigte 1964, wie man testen kann, ob dahinter bloß vorher festgelegte verborgene Werte stecken. Experimente sprechen dagegen. Aspect, Clauser und Zeilinger bekamen dafür 2022 den Nobelpreis. Nachrichten schneller als Licht schicken kann man damit trotzdem nicht."
+"text": "Zwei verschränkte Teilchen liefern zusammenpassende Messergebnisse, auch weit voneinander entfernt. John Bell zeigte 1964, wie man testen kann, ob dahinter bloß vorher festgelegte Werte stecken, die nur am jeweiligen Ort wirken, sogenannte lokale verborgene Variablen. Experimente sprechen dagegen. Aspect, Clauser und Zeilinger bekamen dafür 2022 den Nobelpreis. Nachrichten schneller als Licht schicken kann man damit trotzdem nicht."
 },
 {
 "titel": "Was bedeutet das Ganze",
@@ -14613,7 +14658,7 @@
 "text": "Die Erfolgsgeschichte hat eine Kehrseite, die selten erzählt wird. Edelgase kamen in seinem frühen System nicht vor, und er sagte sie nicht voraus. Später schlug er sogar Elemente leichter als Wasserstoff vor, die es nicht gibt, darunter eines namens Coronium. Er gab selbst zu, dass diese Ideen unausgereift waren."
 },
 {
-"titel": "Nach Uran wird gebaut",
+"titel": "Ab Nummer 95 aus dem Labor",
 "text": "In der Natur kommen die Elemente 1 bis 94 vor, einige davon nur in winzigen Spuren. Die Nummern 95 bis 118 wurden ausschließlich künstlich erzeugt, meist als wenige Atome, die rasch zerfallen. Seit 2015 ist mit Oganesson, Nummer 118, die siebte Zeile voll. Ob und wie weit es darüber hinaus geht, ist offen."
 },
 {
@@ -14663,11 +14708,11 @@
 },
 {
 "titel": "Entdeckt durch eine geschwärzte Platte",
-"text": "Henri Becquerel wollte 1896 prüfen, ob Uransalze nach Belichtung Röntgenstrahlen abgeben. Er merkte, dass sie Fotoplatten auch ohne jedes Licht schwärzten. Marie und Pierre Curie gaben dem Phänomen 1898 den Namen und fanden Polonium und Radium. 1933 stellten Irène und Frédéric Joliot-Curie erstmals künstlich radioaktive Stoffe her."
+"text": "Henri Becquerel wollte 1896 prüfen, ob Uransalze nach Belichtung Röntgenstrahlen abgeben. Er merkte, dass sie Fotoplatten auch ohne jedes Licht schwärzten. Marie und Pierre Curie gaben dem Phänomen 1898 den Namen und fanden Polonium und Radium. 1934 gelang Irène und Frédéric Joliot-Curie der Nachweis, dass man radioaktive Stoffe künstlich herstellen kann."
 },
 {
 "titel": "Medizin lebt davon",
-"text": "In der Diagnostik spritzt man Stoffe, die kurz strahlen und ihren Weg im Körper verraten, oft Technetium mit sechs Stunden Halbwertszeit. PET liefert daraus räumliche Bilder. Zur Therapie nutzt man vor allem Betastrahler, die nur ein kurzes Stück weit wirken. Die Bestrahlung von außen macht man heute zunehmend mit Röntgenstrahlen aus Beschleunigern."
+"text": "In der Diagnostik spritzt man Stoffe, die kurz strahlen und ihren Weg im Körper verraten, oft Technetium mit sechs Stunden Halbwertszeit. Die PET arbeitet dagegen mit Stoffen, die Positronen abgeben, und errechnet daraus räumliche Bilder. Zur Therapie nutzt man vor allem Betastrahler, die nur ein kurzes Stück weit wirken. Die Bestrahlung von außen macht man heute zunehmend mit Röntgenstrahlen aus Beschleunigern."
 }
 ],
 "quellen": [
@@ -14691,7 +14736,7 @@
 },
 {
 "titel": "Älter als die Erde",
-"text": "Gold entsteht nicht in gewöhnlichen Sternen, die Fusion kommt nur bis etwa zum Eisen. Als Quellen gelten Sternexplosionen und vor allem Zusammenstöße von Neutronensternen, sehr dichten Sternresten. Am 17. August 2017 registrierte LIGO die Wellen einer solchen Kollision. Welcher Anteil woher stammt, wird noch erforscht. Eine Theorie sagt, viel erreichbares Gold kam später mit Asteroiden."
+"text": "Durch Fusion kommen Sterne nur bis etwa zum Eisen, Gold braucht zusätzlich einen Beschuss mit Neutronen. Als Quellen gelten Sternexplosionen und vor allem Zusammenstöße von Neutronensternen, sehr dichten Sternresten. Am 17. August 2017 registrierte LIGO die Wellen einer solchen Kollision. Welcher Anteil woher stammt, wird noch erforscht. Eine Theorie sagt, viel erreichbares Gold kam später mit Asteroiden."
 },
 {
 "titel": "Alles Gold der Welt ist ein Würfel",
@@ -14726,7 +14771,7 @@
 },
 {
 "titel": "Das Problem mit den 0,7 Prozent",
-"text": "Natürliches Uran besteht fast ganz aus Uran-238, das die Kette nicht trägt. Nur etwa 0,7 Prozent sind Uran-235. Für die meisten Reaktoren wird auf 3 bis 4 Prozent angereichert, waffenfähiges Material braucht weit mehr. Weil beides dieselbe Technik nutzt, wird bei Anreicherungsanlagen so genau hingeschaut und international gestritten."
+"text": "Natürliches Uran besteht fast ganz aus Uran-238, das die Kette nicht trägt. Nur etwa 0,7 Prozent sind Uran-235. Für die meisten Reaktoren wird auf etwa 3 bis 5 Prozent angereichert, waffenfähiges Material braucht weit mehr. Weil beides dieselbe Technik nutzt, wird bei Anreicherungsanlagen so genau hingeschaut und international gestritten."
 },
 {
 "titel": "Häufiger als gedacht",
@@ -14742,7 +14787,7 @@
 },
 {
 "titel": "Von der Glasur zur Bombe",
-"text": "Lange war Uran vor allem ein Färbemittel, Uranglas leuchtet gelbgrün. Erst die Entdeckung der Kernspaltung 1938 machte es zum strategischen Rohstoff. Große Förderländer sind unter anderem Kasachstan, Kanada, Australien, Namibia und Niger. Wer Uran liefert, ist damit auch eine politische Frage."
+"text": "Lange war Uran vor allem ein Färbemittel, Uranglas schimmert gelbgrün und leuchtet unter UV-Licht. Erst die Entdeckung der Kernspaltung 1938 machte es zum strategischen Rohstoff. Große Förderländer sind unter anderem Kasachstan, Kanada, Australien, Namibia und Niger. Wer Uran liefert, ist damit auch eine politische Frage."
 }
 ],
 "quellen": [
@@ -14761,7 +14806,7 @@
 },
 {
 "titel": "Unendlich ohne Muster",
-"text": "Die Nachkommastellen hören nie auf und wiederholen sich nicht periodisch. Das heißt, Pi ist irrational, also kein Bruch zweier ganzer Zahlen. Lambert bewies das in den 1760ern. 22/7 und 355/113 sind nur gute Näherungen. Letztere kannten chinesische Mathematiker schon vor rund 1.500 Jahren, auf sechs Stellen genau."
+"text": "Die Nachkommastellen hören nie auf und wiederholen sich nicht periodisch. Das heißt, Pi ist irrational, also kein Bruch zweier ganzer Zahlen. Lambert bewies das in den 1760ern. 22/7 und 355/113 sind nur gute Näherungen. Letztere kannten chinesische Mathematiker schon vor rund 1.500 Jahren, auf sechs Nachkommastellen genau."
 },
 {
 "titel": "Steht wirklich alles darin",
@@ -14773,7 +14818,7 @@
 },
 {
 "titel": "Archimedes' Zange",
-"text": "Archimedes legte um 250 vor Christus Vielecke mit 96 Seiten in und um den Kreis. Der Umfang des Kreises muss dazwischen liegen, so bekam er Pi auf zwei Stellen genau. Die Idee ist bis heute hübsch: Man nähert etwas Krummes mit geraden Stücken an und zieht die Schraube immer fester."
+"text": "Archimedes legte um 250 vor Christus Vielecke mit 96 Seiten in und um den Kreis. Der Umfang des Kreises muss dazwischen liegen, so bekam er Pi auf zwei Nachkommastellen genau. Die Idee ist bis heute hübsch: Man nähert etwas Krummes mit geraden Stücken an und zieht die Schraube immer fester."
 },
 {
 "titel": "Als ein Parlament Pi festlegen wollte",
@@ -14884,11 +14929,11 @@
 },
 {
 "titel": "Ein alterndes Haus",
-"text": "Am 21. Dezember 2026 fiel einer der beiden äußeren Kühlkreisläufe aus, offenbar wegen einer defekten Pumpe. Der andere lief weiter, die NASA prüfte einen Außeneinsatz zum Tausch. Solche Reparaturen gehören zum Alltag einer Station, deren erste Teile aus den 1990ern stammen."
+"text": "Am 21. Dezember 2026 fiel einer der beiden äußeren Kühlkreisläufe aus, weil seine Pumpe streikte. Am 24. Dezember stiegen zwei Raumfahrer aus, um den Tausch zu beginnen. Ein Anschluss klemmte, weitere Außeneinsätze waren nötig. Solche Reparaturen gehören zum Alltag einer Station, deren erste Teile aus den 1990ern stammen."
 },
 {
 "titel": "Wie das Ende aussehen soll",
-"text": "Die NASA plant den Absturz um Ende 2030, ein von SpaceX gebautes Schleppfahrzeug soll die Station gezielt abbremsen, voraussichtlich über abgelegenem Ozean. Teile des US-Kongresses wollen bis 2032 verlängern, beschlossen war das im Oktober 2026 nicht. Als Nachfolger sollen kommerzielle Stationen kommen, deren Zeitplan viele für knapp halten."
+"text": "Ein von SpaceX gebautes Schleppfahrzeug soll die Station am Ende gezielt abbremsen, damit ihre Reste in abgelegenen Ozean fallen. Geplant war das für Ende 2030. Im Dezember 2026 beschloss der US-Kongress, den Betrieb bis September 2032 zu verlängern, das Gesetz ging an den Präsidenten. Als Nachfolger sollen kommerzielle Stationen kommen, deren Zeitplan viele für knapp halten."
 },
 {
 "titel": "Wozu das Ganze",
@@ -14908,13 +14953,13 @@
 },
 {
 "id": "2",
-"titel": "Tech Times: Ausfall des ISS-Kühlkreislaufs",
-"url": "https://techtimes.com/articles/332869/20261222/nasa-investigates-iss-cooling-system-failure-after-pump-malfunction.htm"
+"titel": "Al Jazeera: Außeneinsatz am 24. Dezember",
+"url": "https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment"
 },
 {
 "id": "3",
-"titel": "KeepTrack: ISS Deorbit Plan",
-"url": "https://keeptrack.space/deep-dive/iss-deorbit-plan"
+"titel": "New Space Economy: Kongress beschließt ISS bis 2032",
+"url": "https://newspaceeconomy.ca/2026/12/20/congress-clears-nasa-authorization-bill-iss-2032/"
 }
 ]
 },
@@ -14926,7 +14971,7 @@
 },
 {
 "titel": "Kein zweites Hubble",
-"text": "Oft wird es als Ersatz bezeichnet. Hubble arbeitet vor allem im sichtbaren und ultravioletten Licht und kreist nahe der Erde. Webb steht rund 1,5 Millionen Kilometer entfernt am Lagrange-Punkt L2, wo es die Sonne und Erde in ähnlicher Richtung hinter seinem Sonnenschild halten kann. Dort muss alles unter 50 Kelvin bleiben, sonst blendet sich das Teleskop selbst. Reparaturbesuche sind nicht vorgesehen."
+"text": "Oft wird es als Ersatz bezeichnet. Hubble arbeitet vor allem im sichtbaren und ultravioletten Licht und kreist nahe der Erde. Webb steht rund 1,5 Millionen Kilometer entfernt am Lagrange-Punkt L2, wo es die Sonne und Erde in ähnlicher Richtung hinter seinem Sonnenschild halten kann. Spiegel und Instrumente müssen unter 50 Kelvin bleiben, sonst blendet sich das Teleskop mit eigener Wärme. Reparaturbesuche sind nicht vorgesehen."
 },
 {
 "titel": "Galaxien, die zu früh sind",
@@ -14934,7 +14979,7 @@
 },
 {
 "titel": "Die kleinen roten Punkte",
-"text": "Eine echte Überraschung sind sehr kompakte, rötliche Objekte im jungen Universum. Viele Forscher deuten sie als wachsende Schwarze Löcher in dichten Gashüllen. Ein Team der University of Texas schlug im Dezember 2026 vor, es könnten junge Kugelsternhaufen mit einem riesigen Stern sein. Die Autoren sagen selbst, der eindeutige Beweis fehlt."
+"text": "Eine echte Überraschung sind sehr kompakte, rötliche Objekte im jungen Universum. Viele Forscher deuten sie als wachsende Schwarze Löcher in dichten Gashüllen. Ein Team der University of Texas warb im Dezember 2026 für eine andere Idee: Es könnten junge Kugelsternhaufen mit einem riesigen Stern sein. Die Autoren sagen selbst, der eindeutige Beweis fehlt."
 },
 {
 "titel": "Luft fremder Welten",
@@ -14970,7 +15015,7 @@
 },
 {
 "titel": "Abschalten, um zu überleben",
-"text": "Den Strom liefern drei Batterien mit zerfallendem Plutonium, die stetig schwächer werden. Von zehn Instrumenten hat die NASA acht abgeschaltet, zuletzt 2025 und im April 2026 zwei Teilchenmesser. Geblieben sind laut Berichten die Messungen von Plasmawellen und Magnetfeld. Schätzungen zufolge könnte der Kontakt in den 2030ern enden."
+"text": "Den Strom liefern drei Radionuklidbatterien, die aus zerfallendem Plutonium Wärme und daraus Elektrizität gewinnen und stetig schwächer werden. Deshalb wurde ein Instrument nach dem anderen stillgelegt, zuletzt zwei Teilchenmesser im Februar 2025 und April 2026. Geblieben sind laut Berichten Magnetometer und Plasmawellen-Empfänger. Schätzungen zufolge könnte der Kontakt in den 2030ern enden."
 },
 {
 "titel": "Die goldene Platte",
@@ -15219,7 +15264,7 @@
 },
 {
 "titel": "Stand Ende 2026",
-"text": "2024 war mit rund 1,6 Grad über der vorindustriellen Zeit das heißeste Jahr seit Messbeginn. Für 2026 erwartete Copernicus im November wahrscheinlich Platz zwei und erneut über 1,5 Grad. Die 1,5-Grad-Grenze gilt aber erst als gerissen, wenn der Mittelwert über viele Jahre darüber liegt. Die UNO geht inzwischen davon aus, dass das passieren wird."
+"text": "2024 war mit rund 1,6 Grad über der vorindustriellen Zeit das heißeste Jahr seit Messbeginn. Im November 2026 lag erstmals ein ganzer Monat mehr als 2 Grad darüber. Für das Gesamtjahr 2026 hielt Copernicus Anfang Dezember für zu etwa 75 Prozent wahrscheinlich, dass es 2024 einholt oder übertrifft. Die 1,5-Grad-Grenze gilt aber erst als gerissen, wenn der Mittelwert über viele Jahre darüber liegt. Die UNO geht inzwischen davon aus, dass das passieren wird."
 },
 {
 "titel": "Aber früher war es auch wärmer",
@@ -15251,6 +15296,11 @@
 },
 {
 "id": "2",
+"titel": "Copernicus: Temperaturbericht November 2026",
+"url": "https://climate.copernicus.eu/surface-air-temperature-november-2026"
+},
+{
+"id": "3",
 "titel": "ZDFheute: Copernicus zu 2026",
 "url": "https://www.zdfheute.de/wissen/klimawandel-klima-ziel-hitze-copernicus-vereinte-nationen-100.html"
 }
@@ -15276,7 +15326,7 @@
 },
 {
 "titel": "Auch in Deutschland",
-"text": "Die Eifel ist nicht tot. Der Laacher See füllt den Einsturzkrater eines Ausbruchs vor rund 13.000 Jahren. Kleinere Beben seit 2018 deuten auf leicht zunehmende Aktivität. Ein neuer Ausbruch in den nächsten Jahrtausenden gilt als sehr wahrscheinlich, was auf menschlichen Zeitskalen kein Grund für Alarm ist."
+"text": "Die Eifel ist nicht tot. Der Laacher See füllt den Einsturzkrater eines Ausbruchs vor rund 13.000 Jahren. Kleinere Beben seit 2018 deuten auf leicht zunehmende Aktivität. Gemessen an seiner langen Geschichte gilt ein neuer Ausbruch in den nächsten Jahrtausenden als sehr wahrscheinlich. Derzeit fließt aber nur wenig Material nach, und nichts deutet auf eine baldige Eruption."
 },
 {
 "titel": "Vorhersagen geht teilweise",
@@ -15479,6 +15529,84 @@
 "id": "1",
 "titel": "University of Alberta: Do trees talk through fungal networks",
 "url": "https://www.ualberta.ca/en/folio/2023/02/do-trees-really-talk-to-each-other-through-underground-fungal-networks.html"
+}
+]
+},
+"Computer": {
+"abschnitte": [
+{
+"titel": "Eine Maschine für fast alles",
+"text": "Ein Computer verarbeitet Daten nach Rechenvorschriften, die man austauschen kann. Genau das unterscheidet ihn vom Toaster: Dieselbe Hardware schreibt heute Briefe und simuliert morgen das Klima. Er steckt auch dort, wo du ihn nicht siehst, in Waschmaschine, Auto und Warenautomat. Fachleute nennen solche versteckten Rechner eingebettete Systeme. Das PC-Gehäuse ist also nur die auffälligste Form."
+},
+{
+"titel": "Ursprünglich ein Beruf",
+"text": "Das englische Wort computer bezeichnete zuerst Menschen. Sie rechneten im Auftrag von Mathematikern Tabellen aus, etwa für Astronomie, Landvermessung oder die Flugbahnen von Geschossen, und oft waren es Frauen. In der New York Times suchte die US-Marine 1892 per Kleinanzeige einen solchen Rechner. Erst mit Anlagen wie dem ENIAC ging der Name auf die Maschine über."
+},
+{
+"titel": "Wer war der erste",
+"text": "Darauf kommt es an, was du zählst. Charles Babbage entwarf 1837 die Analytical Engine, eine mechanische, programmierbare Rechenmaschine, und gilt mit Ada Lovelace als Vordenker. Konrad Zuse stellte 1941 in Berlin die Z3 fertig. In den USA folgten Eckert und Mauchly mit dem ENIAC. Kenner fragen deshalb zurück: entworfen oder gebaut, mit Relais oder mit Röhren?"
+},
+{
+"titel": "Was Turing damit zu tun hat",
+"text": "Alan Turing beschrieb 1936 ein gedachtes Gerät, die Turingmaschine. Er klärte damit, was sich überhaupt schrittweise berechnen lässt, noch bevor es die passenden Rechner gab. Heute heißt ein System turingvollständig, wenn es im Prinzip alles berechnen kann, was diese Maschine kann, genug Speicher und Zeit vorausgesetzt. An diesem Maßstab misst man, ob etwas ein universeller Computer ist."
+},
+{
+"titel": "Programm und Daten im selben Regal",
+"text": "Die meisten Rechner folgen der Von-Neumann-Architektur, benannt nach einer Beschreibung John von Neumanns. Rechenwerk und Steuerwerk, heute meist zur CPU verschmolzen, holen sich Befehle aus demselben Speicher, in dem auch die Daten liegen. Das macht die Maschine flexibel, denn ein Programm ist selbst nur eine Folge von Zahlen. Die Harvard-Architektur trennt beides und findet sich oft in Signalprozessoren."
+},
+{
+"titel": "Ganz unten nur drei Handgriffe",
+"text": "So klug ein Programm wirkt, im Kern kombiniert es Berechnung, Vergleich und bedingten Sprung, also ein Weiterspringen an eine andere Stelle, je nach Ergebnis. Darüber liegen viele Schichten aus Programmiersprachen und Bibliotheken, fertigen Bausteinen anderer Leute. Ganz unten läuft Maschinencode. Wenn du eine Taste drückst, arbeiten diese Ebenen zusammen, bis der Buchstabe auf dem Bildschirm steht."
+},
+{
+"titel": "Ein Kind des Militärs",
+"text": "Die Friedensgeschichte vom Büro und vom Wohnzimmer kam später. Frühe Rechner wie Mark I, ENIAC oder IBM 701 wurden für militärische Berechnungen gebaut, und der Koreakrieg stieß die Serienfertigung an. Daraus folgt nicht, dass jede Idee aus Rüstungslaboren stammt, Babbage und Turings Theorie kamen ohne solchen Auftrag aus. Geld und Tempo lieferte aber oft die Armee."
+}
+],
+"quellen": [
+{
+"id": "0",
+"titel": "Wikipedia: Computer",
+"url": "https://de.wikipedia.org/wiki/Computer"
+}
+]
+},
+"Mensch": {
+"abschnitte": [
+{
+"titel": "Der Affe, der über sich nachdenkt",
+"text": "Biologisch ist der Mensch eine Art aus der Familie der Menschenaffen. Zugleich prägt er die Erde so stark, dass vorgeschlagen wurde, das heutige Erdzeitalter Anthropozän zu nennen. Mehr als acht Milliarden leben derzeit. Was ihn besonders macht, ist eine alte Streitfrage: Sprache, Kultur und Zusammenarbeit sind starke Kandidaten, Vorformen davon sucht man aber auch bei Tieren."
+},
+{
+"titel": "Wir stammen nicht vom Schimpansen ab",
+"text": "Schimpansen sind unsere nächsten lebenden Verwandten, danach kommen die Gorillas. Das heißt, wir teilen mit ihnen Vorfahren, die weder heutiger Affe noch Mensch waren. Auch das Bild der aufsteigenden Reihe, vom Knöchelgang bis zum aufrechten Herrn, täuscht. Fossilien zeigen aber eine Reihenfolge, die viele überrascht: Der aufrechte Gang kam deutlich früher als das große Gehirn."
+},
+{
+"titel": "Afrika, und kein Alleingang",
+"text": "Homo sapiens ist in Afrika seit rund 300.000 Jahren belegt, als älteste unbestrittene Funde gelten Schädelknochen vom Djebel Irhoud in Marokko mit etwa 315.000 Jahren. Von Afrika aus besiedelte er die Welt. Dabei traf er Neandertaler und Denisova-Menschen und bekam mit ihnen Nachwuchs. Spuren davon, etwa 1 bis 2 Prozent, stecken noch heute im Erbgut vieler Menschen."
+},
+{
+"titel": "Erstaunlich ähnlich",
+"text": "Im Vergleich zu den anderen Menschenaffen ist die genetische Vielfalt des Menschen gering. Erklärt wird das damit, dass die Bevölkerung zeitweise sehr klein war, vielleicht am Rand des Aussterbens. Für Gespräche über Herkunft ist das wichtig: Sichtbare Unterschiede wie die Hautfarbe gelten als Anpassung an die unterschiedlich starke UV-Strahlung und sagen wenig über den Rest eines Menschen."
+},
+{
+"titel": "Schwitzen als Spezialität",
+"text": "Kein anderer Primat hat so viele Schweißdrüsen auf gleicher Fläche. Zusammen mit dem fehlenden dichten Fell kühlt das sehr wirksam. Der Preis: Bei Kälte kühlt der Körper schnell aus, und die Haut liegt offen in der Sonne. Ausgeglichen hat der Mensch das mit Feuer, Kleidung und Behausungen. So konnte ein Tropenbewohner auch in kalten Gegenden leben."
+},
+{
+"titel": "Das teure Gehirn und die schwere Geburt",
+"text": "Ein erwachsenes Gehirn hat etwa 86 Milliarden Nervenzellen. Mehr ist aber nicht automatisch klüger, Elefanten haben rund dreimal so viele. Beim Menschen ist die Großhirnrinde besonders ausgeprägt. Der große Kopf trifft auf ein Becken, das der aufrechte Gang geformt hat. Deshalb ist die Geburt ungewöhnlich schwierig, und Kinder brauchen danach außergewöhnlich lange Fürsorge."
+},
+{
+"titel": "Seit wann wir reden",
+"text": "Sprache versteinert nicht, deshalb sind alle Datierungen Schätzungen. Ihre Anfänge liegen wohl 100.000 bis 200.000 Jahre zurück, eine voll ausgebildete Sprachfähigkeit wird manchmal erst für die Zeit der Höhlenmalereien angesetzt. Unter Forschern ist das offen. Sicher ist, dass Sprache erlaubt, Wissen weiterzugeben, ohne dass jede Generation alles selbst ausprobieren muss, und große Gruppen zu koordinieren."
+}
+],
+"quellen": [
+{
+"id": "0",
+"titel": "Wikipedia: Mensch",
+"url": "https://de.wikipedia.org/wiki/Mensch"
 }
 ]
 },
@@ -17233,5 +17361,162 @@
 "url": "https://militaeraktuell.at/meilenstein-bundeswehr-nimmt-arrow-3-betrieb/"
 }
 ]
+},
+"Mercedes-Benz Baureihe 168": {
+"abschnitte": [
+{
+"titel": "Der Elchtest",
+"text": "Im Oktober 1997 kippte eine A-Klasse bei einem Ausweichtest einer schwedischen Autozeitschrift um. Mercedes verhängte einen Verkaufsstopp, überarbeitete die Autos und rüstete ESP serienmäßig aus. Die Blamage half so mit, das System auch in kleineren Klassen zum Standard zu machen."
+},
+{
+"titel": "Schwachstellen",
+"text": "Laut ADAC ist starker Rost das große Problem, an Türunterkanten, Schwellern und am Unterboden. Dazu kommen gebrochene Federn und Verschleiß an der Vorderachse und den hinteren Achslagern."
+}
+],
+"quellen": []
+},
+"Mercedes-Benz Baureihe 210": {
+"abschnitte": [
+{
+"titel": "Schwachstellen",
+"text": "Rost, in allen Baujahren. Teils traf es schon zwei Jahre alte Autos, vor allem die Türen. Als Ursachen gelten die auf Wasserbasis umgestellte Lackierung und schlecht entgratete Blechkanten."
+}
+],
+"quellen": []
+},
+"Mercedes-Benz Baureihe 220": {
+"abschnitte": [
+{
+"titel": "Schwachstellen",
+"text": "Beim S 600 nennt AUTO BILD Zündspulen, Turbolader, Luftfederung und Elektronik als Dinge, die im Alter Geld kosten können. Der V12 selbst gilt als langlebig, wenn die Wartung gestimmt hat. Verlang eine nachvollziehbare Servicehistorie."
+}
+],
+"quellen": []
+},
+"Audi A4 B8": {
+"abschnitte": [
+{
+"titel": "Schwachstellen",
+"text": "Die 1.8 und 2.0 TFSI von etwa 2008 bis Mitte 2011 können viel Öl verbrauchen, weil die Ölabstreifringe zu schmal sind und verkoken. Mehr als ein Liter auf 1.000 Kilometer kam vor. Auf Dauer droht ein Motorschaden."
+}
+],
+"quellen": []
+},
+"Audi A4 B6": {
+"abschnitte": [
+{
+"titel": "Schwachstellen",
+"text": "Bei der stufenlosen Multitronic machte bis Modelljahr 2004 teils das Schubgliederband Ärger, ein neues Getriebe konnte rund 4.000 Euro kosten. Der 1.8 T gilt als robust, typisch ist höchstens ein defekter Luftmassenmesser. Den Zahnriemenwechsel immer per Rechnung belegen lassen."
+}
+],
+"quellen": []
+},
+"Audi R8 42": {
+"abschnitte": [
+{
+"titel": "Kenner sagen",
+"text": "Seinen Allradantrieb hat er von Lamborghini. Gesucht ist heute die Handschaltung mit offener Schaltkulisse, obwohl beim Neuwagen die automatisierte R tronic beliebter war. AUTO BILD fand unter 160 gebrauchten R8 nur acht Handschalter."
+}
+],
+"quellen": []
+},
+"Audi TT 8N": {
+"abschnitte": [
+{
+"titel": "Insiderwissen",
+"text": "Nach teils tödlichen Unfällen kurz nach dem Start stand das runde Heck in der Kritik, weil es bei hohem Tempo Auftrieb erzeugte. Ab Frühjahr 2000 gab es serienmäßig einen kleinen Heckspoiler und ESP, für ältere Autos bot Audi Nachrüstungen an."
+}
+],
+"quellen": []
+},
+"Porsche 997": {
+"abschnitte": [
+{
+"titel": "Kauftipp",
+"text": "Das Facelift von 2008 brachte völlig neue Motoren mit Direkteinspritzung. Das gefürchtete IMS-Lager, ein Lager der Zwischenwelle im Motor, trifft laut Elferspot vor allem Autos von 2005 und vereinzelt 2006. Bei älteren Motoren auch auf Rasseln durch kippende Kolben achten."
+}
+],
+"quellen": []
+},
+"Porsche Boxster": {
+"abschnitte": [
+{
+"titel": "Schwachstellen",
+"text": "Das IMS-Lager, ein Lager der Zwischenwelle, ist beim 986 und bei frühen 987 bis etwa 2006 ein bekanntes Risiko. Dazu kommen undichte Simmerringe an der Kurbelwelle. Dafür ist er ein vergleichsweise günstiger Weg zum Mittelmotor-Porsche."
+}
+],
+"quellen": []
+},
+"Toyota Prius": {
+"abschnitte": [
+{
+"titel": "Insiderwissen",
+"text": "Ein Wiener Taxi schaffte seit 2007 eine Million Kilometer ohne nennenswerte Probleme. Diebe haben es dagegen auf den Katalysator abgesehen, weil er bei älteren Prius gut zugänglich unter dem Wagenboden sitzt. 2022 gehörte der Prius zu den besonders betroffenen Modellen."
+}
+],
+"quellen": []
+},
+"Honda S2000": {
+"abschnitte": [
+{
+"titel": "Kenner sagen",
+"text": "Zwei Liter ohne Turbo, der Begrenzer greift erst über 9.000 Umdrehungen und die 240 PS liegen bei 8.300 an. Das Heck galt als tückisch, weil es überraschend ausbrechen konnte. In Deutschland gab es vor Modelljahr 2006 kein ESP."
+}
+],
+"quellen": []
+},
+"Ford GT40": {
+"abschnitte": [
+{
+"titel": "Insiderwissen",
+"text": "Henry Ford II wollte Ferrari kaufen. Enzo ließ das Geschäft platzen, und Ford baute als Antwort das Auto, das von 1966 bis 1969 viermal in Folge in Le Mans gewann. Die 40 steht für die Bauhöhe in Zoll."
+}
+],
+"quellen": []
+},
+"DeLorean DMC-12": {
+"abschnitte": [
+{
+"titel": "Insiderwissen",
+"text": "Der V6 stammt aus der Kooperation von Peugeot, Renault und Volvo, mit Kat hatte er nur 132 PS. Die Firma ging 1982 pleite, der Gründer wurde nach einer Festnahme wegen Kokainhandels später freigesprochen. Berühmt wurde das Auto erst ab 1985 durch „Zurück in die Zukunft“."
+}
+],
+"quellen": []
+},
+"Renault Twingo": {
+"abschnitte": [
+{
+"titel": "Insiderwissen",
+"text": "Chefdesigner Patrick Le Quément schrieb seinem Chef, das größte Risiko sei, keines einzugehen. Vorher hatte eine Testgruppe gespalten reagiert: Ein Viertel liebte den Entwurf, die Hälfte lehnte ihn völlig ab."
+}
+],
+"quellen": []
+},
+"Dodge Viper": {
+"abschnitte": [
+{
+"titel": "Insiderwissen",
+"text": "Die Idee war eine moderne Shelby Cobra. Beim Aluminium-V10 half Lamborghini, das damals zu Chrysler gehörte. Der erste Roadster hatte weder Außentürgriffe noch ABS oder Traktionskontrolle, auch Airbags fehlten."
+}
+],
+"quellen": []
+},
+"Chevrolet Corvette C3": {
+"abschnitte": [
+{
+"titel": "Kenner sagen",
+"text": "Die Kunststoffkarosserie rostet nicht, das Stahlgerippe darunter schon. Fans nennen es Birdcage, also Vogelkäfig. Besonders anfällig ist der Bereich vor den Hinterrädern. Wer nur auf den Lack schaut, kauft falsch."
+}
+],
+"quellen": []
+},
+"Desert Eagle": {
+"abschnitte": [
+{
+"titel": "Kenner sagen",
+"text": "In Filmen und Spielen allgegenwärtig, im Dienst kaum zu finden. Dagegen sprechen Größe, Gewicht, Preis, wenige Schuss im Magazin und die geringere Zuverlässigkeit durch den komplexen Aufbau. Technisch ist sie ungewöhnlich, ein Gasdrucklader mit Drehkopfverschluss."
+}
+],
+"quellen": []
 }
 }
