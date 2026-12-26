@@ -58,7 +58,6 @@ struct MotorAnsicht: View {
     var body: some View {
         VStack(spacing: 12) {
             RealityView { inhalt in
-                bereit = false
                 inhalt.camera = .virtual
                 if let wurzel = await motor.laden() {
                     inhalt.add(wurzel)
@@ -68,7 +67,7 @@ struct MotorAnsicht: View {
                     inhalt.add(licht)
                     motor.stelle(.init(winkel: start))
                 }
-            } placeholder: { Color.clear }
+            } placeholder: { ProgressView() }
             .realityViewCameraControls(.orbit)
             .gesture(SpatialTapGesture().targetedToAnyEntity().onEnded { teil = name($0.entity.name) })
             .frame(height: 340)
@@ -174,6 +173,7 @@ struct AutoAnsicht: View {
                 Picker("Generation", selection: $nr) { ForEach(namen.indices, id: \.self) { Text(namen[$0]).tag($0) } }.pickerStyle(.segmented)
             }
             RealityView { inhalt in
+                bereit = false
                 inhalt.camera = .virtual
                 if let wurzel = await auto.laden(namen[nr], teile: inhalte.modelle[namen[nr]]?.lack ?? [], neigung: inhalte.modelle[namen[nr]]?.neigung) {
                     inhalt.add(wurzel)
