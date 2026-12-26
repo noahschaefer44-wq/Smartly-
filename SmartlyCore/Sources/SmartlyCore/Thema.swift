@@ -279,6 +279,8 @@ public struct Automodell: Codable, Hashable, Sendable {
     public let geaendert: String
     /// Titel im Verzeichnis, auf dessen Seite das Modell steht
     public let seite: String?
+    /// Wie weit das Modell zum Betrachter kippt, wenn man von oben hineinsehen muss
+    public let neigung: Float?
     /// Namen der Teile im Modell, die umlackiert werden
     public let lack: [String]
 }

@@ -67,7 +67,7 @@ struct MotorAnsicht: View {
                     inhalt.add(licht)
                     motor.stelle(.init(winkel: start))
                 }
-            } placeholder: { ProgressView() }
+            } placeholder: { ProgressView().frame(maxWidth: .infinity, maxHeight: .infinity) }
             .realityViewCameraControls(.orbit)
             .gesture(SpatialTapGesture().targetedToAnyEntity().onEnded { teil = name($0.entity.name) })
             .frame(height: 340)
@@ -173,7 +173,7 @@ struct AutoAnsicht: View {
             }
             RealityView { inhalt in
                 inhalt.camera = .virtual
-                if let wurzel = await auto.laden(namen[nr], teile: inhalte.modelle[namen[nr]]?.lack ?? []) {
+                if let wurzel = await auto.laden(namen[nr], teile: inhalte.modelle[namen[nr]]?.lack ?? [], neigung: inhalte.modelle[namen[nr]]?.neigung) {
                     inhalt.add(wurzel)
                     for (staerke, ort) in [(Float(3_000), SIMD3<Float>(0.6, 1, 0.8)), (1_200, [-0.8, 0.5, -0.4])] {
                         let licht = DirectionalLight()
@@ -215,7 +215,7 @@ final class AutoModell {
     private static let protokoll = Logger(subsystem: "app.smartly.lernen", category: "Modelle")
     private var flaechen: [(teil: ModelEntity, original: [any RealityKit.Material])] = []
 
-    func laden(_ name: String, teile: [String]) async -> Entity? {
+    func laden(_ name: String, teile: [String], neigung: Float? = nil) async -> Entity? {
         let start = Date()
         let e: Entity
         do {
@@ -229,9 +229,9 @@ final class AutoModell {
         wurzel.addChild(e)
         let b = e.visualBounds(relativeTo: wurzel)
         e.position -= b.center
-        wurzel.scale = .init(repeating: 2.4 / max(b.extents.x, b.extents.y, b.extents.z, 0.001))
+        wurzel.scale = .init(repeating: (name.hasPrefix("m") ? 2.1 : 2.4) / max(b.extents.x, b.extents.y, b.extents.z, 0.001))
         // Leicht schräg von vorne, wie auf einem Katalogfoto
-        wurzel.orientation = simd_quatf(angle: 0.16, axis: [1, 0, 0]) * simd_quatf(angle: -0.65, axis: [0, 1, 0])
+        wurzel.orientation = simd_quatf(angle: neigung ?? 0.16, axis: [1, 0, 0]) * simd_quatf(angle: -0.65, axis: [0, 1, 0])
         return wurzel
     }
 

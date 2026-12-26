@@ -3,7 +3,7 @@ from pxr import Usd,UsdShade,UsdGeom,Sdf
 from PIL import Image
 import numpy as np
 A=json.load(open('auswahl.json'));O={}
-WEG={'06':['Object_34'],'22':['Object_30','Object_21'],'14':['Plane'],'29':['lights_position_front_and_back_glows_Material_005_0','lights_brakes_glows_Material_005_0','lights_position_back_glows_Material_005_0','lights_reverse_glows_Material_005_0'],'45':['Object_0']}
+WEG={'06':['Object_34','Object_16'],'22':['Object_30','Object_21'],'14':['Plane'],'29':['lights_position_front_and_back_glows_Material_005_0','lights_brakes_glows_Material_005_0','lights_position_back_glows_Material_005_0','lights_reverse_glows_Material_005_0'],'45':['Object_0']}
 for a in A:
     i=a['id']
     if i=='04': continue

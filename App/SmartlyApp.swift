@@ -129,6 +129,7 @@ extension View {
 
 /// Für Bildschirmfotos im Simulator: `-tab 2` oder `-zeige thema:a-klasse` beim Start mitgeben.
 enum Startwunsch {
+    static var nurText: Bool { UserDefaults.standard.bool(forKey: "nurtext") }
     static var tab: Int { UserDefaults.standard.integer(forKey: "tab") }
     static var pfad: [Ziel] {
         let t = (UserDefaults.standard.string(forKey: "zeige") ?? "").split(separator: ":").map(String.init)

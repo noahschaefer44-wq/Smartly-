@@ -473,7 +473,8 @@
   "lizenz": "CC Attribution",
   "quelle": "https://sketchfab.com/3d-models/b6e5641126a248f39e37a0bf60663fe0",
   "lack": [],
-  "geaendert": "Texturen verkleinert"
+  "geaendert": "Texturen verkleinert",
+  "neigung": 0.3
  },
  "m43": {
   "titel": "AK-47",
@@ -545,7 +546,8 @@
   "lizenz": "CC Attribution",
   "quelle": "https://sketchfab.com/3d-models/813f5b296e584c26bf386ca39de6c3d4",
   "lack": [],
-  "geaendert": "Texturen verkleinert"
+  "geaendert": "Texturen verkleinert",
+  "neigung": 0.45
  },
  "m51": {
   "titel": "\"James Webb Space Telescope\"",
@@ -608,7 +610,8 @@
   "lizenz": "CC Attribution",
   "quelle": "https://sketchfab.com/3d-models/4577eb4b21ac48ecba43e7944b4e1baf",
   "lack": [],
-  "geaendert": "Texturen verkleinert"
+  "geaendert": "Texturen verkleinert",
+  "neigung": 0.6
  },
  "m58": {
   "titel": "( FREE ) La tour Eiffel",
@@ -635,7 +638,8 @@
   "lizenz": "CC Attribution",
   "quelle": "https://sketchfab.com/3d-models/ddc40bb0900544959f02d3ff83c32615",
   "lack": [],
-  "geaendert": "Texturen verkleinert"
+  "geaendert": "Texturen verkleinert",
+  "neigung": 0.75
  },
  "m61": {
   "titel": "DNA Stick and Ball Molecular Model",

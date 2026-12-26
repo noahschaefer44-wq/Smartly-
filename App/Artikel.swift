@@ -18,14 +18,14 @@ struct ArtikelAnsicht: View {
                 LazyVStack(alignment: .leading, spacing: 20) {
                     kopfzeile(k, archiv)
                     if let a = artikel {
-                        if let m = inhalte.modell(seite: k.titel) { AutoAnsicht(namen: [m]) }
-                        if !a.bilder.isEmpty { Galerie(bilder: a.bilder, vollbild: $vollbild) }
+                        if !Startwunsch.nurText, let m = inhalte.modell(seite: k.titel) { AutoAnsicht(namen: [m]) }
+                        if !Startwunsch.nurText, !a.bilder.isEmpty { Galerie(bilder: a.bilder, vollbild: $vollbild) }
                         StufenWahl()
-                        eigenes(archiv)
                         if let t = inhalte.top[k.titel] {
                             TopText(seite: t, auto: archiv.bereich(von: nr) == "autos")
+                            eigenes(archiv)
                             Text("Aus der Wikipedia").font(.saira(.title2, fett: true)).padding(.top, 12).accessibilityAddTraits(.isHeader)
-                        }
+                        } else { eigenes(archiv) }
                         ArtikelText(artikel: a, stufe: stufe, vollbild: $vollbild)
                         if !a.steckbrief.isEmpty { steckbrief(a) }
                         if !a.auffaellig.isEmpty, stufe != .profi { Block(titel: "Weiter hinten im Artikel") { Text(a.auffaellig) }.padding(.top, 12) }
