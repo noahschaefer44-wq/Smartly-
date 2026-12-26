@@ -8,7 +8,7 @@ extension LokaleKI {
         let s = LanguageModelSession(model: SystemLanguageModel(guardrails: .permissiveContentTransformations), instructions: g.anweisung)
         let a = try? await s.respond(to: g.eingabe, options: GenerationOptions(temperature: 0.5, maximumResponseTokens: Eckgespraech.maxAntwortToken))
         let t = a?.content.trimmingCharacters(in: .whitespacesAndNewlines) ?? ""
-        return t.isEmpty ? nil : t
+        return t.isEmpty || Debattentext.erfindetZahlen(t, erlaubt: g.anweisung + g.eingabe) ? nil : t
     }
 }
 
@@ -37,6 +37,9 @@ struct EckAnsicht: View {
     @State private var gespraech: Eckgespraech
     @State private var eingabe = ""
     @State private var denkt = false
+    @State private var rede = Rede()
+    @State private var offen = true
+    @Environment(\.inhalte) private var inhalte
     @FocusState private var schreibt: Bool
 
     init(wissen: Seitenwissen) {
@@ -80,21 +83,13 @@ struct EckAnsicht: View {
                 .padding(.horizontal, 20).padding(.bottom, 12)
             }
             .defaultScrollAnchor(gespraech.verlauf.isEmpty ? .top : .bottom)
-            HStack(alignment: .bottom, spacing: 8) {
-                TextField(gespraech.modus == .frage ? "Deine Frage" : "Deine Meinung", text: $eingabe, axis: .vertical).lineLimit(1...4).focused($schreibt)
-                    .padding(12).frame(minHeight: 48).background(Farbe.flaeche, in: .rect(cornerRadius: 24))
-                Button { sende(eingabe) } label: {
-                    Image(systemName: "arrow.up").frame(width: 48, height: 48).foregroundStyle(.white).background(Farbe.text.opacity(leer || denkt ? 0.35 : 1), in: .circle)
-                }
-                .disabled(leer || denkt).accessibilityLabel("Senden")
-            }
-            .padding(12)
+            Redeleiste(platzhalter: gespraech.modus == .frage ? "Deine Frage" : "Deine Meinung", eingabe: $eingabe, gesperrt: denkt, rede: rede, fokus: $schreibt, senden: sende)
         }
         .font(.saira(.body)).foregroundStyle(Farbe.text).background(.white)
+        .onDisappear { offen = false; rede.beende() }
+        .onAppear { rede.gesagt = { sende($0) } }
         .task { if let f = UserDefaults.standard.string(forKey: "eckfrage"), gespraech.verlauf.isEmpty { sende(f) } }
     }
-
-    private var leer: Bool { eingabe.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty }
 
     private func sende(_ t: String) {
         let s = t.trimmingCharacters(in: .whitespacesAndNewlines)
@@ -102,10 +97,13 @@ struct EckAnsicht: View {
         gespraech.sage(s)
         eingabe = ""
         denkt = true
+        rede.ueberlegt()
         Task {
             let a = await LokaleKI.ecke(gespraech)
-            gespraech.antwortet(a ?? gespraech.ohneKI())
+            let text = a ?? gespraech.ohneKI()
+            gespraech.antwortet(text)
             denkt = false
+            if offen { rede.antworte(text, aussprache: inhalte.aussprache) }
         }
     }
 }

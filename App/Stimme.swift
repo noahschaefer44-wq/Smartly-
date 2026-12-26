@@ -6,12 +6,15 @@ import OSLog
 import SwiftUI
 
 /// Neuronale Stimme, die ganz auf dem iPhone rechnet: Supertonic 3 von Supertone.
-/// Der Motor stammt aus Timely, spricht hier aber mit einer anderen Stimme und ohne den Schleim-Effekt.
+/// Der Motor stammt aus Timely. Stimme M3 ist Slimely, sie wird nur etwas höher abgelesen.
 /// Alles an den Modellen läuft auf `reihe`.
 final class StimmMotor: @unchecked Sendable {
     static let gemeinsam = StimmMotor()
     static let rate = 44_100.0
-    static let stimmen: [(id: String, name: String)] = [("M1", "Mann, klar"), ("M2", "Mann, ruhig"), ("F3", "Frau, klar"), ("F1", "Frau, hell"), ("F5", "Frau, warm")]
+    static let slimely = "M3"
+    /// Bis hierhin spricht das Modell selbst schneller. Den Rest macht der fertige Ton, sonst verschluckt es Silben.
+    static let eigenesTempo = 1.15
+    static let stimmen: [(id: String, name: String)] = [(slimely, "Slimely"), ("M1", "Mann, klar"), ("M2", "Mann, ruhig"), ("F3", "Frau, klar"), ("F1", "Frau, hell"), ("F5", "Frau, warm")]
     static var ordner: URL? { Bundle.main.url(forResource: "Stimme", withExtension: nil) }
 
     enum Fehler: Error { case fehlt, modell, abgebrochen }
@@ -39,18 +42,24 @@ final class StimmMotor: @unchecked Sendable {
             teile = try Teile(ordner: o, stimme: stimme)
         }
         guard let teile else { throw Fehler.fehlt }
+        let hoehe = stimme == Self.slimely ? Stimmwahl.gespeicherteHoehe.faktor : 1
         // Bei Hitze weniger Rechenschritte. Man hört es kaum, das iPhone merkt es deutlich.
         let heiss = ProcessInfo.processInfo.thermalState.rawValue >= ProcessInfo.ThermalState.serious.rawValue
-        let werte = try autoreleasepool { try teile.sprich(text, schritte: heiss ? 5 : 8, tempo: Float(tempo), weiter: weiter) }
+        let werte = try autoreleasepool { try teile.sprich(text, schritte: heiss ? 5 : 8, tempo: Float(tempo / hoehe), weiter: weiter) }
         benutzt = Date()
         reihe.asyncAfter(deadline: .now() + 120) { [weak self] in
             if let self, Date().timeIntervalSince(self.benutzt) > 118 { self.teile = nil }
         }
         let pause = Int(Self.rate * (text.last == "," ? 0.05 : 0.16) / tempo)
+        return try Self.puffer(werte.map { tanh($0 * 1.6) * 0.9 }, pause: pause, hoehe: hoehe)
+    }
+
+    static func puffer(_ roh: [Float], pause: Int = 0, hoehe: Double = 1) throws -> AVAudioPCMBuffer {
+        let werte = Schleimstimme.hebe(roh, hoehe)
         guard !werte.isEmpty, let f = AVAudioFormat(standardFormatWithSampleRate: Self.rate, channels: 1),
               let b = AVAudioPCMBuffer(pcmFormat: f, frameCapacity: AVAudioFrameCount(werte.count + pause)), let aus = b.floatChannelData?[0] else { throw Fehler.modell }
         b.frameLength = AVAudioFrameCount(werte.count + pause)
-        for i in werte.indices { aus[i] = tanh(werte[i] * 1.6) * 0.9 }
+        for i in werte.indices { aus[i] = werte[i] }
         for i in werte.count..<werte.count + pause { aus[i] = 0 }
         return b
     }
@@ -131,14 +140,17 @@ final class Hoerer: NSObject, AVSpeechSynthesizerDelegate {
     private(set) var stelle = 0
     private(set) var laeuft = false
     private(set) var laedt = false
-    var tempo = UserDefaults.standard.object(forKey: "hoerTempo") as? Double ?? 1.2 { didSet { UserDefaults.standard.set(tempo, forKey: "hoerTempo"); if titel != nil, laeuft { ab(stelle) } } }
+    var tempo = UserDefaults.standard.object(forKey: "hoerTempo") as? Double ?? 1.2 { didSet {
+            UserDefaults.standard.set(tempo, forKey: "hoerTempo")
+            // Der fertige Ton wird sofort schneller, ohne den Satz neu zu beginnen.
+            if eigeneStimme { dehner.rate = Float(tempo / StimmMotor.eigenesTempo) } else if titel != nil, laeuft { ab(stelle) }
+        }
+    }
     var stimme = UserDefaults.standard.string(forKey: "hoerStimme") ?? "M1" { didSet { UserDefaults.standard.set(stimme, forKey: "hoerStimme"); if titel != nil, laeuft { ab(stelle) } } }
 
     @ObservationIgnored private var motor: AVAudioEngine?
     @ObservationIgnored private var spieler = AVAudioPlayerNode()
     @ObservationIgnored private let dehner = AVAudioUnitTimePitch()
-    /// Bis hierhin spricht das Modell selbst schneller. Darüber wird der fertige Ton gestrafft, sonst verschluckt es Silben.
-    private static let modellTempo = 1.15
     private static let protokoll = Logger(subsystem: "app.smartly.lernen", category: "Stimme")
     @ObservationIgnored private var arbeit: Task<Void, Never>?
     @ObservationIgnored private var lauf = 0
@@ -214,7 +226,7 @@ final class Hoerer: NSObject, AVSpeechSynthesizerDelegate {
         laeuft = true
         melde()
         guard eigeneStimme, starte() else { sprichMitIOS(l); return }
-        dehner.rate = Float(tempo / min(tempo, Self.modellTempo))
+        dehner.rate = Float(tempo / StimmMotor.eigenesTempo)
         laedt = true
         arbeit = Task { [weak self] in
             var i = n
@@ -223,7 +235,7 @@ final class Hoerer: NSObject, AVSpeechSynthesizerDelegate {
                 let wache = Laufwache()
                 do {
                     let b = try await withTaskCancellationHandler {
-                        try await StimmMotor.gemeinsam.sprich(self.stuecke[i], stimme: self.stimme, tempo: 1.05 * min(self.tempo, Self.modellTempo)) { wache.lebt }
+                        try await StimmMotor.gemeinsam.sprich(self.stuecke[i], stimme: self.stimme, tempo: 1.05 * StimmMotor.eigenesTempo) { wache.lebt }
                     } onCancel: { wache.stopp() }
                     guard l == self.lauf else { return }
                     if self.laedt { Self.protokoll.notice("Erster Satz fertig: \(Double(b.frameLength) / StimmMotor.rate, format: .fixed(precision: 1)) s Ton") }
@@ -292,7 +304,7 @@ final class Hoerer: NSObject, AVSpeechSynthesizerDelegate {
     }
 }
 
-private final class Laufwache: @unchecked Sendable {
+final class Laufwache: @unchecked Sendable {
     private let schloss = NSLock()
     private var an = true
     var lebt: Bool { schloss.withLock { an } }
@@ -368,7 +380,7 @@ struct HoerBlatt: View {
                 .accessibilityLabel(hoerer.laeuft ? "Pause" : "Weiter")
                 Button { hoerer.springe(1) } label: { Image(systemName: "forward.fill").font(.title2).frame(width: 56, height: 56) }.accessibilityLabel("Satz vor")
             }
-            Picker("Tempo", selection: $h.tempo) { ForEach([1.0, 1.2, 1.4, 1.6], id: \.self) { Text($0.formatted(.number.precision(.fractionLength(1))) + "×").tag($0) } }.pickerStyle(.segmented)
+            TempoRegler(tempo: $h.tempo)
             if hoerer.eigeneStimme {
                 Picker("Stimme", selection: $h.stimme) { ForEach(StimmMotor.stimmen, id: \.id) { Text($0.name).tag($0.id) } }
             }

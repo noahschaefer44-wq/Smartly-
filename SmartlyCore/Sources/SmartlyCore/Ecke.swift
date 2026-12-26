@@ -64,7 +64,7 @@ public struct Eckgespraech: Sendable {
     public let wissen: Seitenwissen
     public var modus: Eckmodus
     public private(set) var verlauf: [Satz] = []
-    private var kritikNr = 0
+    private var gebracht: Set<String> = []
 
     public init(wissen: Seitenwissen, modus: Eckmodus = .frage) {
         self.wissen = wissen
@@ -72,27 +72,38 @@ public struct Eckgespraech: Sendable {
     }
 
     public mutating func sage(_ t: String) { verlauf.append(.init(id: verlauf.count, vonMir: true, text: t)) }
-    public mutating func antwortet(_ t: String) { verlauf.append(.init(id: verlauf.count, vonMir: false, text: t)) }
+    public mutating func antwortet(_ t: String) {
+        // Was die KI schon verarbeitet hat, soll beim nächsten Mal nicht wieder vorn stehen.
+        if modus == .gegenseite, let e = einwaende.first, Set(Seitenwissen.staemme(e)).intersection(Seitenwissen.staemme(t)).count >= 4 { gebracht.insert(e) }
+        verlauf.append(.init(id: verlauf.count, vonMir: false, text: t))
+    }
 
     public static let maxAntwortToken = 260
 
     /// 4.096 Token reichen für alles zusammen, deshalb sind die Längen fest begrenzt.
     public var anweisung: String {
         let gemeinsam = """
-        Du bist Slimely, ein kluger, direkter Gesprächspartner. Du sprichst Deutsch, per du, höchstens vier kurze Sätze.
+        Du bist Slimely, ein kluger, direkter Gesprächspartner. Du sprichst Deutsch, per du, höchstens vier kurze Sätze, wie in einem echten Gespräch und ohne Listen.
         Thema ist die Seite „\(wissen.titel)“. Benutze nur, was in den Auszügen steht. Steht etwas nicht drin, sag das offen. Erfinde keine Zahlen, Namen oder Quellen.
         Auch schwierige und umstrittene Themen besprichst du offen, sachlich und ohne Belehrung.
         """
         return switch modus {
         case .frage: gemeinsam + "\nBeantworte die Frage. Wo sich Fachleute uneinig sind, nenn beide Seiten."
-        case .gegenseite: gemeinsam + "\nNimm die Gegenseite zu dem ein, was die Person sagt, und bring das stärkste Argument aus den Auszügen. Ist etwas eindeutig belegt, sag zuerst, dass es belegt ist, und nenn dann den besten ernsthaften Einwand. Ende mit einer Rückfrage."
+        case .gegenseite: gemeinsam + "\nNimm die Gegenseite zu dem ein, was die Person sagt, und bring das stärkste Argument aus den Auszügen. Ist etwas eindeutig belegt, sag zuerst, dass es belegt ist, und nenn dann den besten ernsthaften Einwand. Greif zuerst auf, was die Person gesagt hat. Wiederhol keinen Einwand aus dem bisherigen Gespräch. Ende mit einer Rückfrage."
         }
+    }
+
+    /// Einwände, die noch nicht kamen, die passendsten zum letzten Satz zuerst
+    private var einwaende: [String] {
+        let w = Set(Seitenwissen.staemme(verlauf.last(where: \.vonMir)?.text ?? "")).subtracting(Seitenwissen.staemme(wissen.titel))
+        return (wissen.kritik + wissen.dafuer).filter { !gebracht.contains($0) }.enumerated()
+            .map { (n: $0, t: $1, p: w.intersection(Seitenwissen.staemme($1)).count) }.sorted { ($1.p, $0.n) < ($0.p, $1.n) }.map(\.t)
     }
 
     public var eingabe: String {
         let letztes = verlauf.last(where: \.vonMir)?.text ?? ""
         var stellen = wissen.passend(letztes, zeichen: modus == .frage ? 2_600 : 1_600)
-        if modus == .gegenseite { stellen = (wissen.kritik + wissen.dafuer).prefix(4).map { Artikel.kuerze($0, auf: 350) } + stellen.prefix(2) }
+        if modus == .gegenseite { stellen = einwaende.prefix(4).map { Artikel.kuerze($0, auf: 350) } + stellen.prefix(2) }
         let bisher = verlauf.dropLast().suffix(4).map { ($0.vonMir ? "Person: " : "Du: ") + Artikel.kuerze($0.text, auf: 280) }.joined(separator: "\n")
         return "Auszüge:\n" + stellen.map { "- " + $0 }.joined(separator: "\n") + (bisher.isEmpty ? "" : "\n\nBisher:\n" + bisher) + "\n\nPerson: " + Artikel.kuerze(letztes, auf: 500)
     }
@@ -102,8 +113,9 @@ public struct Eckgespraech: Sendable {
         let letztes = verlauf.last(where: \.vonMir)?.text ?? ""
         if modus == .gegenseite {
             guard !wissen.kritik.isEmpty else { return "Auf dieser Seite steht keine Gegenposition. Frag mich lieber etwas dazu." }
-            defer { kritikNr += 1 }
-            return kritikNr < wissen.kritik.count ? wissen.kritik[kritikNr] : "Mehr Einwände nennt die Seite nicht. Was überzeugt dich davon am wenigsten?"
+            guard let e = einwaende.first(where: { wissen.kritik.contains($0) }) else { return "Mehr Einwände nennt die Seite nicht. Was überzeugt dich davon am wenigsten?" }
+            gebracht.insert(e)
+            return e
         }
         return wissen.passend(letztes).prefix(2).map { Artikel.kuerze($0, auf: 420) }.joined(separator: "\n\n")
     }

@@ -51,6 +51,8 @@ targets:
         UIAppFonts: [Saira-400.ttf, Saira-500.ttf, Saira-600.ttf]
         UILaunchScreen: {}
         UIBackgroundModes: [audio]
+        NSMicrophoneUsageDescription: Damit du mit Slimely reden und debattieren kannst. Der Ton bleibt auf dem iPhone.
+        NSSpeechRecognitionUsageDescription: Damit Slimely versteht, was du sagst. Die Erkennung läuft auf dem iPhone.
         UIUserInterfaceStyle: Light
         UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
     settings:

@@ -45,6 +45,11 @@ jobs:
           foto 18-rangliste -zeige rangliste:auto-stark; foto 19-panzer -zeige rangliste:panzer
           foto 20-mythen -zeige mythen; foto 21-testosteron -zeige eintrag:doping:testosteron; foto 22-frau -zeige katalog:frau
           foto 23-ecke -zeige eintrag:doping:testosteron -ecke YES -eckmodus gegenseite -eckfrage "Ich finde das gut"; foto 24-dialekt -zeige katalog:bairisch
+          foto 80-debattenstart -zeige debatte:tempolimit
+          foto 81-debatte -zeige debatte:tempolimit -debattenseite pro -debattentext "Ich bin dafür.|Weil es dann weniger Unfälle gibt, der Bremsweg ist kürzer."
+          foto 82-auswertung -zeige debatte:tempolimit -debattenseite pro -debattentext "Ich bin dafür.|Weil es dann weniger Unfälle gibt, der Bremsweg ist kürzer.|Auf der Landstraße muss man auch etwas tun, das schließt sich nicht aus.|Das Klima profitiert, weil CO2 gespart wird." -debattenschluss YES
+          foto 83-gespraech -zeige debatte:tempolimit -debattenseite pro -redebild "Ich finde ein Tempolimit gut, weil es weniger schwere Unfälle gibt"
+          foto 84-stimme -zeige debatte:tempolimit -debattenseite pro -reglerbild YES
           foto 25-dienstgrade -zeige katalog:verwendungen; foto 26-eschede -zeige eintrag:unfaelle:eschede; foto 27-queen -zeige thema:queen
           foto 30-route -zeige route:gladbeck -station 4; foto 31-magellan -zeige route:magellan -station 6; foto 32-deutschland -zeige deutschland -bezirke YES
           foto 40-schach -zeige schach -schachprobe YES; foto 41-modelle -zeige modelle; foto 42-top -zeige top:autos

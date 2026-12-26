@@ -189,6 +189,68 @@ final class SmartlyCoreTests: XCTestCase {
         XCTAssertFalse(r.tipps.contains { $0.id == "p2" })
     }
 
+    func testDebatteReagiert() {
+        let d = i.debatten.first { $0.id == "tempolimit" }!
+        var r = Debattenrunde(debatte: d, ich: .pro, haerte: .hart)
+        r.sage("Ich bin dafür.")
+        XCTAssertEqual(r.naechsterZug(), .begruendung)
+        r.antwortet(r.rede(.begruendung), zug: .begruendung)
+        r.sage("Weil es dann weniger Unfälle gibt, der Bremsweg ist kürzer.")
+        guard case let .argument(a)? = r.naechsterZug() else { return XCTFail() }
+        XCTAssertEqual(a.id, "c2")
+        XCTAssertTrue(r.rede(.argument(a)).contains(a.text))
+        r.antwortet(r.rede(.argument(a)), zug: .argument(a))
+        r.sage("Woher weißt du das?")
+        XCTAssertEqual(r.naechsterZug(), .erklaeren(a))
+        r.antwortet("x", zug: .erklaeren(a))
+        r.sage("Mag sein.")
+        r.antwortet("x", zug: r.naechsterZug()!)
+        r.sage("Ich mag Pizza.")
+        XCTAssertEqual(r.naechsterZug().map { if case .ausgewichen = $0 { true } else { false } }, true)
+        for _ in 0..<20 where !r.beendet { r.sage("Das Klima profitiert, weil CO2 gespart wird, und auf der Landstraße gilt das genauso."); if let z = r.naechsterZug() { r.antwortet(r.rede(z), zug: z) } }
+        XCTAssertTrue(r.zuEnde && r.beendet, "endet nach dem Schlusswort")
+        XCTAssertNil(r.naechsterZug())
+        XCTAssertEqual(r.auswertung.punkte.count, 3)
+        XCTAssertTrue(r.auswertung.staerkster?.contains("Klima") == true)
+        XCTAssertTrue(r.auswertung.gefehlt.allSatisfy { $0.id != "p2" })
+        let locker = { var l = Debattenrunde(debatte: d, ich: .pro, haerte: .locker); l.sage("Ja."); return l }()
+        if case .argument? = locker.naechsterZug() {} else { XCTFail("locker bohrt nicht nach") }
+    }
+
+    func testAlleDebattenLaufenDurch() {
+        for d in i.debatten { for s in Haltung.allCases { for h in Haerte.allCases {
+            var r = Debattenrunde(debatte: d, ich: s, haerte: h), n = 0
+            while !r.beendet, n < 40 { r.sage(n % 2 == 0 ? "Finde ich gut." : "Nein, weil \(d.argumente(s)[n % d.argumente(s).count].text)"); if let z = r.naechsterZug() { r.antwortet(r.rede(z), zug: z) }; n += 1 }
+            XCTAssertTrue(r.beendet, d.id)
+        } } }
+    }
+
+    func testErfundeneZahlen() {
+        XCTAssertFalse(Debattentext.erfindetZahlen("Das sind 1.300 Fälle in 2025.", erlaubt: "2025 gab es 1300 Fälle"))
+        XCTAssertTrue(Debattentext.erfindetZahlen("80 Prozent sehen das so.", erlaubt: "Viele sehen das so."))
+    }
+
+    func testStimmeOhneBlubbern() {
+        let ton = (0..<22_050).map { Float(sin(Double($0) * 0.02)) * 0.4 }, x = ton + [Float](repeating: 0, count: 22_050) + ton
+        for h in Schleimstimme.Hoehe.allCases {
+            let y = Schleimstimme.hebe(x, h.faktor)
+            XCTAssertEqual(y[Int(24_000 / h.faktor)..<Int(42_000 / h.faktor)].map { abs($0) }.max(), 0)
+        }
+        XCTAssertEqual(Schleimstimme.rund(3), 2)
+        XCTAssertGreaterThan(Gespraechspause.geduld("Das ist schlecht, weil"), Gespraechspause.geduld("Warum denn?"))
+    }
+
+    func testMitschrift() {
+        var m = Mitschrift()
+        m.nimm("Ich finde das", abschnittZuEnde: false)
+        m.nimm("Ich finde das gut weil es hilft", abschnittZuEnde: true)
+        m.nimm("Außerdem", abschnittZuEnde: false)
+        XCTAssertEqual(m.text, "Ich finde das gut weil es hilft Außerdem")
+        m.laufZuEnde()
+        m.nimm("Punkt.", abschnittZuEnde: false)
+        XCTAssertTrue(m.text.hasSuffix("Außerdem Punkt."))
+    }
+
     func testLangerVerlaufPasstInsBudget() {
         for d in i.debatten {
             var r = Debattenrunde(debatte: d, ich: .contra)
