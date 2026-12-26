@@ -108,6 +108,7 @@ struct DebattenAnsicht: View {
         ScrollViewReader { leser in
         ScrollView {
             VStack(alignment: .leading, spacing: 16) {
+                Text(runde.debatte.frage).font(.saira(.title2, fett: true)).accessibilityAddTraits(.isHeader)
                 Text("Du bist \(runde.ich == .pro ? "dafür" : "dagegen"). Tipp aufs Mikrofon und red los, oder schreib.").foregroundStyle(Farbe.leise)
                 ForEach(runde.verlauf) { b in blase(b) }
                 if denkt { ProgressView().accessibilityLabel("Slimely überlegt") }
@@ -115,14 +116,14 @@ struct DebattenAnsicht: View {
             }
             .padding(20)
         }
-        .defaultScrollAnchor(.bottom)
+        .defaultScrollAnchor(runde.verlauf.isEmpty ? .top : .bottom)
         .onChange(of: runde.beendet) { _, b in
             guard b else { return }
             Task { try? await Task.sleep(for: .milliseconds(150)); leser.scrollTo("auswertung", anchor: .top) }
         }
         }
         .background(.white)
-        .navigationTitle(runde.debatte.frage).navigationBarTitleDisplayMode(.inline)
+        .navigationTitle(runde.ich.name).navigationBarTitleDisplayMode(.inline)
         .toolbar {
             if !runde.beendet {
                 Menu("Tipp", systemImage: "lightbulb") {

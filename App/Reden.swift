@@ -43,7 +43,7 @@ final class Rede {
     @ObservationIgnored private var zuletztNeu = Date()
     @ObservationIgnored private var motor: AVAudioEngine?
     @ObservationIgnored private var dehner: AVAudioUnitTimePitch?
-    @ObservationIgnored private let ios = AVSpeechSynthesizer()
+    @ObservationIgnored private lazy var ios = AVSpeechSynthesizer()
     private static let protokoll = Logger(subsystem: "app.smartly.lernen", category: "Rede")
 
     init() {
