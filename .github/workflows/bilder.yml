@@ -35,7 +35,7 @@ jobs:
           xcrun simctl boot "$id"; xcrun simctl bootstatus "$id" -b
           xcrun simctl install "$id" build/Build/Products/Debug-iphonesimulator/Smartly.app
           mkdir fotos
-          foto() { name=$1; shift; if [ -n "$NUR" ] && ! echo "$name" | grep -qE "^($NUR|00)"; then return 0; fi; echo "$name $(date +%T)"; timeout 40 xcrun simctl terminate "$id" app.smartly.lernen || true; timeout 120 xcrun simctl launch "$id" app.smartly.lernen "$@" || true; sleep ${WARTEN:-8}; timeout 60 xcrun simctl io "$id" screenshot "fotos/$name.png" || true; }
+          foto() { name=$1; shift; if [ -n "$NUR" ] && ! echo "$name" | grep -qE "^($NUR|00)"; then return 0; fi; echo "$name $(date +%T)"; timeout 40 xcrun simctl terminate "$id" app.smartly.lernen || true; timeout 120 xcrun simctl launch "$id" app.smartly.lernen "$@" || true; sleep ${WARTEN:-8}; timeout 60 xcrun simctl io "$id" screenshot "fotos/$name.png" || { ps -Ao pcpu,comm | sort -rn | head -5 > "fotos/$name-last.txt"; sample Smartly 2 -file "fotos/$name-probe.txt" || true; }; }
           foto 00-aufwaermen
           foto 01-heute; foto 02-entdecken -tab 1; foto 03-spielen -tab 3; foto 05-ich -tab 4
           foto 06-autos -zeige bereich:autos; foto 07-koerper -zeige bereich:koerper
