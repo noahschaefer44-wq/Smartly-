@@ -46,7 +46,7 @@ for m in sys.argv[1:]:
     r=s.Flatten();r2=Usd.Stage.CreateNew(f'{T}/neu.usdc');up=UsdGeom.GetStageUpAxis(s);mp=UsdGeom.GetStageMetersPerUnit(s)
     UsdGeom.SetStageUpAxis(r2,up);UsdGeom.SetStageMetersPerUnit(r2,mp);x=UsdGeom.Xform.Define(r2,'/wurzel');r2.SetDefaultPrim(x.GetPrim())
     ml={};L=r2.GetRootLayer()
-    Sdf.CreatePrimInLayer(L,'/wurzel/mat')
+    pm=Sdf.CreatePrimInLayer(L,'/wurzel/mat');pm.specifier=Sdf.SpecifierDef;pm.typeName='Scope'
     for j,k in enumerate(G):
         if k: ml[k]=f'/wurzel/mat/m{j}';Sdf.CopySpec(r,k,L,ml[k])
     for n,k in enumerate(G):
