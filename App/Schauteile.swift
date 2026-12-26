@@ -58,6 +58,7 @@ struct MotorAnsicht: View {
     var body: some View {
         VStack(spacing: 12) {
             RealityView { inhalt in
+                bereit = false
                 inhalt.camera = .virtual
                 if let wurzel = await motor.laden() {
                     inhalt.add(wurzel)
@@ -67,7 +68,7 @@ struct MotorAnsicht: View {
                     inhalt.add(licht)
                     motor.stelle(.init(winkel: start))
                 }
-            } placeholder: { ProgressView().frame(maxWidth: .infinity, maxHeight: .infinity) }
+            } placeholder: { Color.clear }
             .realityViewCameraControls(.orbit)
             .gesture(SpatialTapGesture().targetedToAnyEntity().onEnded { teil = name($0.entity.name) })
             .frame(height: 340)
@@ -159,6 +160,7 @@ struct AutoAnsicht: View {
     @State private var nr = 0
     @State private var lack: Int?
     @State private var auto = AutoModell()
+    @State private var bereit = false
 
     private static let lacke: [(name: String, farbe: UIColor)] = [
         ("Weiß", UIColor(white: 0.93, alpha: 1)), ("Schwarz", UIColor(white: 0.03, alpha: 1)),
@@ -183,10 +185,12 @@ struct AutoAnsicht: View {
                     }
                     auto.lackiere(lack.map { Self.lacke[$0].farbe })
                 }
+                bereit = true
             } placeholder: { ProgressView() }
             .realityViewCameraControls(.orbit)
             .id(nr)
             .frame(height: 280)
+            .overlay { if !bereit { ProgressView() } }
             .background(namen[nr].hasPrefix("m") ? Farbe.flaeche : .white, in: .rect(cornerRadius: 20))
             .accessibilityLabel("Drehbares 3D-Modell: \(inhalte.modelle[namen[nr]]?.titel ?? namen[nr])")
             if namen.count > 1 || !namen[nr].hasPrefix("m") { Text(inhalte.modelle[namen[nr]]?.titel ?? namen[nr]).font(.saira(.subheadline, fett: true)) }
