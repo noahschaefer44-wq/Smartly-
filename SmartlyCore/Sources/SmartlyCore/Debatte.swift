@@ -94,15 +94,22 @@ public struct Debattenrunde: Sendable {
 
     /// Meine Argumente, die im Gespräch noch nicht vorkamen, als Tipp.
     public var tipps: [Debatte.Argument] {
-        let gesagt = verlauf.filter { $0.wer == .ich }.map { $0.text.lowercased() }.joined(separator: " ")
-        return debatte.argumente(ich).filter { a in !a.stichworte.contains { gesagt.contains($0) } }
+        let gesagt = verlauf.filter { $0.wer == .ich }.map(\.text)
+        return debatte.argumente(ich).filter { a in !gesagt.contains { Self.treffer(a, $0) > 0 } }
     }
 
     // MARK: Zuhören
 
+    /// Umlaute weg, damit „Unfälle“ zu „unfall“ passt.
+    static func glatt(_ t: String) -> String {
+        t.lowercased().replacingOccurrences(of: "ä", with: "a").replacingOccurrences(of: "ö", with: "o").replacingOccurrences(of: "ü", with: "u").replacingOccurrences(of: "ß", with: "ss")
+    }
+    /// Wie gut der Text zum Argument passt. Kurze Stichworte zählen nur am Wortanfang, sonst steckt „arm“ in „warm“.
     static func treffer(_ a: Debatte.Argument, _ text: String) -> Int {
-        let t = text.lowercased()
-        return a.stichworte.filter { t.contains($0) }.count
+        let t = glatt(text), w = t.split { !$0.isLetter && !$0.isNumber }
+        let n = a.stichworte.map(glatt).filter { k in w.contains { $0.hasPrefix(k) } || (k.count >= 5 && t.contains(k)) }.count
+        let gemeinsam = Set(Seitenwissen.staemme(text)).intersection(Seitenwissen.staemme(a.punkt + " " + a.text)).count
+        return n * 2 + (gemeinsam >= 2 ? 1 : 0)
     }
     /// Steht da ein Grund, ein Beispiel oder eine Zahl?
     public static func begruendet(_ text: String) -> Bool {
@@ -116,8 +123,7 @@ public struct Debattenrunde: Sendable {
     }
     /// Geht der Text auf das Argument ein? Über Stichworte oder gemeinsame Wörter.
     static func gehtEin(_ text: String, auf a: Debatte.Argument) -> Bool {
-        let w = Set(Seitenwissen.staemme(text))
-        return treffer(a, text) > 0 || w.intersection(Seitenwissen.staemme(a.punkt + " " + a.text)).count >= 2
+        treffer(a, text) > 0
     }
 
     /// Entscheidet, wie Slimely auf den letzten Beitrag reagiert.
@@ -161,8 +167,8 @@ public struct Debattenrunde: Sendable {
         case .begruendung: return eins(["Das ist bisher nur eine Behauptung. Woran machst du das fest?", "Warum? Gib mir einen Grund oder ein Beispiel.", "Und wieso sollte mich das überzeugen? Mach es konkret."])
         case let .ausgewichen(a): return eins(["Moment, du bist mir ausgewichen. Was ist mit „\(a.punkt)“?", "Schöner Themenwechsel. Mein Einwand war aber: \(a.punkt). Was sagst du dazu?", "„\(a.punkt)“ steht noch im Raum. Entkräfte das erst."])
         case let .erklaeren(a):
-            let f = debatte.fakten.max { Self.naehe($0, a) < Self.naehe($1, a) }
-            return "Gute Frage. " + a.text + (f.map { " Dazu passt: " + $0 } ?? "") + " Reicht dir das, oder siehst du es anders?"
+            let f = debatte.fakten.filter { Self.naehe($0, a) > 0 }.max { Self.naehe($0, a) < Self.naehe($1, a) }
+            return f.map { "Gute Frage. Belegt ist: \($0) Reicht dir das, oder siehst du es anders?" } ?? "Gute Frage. Ich meine das so: \(a.text) Siehst du es anders?"
         case .schlusswort: return "Ich habe alles gesagt. Du hast das letzte Wort: Warum soll man am Ende dir folgen?"
         }
     }
@@ -175,9 +181,9 @@ public struct Debattenrunde: Sendable {
         let gegen = benutzt.count, ein = beantwortet.count
         let stark = meine.filter(Self.begruendet).max { a, b in alle.map { Self.treffer($0, a) }.reduce(0, +) * 40 + min(a.count, 300) < alle.map { Self.treffer($0, b) }.reduce(0, +) * 40 + min(b.count, 300) }
         let p: [Auswertung.Punkt] = [
-            .init(titel: "Begründen", text: meine.isEmpty ? "Du hast noch nichts gesagt." : "\(g) von \(meine.count) Beiträgen hatten einen Grund, ein Beispiel oder eine Zahl.", gut: g * 3 >= meine.count * 2 && g > 0),
+            .init(titel: "Begründen", text: meine.isEmpty ? "Du hast noch nichts gesagt." : "Einen Grund, ein Beispiel oder eine Zahl gab es in \(g) von \(meine.count) Beiträgen.", gut: g * 3 >= meine.count * 2 && g > 0),
             .init(titel: "Eingehen", text: gegen == 0 ? "Slimely kam noch nicht zu Wort." : "Du bist auf \(ein) von \(gegen) Gegenargumenten eingegangen.", gut: gegen > 0 && ein * 3 >= gegen * 2),
-            .init(titel: "Vielfalt", text: "\(gebracht.count) von \(alle.count) starken Argumenten deiner Seite kamen vor.", gut: gebracht.count * 2 >= alle.count),
+            .init(titel: "Vielfalt", text: "Von \(alle.count) starken Argumenten deiner Seite hast du \(gebracht.count) gebracht.", gut: gebracht.count * 2 >= alle.count),
         ]
         let tipp = !p[0].gut ? "Häng an jede Behauptung ein „weil“ und ein Beispiel. Das wirkt sofort stärker."
             : !p[1].gut ? "Wiederhol das Gegenargument kurz in eigenen Worten und entkräfte es, bevor du dein nächstes bringst."
@@ -187,7 +193,7 @@ public struct Debattenrunde: Sendable {
     }
 
     public mutating func sage(_ text: String) {
-        if let o = offen, Self.gehtEin(text, auf: o) { beantwortet.insert(o.id) }
+        for a in debatte.argumente(gegnerseite) where benutzt.contains(a.id) && Self.gehtEin(text, auf: a) { beantwortet.insert(a.id) }
         if schlusswortGefragt { beendet = true }
         verlauf.append(.init(id: verlauf.count, wer: .ich, text: text))
     }
@@ -195,12 +201,12 @@ public struct Debattenrunde: Sendable {
     /// Nächstes Gegenargument: erst das zum Gesagten passende, sonst das nächste freie.
     public func naechstes() -> Debatte.Argument? {
         let frei = debatte.argumente(gegnerseite).filter { !benutzt.contains($0.id) }
-        guard let letztes = verlauf.last(where: { $0.wer == .ich })?.text.lowercased() else { return frei.first }
+        guard let letztes = verlauf.last(where: { $0.wer == .ich })?.text else { return frei.first }
         let meins = debatte.argumente(ich)
-            .map { a in (a, a.stichworte.filter { letztes.contains($0) }.count) }
+            .map { a in (a, Self.treffer(a, letztes)) }
             .filter { $0.1 > 0 }.max { $0.1 < $1.1 }?.0
         if let konter = frei.first(where: { $0.id == meins?.konter }) { return konter }
-        let bewertet = frei.map { a in (a, a.stichworte.filter { letztes.contains($0) }.count) }
+        let bewertet = frei.map { a in (a, Self.treffer(a, letztes)) }
         if let best = bewertet.max(by: { $0.1 < $1.1 }), best.1 > 0 { return best.0 }
         return frei.first
     }
