@@ -1,0 +1,77 @@
+@drogen|koerper|Drogen und Gehirn|ki
+#So wirken Drogen
+Belohnungssystem|Warum das Gehirn „nochmal“ sagt|Im Mittelhirn sitzen Nervenzellen, die Dopamin zum Nucleus accumbens schicken. Dopamin heißt weniger „Genuss“ als „merk dir das, mach es wieder“. Fast alle süchtig machenden Stoffe heben es an.|Der Forscher Wolfram Schultz zeigte an Affen, dass die Zellen auf den Unterschied zwischen erwarteter und tatsächlicher Belohnung reagieren. Drogen täuschen jedes Mal eine unerwartet große Belohnung vor. Die Neurowissenschaft trennt deshalb Wollen und Mögen: Süchtige wollen oft immer mehr und mögen es immer weniger.|Mesolimbisches System
+Toleranz und Entzug|Der Körper hält dagegen|Bei ständiger Wirkung zieht die Zelle Rezeptoren ein oder steuert gegen. Dann braucht man mehr. Fällt der Stoff weg, bleibt die Gegensteuerung übrig, das ist der Entzug.|Darum ist der Entzug meist das Gegenteil der Wirkung: Beruhigungsmittel führen zu Unruhe und Krämpfen, Aufputschmittel zu Erschöpfung. Lebensgefährlich ohne Arzt sind vor allem der Entzug von Alkohol, Benzodiazepinen und GHB.|Toleranzentwicklung
+Sucht als Krankheit|Wille, Gene, Umfeld|Ob jemand süchtig wird, hängt etwa zur Hälfte an den Genen, der Rest an Umfeld, Stress und Alter beim Einstieg. Die meisten, die Drogen probieren, werden nicht abhängig.|Der „Rat Park“ von Bruce Alexander zeigte, dass Ratten in guter Gesellschaft weniger Morphin tranken. Spätere Wiederholungen fanden den Effekt nur teilweise. Viele Vietnamsoldaten, die dort Heroin nahmen, hörten zu Hause wieder auf.|Abhängigkeit (Medizin)
++ Das Krankheitsmodell nimmt Schuld weg und öffnet den Weg zur Behandlung.
+- Kritiker sagen, es unterschätzt, wie viele Menschen von selbst aufhören, wenn sich ihr Leben ändert.
+Mischkonsum|Die häufigste Todesursache|Die meisten Drogentoten hatten mehrere Stoffe im Blut. Alkohol, Opioide, Benzodiazepine und GHB dämpfen alle die Atmung, zusammen viel stärker als einzeln.|Abstand zwischen den Stoffen macht das nicht sicher, weil Wirkstoffe unterschiedlich lange im Körper bleiben. Kokain und Alkohol bilden zusammen Cocaethylen, das das Herz stärker belastet.|Mischkonsum
+~Notfall|Nicht weckbar, langsame oder schnarchende Atmung, blaue Lippen: 112, stabile Seitenlage, dableiben. Ehrlich sagen, was genommen wurde. Das rettet Leben.
+#Erlaubte Drogen
+Alkohol|Dämpft, enthemmt, schädigt fast jedes Organ|Alkohol verstärkt den Bremsstoff GABA und blockiert den Antreiber Glutamat. Zuerst fällt die Hemmung weg, später Sprache, Gleichgewicht und Atmung.|Die Leber baut ihn über Acetaldehyd ab. Dieser Zwischenstoff ist giftig und krebserregend, er macht auch einen Teil des Katers. Pro Stunde schafft der Körper grob 0,1 bis 0,2 Promille, Kaffee und kalte Dusche ändern daran nichts.|Alkoholkonsum
+~Warum der Entzug gefährlich ist|Das Gehirn hat sich auf Dauerbremse eingestellt und überdreht ohne sie: Zittern, Krampfanfälle, Delirium. Ein Entzug bei schwerer Abhängigkeit gehört ins Krankenhaus.
+~Wie Ärzte helfen|Überwachter Entzug mit Medikamenten, danach Therapie. Es gibt Mittel, die das Verlangen dämpfen, zum Beispiel Naltrexon und Acamprosat.
++ In vielen Kulturen fest mit Gemeinschaft und Genuss verbunden.
+- Die Deutsche Gesellschaft für Ernährung nennt seit 2024 keine sichere Menge mehr und rät zu null.
+- In Deutschland sterben jedes Jahr Zehntausende an den Folgen, viel mehr als an allen illegalen Drogen zusammen.
+Nikotin|Schnell im Gehirn, schnell wieder weg|Eingeatmetes Nikotin erreicht das Gehirn in rund zehn Sekunden. Es dockt an Acetylcholin-Rezeptoren an und setzt Dopamin frei.|Weil der Pegel nach etwa zwei Stunden halbiert ist, folgt Zigarette auf Zigarette. Viel von der „Entspannung“ ist nur das Ende des Entzugs. Krebs macht vor allem der Rauch, nicht das Nikotin selbst.|Nicotin
+~Aufhören|Nikotinersatz und Medikamente wie Vareniclin erhöhen die Chance deutlich, zusammen mit Beratung noch mehr. Nach einem Jahr ist das zusätzliche Herzrisiko etwa halbiert.
++ E-Zigaretten sind nach heutigem Wissen weniger schädlich als Rauchen und helfen manchen beim Ausstieg.
+- Für Nichtraucher und Jugendliche sind sie ein Einstieg in die Abhängigkeit, Langzeitdaten fehlen.
+Koffein|Blockiert das Müdigkeitssignal|Im Lauf des Tages sammelt sich Adenosin und macht müde. Koffein setzt sich auf dessen Rezeptoren, ohne sie auszulösen. Die Müdigkeit ist noch da, man merkt sie nur nicht.|Die Halbwertszeit liegt bei etwa fünf Stunden, mit der Pille länger, bei Rauchern kürzer. Wie schnell jemand abbaut, bestimmt vor allem das Leberenzym CYP1A2.|Coffein
++ Verbessert Wachheit und Ausdauerleistung, gut belegt.
+- Später Kaffee kostet Tiefschlaf, auch wenn man gut einschläft.
+Cannabis|In Deutschland seit April 2024 teilweise erlaubt|THC bindet an CB1-Rezeptoren, die sonst körpereigene Stoffe nutzen. Es verändert Zeitgefühl, Appetit, Stimmung und das Kurzzeitgedächtnis.|CBD berauscht nicht und mildert manche THC-Wirkung. Heutige Blüten enthalten viel mehr THC als vor 30 Jahren. Essbares wirkt spät und stark, weil die Leber ein wirksameres Abbauprodukt bildet.|Cannabis als Rauschmittel
+~Risiken und warum|Früher und häufiger Konsum mit viel THC erhöht das Risiko für Psychosen, besonders bei familiärer Veranlagung, weil das Gehirn bis etwa 25 noch reift. Etwa jeder zehnte Konsument wird abhängig.
++ Hilft bei Spastik, Übelkeit unter Chemotherapie und manchen chronischen Schmerzen.
++ Die Teillegalisierung soll Konsumenten entkriminalisieren und den Schwarzmarkt schwächen.
+- Der Schwarzmarkt blieb bisher groß, und Jugendmediziner warnen vor Verharmlosung.
+Lachgas|Aus der Sahnekapsel in den Kopf|Distickstoffmonoxid wirkt kurz, betäubend und albern. Beim Zahnarzt wird es mit Sauerstoff gemischt.|Es macht Vitamin B12 unbrauchbar. Bei häufigem Konsum zerfällt die Schutzhülle der Nerven im Rückenmark: Kribbeln, Taubheit, unsicherer Gang.|Lachgas
+~Behandlung|Sofort aufhören und B12 beim Arzt. Je früher, desto eher bilden sich die Schäden zurück.
+- Direkt aus der Flasche drohen Erfrierungen und Ersticken, weil der Sauerstoff fehlt.
+#Aufputschende Stoffe
+Kokain|Staut Dopamin an der Nervenzelle|Kokain blockiert die Pumpe, die Dopamin, Noradrenalin und Serotonin zurückholt. Das macht wach, redselig und selbstsicher, für 30 bis 60 Minuten.|Der Reinheitsgrad ist in Europa stark gestiegen, der Preis fast gleich geblieben. Als Crack geraucht wirkt es in Sekunden und noch kürzer, deshalb ist die Suchtgefahr höher.|Kokain
+~Risiken und warum|Es verengt Gefäße und treibt gleichzeitig das Herz an. So kann ein Herzinfarkt auch mit 25 und gesunden Gefäßen passieren. In der Nase stirbt Gewebe ab, weil es nicht mehr durchblutet wird.
+~Behandlung|Es gibt kein zugelassenes Ersatzmittel. Am besten wirkt Verhaltenstherapie, vor allem mit kleinen Belohnungen für saubere Tests. Brustschmerzen nach Kokain sind ein Notfall.
+- Die Lieferkette finanziert Gewalt, in Südamerika und inzwischen in Häfen wie Antwerpen und Rotterdam.
+Amphetamin|Speed und der medizinische Zwilling|Amphetamin dringt in die Nervenzelle ein und drückt Dopamin und Noradrenalin heraus. Hunger und Müdigkeit verschwinden.|In niedriger, stabiler Form ist es ein ADHS-Medikament (in den USA Adderall, in Deutschland Elvanse als Vorstufe). Der Unterschied liegt in Menge, Tempo und Kontrolle, nicht im Molekül.|Amphetamin
+~Risiken und warum|Tage ohne Schlaf und Essen führen zu Paranoia und Psychosen. Danach folgt ein Absturz, weil die Speicher leer sind.
++ Bei ADHS senkt richtig verordnete Behandlung Unfälle und spätere Suchtprobleme.
+- Als Lernhilfe für Gesunde bringt es mehr Selbstsicherheit als bessere Leistung.
+Methamphetamin|Crystal Meth|Eine zusätzliche Methylgruppe bringt den Stoff schneller ins Gehirn und lässt ihn viel länger wirken als Kokain, oft einen halben Tag.|Im Zweiten Weltkrieg bekam die Wehrmacht es als Pervitin in Millionen Tabletten. Es greift Dopamin-Nervenzellen selbst an, ein Teil erholt sich erst nach vielen Monaten Abstinenz.|Methamphetamin
+~Der „Meth-Mund“|Der Speichel fehlt, die Zähne knirschen, dazu Zucker und fehlende Pflege. Das Meth selbst ätzt die Zähne nicht.
+- Zählt mit Heroin zu den Drogen mit der höchsten Abhängigkeitsrate.
+MDMA|Ecstasy, zwischen Party und Therapie|MDMA schüttet vor allem Serotonin aus, dazu Oxytocin. Es entsteht Nähe, Wachheit und Vertrauen.|In Studien half es zusammen mit Psychotherapie bei Traumafolgen. Die US-Behörde lehnte die Zulassung 2024 ab und verlangte eine weitere Studie, unter anderem weil Teilnehmer merkten, ob sie den Stoff bekommen hatten.|MDMA
+~Risiken und warum|Es stört die Temperaturregelung, Tanzen in Hitze kann zum Hitzschlag führen. Wer dazu literweise Wasser trinkt, riskiert einen Salzmangel im Blut, denn MDMA hält Wasser zurück. Pillen schwanken stark im Gehalt.
++ Vielversprechend in der begleiteten Traumatherapie.
+- Zusammen mit manchen Antidepressiva droht ein gefährliches Serotoninsyndrom.
+#Dämpfende Stoffe
+Heroin und Opioide|Schmerzmittel mit Schattenseite|Opioide docken an Rezeptoren für körpereigene Endorphine an. Schmerz und Angst verschwinden, Wärme und Ruhe kommen.|Bayer verkaufte Heroin ab 1898 als Hustenmittel. Im Körper wird es zu Morphin. Dieselben Rezeptoren sitzen im Atemzentrum, das bei hohem Pegel nicht mehr auf Kohlendioxid reagiert. Man vergisst zu atmen.|Heroin
+~Behandlung|Naloxon verdrängt Opioide in Minuten vom Rezeptor, als Nasenspray auch für Laien. Es wirkt kürzer als viele Opioide, deshalb immer 112. Dauerhaft hilft Substitution mit Methadon oder Buprenorphin, sie senkt die Sterblichkeit deutlich.
++ In der Krebs- und Notfallmedizin sind Opioide unersetzlich.
+- Nach einer Pause ist die Toleranz weg. Die alte Menge ist dann oft tödlich.
+Fentanyl|Rund hundertmal so stark wie Morphin|Fentanyl ist in Narkose und Schmerztherapie Alltag. In den USA wurde es zur häufigsten Todesursache bei jungen Erwachsenen.|Weil winzige Mengen reichen, lässt es sich leicht schmuggeln und schlecht gleichmäßig mischen. Seit 2023 sinken die Todeszahlen in den USA wieder deutlich. In Deutschland wurden Beimischungen im Heroin gefunden, bisher selten.|Fentanyl
+- Ein Tablettenfälscher kann eine tödliche Pille herstellen, ohne es zu merken.
+Benzodiazepine|Valium, Tavor, Xanax|Sie verstärken den Bremsstoff GABA. Gegen Panik und Krampfanfälle helfen sie sofort.|Schon nach wenigen Wochen kann Abhängigkeit entstehen. Plötzliches Absetzen löst Krampfanfälle aus, deshalb wird über Wochen bis Monate langsam verringert.|Benzodiazepine
++ Im Notfall und kurz angewendet sehr gute Medikamente.
+- In Deutschland sind schätzungsweise über eine Million Menschen von Medikamenten abhängig, viele davon von diesen.
+GHB|Liquid Ecstasy, K.-o.-Tropfen|GHB kommt in winziger Menge im Gehirn vor. Von außen macht es erst enthemmt, dann bewusstlos.|Zwischen Rausch und Koma liegt ein sehr kleiner Abstand, bei Alkohol dazu fast keiner. Im Blut ist es nur wenige Stunden nachweisbar, im Urin etwa zwölf. Deshalb bei Verdacht sofort zur Klinik.|4-Hydroxybutansäure
+- Der Entzug bei täglicher Einnahme gehört auf die Intensivstation.
+Ketamin|Narkosemittel gegen Depression|Ketamin blockiert den NMDA-Rezeptor für Glutamat. Man fühlt sich vom Körper getrennt, bei hoher Dosis völlig weggetreten („K-Hole“).|Ein verwandter Stoff, Esketamin, ist als Nasenspray gegen schwere Depression zugelassen und wirkt innerhalb von Stunden statt Wochen. In Notarztwagen ist Ketamin beliebt, weil Atmung und Kreislauf stabiler bleiben als bei anderen Mitteln.|Ketamin
+~Risiken und warum|Abbauprodukte reizen die Blase. Bei Dauerkonsum schrumpft und vernarbt sie, manche verlieren sie ganz.
++ Hilft Menschen, bei denen andere Antidepressiva versagt haben.
+- Der Effekt hält oft nur Tage, und das Missbrauchsrisiko ist real.
+#Halluzinogene
+LSD|Albert Hofmanns Fahrradfahrt|Am 19. April 1943 testete der Schweizer Chemiker Albert Hofmann seinen Stoff an sich selbst und fuhr berauscht mit dem Rad nach Hause.|LSD dockt an den Serotonin-Rezeptor 5-HT2A an, der sich wie ein Deckel darüber schließt. Deshalb wirkt es bis zu zwölf Stunden. Körperlich ist es kaum giftig und macht nicht abhängig.|LSD
+~Risiken und warum|Die Gefahr ist psychisch: Panik, Unfälle, und bei Veranlagung eine ausgelöste Psychose. Selten bleiben Sehstörungen über Monate.
++ Neue Studien prüfen es gegen Angst und Depression.
+- Eine schlechte Umgebung macht einen schlechten Trip, und abbrechen kann man ihn nicht.
+Psilocybin|Zauberpilze im Labor|Der Pilzstoff wird im Körper zu Psilocin und wirkt ähnlich wie LSD, aber nur vier bis sechs Stunden.|Es lockert das „Ruhezustandsnetzwerk“, das mit Grübeln verbunden ist. In Studien besserten ein bis zwei begleitete Sitzungen schwere Depressionen über Wochen. Ob das besser ist als übliche Mittel, ist noch umstritten. Verblindung klappt kaum, jeder merkt den Trip.|Psilocybin
++ Eines der spannendsten Felder der Psychiatrie.
+- Verwechslung mit giftigen Pilzen kann die Leber zerstören.
+Synthetische Cannabinoide|Spice und die Chemie dahinter|Kräuter werden mit künstlichen Stoffen besprüht, die denselben Rezeptor treffen wie THC, aber viel härter.|THC schaltet den Rezeptor nur teilweise an, viele künstliche voll. Darum gibt es hier Krampfanfälle, Nierenversagen und Todesfälle, die bei Cannabis selbst fast nie vorkommen.|Synthetische Cannabinoide
+- Hersteller ändern ständig das Molekül, um Verboten auszuweichen. Niemand weiß, was gerade in der Tüte ist.
+#Politik
+Verbieten oder erlauben?|Prohibition, Entkriminalisierung, Regulierung|Portugal behandelt seit 2001 den Besitz kleiner Mengen als Ordnungswidrigkeit und setzt auf Therapie. HIV-Fälle und Drogentote gingen zurück.|Oregon entkriminalisierte 2021 alle Drogen und nahm es 2024 zurück, weil Behandlungsplätze fehlten und der offene Konsum zunahm. Es kommt offenbar weniger auf das Verbot an als auf das Hilfesystem dahinter.|Drogenpolitik
++ Weniger Strafverfahren, mehr Hilfe, bessere Kontrolle des Stoffs.
+- Leichterer Zugang kann den Konsum erhöhen, bei Alkohol und Tabak ist das gut belegt.

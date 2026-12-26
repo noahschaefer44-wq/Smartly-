@@ -1,0 +1,63 @@
+mercedes|Baureihe: interner Code wie W123;Facelift: Überarbeitung mitten in der Laufzeit;Plattform: gemeinsame technische Basis mehrerer Modelle
+bmw|Reihensechszylinder: sechs Zylinder hintereinander, laufruhig;Nieren: die zwei Öffnungen im Grill;Hinterradantrieb: Kraft an die hinteren Räder
+audi|Allradantrieb: Kraft an alle vier Räder;Konzernplattform: Technik, die sich Marken teilen;Homologation: Zulassung eines Autos für den Rennsport
+vw|Boxermotor: Zylinder liegen sich waagrecht gegenüber;MQB: Baukasten für viele VW-Modelle;GTI: sportliche Kompaktklasse mit Frontantrieb
+porsche|Heckmotor: Motor hinter der Hinterachse;Lastwechsel: Gewichtsverlagerung beim Gaswegnehmen;Baureihe 992: interne Nummer eines 911
+legenden|Fließband: Arbeit kommt zum Arbeiter;Duroplast: Kunststoff, der nicht mehr schmilzt;Mittelmotor: Motor zwischen den Achsen
+autotechnik|Hubraum: Raum, den die Kolben verdrängen;Drehmoment: Kraft, mit der die Welle dreht;Klopfen: zu frühe Selbstzündung;Rekuperation: Bremsenergie zurückgewinnen
+maschinen|Wirkungsgrad: nutzbarer Anteil der Energie;Auftrieb: Kraft nach oben am Flügel;Hemmung: Taktgeber der Uhr
+digital|Algorithmus: Schritt-für-Schritt-Vorschrift;Transistor: winziger Schalter;Token: Wortstück für ein Sprachmodell;Blockchain: verkettete, öffentliche Liste
+natur|Halbwertszeit: Zeit, bis die Hälfte zerfallen ist;Spannung: Antrieb des Stroms in Volt;Selektion: Auslese durch die Umwelt
+medizin|Antikörper: Abwehrstoff, der genau passt;Resistenz: Mittel wirkt nicht mehr;Placebo: Scheinmittel zum Vergleich
+koerper|Synapse: Kontaktstelle zweier Nervenzellen;Homöostase: Gleichgewicht im Körper;ATP: Energiewährung der Zelle
+erde|Subduktion: eine Platte taucht unter die andere;Magma: Gestein im Inneren, außen heißt es Lava;Fossil: versteinerter Rest
+weltall|Lichtjahr: Strecke, die Licht im Jahr zurücklegt;Rotverschiebung: Licht wird durch Entfernen langwelliger;Zwergplanet: rund, aber Bahn nicht freigeräumt
+grundlagen-geld|Leitzins: Zins der Zentralbank;Kaufkraft: was man für Geld bekommt;Progression: Satz steigt mit dem Einkommen;Deflation: Preise fallen auf breiter Front
+anlegen|Dividende: Gewinnanteil je Aktie;Diversifikation: Streuen des Risikos;Volatilität: Stärke der Schwankung;Hebel: Kauf mit geliehenem Geld;Annuität: gleichbleibende Kreditrate
+buecher-geld|Survivorship Bias: man sieht nur die Gewinner;Cashflow: was am Monatsende übrig bleibt;Anekdote: Einzelfall statt Beleg
+karriere|Monopol: ein Anbieter ohne Konkurrenz;BATNA: beste Alternative ohne Einigung;Anker: erste Zahl, die alles prägt
+warnungen|Ponzi: alte Anleger werden mit neuem Geld bezahlt;MLM: Verdienst über geworbene Leute;Exit Scam: Betreiber verschwinden mit dem Geld
+schach|Elo: Zahl für die Spielstärke;Gambit: Bauernopfer in der Eröffnung;Remis: Unentschieden;Zugzwang: jeder Zug verschlechtert
+karten|Bluff: Stärke vortäuschen;Reizen: Bieten um das Spiel beim Skat;Trumpf: Farbe, die sticht
+casino|Hausvorteil: Gewinnspanne der Bank;Erwartungswert: Gewinn im langen Durchschnitt;Varianz: Streuung ums Mittel
+sport|Pole Position: erster Startplatz;Abseits: Regel zur Stellung beim Pass;Tiebreak: Entscheidung bei Gleichstand
+autoren|Prosa: Text ohne Verse;Drama: Text für die Bühne;Sturm und Drang: Epoche des jungen Goethe;Motiv: wiederkehrendes Element
+denken|Ethik: Lehre vom richtigen Handeln;Metaphysik: Fragen hinter der Natur;Imperativ: Gebot;Mythos: erzählte Welterklärung
+musik|Fuge: Stimmen setzen nacheinander mit demselben Thema ein;Sinfonie: großes Werk für Orchester;Leitmotiv: Melodie für Figur oder Idee;Arie: Sologesang der Oper
+popmusik|Sample: Ausschnitt einer anderen Aufnahme;Riff: kurze, wiederholte Figur;Hook: Stelle, die hängen bleibt;BPM: Schläge pro Minute
+bilder|Fresko: Malerei auf feuchtem Putz;Zentralperspektive: Linien laufen auf einen Punkt zu;Sfumato: weiche Übergänge bei Leonardo
+film|Schnitt: Wechsel der Einstellung;Plansequenz: lange Szene ohne Schnitt;Score: Filmmusik
+religionen|Monotheismus: Glaube an einen Gott;Prophet: Verkünder;Orthodox: streng an der Lehre
+braeuche|Brauchtum: gelebte Tradition;Advent: Wochen vor Weihnachten;Festzelt: heißt in München Wiesnzelt
+benehmen|Black Tie: Smoking;Couvert: Gedeck;Etikette: Regeln des Umgangs
+essen|Fermentation: Reifen durch Mikroben;Röstgrad: hell bis dunkel;Umami: fünfter Grundgeschmack
+de-geschichte|Reichsgründung: Einigung von 1871;Gleichschaltung: Zerstörung aller Gegengewichte 1933;Reparationen: Zahlungen nach dem Krieg;SED: Staatspartei der DDR
+de-staat|Föderalismus: Länder mit eigener Macht;Fraktion: Abgeordnete einer Partei;Subsidiarität: so weit unten wie möglich entscheiden;Misstrauensvotum: Kanzler abwählen
+de-land|Stadtstaat: Stadt und Land zugleich;Welterbe: von der UNESCO geschützt;Mundart: anderes Wort für Dialekt
+de-recht|BGB: Bürgerliches Gesetzbuch;Willenserklärung: rechtlich bindende Äußerung;Kaution: Sicherheit für den Vermieter;Verjährung: Anspruch nicht mehr durchsetzbar
+eu|Kommission: Regierung und Gesetzesvorschlag;Ratspräsidentschaft: wechselt jedes halbe Jahr;Veto: Einspruch, der blockiert
+laender|BIP: Wert aller Waren und Dienste im Jahr;Enklave: vom anderen Land umschlossen;Monarchie: Staat mit König oder Königin
+eu-geschichte|Republik: Staat ohne König;Absolutismus: König ohne Schranken;Koalition: Bündnis auf Zeit;Kapitulation: Aufgabe
+grundlagen-politik|Ideologie: geschlossenes Weltbild;Gewaltenteilung: Macht auf drei Säulen;Populismus: das wahre Volk gegen die Elite;Pluralismus: viele Meinungen nebeneinander
+streitfragen|Generationenvertrag: Junge zahlen für Alte;Asyl: Schutz vor Verfolgung;Musterung: Prüfung der Tauglichkeit
+konflikte|Stellvertreterkrieg: Großmächte kämpfen über andere;Annexion: gewaltsame Aneignung von Land;Waffenstillstand: Pause, kein Frieden;Sanktion: Strafmaßnahme
+macht|HUMINT: Information von Menschen;Doppelagent: arbeitet für beide Seiten;Asymmetrisch: ungleiche Gegner
+theorien|Falsifizierbar: könnte widerlegt werden;Cherry Picking: nur Passendes auswählen;Beweislast: wer behauptet, belegt
+skandale|Whistleblower: gibt Missstände weiter;Vertuschung: aktives Verstecken;Untersuchungsausschuss: Parlament ermittelt
+raetsel|Kryptografie: Lehre der Geheimschriften;Primärquelle: Zeugnis aus der Zeit selbst;Hypothese: prüfbare Vermutung
+denken-falsch|Confirmation Bias: Bestätigungsfehler;Gaslighting: jemanden an sich zweifeln lassen;Framing: Rahmen, der die Deutung lenkt
+coups|Hehlerei: Handel mit Gestohlenem;Provenienz: Herkunft eines Kunstwerks;Modus Operandi: Vorgehensweise
+betrueger|Bilanzfälschung: erfundene Zahlen;Insolvenz: Zahlungsunfähigkeit;Social Engineering: Menschen statt Technik austricksen
+deutsche-faelle|Erpressung: Drohung für Geld;Terrorismus: Gewalt für politische Ziele;Pressekodex: Regeln der Medien
+ungeloest|Cold Case: alter, offener Fall;Indiz: Hinweis, kein Beweis;Chiffre: Geheimschrift
+ermittlung|Forensik: Wissenschaft der Spuren;Alibi: Nachweis, woanders gewesen zu sein;Ransomware: Software, die Daten sperrt
+trinken|Destillation: Trennen durch Verdampfen;Terroir: Prägung durch Boden und Klima;Cuvée: Verschnitt;Maische: Brei vor der Gärung
+tabak|Humidor: Kiste mit fester Feuchte;Deckblatt: äußerstes Blatt der Zigarre;Kondensat: Teer im Rauch
+kennerwissen|Kaliber: Uhrwerk;Komplikation: Zusatzfunktion der Uhr;Basisnote: Duft, der lange bleibt
+klingen|Parierstange: schützt die Hand;Hohlkehle: Rinne, die Gewicht spart;Hamon: Härtelinie beim Katana;Knauf: Gegengewicht am Griff
+fernwaffen|Zuggewicht: Kraft zum Spannen;Sehne: Schnur des Bogens;Nuss: hält die gespannte Armbrust
+pulver|Vorderlader: von vorne geladen;Kaliber: Durchmesser des Laufs;Bajonett: Klinge am Gewehr
+handfeuer|Selbstlader: lädt nach jedem Schuss nach;Verschluss: schließt den Lauf hinten;Repetierer: von Hand nachladen;Rückstoß: Gegenkraft beim Schuss
+schwere|Schützenpanzer: trägt Infanterie;Kampfpanzer: kämpft gegen Panzer;Sonar: Orten mit Schall;Radarquerschnitt: wie groß etwas im Radar wirkt
+raketen-bomben|Ballistisch: fliegt nach dem Schub antriebslos;Fallout: radioaktiver Niederschlag;Abschreckung: Angriff lohnt nicht
+waffen-wissen|Züge und Felder: Rillen im Lauf;Kleiner Waffenschein: Erlaubnis zum Tragen von Schreckschusswaffen;Kombattant: rechtmäßiger Kämpfer

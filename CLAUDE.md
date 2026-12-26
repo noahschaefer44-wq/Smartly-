@@ -11,8 +11,12 @@
 - Keine IPA bauen, bis der Nutzer es ausdrücklich sagt. Vorher nur `swift test`, `pruefe` und bei Bedarf Bildschirmfotos.
 - App höchstens 2 bis 5 GB, das meiste liegt auf dem Gerät.
 
-## Reihenfolge
+- Das Archiv (`Wissen`) und die Stimme liegen nicht in Git, `tools/pakete.sh` holt beide. Neu bauen: `tools/archiv/LIESMICH.md`.
+- Keine Dosierungen, Kuren oder Selbstbehandlung, keine Bauanleitungen für Waffen, keine Bezugsquellen für Drogen.
+- Umstrittenes offen von beiden Seiten zeigen. Was klar belegt ist, als belegt nennen, Einwände trotzdem.
 
-1. Bilder, Modelle und Karten nach `MEDIEN.md`
-2. Seiten ausschreiben, Muster ist `Content/seiten/a-klasse.json`
-3. Schach gegen Slimely, Deutschlandkarte mit Bundesländern, Routen auf Karten
+## Offen
+
+1. Auf dem echten iPhone prüfen: Ladezeit des Archivs, Stimme, lokale KI in der Ecke
+2. Mehr eigene Insidertexte zu den bekanntesten Seiten (Kauftipps, Schwachstellen, Preise)
+3. Mehr 3D-Modelle, Schach gegen Slimely

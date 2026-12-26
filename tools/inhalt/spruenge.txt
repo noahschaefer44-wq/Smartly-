@@ -1,0 +1,524 @@
+mercedes|a-klasse|Der kleinste Mercedes machte die größten Schlagzeilen.
+a-klasse|cla|Eigentlich ist der CLA eine A-Klasse im Anzug.
+a-klasse|elchtest|Umgeworfen hat sie ein Ausweichtest wegen Elchen.
+a-klasse|haekkinen|Häkkinen bekam eine A-Klasse mit zwei Motoren.
+a-klasse|audi-a3|Der eigentliche Gegner war immer der A3.
+a-klasse|ungarn|Die A-Klasse kommt inzwischen aus Ungarn.
+a-klasse|e-klasse|Vom kleinen zum klassischen Mercedes sind es zwei Buchstaben.
+a-klasse|esp|Nach dem Elchtest bekam sie ESP serienmäßig, die große S-Klasse hatte es zuerst.
+elchtest|schweden|Dafür braucht man ein Land mit vielen Elchen.
+elchtest|esp|Der Elchtest machte ESP in kleinen Autos bekannt.
+esp|s-klasse|Zuerst gab es das in der S-Klasse.
+s-klasse|w123|Beide stehen für die Zeit, als Mercedes für Haltbarkeit berühmt war.
+w123|e-klasse|Der W123 ist quasi der Großvater der E-Klasse.
+c-klasse|bmw-3er|Die C-Klasse und der 3er jagen sich seit Jahrzehnten.
+mercedes|e-klasse|Die E-Klasse ist für viele der Mercedes schlechthin.
+mercedes|s-klasse|Ganz oben im Programm steht die S-Klasse.
+mercedes|c-klasse|Dazwischen passt die C-Klasse.
+300sl|mercedes|Der Flügeltürer ist der Traumwagen der Marke.
+300sl|mode|Auch bei Autos gibt es Klassiker wie bei Kleidung, die nie altern.
+g-klasse|christentum|Sogar der Papst fuhr G-Klasse.
+g-klasse|mercedes|Der Geländewagen ist der eckige Außenseiter der Marke.
+amg|haekkinen|AMG baute die Autos, mit denen man den Formel-1-Stern auf die Straße holte.
+amg|bmw-m|Was AMG für Mercedes ist, ist M für BMW.
+bmw|bmw-3er|Kein BMW steht so für die Marke wie der 3er.
+bmw|bmw-m|Der Rennsport bekam bei BMW eine eigene Firma.
+bmw|isetta|Ausgerechnet ein Ei auf Rädern half BMW über die Runden.
+bmw|flugzeug|BMW fing mit Flugmotoren an.
+bmw-m|lamborghini|Der erste M sollte bei Lamborghini gebaut werden.
+isetta|ddr|In einer umgebauten Isetta wurden Menschen aus der DDR geschmuggelt.
+audi|audi-a3|Den Kompakten von Audi kennt jeder.
+audi|quattro|Mit Allrad wurde Audi vom Langweiler zum Sieger.
+audi|rom|Audi ist einfach Latein für horch.
+audi-a3|golf|Unter dem A3 steckt ein Golf.
+quattro|finnland|Für die Werbung fuhr Audi eine Skischanze in Finnland hoch.
+quattro|porsche|Beim Audi quattro war mit Ferdinand Piëch ein Enkel von Ferdinand Porsche die treibende Kraft.
+vw|kaefer|Ohne den Käfer gäbe es VW so nicht.
+vw|golf|Der Golf rettete VW nach dem Käfer.
+vw|ns-zeit|Das Werk entstand unter den Nationalsozialisten.
+vw|bulli|Der Bulli wurde zum Auto einer ganzen Generation.
+kaefer|porsche|Entworfen hat ihn Ferdinand Porsche.
+kaefer|model-t|Der Käfer überholte 1972 das Modell T als meistgebautes Auto.
+bulli|hiphop|Beide wurden zum Zeichen einer eigenen Jugendkultur.
+porsche|911|Porsche ohne 911 ist schwer vorstellbar.
+porsche|elektroauto|Ferdinand Porsche baute schon um 1900 Elektroautos.
+911|turbolader|Der 911 Turbo machte das Wort berühmt.
+ferrari|lamborghini|Der Legende nach gibt es Lamborghini nur aus Ärger über Ferrari.
+ferrari|schumacher|Mit Ferrari gewann Schumacher fünf seiner Titel.
+ferrari|italien|Rot ist die Rennfarbe Italiens.
+lamborghini|italien|Beide Rivalen kommen aus derselben Ecke Italiens.
+ente|frankreich|Die Ente ist Frankreich auf vier Rädern.
+ente|kaefer|Beide sollten einfache Leute mobil machen.
+model-t|kapitalismus|Ford zahlte höhere Löhne, damit Arbeiter bleiben und selbst Kunden werden.
+model-t|uhrwerk|Am Fließband zählte zum ersten Mal jede Sekunde.
+trabant|ddr|Der Trabi ist die DDR als Auto.
+trabant|mauer|1989 rollten Trabis durch die offene Grenze.
+mini|grossbritannien|Kaum ein Auto ist so britisch wie der Mini.
+mini|beatles|Alle vier Beatles besaßen einen Mini.
+tesla-auto|teslavs|Der Name kommt von Nikola Tesla.
+tesla-auto|elektroauto|Tesla machte das Elektroauto wieder begehrt.
+motor|diesel|Beim Diesel zündet es ohne Kerze.
+motor|turbolader|Mit mehr Luft holt man mehr aus demselben Motor.
+motor|dampfmaschine|Erst Dampf, dann Benzin: In beiden drückt Gas einen Kolben.
+motor|verbrenner|Über seine Zukunft streitet gerade Europa.
+diesel|augsburg|Rudolf Diesel entwickelte seinen Motor in Augsburg.
+diesel|db-cooper|Beide verschwanden unterwegs und geben bis heute Rätsel auf.
+elektroauto|verbrenner|Das eine soll das andere ersetzen.
+elektroauto|strom|Dafür muss auch das Stromnetz mitmachen.
+turbolader|flugzeug|Mit Turbos flogen Flugzeuge auch in dünner Luft.
+flugzeug|gebrueder-wright|Angefangen hat alles mit zwei Fahrradhändlern.
+gebrueder-wright|leonardo|Leonardo zeichnete Flugmaschinen 400 Jahre früher.
+uhrwerk|rolex|Um dieses Ticken herum entstanden ganze Luxusmarken.
+dampfmaschine|marx|Aus Fabriken voller Dampf entstand die Arbeiterklasse, über die Marx schrieb.
+buchdruck|luther|Ohne Buchdruck wäre Luther wohl ein Mönch unter vielen geblieben.
+buchdruck|internet|Beides machte Wissen plötzlich für alle billig.
+rakete|mond|Ohne Rakete kein Mond.
+rakete|weltkrieg2|Die erste große Rakete war eine deutsche Kriegswaffe.
+computer|turing|Während Zuse baute, dachte Turing den Computer zu Ende.
+computer|prozessor|Heute passt Zuses ganzer Rechner auf einen Bruchteil eines Chips.
+prozessor|ki|Ohne schnelle Chips gäbe es heutige KI nicht.
+ki|kasparov|Der erste große Sieg der Maschine war am Schachbrett.
+ki|go|Bei Go dachten viele, Maschinen bräuchten noch Jahrzehnte.
+ki|goethe|Goethes Zauberlehrling ist die passende Warnung.
+turing|weltkrieg2|Seine Arbeit an der Enigma half im Krieg.
+internet|cybercrime|Wo alle vernetzt sind, ist es auch die Kriminalität.
+internet|nsa|Und jemand liest mit.
+bitcoin|zentralbank|Bitcoin sollte ohne Zentralbank auskommen.
+bitcoin|krypto-betrug|Der Hype lockte sofort Betrüger an.
+bitcoin|finanzkrise|Bitcoin entstand mitten in der Finanzkrise.
+strom|teslavs|Dass Wechselstrom gewann, entschied ein Streit vor über 130 Jahren.
+strom|atomkraft|Ein Teil des Stroms in Europa kommt aus Kernspaltung.
+einstein|atomkraft|Einstein unterschrieb den Brief, der vor der Atombombe warnte.
+einstein|kaiserreich|Geboren wurde er im Kaiserreich, in Ulm.
+atomkraft|kubakrise|1962 hing alles an Atomraketen.
+atomkraft|curie|Curie legte mit der Radioaktivität die Grundlage.
+mond|mondluege|Und dann kommt immer einer, der sagt, das war im Studio.
+mond|kalter-krieg|Das Wettrennen zum Mond war Kalter Krieg.
+mond|rolex|Am Handgelenk auf dem Mond war keine Rolex.
+evolution|christentum|Darwins Buch stellte die Schöpfungsgeschichte in Frage.
+curie|polen|Polonium heißt nach ihrer Heimat.
+curie|roentgen|Röntgens Strahlen brachten sie auf ihr Thema.
+penicillin|impfung|Beide retteten Millionen Leben, aber auf ganz verschiedene Art.
+penicillin|kaese|Mit verwandtem Schimmel reift auch Käse.
+impfung|denkfehler|Beim Thema Impfen sieht man, wie Denkfehler wirken.
+roentgen|van-gogh|Mit Röntgenbildern findet man Gemälde unter Gemälden.
+zinseszins|inflation|Beide arbeiten im Stillen, nur in verschiedene Richtungen.
+zinseszins|psychologie-geld|Housel erklärt damit Buffetts Vermögen.
+zinseszins|einstein|Einstein soll ihn ein Weltwunder genannt haben. Belegt ist das nicht.
+inflation|hyperinflation|Wie schlimm es werden kann, zeigt 1923.
+inflation|zentralbank|Gegen sie kämpft die Zentralbank.
+hyperinflation|weimar|Die Weimarer Republik erholte sich davon nie ganz.
+zentralbank|euro|Über den Euro wacht die EZB in Frankfurt.
+steuern|franz-revolution|Wegen ungerechter Steuern begann eine Revolution.
+steuern|bier|Auch auf Bier gibt es eine eigene Steuer.
+aktien|etf|Ein ETF ist ein Korb voller Aktien.
+aktien|gewuerze|Die erste Aktiengesellschaft handelte mit Gewürzen.
+aktien|boersencrash|Was steigt, kann auch 1929 heißen.
+etf|buffett|Sogar Buffett empfahl den meisten Leuten Indexfonds.
+immobilienrendite|mietrecht|Wer rechnet, sollte auch das Mietrecht kennen.
+immobilienrendite|finanzkrise|2008 begann mit Immobilien, die sich keiner leisten konnte.
+boersencrash|weimar|Die Krise von 1929 traf auch die Weimarer Republik hart.
+tulpen|bitcoin|Bitcoin wird gern mit der Tulpenmanie verglichen.
+tulpen|boersencrash|Blasen platzen seit Jahrhunderten nach demselben Muster.
+finanzkrise|zentralbank|Danach senkten Zentralbanken die Zinsen fast auf null.
+psychologie-geld|kahneman|Beide sagen: Der Kopf ist das größte Risiko.
+psychologie-geld|buffett|Sein Geheimnis ist vor allem die lange Zeit.
+denke-nach|carnegie|Beide Bücher kamen fast gleichzeitig, mitten nach der großen Krise.
+denke-nach|denkfehler|Man hört nur von denen, bei denen es klappte.
+babylon|zinseszins|Die Regel vom Zehntel lebt vom Zinseszins.
+babylon|rich-dad|Beide erklären Geld mit Geschichten statt mit Zahlen.
+rich-dad|immobilienrendite|Kiyosaki setzt vor allem auf Immobilien.
+rich-dad|schneeball|Kiyosaki warb auch für Network-Marketing. Da lohnt der Blick auf die Grenze zum Schneeballsystem.
+atomic-habits|zinseszins|Gewohnheiten wirken wie Zinseszins.
+atomic-habits|sieben-wege|Beide wollen, dass du bei dir selbst anfängst.
+carnegie|verhandeln|Wer zuhört, verhandelt besser.
+carnegie|rhetorik|Carnegie begann als Lehrer für Redekunst.
+sieben-wege|stoiker|Selbst handeln und den Rest loslassen: Das sagten schon die Stoiker.
+kahneman|denkfehler|Kahneman hat den Denkfehlern Namen gegeben.
+kahneman|gluecksspiel|Beim Glücksspiel antwortet das schnelle Denken falsch.
+fugger|augsburg|Ohne die Fugger sähe Augsburg anders aus.
+fugger|fuggerei|Der reichste Mann baute auch Wohnungen für Arme.
+fugger|luther|Das Ablassgeld lief teils über das Bankhaus Fugger.
+rockefeller|kapitalismus|Wie viel Macht darf eine Firma haben?
+rockefeller|fugger|Zwei Männer, die in ihrer Zeit reicher waren als Könige.
+aldi|zigaretten|Gestritten haben sollen sie über Zigaretten.
+aldi|sneaker|Noch ein Bruderstreit, der zwei Firmen ergab.
+verhandeln|poker|In beiden Fällen verrät man nicht, was man hat.
+rhetorik|sokrates|Sokrates stritt mit den Redelehrern seiner Zeit.
+rhetorik|fehlschluesse|Gute Reden erkennt man auch daran, welche Tricks sie nicht brauchen.
+schneeball|madoff|Das größte Schneeballsystem führte Madoff.
+schneeball|krypto-betrug|OneCoin war ein Schneeballsystem mit neuem Namen.
+krypto-betrug|wirecard|Ruja Ignatova und Jan Marsalek haben eins gemeinsam: Sie sind abgetaucht.
+schach-regeln|schach-eroeffnungen|Wenn die Regeln sitzen, kommt die Eröffnung.
+schach-eroeffnungen|opernpartie|Die Partie zeigt, was passiert, wenn man Figuren schneller entwickelt.
+schach-regeln|sunzi|Beide lehren, vorauszudenken.
+schach-regeln|arabische-welt|Über Persien und die Araber kam Schach nach Europa.
+opernpartie|oper|Gespielt wurde sie während einer Opernvorstellung.
+kasparov|fischer|Vor Kasparow war Fischer die große Legende.
+fischer|kalter-krieg|Das Match in Reykjavík war Kalter Krieg am Brett.
+poker|ziegenproblem|In beiden Fällen gewinnt, wer Wahrscheinlichkeiten versteht.
+poker|blackjack|Blackjack spielt man gegen das Haus, Poker gegen Menschen.
+skat|schafkopf|Schafkopf ist einer der Vorfahren von Skat.
+skat|links-rechts|Auch in der Politik gilt: Einer allein gegen zwei geht selten lange gut.
+schafkopf|oktoberfest|Beides gehört zu Bayern.
+blackjack|roulette|Am Nachbartisch rollt die Kugel.
+go|japan|Groß gemacht hat das Spiel vor allem Japan.
+go|sunzi|Beide kommen aus China und handeln vom Umzingeln.
+backgammon|arabische-welt|Backgammon ist im Nahen Osten Alltag im Café.
+backgammon|gluecksspiel|Würfel haben kein Gedächtnis.
+roulette|gluecksspiel|Am Roulettetisch sieht man den Fehlschluss live.
+roulette|dostojewski|Dostojewski war spielsüchtig und schrieb darüber den Spieler.
+ziegenproblem|kahneman|Das Bauchgefühl liegt hier fast immer daneben.
+formel1|schumacher|Kein Deutscher steht so für die Formel 1.
+formel1|haekkinen|Sein großer Gegner kam aus Finnland.
+formel1|ferrari|Ferrari ist seit der ersten Saison dabei.
+haekkinen|finnland|Finnland bringt ungewöhnlich viele Rennfahrer hervor.
+haekkinen|schumacher|Schumacher nannte ihn seinen besten Gegner.
+fussball-wm|ungarn|Verloren hat das große Ungarn.
+fussball-wm|sneaker|Die Schuhe dazu kamen von Adi Dassler.
+olympia|griechische-goetter|Die Spiele fanden zu Ehren von Zeus statt.
+olympia|tennis|Tennis war schon 1896 olympisch.
+tennis|grossbritannien|Das berühmteste Turnier ist Wimbledon.
+goethe|faust|Am Faust arbeitete er fast sein ganzes Leben.
+goethe|schiller|In Weimar wurden sie Freunde.
+goethe|kaffee|Goethe regte an, Kaffeebohnen zu untersuchen. Kurz darauf wurde das Koffein entdeckt.
+faust|christentum|Es geht um die Wette mit dem Teufel.
+faust|oper|Gounod machte daraus eine Oper.
+schiller|ode-an-die-freude|Seine Ode kennt jeder, oft ohne seinen Namen.
+kafka|dostojewski|Kafka las Dostojewski mit Begeisterung.
+kafka|orwell|Beide gaben beklemmenden Systemen ein eigenes Wort.
+thomas-mann|ns-zeit|Aus dem Exil sprach er im Radio gegen Hitler.
+thomas-mann|nietzsche|Im Doktor Faustus steckt viel Nietzsche.
+shakespeare|grossbritannien|England ohne Shakespeare geht nicht.
+shakespeare|caesar|Auch du, Brutus? Der Satz kommt so von Shakespeare.
+odyssee|griechische-goetter|Ein beleidigter Poseidon hält ihn zehn Jahre auf.
+odyssee|atlantis|Bei beiden sucht man bis heute nach den echten Orten.
+orwell|nsa|Nach Snowden verkaufte sich 1984 plötzlich wieder.
+orwell|propaganda|Neusprech ist Propaganda als Sprache.
+sokrates|demokratie|Verurteilt hat ihn ausgerechnet ein Gericht der Demokratie.
+sokrates|stoiker|Die Stoiker sahen in ihm ein Vorbild.
+stoiker|rom|Einer der bekanntesten Stoiker war Kaiser.
+kant|grundgesetz|Die Menschenwürde im Grundgesetz klingt nach Kant.
+kant|nietzsche|Nietzsche hielt von Kants Pflichten wenig.
+nietzsche|wagner|Erst Freunde, dann erbitterte Gegner.
+griechische-goetter|rom|Die Römer übernahmen die Götter und gaben ihnen neue Namen.
+nordische-goetter|wikinger|Das waren die Götter der Wikinger.
+nordische-goetter|nibelungen|Siegfried heißt im Norden Sigurd.
+nibelungen|wagner|Wagner machte daraus vier Opern.
+redewendungen|luther|Viele Redewendungen stammen aus Luthers Bibel.
+redewendungen|dialekte|Jede Region hat ihre eigenen Sprüche.
+bach|beethoven|Beethoven spielte schon als Kind Bach.
+bach|luther|Bachs Musik ist lutherischer Gottesdienst.
+mozart|augsburg|Mozarts Vater kam aus Augsburg.
+mozart|oper|Mit der Zauberflöte schrieb er eine der meistgespielten Opern.
+mozart|beethoven|Beethoven wollte bei Mozart lernen.
+beethoven|napoleon|Napoleons Namen strich er wütend durch.
+beethoven|ode-an-die-freude|Seine Neunte endet damit.
+wagner|ludwig2|Ohne Ludwig II. wäre Wagner pleite gewesen.
+wagner|ns-zeit|Hitler verehrte ihn. Darüber wird bis heute gestritten.
+ode-an-die-freude|europa|Heute ist es die Hymne Europas.
+jazz|elvis|Beide wurzeln im Blues.
+jazz|hiphop|Viele alte Beats sind Schnipsel aus Jazzplatten.
+elvis|beatles|1965 trafen sie sich einmal in Los Angeles.
+beatles|queen|Beide machten das Studio zum Instrument.
+queen|oper|Mitten im Rocksong steckt eine Mini-Oper.
+queen|michael-jackson|Freddie Mercury und Michael Jackson nahmen zusammen auf.
+michael-jackson|hitchcock|Thriller ist Horrorfilm als Musikvideo.
+hiphop|deutschrap|Aus der Bronx kam es nach Heidelberg.
+deutschrap|migration|Früher Deutschrap handelte oft davon, fremd im eigenen Land zu sein.
+techno|mauer|Nach dem Mauerfall zog der Techno in leere Häuser.
+techno|jazz|Beide entstanden in schwarzen Communitys der USA.
+mona-lisa|leonardo|Er behielt das Bild bis zu seinem Tod.
+mona-lisa|kunstdiebstahl|Berühmt machte sie erst ein Dieb.
+leonardo|dna|Forscher suchen sogar nach seiner DNA.
+van-gogh|picasso|Van Gogh brach die Regeln, Picasso schaffte sie ab.
+van-gogh|beltracchi|Je teurer die Kunst, desto besser lohnt sich die Fälschung.
+picasso|weltkrieg2|Der Angriff auf Guernica war eine Probe für den nächsten Krieg.
+epochen|koelner-dom|Am Dom sieht man Gotik im Großformat.
+epochen|bauhaus|Mit dem Bauhaus verschwand das Ornament.
+bauhaus|weimar|Es begann und endete mit der Weimarer Republik.
+koelner-dom|eiffelturm|Beide waren einmal das höchste Bauwerk der Welt.
+koelner-dom|parfum|Gegenüber dem Dom roch es nach Eau de Cologne.
+neuschwanstein|ludwig2|Sein Traumschloss sah er nie fertig.
+neuschwanstein|wagner|Die Wandbilder zeigen Wagners Sagenwelt.
+eiffelturm|frankreich|Paris ohne Turm ist kaum vorstellbar.
+der-pate|mafia|So stellt sich die halbe Welt die Mafia vor.
+der-pate|oscars|Seinen Oscar wollte Brando nicht.
+hitchcock|profiling|Der Mörder in Psycho hat ein echtes Vorbild.
+metropolis|ki|Die Maschinenfrau war der erste berühmte Roboter im Kino.
+metropolis|weimar|Der Film ist die Weimarer Republik als Zukunftstraum.
+titanic-film|oscars|Elf Oscars, so viele wie nur zwei andere Filme.
+titanic-film|denkfehler|Unsinkbar war genau der Fehler im Kopf.
+christentum|judentum|Jesus war Jude.
+christentum|weihnachten|Daher kommt das bekannteste Fest der Welt.
+islam|judentum|Beide berufen sich auf Abraham.
+islam|arabische-welt|Die meisten Muslime sind keine Araber, sondern leben in Asien.
+judentum|israel-gaza|Der Staat Israel und der Konflikt darum sind eng mit dieser Geschichte verbunden.
+judentum|ns-zeit|Sechs Millionen Juden wurden ermordet.
+buddhismus|hinduismus|Buddha wuchs in der Welt der alten indischen Religionen auf.
+buddhismus|stoiker|Beide lehren, Wünsche loszulassen.
+weihnachten|weltkrieg1|1914 schwiegen an Weihnachten für Stunden die Waffen.
+oktoberfest|bier|Ausgeschenkt wird nur Bier aus Münchner Brauereien.
+feiertage|wiedervereinigung|Der einzige bundesweit festgelegte Feiertag erinnert daran.
+feiertage|augsburg|Augsburg hat mehr Feiertage als jede andere deutsche Stadt.
+tischmanieren|dresscode|Wer beides kann, fällt nirgends unangenehm auf.
+tischmanieren|japan-kueche|In Japan steckt man die Stäbchen nie senkrecht in den Reis.
+dresscode|mode|Was heute Etikette ist, war einmal Mode.
+begruessen|japan|Die Verbeugung ist eine kleine Wissenschaft.
+begruessen|verhandeln|Der erste Eindruck verhandelt mit.
+mode|sneaker|Jeans und Sneaker sind die Uniform der Welt.
+kaffee|tee|Zwei Lager, ein Koffein.
+kaffee|arabische-welt|Mokka heißt nach einer Hafenstadt im Jemen.
+tee|grossbritannien|Kein Land verbindet man so mit Tee.
+tee|steuern|Wegen einer Teesteuer flogen in Boston Kisten ins Meer.
+kaese|frankreich|Wie soll man ein Land mit so vielen Käsesorten regieren, fragte de Gaulle sinngemäß.
+gewuerze|zigarren|Beides wurde durch Seefahrer zur Weltware.
+japan-kueche|japan|Sushi ist Japans bekanntester Export.
+kaiserreich|bismarck|Gebaut hat es Bismarck.
+kaiserreich|koepenick|Nur im Kaiserreich konnte eine Uniform so viel bewirken.
+bismarck|rente|Auch die gesetzliche Rente geht auf ihn zurück.
+weimar|ns-zeit|Auf die Republik folgte die Diktatur.
+ns-zeit|weisse-rose|Einige wenige leisteten offen Widerstand.
+ns-zeit|weltkrieg2|Die Diktatur führte direkt in den Krieg.
+weisse-rose|kant|Selbst denken, auch wenn es gefährlich ist.
+ddr|mauer|Die Mauer hielt die eigenen Leute fest.
+ddr|geheimdienste|Kaum ein Staat überwachte sein Volk so dicht.
+mauer|kalter-krieg|Sie war die Grenze des Kalten Kriegs aus Beton.
+mauer|wiedervereinigung|Vom Mauerfall zur Einheit dauerte es nicht einmal ein Jahr.
+grundgesetz|weimar|Es zog die Lehren aus Weimar.
+grundgesetz|eigentum|Eigentum verpflichtet, steht im Grundgesetz.
+bundestag|bundesrat|Bei vielen Gesetzen müssen beide mitreden.
+bundestag|wahlsystem|Wer dort sitzt, entscheidet das Wahlsystem.
+bundestag|rhetorik|Dort sieht man Rhetorik im Alltag.
+bundesrat|bundeslaender|Dort reden die Länder mit.
+wahlsystem|demokratie|Freie Wahlen sind der Kern.
+bundeslaender|dialekte|Jedes Land klingt anders.
+bundeslaender|fluesse|Viele Länder sind nach Flüssen und Landschaften benannt.
+fluesse|augsburg|Augsburg liegt zwischen Lech und Wertach.
+augsburg|rom|Gegründet haben es die Römer.
+augsburg|fuggerei|Die älteste Sozialsiedlung steht mitten in der Stadt.
+fuggerei|mietrecht|88 Cent im Jahr: Das toppt keine Mietpreisbremse.
+fuggerei|mozart|Mozarts Urgroßvater wohnte dort.
+mietrecht|vertraege|Auch die Wohnung ist nur ein Vertrag.
+mietrecht|eigentum|Der Mieter besitzt, der Vermieter hat das Eigentum.
+vertraege|faust|Der berühmteste Vertrag der Literatur wurde mit Blut unterschrieben.
+vertraege|ausbildung|Auch die Ausbildung beginnt mit einem Vertrag.
+ausbildung|verhandeln|Spätestens beim ersten Gehalt muss man verhandeln.
+eigentum|kapitalismus|Wem was gehört, trennt die Systeme.
+europa|binnenmarkt|Ihr Kern ist der gemeinsame Markt.
+europa|euro|Nicht jedes EU-Land hat den Euro.
+europa|migration|Asylregeln beschließt man inzwischen gemeinsam.
+binnenmarkt|ungarn|Deshalb kann Mercedes in Ungarn bauen und ohne Zoll liefern.
+binnenmarkt|schengen|Erst die Waren, dann die Menschen.
+schengen|migration|Offene Grenzen innen heißt gemeinsame Grenze außen.
+euro|hyperinflation|Die Angst vor 1923 prägte auch die Regeln für den Euro.
+buendnisse|kalter-krieg|Die NATO entstand am Anfang des Kalten Kriegs.
+buendnisse|schweden|Schweden trat nach 200 Jahren ohne Bündnis bei.
+buendnisse|finnland|Finnland trat 2023 bei.
+frankreich|napoleon|Sein Gesetzbuch gilt dort in Teilen bis heute.
+frankreich|franz-revolution|Der Nationalfeiertag erinnert daran.
+italien|rom|Alle Wege führen dorthin.
+italien|mafia|Der Kampf gegen sie prägt Italien bis heute.
+schweden|wikinger|Von dort kamen viele Wikinger.
+ungarn|kaiserreich|Österreich-Ungarn war der wichtigste Verbündete des Kaiserreichs.
+polen|weltkrieg2|Mit dem Überfall auf Polen begann der Krieg.
+japan|weltkrieg2|In Japan endete der Krieg erst nach zwei Atombomben.
+rom|caesar|Mit ihm endete die Republik.
+rom|kreuzzuege|Ostrom überlebte tausend Jahre länger, bis Kreuzfahrer es schwächten.
+caesar|kaiserreich|Das Wort Kaiser kommt von Cäsar.
+kreuzzuege|islam|Christen und Muslime erzählen sie bis heute verschieden.
+franz-revolution|links-rechts|Dort entstanden links und rechts.
+franz-revolution|napoleon|Aus dem Chaos stieg Napoleon auf.
+napoleon|hannibal|Auch er führte ein Heer über die Alpen.
+weltkrieg1|kaiserreich|Danach war das Kaiserreich Geschichte.
+weltkrieg1|weltkrieg2|Der Friede von Versailles trug den nächsten Konflikt in sich.
+weltkrieg2|kalter-krieg|Aus Verbündeten wurden Gegner.
+links-rechts|liberal-konservativ|Die Begriffe überschneiden sich, sind aber nicht dasselbe.
+liberal-konservativ|kapitalismus|Beim Markt sind sich Liberale und viele Konservative oft einig.
+kapitalismus|marx|Sein schärfster Kritiker kam aus Trier.
+marx|ddr|Die DDR berief sich auf ihn.
+demokratie|fehlschluesse|Demokratie lebt vom Streit, aber mit sauberen Argumenten.
+fehlschluesse|denkfehler|Mit den einen täuscht man andere, mit den anderen sich selbst.
+migration|rente|In der Rentendebatte geht es auch um Zuwanderung.
+tempolimit|verbrenner|Beide Debatten drehen sich um Autos, Klima und Freiheit.
+tempolimit|911|Kaum ein Auto lebt so von der freien Autobahn.
+tempolimit|liberal-konservativ|Hier zeigt sich, was man unter Freiheit versteht.
+wehrpflicht|bundestag|Eine Pflicht müsste der Bundestag beschließen.
+wehrpflicht|ukraine|Der Krieg in der Ukraine brachte das Thema zurück.
+kalter-krieg|korea|Der erste heiße Krieg im Kalten war Korea.
+kalter-krieg|vietnam|Vietnam wurde zum Trauma der USA.
+kubakrise|zigarren|Kurz vorher sicherte sich Kennedy noch Zigarren aus Kuba.
+kubakrise|jfk|Ein Jahr später war Kennedy tot.
+afghanistan|elfter-september|Auslöser waren die Anschläge vom 11. September.
+irak|propaganda|Die Kriegsgründe hielten der Prüfung nicht stand.
+irak|afghanistan|Zwei Kriege, eine Vorgeschichte.
+jugoslawien|weltkrieg1|Sarajevo stand gleich zweimal im Zentrum.
+jugoslawien|buendnisse|Im Kosovo führte die NATO 1999 Krieg ohne UN-Mandat.
+ukraine|buendnisse|Seitdem reden alle wieder über die NATO.
+israel-gaza|buendnisse|Den Teilungsplan von 1947 beschloss die UNO.
+sunzi|verhandeln|Der beste Sieg braucht keinen Kampf.
+hannibal|rom|Kein Gegner kam Rom so gefährlich nah.
+geheimdienste|cambridge-five|Der peinlichste Fall traf die Briten.
+geheimdienste|mkultra|Einer der dunkelsten Punkte der CIA.
+cambridge-five|kalter-krieg|Ihr Verrat prägte den Kalten Krieg.
+mondluege|flache-erde|Beide scheitern an Dingen, die man nachmessen kann.
+jfk|elfter-september|Zu großen Schocks sucht man große Erklärungen.
+area51|kalter-krieg|Das Geheimnis war ein Spionageflugzeug.
+area51|geheimdienste|Zugegeben hat es die CIA erst 2013.
+phantomzeit|epochen|Romanische Kirchen aus dieser Zeit stehen noch.
+phantomzeit|bielefeld|Eine ist ernst gemeint, eine ein Witz. Der Aufbau ist gleich.
+bielefeld|voegel|Zwei Witze, die manche glauben.
+voegel|propaganda|Satire zeigt, wie leicht Behauptungen ansteckend werden.
+watergate|geheimdienste|Unter den Einbrechern waren frühere CIA-Leute.
+watergate|nsa|Beide Male brauchte es jemanden, der redet.
+tabakluege|zigaretten|Es ging um die Zigarette und was sie anrichtet.
+tabakluege|denkfehler|Zweifel reicht oft, damit alles bleibt, wie es ist.
+voynich|zodiac|Bei beiden sitzen Hobbyforscher an Geheimschriften.
+voynich|buchdruck|Kurz nach diesem Buch kam der Druck.
+atlantis|bermuda|Manche legen Atlantis genau ins Bermudadreieck.
+bermuda|flugzeug|Berühmt wurde es durch einen verschwundenen Flug.
+djatlow|hinterkaifeck|Beide Fälle leben von Spuren, die nicht zusammenpassen.
+djatlow|area51|Wo Akten geheim sind, wachsen Theorien.
+propaganda|sekten|Beide arbeiten mit einfachen Feindbildern.
+sekten|christentum|Der Peoples Temple begann als Kirche.
+gruenes-gewoelbe|goldmuenze|In beiden Fällen führte die Spur zur selben Großfamilie.
+gruenes-gewoelbe|kunstdiebstahl|Juwelen verkaufen ist leichter als Gemälde.
+goldmuenze|aktien|Gold gilt vielen als sicherer als Aktien.
+postzugraub|grossbritannien|In England wurden die Räuber fast zu Volkshelden.
+postzugraub|dagobert|Auch hier sympathisierten viele mit den Tätern.
+db-cooper|flugzeug|Danach bekamen Flugzeuge eine Sperre für die Hecktreppe.
+wirecard|madoff|Beide zeigten Gewinne, die es nicht gab.
+wirecard|geheimdienste|Marsalek hatte Kontakte zu russischen Diensten.
+hitler-tagebuecher|beltracchi|Beide Fälscher waren vor allem gute Geschichtenerzähler.
+hitler-tagebuecher|ns-zeit|Gefälscht wurde ausgerechnet das Tagebuch des Diktators.
+koepenick|dresscode|Kleider machen Leute.
+dagobert|gladbeck|Einmal lachte das Land über die Polizei, einmal nicht.
+raf|ddr|Einige RAF-Leute tauchten in der DDR unter.
+raf|marx|Sie berief sich auf Marx und mordete.
+hinterkaifeck|dna|Mit heutiger DNA-Technik wäre der Fall wohl lösbar gewesen.
+jack-the-ripper|profiling|Für ihn entstand 1888 eines der ersten Täterprofile.
+jack-the-ripper|zodiac|Beide schrieben Briefe, zumindest behaupteten das die Absender.
+somerton|dna|Ein Haar brachte nach über 70 Jahren einen Namen.
+somerton|cambridge-five|Viele hielten ihn für einen Spion.
+profiling|dna|Das eine liefert Vermutungen, das andere Beweise.
+cybercrime|bitcoin|Lösegeld wird heute in Bitcoin verlangt.
+whisky|gin|Gin braucht kein Fass, Whisky lebt davon.
+whisky|grossbritannien|Schottland macht daraus eine Wissenschaft.
+rum|whisky|Beide reifen im Fass, oft sogar im selben nacheinander.
+rum|gewuerze|Beide Geschichten handeln von Kolonien.
+gin|impfung|Lange war Chinin aus Baumrinde das wichtigste Mittel gegen Malaria.
+cognac|weltkrieg1|Der Name steht sogar im Versailler Vertrag.
+cognac|wein|Am Anfang ist jeder Cognac ein Weißwein.
+wein|frankreich|Dort denkt man Wein nach Lage, nicht nach Traube.
+zigarren|zigaretten|Gleicher Tabak, andere Welt.
+zigarren|kapitalismus|Ausgerechnet das sozialistische Kuba liefert das Symbol des Kapitalisten.
+rolex|formel1|Rolex stand lange an jeder Formel-1-Strecke.
+parfum|napoleon|Napoleon soll es literweise benutzt haben.
+sneaker|hiphop|Run-DMC sangen über ihre Adidas und bekamen einen Vertrag.
+cla|sneaker|Beide verkaufen vor allem Aussehen.
+evolution|fehlschluesse|Darwin sammelte erst jahrelang Gegenargumente gegen sich selbst.
+hinduismus|gewuerze|Der Seeweg nach Indien wurde wegen Gewürzen gesucht.
+vietnam|frankreich|Vor den USA kämpfte dort Frankreich um seine Kolonie.
+korea|japan|Bis 1945 war Korea japanische Kolonie.
+flache-erde|griechische-goetter|Die Griechen glaubten an Zeus und wussten trotzdem, dass die Erde rund ist.
+mkultra|sekten|Bei beiden geht es um die Frage, wie man Menschen lenkt.
+gladbeck|raf|Zwei Fälle, nach denen Polizei und Medien umlernten.
+titanic-film|grossbritannien|Losgefahren ist sie in Southampton.
+atlantis|nibelungen|Versunkenes Land hier, versunkener Schatz dort.
+tennis|dresscode|In Wimbledon ist Weiß bis heute Pflicht.
+herz|motor|Beide sind Pumpen mit Ventilen und festem Takt.
+herz|leonardo|Leonardo zeichnete Herzklappen erstaunlich genau.
+gehirn|ki|Künstliche neuronale Netze haben ihren Namen vom Gehirn.
+gehirn|kahneman|Kahneman beschreibt, wie es Abkürzungen nimmt.
+schlaf|gehirn|Im Schlaf räumt das Gehirn auf.
+schlaf|kaffee|Kaffee blockiert das Signal für Müdigkeit.
+vulkane|rom|Pompeji zeigt, wie Römer wirklich lebten.
+vulkane|atlantis|Manche sehen im Ausbruch von Santorin den Kern der Atlantis-Sage.
+dinosaurier|evolution|An Vögeln sieht man Evolution bis heute.
+dinosaurier|vulkane|Auch riesige Vulkanausbrüche werden als Mitursache diskutiert.
+wale|evolution|Vom Landtier zum Riesen im Meer.
+wale|japan|Um den Walfang streitet Japan mit vielen Ländern.
+wetter|flugzeug|Gewitter umfliegen Piloten weiträumig.
+wetter|bermuda|Plötzliche Stürme erklären dort viele Unglücke.
+sonnensystem|griechische-goetter|Die Planeten heißen nach Göttern.
+sonnensystem|mond|Der einzige fremde Boden, auf dem Menschen standen.
+schwarze-loecher|einstein|Seine Gleichungen sagten sie voraus, er selbst glaubte nicht daran.
+schwarze-loecher|urknall|Bei beiden kommt die heutige Physik an ihre Grenze.
+urknall|christentum|Vorgeschlagen hat die Idee ein katholischer Priester.
+schwert|nibelungen|Siegfrieds Schwert hieß Balmung.
+schwert|ruestung|Je besser die Rüstung, desto spitzer wurden die Schwerter.
+schwert|katana|Zwei Welten, dieselbe Idee und ein ewiger Streit, was besser ist.
+gladius|rom|Mit dem kurzen Schwert eroberte Rom das Mittelmeer.
+gladius|caesar|Cäsars Legionen trugen ihn durch Gallien.
+katana|japan|Das Schwert galt als Seele des Samurai.
+saebel|napoleon|Napoleons Reiter griffen mit dem Säbel an.
+saebel|olympia|Säbel und Degen gibt es noch heute, beim Fechten.
+dolch|caesar|Mit Dolchen wurde Cäsar ermordet.
+dolch|tischmanieren|Früher brachte jeder sein eigenes Messer zum Essen mit.
+hellebarde|ruestung|Gegen Ritter in Eisen half nur Reichweite und Wucht.
+hellebarde|christentum|Vor dem Papst stehen die Wachen bis heute damit.
+ruestung|augsburg|Kaiser bestellten ihre Rüstung in Augsburg.
+langbogen|grossbritannien|Englische Könige ordneten Schießübungen am Sonntag an.
+langbogen|armbrust|Der Bogen schoss schneller, die Armbrust lernte man schneller.
+kompositbogen|langbogen|Klein und stark gegen groß und günstig.
+kompositbogen|arabische-welt|Reiterbogen gab es von der Mongolei bis Nordafrika.
+armbrust|schiller|Den Apfelschuss mit der Armbrust kennt man durch Schillers Tell.
+trebuchet|kanone|Erst flog der Stein mit Gewicht, dann mit Pulver.
+trebuchet|kreuzzuege|Bei den Belagerungen der Kreuzzüge flogen riesige Steine.
+schwarzpulver|kanone|Ohne Pulver keine Kanone.
+schwarzpulver|buchdruck|Pulver und Buchdruck beendeten zusammen das Mittelalter.
+schwarzpulver|rakete|Die ersten Raketen flogen in China mit Schwarzpulver.
+kanone|rom|1453 beendeten Kanonen das letzte Stück Römisches Reich.
+muskete|franz-revolution|Die Revolution bewaffnete zum ersten Mal ein ganzes Volk.
+muskete|steinschloss|Mit dem Steinschloss wurde die Muskete zur Massenwaffe.
+steinschloss|redewendungen|Aus der Flintenzeit stammen viele Sprüche, die wir noch sagen.
+colt|model-t|Colt baute mit Serienteilen, Ford machte daraus das Fließband.
+colt|winchester|Im Western gehören beide zusammen.
+winchester|mode|Levi’s, Colt und Winchester: So sieht der Wilde Westen aus.
+mauser98|kaiserreich|Es war das Gewehr des Kaiserreichs.
+mauser98|weltkrieg1|Damit zogen deutsche Soldaten 1914 in den Krieg.
+luger|weltkrieg1|Bei alliierten Soldaten war sie die begehrteste Trophäe.
+luger|walther-ppk|Zwei deutsche Pistolen, die jeder aus Filmen kennt.
+maxim|weltkrieg1|Das Maschinengewehr machte aus dem Krieg einen Grabenkrieg.
+maxim|panzer|Der Panzer war die Antwort auf das Maschinengewehr.
+thompson|mafia|In Chicago wurde sie zum Zeichen der Gangster.
+thompson|der-pate|Im Paten hört man sie an der Mautstation.
+ak47|kalter-krieg|Sie wurde zum Gewehr der einen Seite im Kalten Krieg.
+ak47|m16|Beide stehen für die zwei Lager der Welt.
+m16|vietnam|Dort musste es sich zum ersten Mal bewähren.
+glock|g-klasse|Zwei eckige Klassiker aus Österreich.
+glock|walther-ppk|Vom kleinen Stahlklassiker zum Kunststoff.
+walther-ppk|geheimdienste|James Bond machte Agenten zum Mythos.
+g3|wehrpflicht|Mit dem G3 lernten Generationen von Wehrpflichtigen schießen.
+g3|schusswaffen-arten|An ihm sieht man gut, was ein Gewehr ausmacht.
+panzer|weltkrieg1|Der Panzer sollte die Gräben überwinden.
+tiger|weltkrieg2|An beiden sieht man, warum Masse den Krieg entschied.
+tiger|porsche|Ferdinand Porsche entwarf einen eigenen Tiger und verlor den Auftrag.
+leopard2|tiger|Vom Tiger zum Leopard: Die Raubtiernamen blieben.
+leopard2|ukraine|Seit 2023 liefern mehrere Länder ihn an die Ukraine.
+uboot|turing|Turing half, ihre Funksprüche zu lesen.
+uboot|weltkrieg2|Die Schlacht im Atlantik dauerte den ganzen Krieg.
+bismarck-schiff|bismarck|Das Schiff trug den Namen des Kanzlers.
+bismarck-schiff|uboot|Die Zeit der Schlachtschiffe endete, die der U-Boote nicht.
+spitfire|flugzeug|Ihr elliptischer Flügel ist ein Lehrstück für Auftrieb.
+spitfire|augsburg|Ihr Gegner, die Messerschmitt, kam aus Augsburg.
+stealth|area51|Getestet wurde heimlich in der Wüste von Nevada.
+stealth|kalter-krieg|Unsichtbar sein war das Ziel im Kalten Krieg.
+v2|rakete|Mit ihr begann das Zeitalter der Großraketen.
+v2|mond|Ihr Konstrukteur brachte später Menschen zum Mond.
+v2|ns-zeit|Gebaut wurde sie von Zwangsarbeitern im KZ.
+manhattan|atomkraft|Aus Hahns Entdeckung wurde in sieben Jahren eine Bombe.
+manhattan|hiroshima|Drei Wochen nach dem Test fiel die erste Bombe.
+hiroshima|japan|Danach kapitulierte Japan.
+wettruesten|kubakrise|Nie war es so nah am Ernstfall.
+wettruesten|manhattan|Es begann mit einer Bombe und endete mit Zehntausenden.
+drohnen|ukraine|Der Krieg dort hat gezeigt, was billige Drohnen anrichten.
+drohnen|voegel|Die Satire sagt: Vögel sind auch nur Drohnen.
+waffenrecht|schusswaffen-arten|Das Gesetz unterscheidet sehr genau, was eine Waffe ist.
+waffenrecht|grundgesetz|Anders als in den USA gibt es hier kein Grundrecht auf Waffen.
+genfer|weltkrieg2|Die heutigen Fassungen entstanden 1949 aus den Erfahrungen des Krieges.
+genfer|geaechtet|Beide sagen: Auch im Krieg ist nicht alles erlaubt.
+geaechtet|weltkrieg1|Giftgas wurde dort zum Schrecken der Gräben.
+ballistik|dna|Beides überführt Täter mit winzigen Spuren.
+ballistik|jfk|Um die Flugbahn der Kugeln wird bei Kennedy bis heute gestritten.
+schusswaffen-arten|colt|Der Revolver machte Colt reich.

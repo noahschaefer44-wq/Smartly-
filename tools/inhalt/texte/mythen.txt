@@ -1,0 +1,128 @@
+M|koerper|Man nutzt nur zehn Prozent seines Gehirns|Im Hirnscanner sind über den Tag alle Bereiche aktiv, auch im Schlaf. Schon kleine Schäden an fast jeder Stelle haben Folgen.
+M|koerper|Zucker macht Kinder hyperaktiv|In Studien, bei denen niemand wusste, wer Zucker bekam, gab es keinen Unterschied. Eltern, die glaubten, ihr Kind habe Zucker gehabt, fanden es trotzdem wilder.
+W|koerper|Dein Magen bekommt ständig eine neue Schleimhaut|Die Zellen werden alle paar Tage ersetzt, sonst würde die Magensäure den Magen selbst verdauen.
+M|koerper|Rasieren lässt Haare dicker nachwachsen|Die Haarwurzel merkt von der Klinge nichts. Das Haar hat nur eine stumpfe Kante statt einer Spitze.
+M|koerper|Kälte macht eine Erkältung|Ohne Virus keine Erkältung. Kalte, trockene Luft hilft den Viren aber, und im Winter sitzt man enger zusammen.
+W|koerper|Ein Mensch besteht aus etwa so vielen Bakterien wie eigenen Zellen|Neuere Schätzungen kommen auf ein Verhältnis von rund eins zu eins. Die alte Zahl „zehnmal mehr“ war geraten.
+M|koerper|Nachts essen macht automatisch dick|Es zählt vor allem, wie viel man insgesamt isst. Wer spät isst, isst nur oft zusätzlich.
+M|koerper|Man muss zwei bis drei Liter Wasser extra am Tag trinken|Etwa ein Drittel des Wassers steckt im Essen. Für Gesunde reicht als Regel der Durst, bei Hitze und Sport mehr.
+W|koerper|Muskelkater kommt von winzigen Rissen, nicht von Milchsäure|Milchsäure ist nach ein bis zwei Stunden abgebaut, der Muskelkater kommt aber erst am nächsten Tag.
+M|koerper|Mit Bauchübungen verliert man Bauchfett|Der Körper holt Fett von überall. Bauchübungen machen die Muskeln darunter stärker.
+W|koerper|Frauen haben mehr Testosteron als Östradiol im Blut|Mengenmäßig stimmt das vor den Wechseljahren an den meisten Tagen. Östradiol wirkt nur in viel kleineren Mengen.
+M|koerper|Kreatin ist ein Anabolikum|Es ist ein Stoff, den der Körper selbst bildet und der auch in Fleisch steckt. Mit Hormonen hat er nichts zu tun.
+M|koerper|Viel Eiweiß schadet gesunden Nieren|Bei Gesunden fanden Studien keinen Schaden. Wer schon nierenkrank ist, muss dagegen aufpassen.
+W|koerper|Schmerz entsteht im Gehirn|Der Körper meldet nur Reize, das Gehirn entscheidet, ob es wehtut. Deshalb können Amputierte Schmerzen im fehlenden Bein haben.
+M|koerper|Lesen bei schlechtem Licht ruiniert die Augen|Es strengt an, macht aber keinen bleibenden Schaden. Ständig nah lesen und wenig draußen sein fördert dagegen Kurzsichtigkeit.
+M|koerper|Knöchelknacken führt zu Arthrose|Es knackt eine Gasblase in der Gelenkflüssigkeit. Der Arzt Donald Unger knackte 60 Jahre nur links und fand keinen Unterschied.
+W|koerper|Man kann an zu viel Wasser sterben|Trinkt man in kurzer Zeit viele Liter, sinkt das Salz im Blut und das Gehirn schwillt an. Das passiert bei Marathons und auf Partys.
+M|koerper|Die Zunge hat Zonen für süß, sauer, salzig und bitter|Die Karte entstand aus einem falsch gelesenen Diagramm von 1901. Alle Bereiche schmecken alles.
+M|natur|Haie müssen immer schwimmen, sonst ersticken sie|Das gilt für einige Arten wie den Weißen Hai. Ammenhaie liegen ruhig am Boden und pumpen Wasser durch die Kiemen.
+W|natur|Oktopusse haben drei Herzen|Zwei pumpen Blut durch die Kiemen, eins durch den Körper. Ihr Blut ist blau, weil es Kupfer statt Eisen nutzt.
+M|natur|Stiere hassen Rot|Sie können Rot kaum erkennen. Sie reagieren auf die Bewegung des Tuchs.
+M|natur|Strauße stecken den Kopf in den Sand|Bei Gefahr rennen sie oder legen den Kopf flach auf den Boden. Aus der Ferne sieht das aus, als wäre er weg.
+W|natur|Bananen sind botanisch Beeren, Erdbeeren nicht|Beeren haben ihre Samen im Fruchtfleisch. Bei der Erdbeere sitzen die Früchte als kleine Nüsse außen.
+M|natur|Goldfische haben ein Gedächtnis von drei Sekunden|Sie lernen Futterzeiten und erinnern sich nach Monaten.
+W|natur|Hummeln dürften nach alten Formeln nicht fliegen|Die Formeln waren für starre Flügel gemacht. Mit schlagenden Flügeln und Luftwirbeln ist die Rechnung kein Problem.
+M|natur|Die Chinesische Mauer sieht man vom Mond|Sie ist lang, aber nur wenige Meter breit. Selbst aus der Erdumlaufbahn ist sie mit bloßem Auge kaum zu finden.
+W|natur|Auf der Venus dauert ein Tag länger als ein Jahr|Sie dreht sich in 243 Erdtagen einmal um sich, braucht für die Sonne aber nur 225.
+M|natur|Im Weltall ist es völlig schwerelos, weil dort keine Schwerkraft wirkt|Auf Höhe der ISS sind es noch fast 90 Prozent. Die Station fällt ständig um die Erde herum, deshalb schwebt alles.
+W|natur|Es gibt mehr Bäume auf der Erde als Sterne in der Milchstraße|Etwa drei Billionen Bäume gegen 100 bis 400 Milliarden Sterne.
+M|natur|Ein Blitz schlägt nie zweimal am selben Ort ein|Das Empire State Building trifft es etwa 20-mal im Jahr.
+W|natur|Der T. rex lebte zeitlich näher an uns als am Stegosaurus|Zwischen Stegosaurus und T. rex liegen rund 80 Millionen Jahre, zwischen ihm und uns 66.
+M|geschichte|Wikinger trugen Hörnerhelme|Kein einziger wurde gefunden. Das Bild stammt aus den Kostümen für Wagners Opern von 1876.
+M|geschichte|Napoleon war klein|Mit rund 1,69 Metern lag er etwas über dem Durchschnitt. Französische Zoll waren länger als englische, und Karikaturen taten den Rest.
+M|geschichte|Im Mittelalter hielt man die Erde für eine Scheibe|Gebildete wussten seit der Antike, dass sie rund ist. Der Mythos stammt aus dem 19. Jahrhundert.
+M|geschichte|Marie Antoinette sagte: Dann sollen sie Kuchen essen|Der Satz stand schon in einem Buch von Rousseau, da war sie noch ein Kind in Wien.
+W|geschichte|Kleopatra lebte zeitlich näher an der Mondlandung als am Bau der Cheops-Pyramide|Die Pyramide entstand um 2560 v. Chr., Kleopatra starb 30 v. Chr. Bis 1969 waren es rund 2.000 Jahre, zurück 2.500.
+W|geschichte|Die Universität Oxford ist älter als das Reich der Azteken|Unterricht gab es dort schon um 1096, Tenochtitlan wurde erst 1325 gegründet.
+M|geschichte|Die Pyramiden wurden von Sklaven gebaut|Funde von Gräbern und Lohnlisten sprechen für bezahlte und gut versorgte Arbeiter, dazu Bauern im Pflichtdienst.
+M|geschichte|Einstein war schlecht in Mathe|Er konnte mit 15 Differentialrechnung. Die Verwechslung kommt wohl vom Schweizer Notensystem, in dem die 6 die beste Note ist.
+W|geschichte|Hitler war für den Friedensnobelpreis vorgeschlagen|1939 von einem schwedischen Abgeordneten, der es satirisch meinte und zurückzog.
+M|geschichte|Kolumbus hat bewiesen, dass die Erde rund ist|Das wusste man schon. Gestritten wurde über ihre Größe, und da lag er falsch. Amerika rettete ihn.
+W|geschichte|Der Hundertjährige Krieg dauerte länger als hundert Jahre|Von 1337 bis 1453, also 116 Jahre, mit langen Pausen.
+M|geschichte|Hitler hat die Autobahn erfunden|Die erste Strecke zwischen Köln und Bonn eröffnete 1932 Konrad Adenauer. Die Nazis stuften sie danach zur Landstraße herab.
+W|geschichte|In der Schlacht bei den Thermopylen kämpften viel mehr als 300 Griechen|Am Anfang waren es mehrere Tausend. Am letzten Tag blieben neben den Spartanern auch rund 700 Männer aus Thespiai.
+M|geschichte|Ritterrüstungen waren so schwer, dass man nicht mehr aufstehen konnte|Eine Feldrüstung wog 20 bis 25 Kilo, gut verteilt. Weniger als die Ausrüstung eines heutigen Soldaten.
+W|waffen|Ein Samuraischwert ist aus gefaltetem Stahl, weil der Rohstoff schlecht war|Falten verteilte Verunreinigungen im japanischen Eisensand. Ab einer gewissen Zahl macht mehr Falten den Stahl nicht besser.
+M|waffen|Ein Schalldämpfer macht eine Pistole lautlos|Er senkt den Knall um etwa 20 bis 35 Dezibel. Das schont die Ohren, ist aber oft noch laut wie eine Kreissäge.
+M|waffen|Wer von einer Kugel getroffen wird, fliegt nach hinten|Der Schütze bekommt denselben Rückstoß ab. Wer umfällt, fällt meistens einfach in sich zusammen.
+W|waffen|Das Maschinengewehr 42 war so schnell, dass man einzelne Schüsse nicht mehr hörte|Bis zu 1.500 Schuss pro Minute. Das MG3 der Bundeswehr ist ein direkter Nachfolger.
+M|waffen|Ein Katana schneidet durch einen Gewehrlauf|Es würde ausbrechen. Die Klinge ist hart und scharf, aber gegen Stahl empfindlich.
+W|waffen|Napalm wurde in einem Labor der Universität Harvard entwickelt|1942 unter dem Chemiker Louis Fieser.
+W|bundeswehr|Ein Soldat darf bestimmte Befehle nicht ausführen|Wäre die Ausführung eine Straftat, muss er verweigern. Das steht im Soldatengesetz.
+M|bundeswehr|Die Bundeswehr entscheidet selbst über ihre Einsätze|Jeder bewaffnete Einsatz im Ausland braucht die Zustimmung des Bundestags. Deshalb heißt sie Parlamentsarmee.
+M|autos|Benzin mit mehr Oktan macht jedes Auto schneller|Oktan sagt nur, wie klopffest es ist. Ein Motor, der für Super gebaut ist, hat von mehr meist nichts.
+W|autos|Das erste Auto über 100 km/h fuhr elektrisch|1899, „La Jamais Contente“, die nie Zufriedene, mit 105,9 km/h.
+M|autos|Im Winter muss der Motor im Stand warmlaufen|Im Stand wird er langsamer warm und verschleißt mehr. Gleich losfahren und sanft Gas geben. Laufenlassen ist in Deutschland sogar verboten.
+W|autos|Ein Formel-1-Auto könnte theoretisch an der Decke fahren|Ab grob 200 km/h ist der Abtrieb größer als das Gewicht. Probiert hat es niemand, Öl und Benzin würden nicht mitmachen.
+M|autos|Elektroautos brennen häufiger als Benziner|Zahlen aus Norwegen und Schweden zeigen das Gegenteil. Brennt ein Akku, ist er aber schwerer zu löschen.
+W|autos|Mercedes ist nach einem Mädchen benannt|Mercédès Jellinek, die Tochter des Händlers Emil Jellinek, der ab 1900 Rennwagen bei Daimler bestellte.
+M|autos|Das Porsche-Wappen zeigt ein Pferd von Ferrari|Das Pferd kommt aus dem Stadtwappen von Stuttgart, das aus einem Gestüt entstand, dem „Stutengarten“. Auch Ferraris Pferd hat möglicherweise dort seinen Ursprung.
+W|geld|Zinseszins verdoppelt Geld bei sieben Prozent in etwa zehn Jahren|Faustregel: 72 geteilt durch den Zinssatz. Vor Steuern und Inflation.
+M|geld|Unser Geld ist durch Gold gedeckt|Seit 1971 nicht mehr. Es hat Wert, weil der Staat es annimmt und alle darauf vertrauen.
+W|geld|Banken schaffen neues Geld, wenn sie Kredite vergeben|Der Betrag wird auf dem Konto gutgeschrieben, ohne dass jemand anders ihn verliert. Die Bundesbank erklärt das selbst so.
+M|geld|Mieten ist immer rausgeworfenes Geld|Beim Kaufen zahlt man Zinsen, Steuern und Reparaturen, die auch weg sind. Was sich lohnt, hängt von Preis, Zins und Dauer ab.
+W|geld|Die meisten Profi-Fonds schlagen den Markt auf lange Sicht nicht|Über 15 Jahre bleiben je nach Markt rund 80 bis 90 Prozent hinter ihrem Index.
+M|technik|Glas ist eine sehr zähe Flüssigkeit|Alte Kirchenfenster sind unten oft dicker, weil sie ungleich hergestellt und so eingebaut wurden. Glas ist ein fester Stoff ohne Kristallordnung.
+W|technik|Heißes Wasser kann unter Umständen schneller gefrieren als kaltes|Mpemba-Effekt, nach einem Schüler aus Tansania. Er tritt nicht immer auf, und warum genau, ist umstritten.
+M|technik|Die linke Gehirnhälfte ist logisch, die rechte kreativ|Einige Aufgaben wie Sprache sitzen eher auf einer Seite. Für alles Komplexe arbeiten beide zusammen.
+M|technik|Handystrahlung verursacht nachweislich Hirntumoren|Große Studien finden keinen Anstieg, auch nicht trotz Milliarden Handys. Die WHO-Krebsagentur stufte sie 2011 als „möglicherweise“ ein, in dieselbe Gruppe wie eingelegtes Gemüse.
+W|technik|Das erste Computerproblem mit einem „Bug“ war eine echte Motte|1947 klebten Techniker sie in Harvard ins Logbuch. Das Wort für Fehler gab es aber schon vorher.
+M|technik|Im Inkognito-Modus surft man anonym|Nur der eigene Browser vergisst. Anbieter, Arbeitgeber und Webseiten sehen dich weiter.
+W|technik|In Atomkraftwerken macht am Ende eine Dampfturbine den Strom|Die Kernspaltung kocht nur Wasser. Der Rest funktioniert wie im Kohlekraftwerk.
+M|deutschland|Eltern haften für ihre Kinder|Sie haften nur, wenn sie ihre Aufsicht verletzt haben. Das Schild auf der Baustelle ändert daran nichts.
+M|deutschland|Mit drei Nachmietern kommt man immer aus dem Mietvertrag|Das ist ein Mythos. Einen Anspruch gibt es nur in Ausnahmefällen oder wenn eine Klausel im Vertrag steht.
+M|deutschland|Reduzierte Ware ist vom Umtausch ausgeschlossen|Bei Mängeln gelten dieselben Rechte wie sonst. Nur das freiwillige Umtauschen kann der Laden ausschließen.
+W|deutschland|Ein mündlicher Vertrag gilt|Kaufen, mieten, arbeiten: alles geht mündlich. Beweisen ist schwer. Beim Grundstück braucht es einen Notar.
+M|deutschland|Polizisten müssen sich als Polizisten zu erkennen geben, wenn man fragt|Verdeckte Ermittler dürfen lügen. Das kommt aus Filmen.
+W|deutschland|In Deutschland ist es nicht strafbar, aus dem Gefängnis auszubrechen|Der Drang nach Freiheit gilt als natürlich. Bestraft wird, was man dabei anstellt, und die Helfer.
+M|deutschland|Einmal im Monat darf man auf dem Balkon grillen|Es gibt kein bundesweites Gesetz. Gerichte entscheiden unterschiedlich, und der Mietvertrag kann es verbieten.
+M|krimi|Man muss 24 Stunden warten, bis man jemanden als vermisst melden kann|Bei Kindern oder Gefahr sofort. Eine Wartezeit gibt es nicht.
+W|krimi|Fingerabdrücke wurden schon vor DNA-Tests falsch zugeordnet und brachten Unschuldige in Haft|2004 hielt das FBI den Anwalt Brandon Mayfield für den Täter von Madrid. Der Abdruck gehörte jemand anderem.
+M|krimi|Serienmörder sind meist hochintelligente Einzelgänger|Der gemessene Durchschnitt liegt bei normaler Intelligenz. Viele hatten Familie und Arbeit.
+W|krimi|Der Diebstahl machte die Mona Lisa erst weltberühmt|1911 nahm sie der Handwerker Vincenzo Peruggia mit. Menschen standen Schlange, um die leere Wand zu sehen.
+M|krimi|Ein Lügendetektor erkennt Lügen|Er misst Aufregung. In deutschen Strafprozessen gilt er als völlig ungeeignetes Beweismittel.
+M|psychologie|Bei Vollmond drehen mehr Menschen durch|Auswertungen von Notaufnahmen und Polizei finden keinen Zusammenhang. Man merkt sich nur die Nächte, in denen es passt.
+W|psychologie|Placebos können wirken, obwohl man weiß, dass es Placebos sind|In mehreren Studien, etwa bei Reizdarm, ging es Patienten trotzdem besser.
+M|psychologie|Menschen lernen besser, wenn man ihren Lerntyp trifft|Vorlieben gibt es, einen Vorteil fand man nie. Was hilft: sich abfragen und über Tage verteilen.
+W|psychologie|Man kann Menschen Erinnerungen einpflanzen|Elizabeth Loftus brachte ein Viertel ihrer Testpersonen dazu, sich an ein Verlorengehen im Kaufhaus zu erinnern, das es nie gab.
+M|psychologie|Wut rauslassen baut Wut ab|Auf einen Boxsack schlagen macht im Schnitt eher wütender. Besser helfen Ruhe und Abstand.
+M|kultur|Die Bibel nennt drei Könige|Dort stehen „Sterndeuter“ ohne Zahl. Drei wurden es wegen der drei Geschenke, Könige und Namen kamen später.
+W|kultur|Der Weihnachtsmann war schon vor Coca-Cola rot|Zeichner wie Thomas Nast malten ihn im 19. Jahrhundert so. Die Werbung ab 1931 machte das Bild nur überall bekannt.
+M|kultur|Buddha war der dicke lachende Mann|Das ist Budai, ein chinesischer Mönch. Siddhartha Gautama wird schlank dargestellt.
+W|kultur|Im Koran kommt Jesus als Prophet vor|Er heißt dort Isa und wird häufiger mit Namen genannt als Mohammed.
+M|kunst|Van Gogh hat in seinem Leben kein einziges Bild verkauft|Mindestens eins ist sicher belegt: „Der rote Weingarten“ ging 1890 für 400 Franken an die Malerin Anna Boch.
+W|kunst|Beethoven komponierte seine Neunte fast taub|Bei der Uraufführung 1824 musste man ihn umdrehen, damit er den Applaus sah.
+M|kunst|Sherlock Holmes sagt in den Büchern „Elementar, mein lieber Watson“|Der Satz steht in keiner Geschichte von Doyle genau so. Bekannt wurde er durch Theater und Film.
+W|kunst|Frankenstein ist der Name des Doktors, nicht des Monsters|Das Wesen hat bei Mary Shelley keinen Namen. Sie begann den Roman mit 18.
+M|genuss|Alkohol verkocht beim Kochen vollständig|Nach 15 Minuten ist noch etwa 40 Prozent da, nach zweieinhalb Stunden rund 5.
+W|genuss|Weiße Schokolade enthält kein Kakaopulver|Nur Kakaobutter, Milch und Zucker. Deshalb ist sie nicht braun.
+M|genuss|Scharfes Anbraten schließt die Poren und hält Fleisch saftig|Fleisch hat keine Poren. Es verliert sogar mehr Saft, aber durch die Maillard-Reaktion schmeckt es besser.
+M|genuss|Bier auf Wein, das lass sein|Forscher in Witten ließen 2019 beide Reihenfolgen trinken. Der Kater hing nur davon ab, wie viel.
+W|genuss|Honig wird praktisch nicht schlecht|Zu wenig Wasser und zu viel Säure für Bakterien. In ägyptischen Gräbern fand man jahrtausendealten.
+M|genuss|Je schärfer eine Chili, desto schärfer sind die Kerne|Die Schärfe sitzt in den weißen Häutchen, an denen die Kerne hängen.
+M|mythen|Area 51 gibt es nicht|Die CIA bestätigte sie 2013. Getestet wurden dort Spionageflugzeuge wie die U-2, was viele Ufo-Meldungen erklärt.
+W|mythen|Die CIA testete heimlich LSD an ahnungslosen Menschen|Das Programm MKULTRA lief von 1953 bis in die Siebziger und ist durch Akten und Anhörungen belegt.
+M|mythen|Kondensstreifen sind versprühte Chemikalien|Es ist Wasserdampf aus der Verbrennung, der gefriert. Ob ein Streifen bleibt, hängt von der Feuchtigkeit oben ab.
+M|mythen|Im Bermudadreieck verschwinden auffällig viele Schiffe|Versicherer wie Lloyd’s sehen dort kein höheres Risiko. Es ist nur sehr viel Verkehr.
+W|mythen|Die US-Regierung ließ schwarze Männer mit Syphilis jahrzehntelang ohne Behandlung|Tuskegee-Studie, 1932 bis 1972. Penicillin wurde ihnen verschwiegen. Präsident Clinton entschuldigte sich 1997.
+M|sprache|Eskimos haben hundert Wörter für Schnee|Es sind wenige Wortstämme, an die beliebig viel angehängt werden kann. So kommt Deutsch auch auf Neuschnee, Pulverschnee und Schneematsch.
+W|sprache|„OK“ begann als Witz mit falscher Rechtschreibung|1839 in einer Bostoner Zeitung: „oll korrect“ für „all correct“.
+W|sprache|Isländer können Texte aus dem 13. Jahrhundert lesen|Die Sprache hat sich so wenig verändert, dass die alten Sagas mit etwas Übung verständlich sind.
+M|ueberleben|Bei Erfrierungen soll man mit Schnee einreiben|Das zerstört noch mehr Gewebe. Langsam in warmem Wasser auftauen, aber nur, wenn es nicht wieder einfrieren kann.
+M|ueberleben|Bei einem Schlangenbiss die Wunde aussaugen|Man bekommt fast kein Gift heraus und verletzt sich selbst. Ruhig halten, 112, Schmuck abnehmen.
+W|ueberleben|Ein Auto ist bei Gewitter ein sicherer Ort|Das Blech leitet den Strom außen herum. Bei Cabrios mit Stoffdach gilt das nicht zuverlässig.
+M|ueberleben|Moos wächst immer an der Nordseite|Es wächst, wo es feucht ist. In Deutschland ist das oft die Wetterseite, also Westen.
+W|videospiele|Super Mario ist nach einem echten Vermieter benannt|Mario Segale vermietete Nintendo of America eine Lagerhalle.
+W|videospiele|Pac-Man hieß zuerst Puck Man|Man änderte den Namen für die USA, weil aus dem P auf dem Automaten zu leicht ein F geworden wäre.
+W|netz|Das erste YouTube-Video zeigt einen Gründer vor Elefanten|„Me at the zoo“, 23. April 2005, Jawed Karim im Zoo von San Diego. 19 Sekunden.
+M|katastrophen|In der Titanic war ein langer Riss|Sonar zeigte sechs schmale Spalten, zusammen etwa ein Quadratmeter.
+W|katastrophen|Die Fluggesellschaft Qantas hat noch nie Passagiere durch einen Jet-Absturz verloren|Tödliche Unfälle gab es nur in der frühen Propellerzeit, zuletzt 1951.
+M|katastrophen|Wenn ein Flugzeugfenster bricht, werden alle hinausgesaugt|Gefährlich ist es für den, der direkt daneben sitzt. 2018 starb so eine Frau. Der Rest braucht vor allem Sauerstoff.
+M|europa|Die EU verbietet krumme Gurken|Die Verordnung ordnete Gurken nach Klassen, verboten waren krumme nie. 2009 wurde sie abgeschafft.
+W|europa|Frankreichs längste Landgrenze ist die mit Brasilien|Über Französisch-Guayana, etwa 730 Kilometer. Dort zahlt man mit Euro.
+W|europa|Istanbul liegt auf zwei Kontinenten|Der Bosporus trennt den europäischen vom asiatischen Teil.
+M|europa|Die Schweiz ist in der EU|Sie ist nicht einmal im Europäischen Wirtschaftsraum, hat aber über hundert Einzelverträge und gehört zum Schengen-Raum.
+W|politik|Der Bundespräsident wird nicht vom Volk gewählt|Das macht die Bundesversammlung: alle Abgeordneten des Bundestags und gleich viele Leute aus den Ländern.
+M|politik|Mit einer ungültigen Stimme protestiert man wirksam|Sie zählt zur Wahlbeteiligung, verändert aber keine Sitze. Den Parteien nützt oder schadet sie nicht direkt.
+W|rekorde|Der höchste Berg vom Fuß bis zum Gipfel ist nicht der Mount Everest|Der Mauna Kea auf Hawaii misst vom Meeresboden rund 10.200 Meter, der größte Teil liegt unter Wasser.

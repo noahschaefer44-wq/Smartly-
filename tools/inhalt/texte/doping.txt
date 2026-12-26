@@ -1,0 +1,86 @@
+@doping|koerper|Doping von innen|koerper
+#Grundlagen
+So steuert der Körper sein Testosteron|Die Achse vom Gehirn zum Hoden|Der Hypothalamus gibt stoßweise GnRH ab, die Hirnanhangdrüse antwortet mit LH und FSH. LH lässt die Leydig-Zellen im Hoden Testosteron bilden, FSH braucht es für die Spermien. Ist genug Testosteron da, bremst es Gehirn und Hirnanhangdrüse.|Diese Rückkopplung erklärt fast alles beim Thema Anabolika. Kommt Testosteron von außen, sieht das Gehirn „genug“ und schaltet LH und FSH ab. Der Hoden schrumpft, weil er keine Signale mehr bekommt, nicht weil er vergiftet wird. Ein Teil des Testosterons wird im Fettgewebe durch Aromatase zu Estradiol, ein anderer durch 5-Alpha-Reduktase zu DHT.|Testosteron
+~Warum das wichtig ist|Wer die Achse versteht, versteht Unfruchtbarkeit, Hodenschwund, Brustdrüsenwachstum und das Tief nach dem Absetzen. Alle vier sind Folgen derselben Regelung.
+Was Anabolika im Muskel tun|Androgenrezeptor, Eiweißaufbau, Zellkerne|Anabole Steroide binden an den Androgenrezeptor in der Muskelzelle. Der wandert in den Zellkern und schaltet Gene an, die mehr Muskeleiweiß bauen. Außerdem verschmelzen mehr Satellitenzellen mit der Faser und bringen neue Zellkerne mit.|In einer bekannten Studie von Bhasin (1996) nahmen Männer mit Testosteron und ohne Training etwa so viel Muskelmasse zu wie Männer mit Training und ohne Testosteron. Am meisten gewann, wer beides hatte. Bei Mäusen blieben die zusätzlichen Zellkerne nach dem Absetzen lange erhalten. Ob das beim Menschen genauso ist, ist offen.|Anabolikum
++ In der Medizin helfen Anabolika bei Muskelschwund, schweren Verbrennungen und fehlender eigener Hormonbildung.
+- Herz, Gefäße und Hormonachse reagieren genauso auf das Signal wie der Muskel. Eine Wirkung nur am Muskel gibt es bis heute nicht.
+Warum Tabletten die Leber belasten|17-Alpha-Alkylierung|Normales Testosteron als Tablette wäre fast wirkungslos, weil die Leber es beim ersten Durchgang abbaut. Deshalb hängt man an Position 17 eine kleine Kohlenstoffgruppe an. So übersteht der Stoff die Leber, belastet sie aber.|Typisch ist ein Gallestau: Die Leberzelle bekommt Gallensäuren schlechter heraus, der Bilirubinwert steigt, die Haut juckt und wird gelb. Selten entstehen blutgefüllte Hohlräume (Peliosis) oder Tumoren. Leberwerte wie GPT und GOT steigen auch durch hartes Training, deshalb schauen Ärzte zusätzlich auf Gamma-GT und Bilirubin.|Anabolikum
+~Was Ärzte tun|Absetzen ist der wichtigste Schritt, meist erholt sich die Leber über Wochen. Pflanzenmittel wie Mariendistel sind dafür nicht überzeugend belegt.
+Wie Doping nachgewiesen wird|Von der Urinprobe zum Blutpass|Labore trennen eine Urinprobe in ihre Bestandteile und wiegen die Moleküle in einem Massenspektrometer. Viele Mittel verraten sich über Abbauprodukte, die noch Wochen später im Urin sind.|Körpereigenes Testosteron ist schwieriger. Hinweise gibt das Verhältnis von Testosteron zu Epitestosteron, den Beweis das Kohlenstoff-Isotopenverhältnis: Künstliches Testosteron aus Pflanzen hat einen anderen Anteil an C-13. Der biologische Pass sucht nicht den Stoff, sondern verdächtige Sprünge in den Blutwerten eines Sportlers.|Dopingtest
+#Anabole Steroide
+Testosteron|Das Original, an dem alles gemessen wird|Testosteron baut Muskeln auf, treibt die Blutbildung an und wirkt auf Stimmung und Libido. Medizinisch ersetzt es fehlendes Hormon, etwa nach einer Hodenerkrankung.|Reines Testosteron wäre nach Stunden weg. Deshalb wird es an Fettsäuren gehängt (Ester), die es langsam aus dem Muskeldepot freigeben. Je länger die Kette, desto länger wirkt es.|Testosteron
+~Nebenwirkungen und warum|Akne und Haarausfall kommen über DHT, Brustdrüsenwachstum über Estradiol. Das Blut wird dicker, weil mehr rote Blutkörperchen entstehen. Das gute HDL-Cholesterin sinkt. Hoden schrumpfen und Spermien fehlen, weil LH und FSH abgeschaltet sind.
+~Wie Ärzte damit umgehen|Bei einer Ersatztherapie werden Hämatokrit, Blutfette, Blutdruck und Prostatawert regelmäßig geprüft. Ist das Blut zu dick, wird reduziert, pausiert oder Blut abgenommen. Bei Kinderwunsch ist Testosteron falsch, dann gibt es Mittel, die den Hoden selbst anregen.
++ Bei nachgewiesenem Mangel verbessert die Therapie Libido, Knochendichte, Blutarmut und oft die Stimmung.
++ Die TRAVERSE-Studie (2023) mit über 5.000 Männern fand unter ärztlicher Kontrolle nicht mehr Herzinfarkte und Schlaganfälle als mit Placebo.
+- Dieselbe Studie fand mehr Vorhofflimmern, Lungenembolien und Nierenschäden.
+- Für Männer mit normalen Werten ist der Nutzen klein, die Achse wird trotzdem abgeschaltet.
+Nandrolon|Deca, bekannt aus vielen Dopingfällen|Nandrolon unterscheidet sich vom Testosteron nur durch ein fehlendes Kohlenstoffatom. Es baut Muskeln auf und wurde bei Osteoporose und Blutarmut eingesetzt.|Durch 5-Alpha-Reduktase wird es schwächer statt stärker, deshalb trifft es Haare und Haut weniger. Dafür bindet es auch an den Progesteronrezeptor. Abbauprodukte sind sehr lange nachweisbar, das überführte viele Sportler.|Nandrolon
+~Nebenwirkungen und warum|Erektionsprobleme sind häufig, weil die eigene Testosteronbildung stark gedrückt wird und das schwächere Abbauprodukt DHT an vielen Stellen nicht ersetzt. Herz und Blutfette leiden wie bei allen Anabolika.
++ Hat in der Medizin echte Einsatzgebiete gehabt.
+- Der Ruf als „mildes“ Mittel täuscht, die Hormonachse wird besonders lange gebremst.
+Trenbolon|Mittel aus der Rindermast|Trenbolon wurde nie als Medikament für Menschen zugelassen, außer kurz in Frankreich. In den USA steckt es als Implantat im Ohr von Mastrindern.|Es bindet deutlich fester an den Androgenrezeptor als Testosteron und wird nicht zu Östrogen umgewandelt. Zusätzlich dockt es an den Progesteronrezeptor an.|Trenbolon
+~Nebenwirkungen und warum|Berichtet werden Schlaflosigkeit, Nachtschweiß, Aggression, Paranoia und Husten direkt nach dem Spritzen, wenn ölige Lösung in ein Blutgefäß gerät. Das Fehlen von Östrogen ist kein Vorteil: Es schützt normalerweise Gefäße, Knochen und Gehirn.
+- Zur Sicherheit beim Menschen gibt es keine ordentlichen Studien, nur Erfahrungsberichte und Fallberichte.
+- Der Stoff kommt fast nur aus Untergrundlaboren, was wirklich drin ist, weiß niemand.
+Metandienon|Dianabol, die Pille der Fünfzigerjahre|Der US-Arzt John Ziegler brachte Dianabol um 1958 in den Kraftsport. Er bereute das später öffentlich.|Es ist eine 17-alpha-alkylierte Tablette mit starker Wassereinlagerung, weil ein Teil zu einem sehr wirksamen Östrogen umgebaut wird. Der schnelle Gewichtszuwachs ist zu einem guten Teil Wasser.|Metandienon
+~Nebenwirkungen und warum|Bluthochdruck durch Wasser und Salz, Brustdrüsenwachstum durch das Östrogen, Leberbelastung durch die Alkylierung.
+- Als Medikament in den meisten Ländern vom Markt, weil Nutzen und Risiko nicht zusammenpassen.
+Stanozolol|Winstrol, der Fall Ben Johnson|1988 lief Ben Johnson in Seoul 9,79 Sekunden über 100 Meter und verlor das Gold drei Tage später wegen Stanozolol.|Es leitet sich von DHT ab, wird also nicht zu Östrogen. Es senkt außerdem das Bindungseiweiß SHBG, dadurch ist mehr freies Hormon da. In der Medizin half es beim angeborenen Angioödem.|Stanozolol
+~Nebenwirkungen und warum|Es drückt das HDL-Cholesterin besonders stark und belastet als Tablette die Leber. Viele klagen über trockene, schmerzende Gelenke.
++ Bei seltenen Krankheiten ein sinnvolles Medikament.
+- Einer der ungünstigsten Stoffe für die Blutfette.
+Oxandrolon|Anavar, als „mild“ verkauft|Oxandrolon wurde bei Verbrennungen, starkem Gewichtsverlust und beim Turner-Syndrom eingesetzt. 2023 zog die US-Behörde FDA die Zulassung zurück.|Es wird kaum zu Östrogen und vermännlicht weniger als andere. Weniger heißt nicht gar nicht: Eine tiefere Stimme bei Frauen bleibt oft für immer, weil der Kehlkopf wächst.|Oxandrolon
++ Bei Schwerverbrannten war der Nutzen gut belegt.
+- Auch hier fallen HDL und eigene Hormonbildung. Oft steckt in Schwarzmarktware ein anderer Stoff.
+Oxymetholon|Anadrol, starkes Mittel gegen Blutarmut|Oxymetholon regt die Blutbildung an und wurde bei schwerer Blutarmut gegeben, bevor es EPO gab.|Es gehört zu den Tabletten mit der stärksten Leberbelastung und wirkt östrogenartig, obwohl es nicht zu Östrogen umgewandelt wird.|Oxymetholon
+- Bluthochdruck, Leberschäden und sehr starke Wassereinlagerung sind dokumentiert.
+#Hormone und Peptide
+Wachstumshormon|HGH, Somatropin|Wachstumshormon kommt aus der Hirnanhangdrüse, vor allem im Tiefschlaf. Es lässt die Leber IGF-1 bilden, baut Fett ab und lässt Kinder wachsen.|Bei gesunden Erwachsenen steigt vor allem die fettfreie Masse, zu der auch Wasser und Bindegewebe zählen. Mehr Kraft zeigten Studien kaum. Als Medikament ist es bei Kleinwuchs und nachgewiesenem Mangel wichtig.|Somatropin
+~Nebenwirkungen und warum|Es macht Zellen unempfindlicher für Insulin, der Blutzucker steigt. Wasser drückt im Handgelenk auf den Nerv, die Finger kribbeln. Knochen an Kiefer, Händen und Stirn sowie innere Organe können wachsen, wie bei der Krankheit Akromegalie.
+~Wie Ärzte damit umgehen|Kontrolliert werden IGF-1 und Blutzucker. Knochenwachstum bildet sich nach dem Absetzen nicht zurück.
++ Für Kinder mit Hormonmangel ein Segen.
+- Bei Gesunden viel Risiko für wenig messbare Leistung.
+Insulin|Lebenswichtig und lebensgefährlich|Insulin öffnet Muskel- und Fettzellen für Zucker. Im Bodybuilding wird es missbraucht, weil es Nährstoffe in die Zellen schiebt.|Insulin baut selbst kaum Muskeleiweiß auf, es bremst vor allem den Abbau. Der Wirkbereich ist eng, und das Gehirn lebt vom Zucker im Blut.|Insulin
+~Gefahr und warum|Bei Unterzuckerung fehlt dem Gehirn der Brennstoff: Zittern, Schweiß, Verwirrung, Krampf, Koma. Das kann in Minuten kippen.
+~Erste Hilfe|Wer noch wach ist und schlucken kann, braucht sofort schnellen Zucker, zum Beispiel Saft. Bei Bewusstlosigkeit nichts einflößen und 112 rufen.
+- Es gab bereits Todesfälle und bleibende Hirnschäden im Kraftsport.
+EPO|Mehr rote Blutkörperchen für Ausdauer|Erythropoetin kommt aus der Niere und regt das Knochenmark an, rote Blutkörperchen zu bilden. Mehr davon transportieren mehr Sauerstoff.|In den Neunzigern prägte es den Radsport. Der direkte Nachweis im Urin gelang erst um 2000, vorher gab es nur eine Obergrenze beim Hämatokrit von 50 Prozent.|Erythropoetin
+~Nebenwirkungen und warum|Mehr Zellen machen das Blut zäher. Dazu kommt Wasserverlust beim Sport. Das Risiko für Thrombose, Schlaganfall und Herzinfarkt steigt.
+~Medizinischer Einsatz|Bei Nierenkranken und in der Krebstherapie ersetzt es fehlendes EPO. Auch dort wird der Blutwert bewusst nicht ganz normalisiert, weil Studien dann mehr Schlaganfälle zeigten.
++ Hat vielen Nierenkranken ständige Bluttransfusionen erspart.
+- Im Sport wurde es mit mehreren ungeklärten Todesfällen junger Radfahrer in Verbindung gebracht, bewiesen ist der Zusammenhang nicht.
+SARMs|Versprechen auf Muskel ohne Nebenwirkung|Selektive Androgenrezeptor-Modulatoren sollten Muskeln und Knochen aufbauen, aber Prostata und Haut schonen. Zugelassen ist bis heute keiner.|Ostarin und andere brachten in Studien etwas Muskelmasse, aber zu wenig Alltagsnutzen für eine Zulassung. Im Internet werden sie als „Forschungschemikalie“ verkauft. Analysen fanden oft falsche Stoffe oder falsche Mengen.|Selektiver Androgenrezeptor-Modulator
+~Nebenwirkungen und warum|Auch sie bremsen LH und das eigene Testosteron, weil das Gehirn ebenfalls Androgenrezeptoren hat. HDL fällt, Leberschäden sind mehrfach beschrieben.
++ Die Idee ist gut und wird bei Muskelschwund weiter erforscht.
+- „Ohne Nebenwirkungen“ ist widerlegt.
+Myostatin-Blocker|Der Bremsklotz im Muskel|Myostatin verhindert, dass Muskeln ungebremst wachsen. Rinder der Rasse Weißblaue Belgier haben ein defektes Myostatin-Gen und sehen aus wie Bodybuilder.|2004 beschrieben Ärzte in Berlin einen Jungen ohne funktionierendes Myostatin, der schon als Säugling auffallend kräftig war. Medikamente dagegen enttäuschten bei Muskelkrankheiten bisher, sind aber wieder im Gespräch, um beim Abnehmen mit Spritzen Muskeln zu erhalten.|Myostatin
++ Große Hoffnung für Muskelkranke.
+- Mehr Masse bedeutete in Studien oft nicht mehr Kraft.
+#Begleitmittel und andere
+Aromatasehemmer|Weniger Östrogen beim Mann|Aromatasehemmer blockieren das Enzym, das Testosteron in Estradiol umbaut. Eigentlich sind sie Medikamente gegen Brustkrebs nach den Wechseljahren.|Im Kraftsport sollen sie Brustwachstum und Wasser verhindern. Männer brauchen aber Estradiol: für Knochen, Libido, Fettstoffwechsel und Gelenke.|Aromatasehemmer
+~Nebenwirkungen und warum|Ohne Östrogen schmerzen die Gelenke, die Knochendichte sinkt, das HDL fällt weiter und die Stimmung kippt.
+- Ein selbst gemachtes Problem mit einem zweiten Medikament zu bekämpfen, schafft oft ein drittes.
+SERMs und die Zeit danach|Tamoxifen, Clomifen und die Achse|Diese Stoffe blockieren Östrogen an bestimmten Stellen, unter anderem im Gehirn. Das Gehirn denkt, es sei zu wenig Hormon da, und schickt wieder LH und FSH.|Ärzte nutzen das bei Unfruchtbarkeit des Mannes außerhalb der offiziellen Zulassung. Nach Anabolika erholt sich die Achse meist über Monate, bei einigen Männern dauert es über ein Jahr, bei manchen bleibt ein Mangel.|Selektiver Estrogenrezeptormodulator
+~Das Tief nach dem Absetzen|Kaum eigenes und kein fremdes Testosteron mehr: Müdigkeit, keine Lust, Muskelabbau, teils schwere Depression. Das ist ein medizinischer Zustand und gehört zum Endokrinologen oder Andrologen, bei dunklen Gedanken sofort zu einem Notdienst.
++ Als ärztliche Behandlung sinnvoll und erforscht.
+- Selbstversuche nach Forenplan sind weder geprüft noch überwacht.
+Clenbuterol|Asthmamittel für Pferde|Clenbuterol erweitert die Bronchien und ist in Deutschland für Tiere, teils auch als Asthmamittel für Menschen bekannt. Im Bodybuilding gilt es als Fettverbrenner.|Es regt Beta-2-Rezeptoren an, das steigert den Energieverbrauch. Bei Nagern wächst dadurch Muskel, beim Menschen ist das nicht überzeugend gezeigt. Es bleibt sehr lange im Körper.|Clenbuterol
+~Nebenwirkungen und warum|Zittern, Herzrasen und Krämpfe, weil dieselben Rezeptoren im Herz und Muskel sitzen und Kalium in die Zellen wandert. Der Herzmuskel kann dauerhaft Schaden nehmen.
+- Der Körper gewöhnt sich in wenigen Wochen daran, die Wirkung lässt nach, die Belastung fürs Herz nicht.
+DNP|Ein Gift, kein Mittel zum Abnehmen|Dinitrophenol macht die Kraftwerke der Zelle undicht. Statt Energie entsteht Hitze. In den Dreißigern wurde es zum Abnehmen verkauft und 1938 in den USA verboten.|Es entkoppelt die Atmungskette: Protonen fließen an der ATP-Synthase vorbei zurück. Der Körper überhitzt von innen, und dagegen gibt es kein Gegenmittel.|2,4-Dinitrophenol
+~Warum es tötet|Fieber über 40 Grad, das kein Fiebermittel senkt, weil es nicht vom Gehirn gesteuert wird. Dazu Herzversagen. Zwischen spürbar und tödlich liegt fast kein Abstand.
+- Es gibt keine sichere Anwendung. Die Behörden warnen ausdrücklich.
+Diuretika im Wettkampf|Wasser raus für die Bühne|Diuretika lassen die Niere mehr Wasser und Salz ausscheiden. Im Bodybuilding sollen sie die Haut dünner wirken lassen, im Kampfsport beim Gewichtmachen helfen.|1992 starb der Profi Mohammed Benaziza nach einem Wettkampf, sein Fall gilt als Mahnung. Auf der Dopingliste stehen sie auch, weil sie andere Mittel im Urin verdünnen.|Diuretikum
+~Warum das gefährlich ist|Mit dem Wasser gehen Kalium und Magnesium verloren. Das Herz braucht beide für seinen Takt, sonst drohen Rhythmusstörungen bis zum Stillstand.
++ Bei Bluthochdruck und Herzschwäche gehören sie zu den wichtigsten Medikamenten.
+- Entwässern ohne Krankheit ist einer der häufigsten Gründe für Zusammenbrüche rund um Wettkämpfe.
+#Folgen und Streit
+Das Herz unter Anabolika|Der wichtigste Grund für frühe Todesfälle|Steroide lassen auch den Herzmuskel wachsen. Er wird dick und steif, pumpt schlechter und bekommt leichter Rhythmusstörungen. Dazu verkalken die Kranzgefäße früher.|Eine dänische Studie (2019) verfolgte Männer, die in Fitnessstudios positiv getestet worden waren: Ihr Sterberisiko war etwa dreimal so hoch wie das der Vergleichsgruppe. Ein Teil der Herzschwäche kann sich nach dem Absetzen bessern, verkalkte Gefäße nicht.|Anabolikum
+~Was Ärzte untersuchen|Blutdruck, EKG, Herzultraschall, Blutfette und Hämatokrit. Wer Anabolika nimmt oder genommen hat, sollte das offen sagen, Ärzte haben Schweigepflicht.
+Soll man Doping freigeben?|Der Streit mit beiden Seiten|Manche Ethiker fordern, Doping unter ärztlicher Kontrolle zu erlauben. Andere sehen darin das Ende des fairen Sports.|Die Enhanced Games wollen einen Wettkampf ohne Dopingtests veranstalten. Die WADA nennt das gefährlich und verantwortungslos.|Doping
++ Kontrollen erwischen nur einen Teil, die Ehrlichen sind im Nachteil.
++ Offen und überwacht wäre es womöglich sicherer als heimlich mit Schwarzmarktware.
+- Wer sauber bleiben will, müsste mitdopen, um mitzuhalten. Aus Freiheit würde Zwang.
+- Am Ende gewinnt, wer seinen Körper am meisten riskiert, auch bei Jugendlichen.

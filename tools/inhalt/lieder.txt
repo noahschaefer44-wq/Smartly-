@@ -1,0 +1,30 @@
+bach|Toccata und Fuge d-Moll|Der Orgelklang, den jeder aus Gruselfilmen kennt. Ob das Stück wirklich von Bach ist, bezweifeln einige Fachleute.
+bach|Cellosuite Nr. 1, Prélude|Ein einziges Cello klingt wie mehrere Stimmen.
+mozart|Eine kleine Nachtmusik|Leichte Abendmusik für Streicher. Erst nach Mozarts Tod gedruckt.
+mozart|Requiem, Lacrimosa|Mozart starb über dieser Totenmesse. Vom Lacrimosa schrieb er nur die ersten Takte selbst.
+beethoven|Sinfonie Nr. 5, 1. Satz|Vier Töne, aus denen ein ganzer Satz wächst.
+beethoven|Für Elise|Wer Elise war, ist bis heute nicht sicher.
+wagner|Walkürenritt|Götterbotinnen holen gefallene Krieger ab. Durch Apocalypse Now auch Filmgeschichte.
+wagner|Tannhäuser, Ouvertüre|Der Kampf zwischen frommer Ruhe und wilder Lust, nur mit Orchester erzählt.
+oper|Carmen, Habanera|Carmen singt, dass Liebe sich nicht einfangen lässt. Die Melodie übernahm Bizet versehentlich von Sebastián Iradier.
+oper|Königin der Nacht|Eine Mutter verlangt von ihrer Tochter einen Mord. Technisch eine der schwersten Arien.
+oper|La donna è mobile|Ein Herzog spottet, Frauen seien wechselhaft. Dabei ist er selbst es.
+ode-an-die-freude|Ode an die Freude|Alle Menschen sollen Brüder werden. Hör auf den Moment, in dem zum ersten Mal der Chor einsetzt.
+jazz|Take Five|Fünf Schläge statt vier im Takt. Daher der Name.
+jazz|What a Wonderful World|Ein ruhiger Blick auf das Schöne im Alltag, 1967 mitten in unruhiger Zeit aufgenommen.
+jazz|So What|Statt vieler Akkorde nur zwei Tonleitern. Damit begann der modale Jazz im Großen.
+elvis|Jailhouse Rock|Eine Party im Gefängnis, geschrieben für den gleichnamigen Film.
+elvis|Can’t Help Falling in Love|Liebe, gegen die man sich nicht wehren kann. Die Melodie stammt von einem französischen Lied aus dem 18. Jahrhundert.
+beatles|Hey Jude|Trost für Johns Sohn Julian nach der Trennung der Eltern. Paul änderte Jules später zu Jude.
+beatles|Komm, gib mir deine Hand|Die deutsche Fassung von I Want to Hold Your Hand, 1964 in Paris aufgenommen.
+queen|Bohemian Rhapsody|Ein Mann gesteht eine Tat und verabschiedet sich. Was genau gemeint ist, verriet Freddie Mercury nie.
+queen|We Will Rock You|Stampfen und Klatschen statt Schlagzeug, damit das ganze Stadion mitmachen kann.
+michael-jackson|Billie Jean|Der Sänger bestreitet, der Vater eines Kindes zu sein. Die Basslinie trägt das ganze Stück.
+michael-jackson|Thriller|Ein Date wird zum Horrorfilm. Das Video dauert fast 14 Minuten.
+hiphop|Rapper’s Delight|1979 der erste große Rap-Hit, über die Basslinie von Good Times.
+hiphop|The Message|Statt Party der harte Alltag in armen Vierteln. Damit wurde Rap politisch.
+hiphop|My Adidas|Eine Liebeserklärung an Schuhe, die zum Werbevertrag führte.
+deutschrap|Die da!?!|Zwei Freunde schwärmen von einer Frau und merken, dass es dieselbe ist.
+deutschrap|Fremd im eigenen Land|Ein Deutscher mit Pass, dem trotzdem keiner glaubt, dass er Deutscher ist.
+techno|Strings of Life|Ein Klassiker aus Detroit, fast ohne Bass, getragen von Klavier und Streichern.
+techno|Around the World|Eine einzige Zeile, 144 Mal wiederholt. Daft Punk brachten so Technoideen in die Charts.

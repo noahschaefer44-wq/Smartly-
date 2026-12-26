@@ -1,0 +1,134 @@
+@handwaffen|waffen|Schusswaffen aus aller Welt|s02
+#USA
+M1911|USA, 1911|Die Dienstpistole der US-Armee für über 70 Jahre, entworfen von John Moses Browning.|Der kurze Rückstoßlader mit abkippendem Lauf ist das Muster fast aller modernen Pistolen.|Colt M1911
+M1 Garand|USA, 1936|Das erste Selbstladegewehr, das eine ganze Armee als Standard bekam.|General Patton nannte es das beste Kampfgerät, das je entworfen wurde. Typisch ist das helle Klingeln, wenn der leere Ladestreifen herausspringt.|M1 Garand
+M4|USA, 1994|Die kurze Fassung des M16 und heute Standard vieler Einheiten.|Kürzerer Lauf heißt handlicher, aber auch weniger Geschossgeschwindigkeit.|M4 (Karabiner)
+AR-15|USA, 1959|Die zivile halbautomatische Schwester des M16 und das Zentrum der Waffendebatte in den USA.|AR steht für ArmaLite Rifle, den ersten Hersteller, nicht für Assault Rifle.|AR-15
+Remington 870|USA, 1950|Eine Vorderschaftrepetierflinte, erkennbar am beweglichen Handschutz.|Mit über 11 Millionen Stück die meistverkaufte Flinte dieser Bauart.|Remington 870
+Barrett M82|USA, 1989 bei der Armee|Ein schweres Gewehr im Kaliber .50, eigentlich gegen Material gedacht.|Ronnie Barrett war Fotograf und hatte nie Waffenbau gelernt.|Barrett M82
+Smith & Wesson Model 29|USA, 1955|Der große Revolver aus Dirty Harry.|Nach dem Film war er zeitweise ausverkauft.|Smith & Wesson Model 29
+Gatling|USA, 1862|Ein Geschütz mit drehbarem Laufbündel, per Kurbel bedient.|Richard Gatling behauptete, er wolle damit Armeen kleiner machen und so Leben retten.|Gatling-Kanone
+M2 Browning|USA, 1933|Ein schweres Maschinengewehr, das seit rund 90 Jahren fast unverändert im Dienst ist.|Die Grundidee stammt noch aus dem Ersten Weltkrieg.|Browning M2
+#Schweiz und Österreich
+SIG P226|Schweiz, 1980er|Eine Pistole mit sehr gutem Ruf, lange von US-Spezialkräften genutzt.|In der US-Ausschreibung unterlag sie 1985 der Beretta knapp beim Preis.|SIG Sauer P226
+SIG P210|Schweiz, 1949|Sie gilt als eine der präzisesten Dienstpistolen überhaupt.|Der Schlitten läuft innen im Griffstück statt außen, das verringert Spiel.|SIG P210
+Sturmgewehr 90|Schweiz, 1990|Das Dienstgewehr der Schweizer Armee, international SIG 550.|Viele Schweizer lagern ihr Dienstgewehr zu Hause, die Munition dafür seit 2007 in der Regel nicht mehr.|SIG 550
+Karabiner 31|Schweiz, 1931|Ein Gewehr mit Geradezugverschluss: ziehen und schieben statt drehen.|Unter manchen Schaftkappen fanden Sammler Zettel mit dem Namen des früheren Soldaten.|Karabiner 31
+Steyr AUG|Österreich, 1977|Ein futuristisches Gewehr mit dem Magazin hinter dem Abzug.|Diese Bauart heißt Bullpup: gleicher Lauf, kürzere Waffe.|Steyr AUG
+#Deutschland
+MP40|Deutschland, 1940|Die Maschinenpistole mit Klappschulterstütze aus vielen Kriegsfilmen.|Sie wird oft Schmeisser genannt, obwohl Hugo Schmeisser sie nicht entworfen hat.|MP 40
+Sturmgewehr 44|Deutschland, 1944|Es gilt als erstes Sturmgewehr der Welt und prägte alles danach.|Die Idee: eine Patrone zwischen Pistole und Gewehr. Hitler lehnte das Projekt zuerst ab.|Sturmgewehr 44
+MG42|Deutschland, 1942|Ein Maschinengewehr mit so hoher Schussfolge, dass man einzelne Schüsse nicht mehr hört.|Als MG3 mit neuer Munition nutzte die Bundeswehr die Konstruktion jahrzehntelang weiter.|MG 42
+MP5|Deutschland, 1966|Die bekannteste Maschinenpistole der Polizei, weltberühmt durch die Befreiung der Botschaft in London 1980.|Sie schießt aus geschlossenem, verzögertem Verschluss und ist deshalb ungewöhnlich präzise.|HK MP5
+Walther P38|Deutschland, 1938|Nachfolgerin der Luger und später als P1 bei der Bundeswehr.|Der Spannabzug für den ersten Schuss wurde zum Vorbild vieler Pistolen.|Walther P38
+Mauser C96|Deutschland, 1896|Die Pistole mit dem Magazin vor dem Abzug und dem Besenstielgriff.|Aus ihr wurde im Kino Han Solos Blaster.|Mauser C96
+#Russland und Osteuropa
+Mosin-Nagant|Russland, 1891|Das Repetiergewehr der Zaren und der Sowjetunion, über 37 Millionen Mal gebaut.|Der finnische Scharfschütze Simo Häyhä nutzte eine finnische Variante, ohne Zielfernrohr.|Mosin-Nagant
+PPSch-41|Sowjetunion, 1941|Die Maschinenpistole mit dem Trommelmagazin, einfach und massenhaft gebaut.|Teile wurden gestanzt statt gefräst, so konnten auch kleine Werkstätten liefern.|PPSch-41
+Dragunow|Sowjetunion, 1963|Ein halbautomatisches Präzisionsgewehr für den Gruppenschützen.|Es sieht aus wie eine lange AK, ist innen aber anders gebaut.|Dragunow-Scharfschützengewehr
+Makarow|Sowjetunion, 1951|Die Dienstpistole des Ostblocks, auch bei der Volkspolizei der DDR.|Angelehnt an die Walther PP.|Makarow (Pistole)
+AK-74|Sowjetunion, 1974|Der Nachfolger der AK-47 mit kleinerem Kaliber.|Sie war die Antwort auf das kleine Kaliber des M16.|AK-74
+#Weitere Klassiker
+Uzi|Israel, 1950er|Eine kompakte Maschinenpistole, benannt nach Konstrukteur Uziel Gal.|Das Magazin sitzt im Griff, dadurch wird die Waffe kurz. Gal wollte nicht, dass sie seinen Namen trägt.|Uzi
+Desert Eagle|USA und Israel, 1983|Eine riesige Pistole, berühmter durch Filme und Spiele als durch echten Einsatz.|Sie arbeitet mit Gasdruck wie ein Gewehr, für Pistolen ungewöhnlich.|Desert Eagle
+Beretta 92|Italien, 1975|Die Pistole aus Stirb langsam und lange Dienstwaffe der US-Armee.|Beretta baut seit 1526 Waffen und ist eine der ältesten Firmen der Welt.|Beretta 92
+FN FAL|Belgien, 1953|Das Gewehr vieler NATO-Staaten im Kalten Krieg.|Auch die Bundeswehr nutzte es kurz als G1, bekam aber keine Lizenz zum Nachbau. So kam das G3.|FN FAL
+FN P90|Belgien, 1990|Eine Waffe wie aus einem Science-Fiction-Film, mit dem Magazin oben quer.|Leere Hülsen fallen nach unten heraus, deshalb ist sie für Links- und Rechtshänder gleich.|FN P90
+FAMAS|Frankreich, 1978|Wegen des Tragegriffs Trompete genannt.|Ebenfalls ein Bullpup. Seit 2017 ersetzt durch ein deutsches Gewehr, das HK416.|FAMAS
+Lee-Enfield|Großbritannien, 1895|Das Standardgewehr des Empire in beiden Weltkriegen.|Geübte Schützen waren so schnell, dass Gegner es für Maschinengewehre gehalten haben sollen.|Lee-Enfield
+@bundeswehr|waffen|Bundeswehr von A bis Z|s02
+#Aufbau
+Gründung|1955|Zehn Jahre nach Kriegsende bekam die Bundesrepublik wieder eine Armee, als Teil der NATO.|Die ersten 101 Freiwilligen wurden am 12. November 1955 ernannt, dem 200. Geburtstag des Heeresreformers Scharnhorst.|Bundeswehr
+Parlamentsarmee|Prinzip|Über bewaffnete Einsätze im Ausland entscheidet der Bundestag, nicht die Regierung allein.|Grundlage ist ein Urteil des Bundesverfassungsgerichts von 1994.|Parlamentsbeteiligungsgesetz
+Wer führt|Befehlsgewalt|Im Frieden hat der Verteidigungsminister das Kommando, im Verteidigungsfall der Bundeskanzler.|Artikel 65a und 115b des Grundgesetzes.|Befehls- und Kommandogewalt
+Heer|Teilstreitkraft|Das Heer kämpft an Land: Infanterie, Panzer, Artillerie, Pioniere.|Der größte Verband ist die Division, darunter Brigade, Bataillon, Kompanie, Zug und Gruppe.|Heer (Bundeswehr)
+Luftwaffe|Teilstreitkraft|Sie schützt den Luftraum und fliegt unter anderem den Eurofighter.|Eine Alarmrotte steigt innerhalb von etwa 15 Minuten auf, wenn ein Flugzeug nicht antwortet.|Luftwaffe (Bundeswehr)
+Marine|Teilstreitkraft|Fregatten, Korvetten, U-Boote und Minenjäger für Nord- und Ostsee und darüber hinaus.|Die U-Boote der Klasse 212 A fahren mit Brennstoffzelle wochenlang getaucht.|Deutsche Marine
+Cyber- und Informationsraum|Teilstreitkraft|Schützt Netze, klärt auf und kümmert sich um Funk und Satelliten.|Seit 2024 eigene Teilstreitkraft, vorher Organisationsbereich.|Cyber- und Informationsraum (Bundeswehr)
+Bundespolizei ist keine Bundeswehr|Verwechslung|Die Bundespolizei gehört zum Innenministerium. Im Inland darf die Bundeswehr nur in engen Ausnahmen helfen.|Katastrophenhilfe läuft über Artikel 35 des Grundgesetzes.|Bundespolizei (Deutschland)
+#Dienstgrade
+Mannschaften|Schütze bis Korporal|Der Einstieg, vom Schützen über Gefreiter und Obergefreiter bis zum Korporal.|Den Korporal gibt es erst seit 2021.|Dienstgrade der Bundeswehr
+Unteroffiziere|Unteroffizier bis Oberstabsfeldwebel|Sie führen kleine Gruppen und bilden aus. Feldwebel gelten als Rückgrat der Truppe.|Man trennt Unteroffiziere ohne und mit Portepee, benannt nach dem Band am Säbel.|Unteroffizier
+Offiziere|Leutnant bis Oberst|Sie führen Züge, Kompanien und Bataillone. Viele studieren an den Universitäten der Bundeswehr in Hamburg oder München.|Eine Kompanie führt meist ein Hauptmann oder Major.|Offizier
+Generale|Brigadegeneral bis General|Vier Stufen, erkennbar an ein bis vier goldenen Sternen. Bei der Marine heißen sie Admirale.|Der ranghöchste Soldat ist der Generalinspekteur.|General
+#Truppen und Verbände
+Fallschirmjäger|Bordeauxrotes Barett|Leichte Infanterie, die aus der Luft kommt und zuerst vor Ort ist.|Leitspruch: Glück ab.|Fallschirmjägertruppe (Bundeswehr)
+Gebirgsjäger|Bergmütze mit Edelweiß|Spezialisten für Berge, Kälte und schwieriges Gelände, vor allem in Bayern.|Sie haben bis heute Tragtiere, also Maultiere und Pferde, in Bad Reichenhall.|Gebirgsjäger
+KSK|Calw|Das Kommando Spezialkräfte befreit Geiseln und klärt auf. Fast alles daran ist geheim.|2020 wurde eine Kompanie wegen rechtsextremer Vorfälle aufgelöst.|Kommando Spezialkräfte
+KSM|Eckernförde|Die Spezialkräfte der Marine, bekannt sind die Kampfschwimmer.|Die Kampfschwimmer sind der älteste Spezialverband der Bundeswehr.|Kommando Spezialkräfte Marine
+Wachbataillon|Berlin|Es steht bei Staatsbesuchen stramm und zeigt Drill mit dem Karabiner 98k.|Sein Abzeichen ist ein gotisches W.|Wachbataillon beim Bundesministerium der Verteidigung
+#Ausrüstung
+Leopard 2|Kampfpanzer|Über 55 Tonnen, 120-Millimeter-Kanone, vier Mann Besatzung.|Neue Ausführungen heißen A7V und A8.|Leopard 2
+Puma|Schützenpanzer|Bringt Infanterie ins Gefecht und unterstützt sie mit einer Maschinenkanone.|Der Turm ist unbemannt, die Besatzung sitzt geschützt darunter.|Puma (Schützenpanzer)
+Panzerhaubitze 2000|Artillerie|Ein Geschütz auf Ketten, das über 30 Kilometer weit schießt.|Sie kann mehrere Granaten so abfeuern, dass sie gleichzeitig einschlagen.|Panzerhaubitze 2000
+Boxer|Radpanzer|Ein Achtradfahrzeug, dessen hinterer Teil sich je nach Aufgabe tauschen lässt.|Vom Sanitätswagen bis zum Führungsfahrzeug.|GTK Boxer
+Eurofighter|Kampfflugzeug|Gemeinsam gebaut von Deutschland, Großbritannien, Italien und Spanien.|Aerodynamisch instabil gebaut: Ein Computer hält ihn in der Luft, dafür ist er sehr wendig.|Eurofighter Typhoon
+G36|Sturmgewehr|Leichtes Gewehr mit viel Kunststoff, Standard seit den 1990ern.|Nach Streit über die Treffgenauigkeit bei Hitze soll das G95 es ablösen.|HK G36
+#Alltag und Begriffe
+Grundausbildung|Rund drei Monate|Marschieren, Schießen, Erste Hilfe, Leben im Feld und viel Aufräumen.|Am Ende steht oft eine Übung über mehrere Tage, die Rekrutenbesichtigung.|Allgemeine Grundausbildung
+Innere Führung|Leitbild|Soldaten sind Staatsbürger in Uniform. Befehle, die Straftaten wären, dürfen sie nicht ausführen.|Entstanden als Lehre aus dem blinden Gehorsam der NS-Zeit.|Innere Führung
+Feldjäger|Militärpolizei|Sie regeln Verkehr, schützen Kolonnen und ermitteln in der Truppe.|Erkennbar am roten Barett und der weißen Koppel im Verkehrsdienst.|Feldjägertruppe (Bundeswehr)
+EPa|Einmannpackung|Die Tagesration in der Tüte, mit Fertiggericht, Panzerkeksen und Kaffee.|Panzerkekse sind ein sehr fester Hartkeks und fast Kult.|Einmannpackung
+Soldatensprache|Slang|Die Stube ist das Zimmer, der Spieß der Kompaniefeldwebel, ein Rödeln ist hektisches Arbeiten.|Der Spieß heißt auch Mutter der Kompanie und trägt eine gelbe Schnur.|Soldatensprache
+Alphabet|Alfa, Bravo, Charlie|Im Funk buchstabiert man international, damit nichts verwechselt wird.|Offiziell schreibt man Alfa mit f und Juliett mit zwei t, damit es niemand falsch ausspricht.|ICAO-Alphabet
+@strategien|spiele|Strategien und Taktiken|s03
+#Militär
+Umfassung|Cannae, 216 v. Chr.|Die Mitte weicht zurück, die Flügel schließen sich um den Gegner.|Der Preis ist eine dünne Mitte. Bricht sie, ist die Schlacht verloren.|Schlacht von Cannae
+Schiefe Schlachtordnung|Friedrich der Große|Man macht einen Flügel stark und hält den anderen zurück.|Zuerst von Epaminondas bei Leuktra genutzt, berühmt durch Leuthen 1757.|Schiefe Schlachtordnung
+Verbrannte Erde|Russland 1812|Wer sich zurückzieht, lässt nichts Brauchbares da.|Funktioniert nur mit viel Raum und trifft immer auch die eigene Bevölkerung.|Verbrannte Erde
+Guerilla|Kleiner Krieg|Schwächere Kräfte schlagen kurz zu und verschwinden.|Sie muss nicht gewinnen, nur nicht verlieren, bis der Gegner den Willen verliert.|Guerilla
+Auftragstaktik|Preußen|Man gibt das Ziel vor, nicht den Weg.|Voraussetzung sind gut ausgebildete Leute und Vertrauen. Gilt heute auch als Führungsstil in Firmen.|Führen mit Auftrag
+Nebel des Krieges|Clausewitz|Im Kampf weiß man nie alles, und Einfaches wird schwierig.|Clausewitz nennt das zweite Friktion. Deshalb plant man Reserven ein.|Vom Kriege
+OODA|John Boyd|Beobachten, einordnen, entscheiden, handeln und dabei schneller sein als der andere.|Der Vorteil liegt im Einordnen. Wer das Bild des Gegners stört, zwingt ihn zum Neustart.|OODA-Loop
+#Denken
+Vom Ersten her denken|Aristoteles|Zerlege ein Problem in das, was sicher stimmt, und bau die Lösung neu auf.|Kostet viel Zeit. Lohnt sich, wenn alle nur Bestehendes kopieren.|Erstes Prinzip
+Umkehren|Charlie Munger|Frag nicht, wie es gelingt, sondern was es sicher scheitern lässt.|Verwandt ist das Pre-Mortem: Stell dir vor, es ist schon schiefgegangen, und suche den Grund.|Charlie Munger
+Ockhams Rasiermesser|14. Jahrhundert|Von zwei gleich guten Erklärungen nimm zuerst die einfachere.|Es ist eine Suchregel und kein Beweis.|Ockhams Rasiermesser
+Zweite Ordnung|Und dann?|Frag nach den Folgen der Folgen.|Beispiel Kobra-Effekt: Eine Prämie auf Schlangen führt dazu, dass Leute Schlangen züchten.|Kobraeffekt
+Bayes|Wahrscheinlichkeit|Pass deine Überzeugung Schritt für Schritt an neue Hinweise an.|Entscheidend ist die Grundrate. Ein guter Test auf etwas Seltenes liefert trotzdem viele Fehlalarme.|Satz von Bayes
+Pareto|80 zu 20|Oft bringt ein kleiner Teil der Arbeit den größten Teil des Ergebnisses.|Es ist eine Beobachtung, kein Naturgesetz, und die Zahlen müssen nicht 100 ergeben.|Paretoprinzip
+Eisenhower|Dringend oder wichtig|Sortiere Aufgaben nach zwei Fragen und mach zuerst das Wichtige.|Die Falle ist das Dringende, aber Unwichtige: Es fühlt sich produktiv an.|Eisenhower-Prinzip
+Feynman-Methode|Erklären|Erkläre es so, dass ein Kind es versteht. Wo du stockst, hast du es selbst nicht verstanden.|Stark zusammen mit Abrufen aus dem Gedächtnis statt Wiederlesen.|Richard Feynman
+Gedächtnispalast|Antike|Lege Dinge in Gedanken an Orte in deiner Wohnung und geh den Weg ab.|Gedächtnissportler merken sich so ganze Kartenspiele.|Loci-Methode
+Gefangenendilemma|Spieltheorie|Zwei handeln jeder für sich vernünftig und schaden am Ende beiden.|Bei Wiederholung ist Wie du mir, so ich dir erstaunlich stark: freundlich anfangen, sofort reagieren, schnell verzeihen.|Gefangenendilemma
+#Debattieren
+Stahlmann|Gegenteil vom Strohmann|Gib die Meinung des anderen so stark wieder, dass er sagt: Genau. Dann erst antworte.|Es nimmt Tempo raus und macht deine Kritik schwerer abzuwehren.|Strohmann-Argument
+Sokratische Fragen|Nachfragen|Was genau meinst du? Woher weißt du das? Was würde dich umstimmen?|Wer fragt, trägt keine Beweislast. Zu oft genutzt wirkt es wie ein Verhör.|Sokratische Methode
+Beweislast|Wer behauptet, belegt|Lass dir nicht aufdrängen, das Gegenteil zu beweisen.|Bekannt als Hitchens Rasiermesser: Was ohne Beleg behauptet wird, darf ohne Beleg abgelehnt werden.|Beweislast
+Rahmen setzen|Framing|Wer die Begriffe wählt, lenkt die Debatte. Steuerlast klingt anders als Steuerbeitrag.|Übernimm fremde Begriffe nicht unbemerkt, sondern benenne sie.|Framing (Kommunikationswissenschaft)
+Zugeständnis|Ja, und trotzdem|Gib zu, was stimmt. Das macht den Rest glaubwürdiger.|In der Rhetorik heißt das Concessio.|Concessio
+Gish-Galopp|Abwehr|Jemand wirft zehn schwache Punkte auf einmal. Nimm den wichtigsten und bleib dabei.|Widerlegen kostet mehr Zeit als behaupten, das ist der Trick dahinter.|Gish-Galopp
+Whataboutism|Ablenkung|Und was ist mit? Antworte: Gern danach, zuerst dieser Punkt.|Nicht jeder Vergleich ist Ablenkung. Manchmal geht es um gleiche Maßstäbe.|Whataboutism
+#Schachtaktik
+Gabel|Doppelangriff|Eine Figur greift zwei auf einmal an, am besten kann das der Springer.|Suche Felder, von denen aus er König und Dame zugleich trifft.|Gabel (Schach)
+Fesselung|Festnageln|Eine Figur darf nicht ziehen, weil dahinter eine wertvollere steht.|Absolut ist sie, wenn dahinter der König steht. Dann ist Ziehen verboten.|Fesselung (Schach)
+Spieß|Umgekehrte Fesselung|Die wertvollere Figur steht vorne und muss weichen, die dahinter geht verloren.|Typisch im Endspiel mit Turm oder Läufer.|Spieß (Schach)
+Abzugsangriff|Zwei Drohungen|Eine Figur zieht weg und gibt den Weg für eine andere frei.|Am stärksten als Abzugsschach: Die ziehende Figur darf fast alles schlagen.|Abzugsangriff
+Ablenkung und Hinlenkung|Opfer mit Plan|Du zwingst eine Figur vom wichtigen Feld weg oder auf ein schlechtes Feld.|Vor jedem Opfer: alle Schachs, Schläge und Drohungen durchrechnen.|Ablenkung (Schach)
+Grundreihenmatt|Klassiker|Ein Turm oder eine Dame setzt auf der letzten Reihe matt, weil die eigenen Bauern den König einsperren.|Gegenmittel ist ein Luftloch: einen Bauern vor dem König rechtzeitig ziehen.|Grundreihe
+Zwischenzug|Deutsches Fachwort weltweit|Statt sofort zurückzuschlagen, kommt erst eine stärkere Drohung.|Auch im Englischen heißt er Zwischenzug.|Zwischenzug
+Opposition|Endspiel|Die Könige stehen sich mit einem Feld Abstand gegenüber. Wer nicht am Zug ist, hat den Vorteil.|Entscheidet fast jedes Bauernendspiel.|Opposition (Schach)
+#Dame und Mühle
+Dame: Mitte halten|Grundregel|Steine in der Mitte haben mehr Züge als Steine am Rand.|Am Rand sind sie dafür sicher. Gute Spieler wechseln bewusst.|Dame (Spiel)
+Dame: Grundreihe bewachen|Verteidigung|Lass hinten Steine stehen, damit der Gegner keine Dame bekommt.|Meist reichen zwei gut verteilte Steine.|Dame (Spiel)
+Dame: Opfer|Schlagzwang nutzen|Weil Schlagen Pflicht ist, kannst du den Gegner auf ein schlechtes Feld locken.|Klassisch: einen Stein geben, zwei oder drei zurückholen.|Dame (Spiel)
+Mühle: Zwickmühle|Stärkster Trick|Ein Stein pendelt zwischen zwei Mühlen, jeder Zug schließt eine.|Baue am Anfang Kreuzungen statt früher Mühlen.|Mühle (Spiel)
+#Monopoly
+Orange zuerst|Beste Gruppe|Die orangen Straßen liegen sechs, acht und neun Felder nach dem Gefängnis. Dort landen alle ständig.|Sieben ist die häufigste Summe zweier Würfel, deshalb lohnt die Zone nach dem Gefängnis.|Monopoly
+Drei Häuser|Bester Sprung|Beim dritten Haus steigt die Miete am stärksten. Lieber drei Häuser überall als ein Hotel.|Es gibt nur 32 Häuser. Wer sie hortet, blockiert andere.|Monopoly
+Gefängnis|Früh raus, spät drin|Am Anfang sofort raus und kaufen. Später ist das Gefängnis ein sicherer Ort.|Mieten kassierst du auch hinter Gittern.|Monopoly
+Bahnhöfe ja, Werke nein|Kaufen|Vier Bahnhöfe bringen stetig Geld. Elektrizitäts- und Wasserwerk lohnen selten.|Kein Geld auf Frei Parken: Die beliebte Hausregel macht das Spiel nur länger.|Monopoly
+#Catan
+Startplatz|Zahlen und Vielfalt|Such dir Kreuzungen mit 6 und 8 und möglichst verschiedenen Rohstoffen.|Zähle die Punkte unter den Zahlen: Mehr Punkte heißt häufiger gewürfelt.|Catan
+Holz und Lehm|Früher Ausbau|Wer beides früh hat, baut Straßen und Siedlungen und sperrt andere aus.|Gegenentwurf ist Erz und Getreide für Städte und Entwicklungskarten.|Catan
+Hafen|Tauschkurs|Ein Hafen passend zu deinem stärksten Rohstoff macht dich unabhängig vom Handeln.|Der 2:1-Hafen lohnt erst, wenn du von einer Sorte wirklich viel bekommst.|Catan
+Räuber und Ritter|Größte Macht|Drei Ritter bringen zwei Punkte und halten deine Felder frei.|Setz den Räuber auf den Führenden, nicht auf den Nachbarn, der dich ärgert.|Catan
+Seefahrer|Erweiterung|Schiffe, Inseln und Goldfelder. Wer früh übersetzt, bekommt oft Sonderpunkte.|Schiffe kosten Holz und Wolle, dadurch wird Wolle plötzlich wertvoll.|Catan
+Städte und Ritter|Erweiterung für Fortgeschrittene|Barbaren greifen an, Städte liefern Handelswaren, es gibt drei Ausbauwege.|Aktive Ritter sind keine Kür: Wer beim Angriff am wenigsten beiträgt, verliert eine Stadt.|Catan
+Händler und Barbaren|Szenarien|Eine Sammlung kleiner Varianten, auch gut zu zweit.|Der Fischfang macht Randfelder lohnend.|Catan
+Entdecker und Piraten|Erweiterung|Man deckt das Brett erst beim Fahren auf und erfüllt Aufträge.|Es gibt keine Städte, sondern Hafensiedlungen und Laderaum.|Catan
+#Weitere Brettspiele
+Risiko|Kleine Kontinente|Fang mit Australien oder Südamerika an, sie haben wenige Eingänge.|Mit vielen Armeen ist Angreifen im Vorteil, weil drei Würfel gegen zwei stehen.|Risiko (Spiel)
+Carcassonne|Bauern nicht vergessen|Wiesen zählen erst am Ende, entscheiden aber oft das Spiel.|Halte immer einen Gefolgsmann zurück.|Carcassonne (Spiel)
+Vier gewinnt|Gelöst|Wer anfängt und in die Mitte setzt, gewinnt bei perfektem Spiel immer.|1988 rechnerisch bewiesen.|Vier gewinnt
+Schere, Stein, Papier|Psychologie|Viele wiederholen, was gewonnen hat, und wechseln nach einer Niederlage.|Perfekt wäre reiner Zufall. Gewinnen kann nur, wer Muster beim anderen findet.|Schere, Stein, Papier

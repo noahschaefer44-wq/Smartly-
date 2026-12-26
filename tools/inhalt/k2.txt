@@ -1,0 +1,237 @@
+@firmen|geld|100 Unternehmen|geld
+#Technik und Internet
+Apple|1976, Cupertino|iPhone, Mac und Dienste. Gegründet von Steve Jobs, Steve Wozniak und Ronald Wayne.|Wayne verkaufte seine zehn Prozent nach zwölf Tagen für 800 Dollar.|Apple
+Microsoft|1975, Redmond|Windows, Office und Cloud. Gegründet von Bill Gates und Paul Allen.|Der Durchbruch war, das Betriebssystem an IBM nur zu lizenzieren und die Rechte zu behalten.|Microsoft
+Alphabet|1998, Mountain View|Die Mutter von Google und YouTube, verdient vor allem mit Werbung.|Der Suchtrick PageRank zählt Links wie Empfehlungen.|Alphabet Inc.
+Amazon|1994, Seattle|Vom Online-Buchladen zum größten Händler im Netz.|Den größten Teil des Gewinns liefert lange schon die Cloud-Sparte AWS.|Amazon
+Meta|2004, Menlo Park|Facebook, Instagram und WhatsApp.|Instagram kostete 2012 eine Milliarde Dollar und hatte 13 Mitarbeiter.|Meta Platforms
+Nvidia|1993, Santa Clara|Grafikchips, heute die Grundlage der meisten KI-Rechenzentren.|Der wahre Burggraben ist die Software CUDA.|Nvidia
+Tesla|2003, Austin|Elektroautos und Stromspeicher.|Verkauft direkt statt über Händler.|Tesla, Inc.
+Netflix|1997, Los Gatos|Erst DVD-Versand, dann Streaming.|Blockbuster lehnte 2000 den Kauf für 50 Millionen Dollar ab.|Netflix
+Intel|1968, Santa Clara|Prozessoren für PC und Server.|Mitgründer Gordon Moore sagte voraus, dass sich die Zahl der Transistoren regelmäßig verdoppelt.|Intel
+AMD|1969, Santa Clara|Der ewige Rivale von Intel.|Lässt seine Chips seit 2009 fremd fertigen.|AMD
+TSMC|1987, Hsinchu, Taiwan|Fertigt Chips für fast alle anderen.|Weil so viel davon abhängt, nennt man die Firma Taiwans Silizium-Schild.|TSMC
+ASML|1984, Veldhoven, Niederlande|Baut als einzige Firma die Maschinen für die feinsten Chips.|Das Licht entsteht, indem ein Laser winzige Zinntropfen trifft.|ASML
+Samsung|1938, Suwon, Südkorea|Handys, Speicherchips, Bildschirme.|Begann als Handel mit Trockenfisch und Nudeln.|Samsung
+Sony|1946, Tokio|PlayStation, Kameras, Musik und Film.|Das erste Produkt war ein Reiskocher, der nicht richtig funktionierte.|Sony
+Nintendo|1889, Kyoto|Mario, Zelda und Pokémon-Spiele.|Machte zuerst Spielkarten.|Nintendo
+IBM|1911, Armonk|Prägte Großrechner und Büro-Computer.|Heute vor allem Dienste und Software, nicht mehr PCs.|IBM
+Oracle|1977, Austin|Datenbanken für Unternehmen.|Der erste Kunde soll die CIA gewesen sein.|Oracle
+Adobe|1982, San José|Photoshop, PDF und Illustrator.|Der Name kommt von einem Bach hinter dem Haus des Gründers.|Adobe Inc.
+SAP|1972, Walldorf|Software, mit der Konzerne Einkauf, Lager und Buchhaltung steuern.|Gegründet von fünf früheren IBM-Leuten.|SAP
+Spotify|2006, Stockholm|Musikstreaming mit Gratis- und Bezahlmodell.|Rund zwei Drittel der Einnahmen gehen an Rechteinhaber.|Spotify
+OpenAI|2015, San Francisco|Entwickelt ChatGPT.|Startete als gemeinnützige Organisation.|OpenAI
+Anthropic|2021, San Francisco|Entwickelt den KI-Assistenten Claude, der auch beim Bau dieser App geholfen hat.|Gegründet von früheren OpenAI-Leuten um Dario und Daniela Amodei.|Anthropic
+ByteDance|2012, Peking|Die Firma hinter TikTok.|In China heißt die App Douyin und ist getrennt.|ByteDance
+Tencent|1998, Shenzhen|WeChat und Beteiligungen an sehr vielen Spielefirmen.|WeChat ist Chat, Geldbörse und Ausweis in einem.|Tencent
+Alibaba|1999, Hangzhou|Chinas Riese im Onlinehandel.|Gründer Jack Ma war Englischlehrer.|Alibaba Group
+Huawei|1987, Shenzhen|Netztechnik und Handys.|Seit 2019 durch US-Verbote von wichtigen Chips abgeschnitten.|Huawei
+Uber|2009, San Francisco|Fahrten und Essenslieferung per App.|Besitzt fast keine eigenen Autos.|Uber
+Airbnb|2008, San Francisco|Vermittelt private Unterkünfte.|Begann mit drei Luftmatratzen in einer Wohnung.|Airbnb
+#Autos und Maschinen
+Volkswagen|1937, Wolfsburg|Zum Konzern gehören Audi, Porsche, Škoda, Seat, Lamborghini, Bentley und mehr.|Das Land Niedersachsen hält rund 20 Prozent der Stimmen.|Volkswagen AG
+Mercedes-Benz Group|1926, Stuttgart|Autos und Transporter mit Stern.|Lkw sind seit 2021 als Daimler Truck eine eigene Firma.|Mercedes-Benz Group
+BMW Group|1916, München|BMW, Mini, Rolls-Royce und Motorräder.|Fast die Hälfte gehört der Familie Quandt.|BMW
+Toyota|1937, Toyota-Stadt|Seit Jahren einer der größten Autobauer der Welt.|Die Firma kommt vom Webstuhlbau und erfand die schlanke Produktion.|Toyota
+Ford|1903, Dearborn|Machte das Auto zur Massenware.|Die Gründerfamilie hat durch Sonderaktien bis heute viel Einfluss.|Ford
+Stellantis|2021, Hoofddorp|Opel, Peugeot, Fiat, Jeep und weitere Marken.|Entstand aus der Fusion von PSA und Fiat Chrysler.|Stellantis
+BYD|1995, Shenzhen|Chinesischer Riese bei Elektroautos und Batterien.|Begann mit Akkus für Handys.|BYD
+Bosch|1886, Gerlingen|Größter Autozulieferer der Welt, dazu Werkzeug und Hausgeräte.|Gehört fast ganz einer gemeinnützigen Stiftung.|Robert Bosch GmbH
+Siemens|1847, München|Automatisierung, Züge und Gebäudetechnik.|Begann mit dem Zeigertelegrafen in einem Berliner Hinterhof.|Siemens
+ZF|1915, Friedrichshafen|Getriebe und Fahrwerke.|Entstand, um Zahnräder für Zeppeline zu bauen.|ZF Friedrichshafen
+MAN|1758, München|Lkw, Busse und große Motoren.|In Augsburg half die Firma Rudolf Diesel beim ersten Motor.|MAN
+KUKA|1898, Augsburg|Orangefarbene Industrieroboter.|Der Name steht für Keller und Knappich Augsburg. Seit 2016 gehört KUKA zum chinesischen Konzern Midea.|KUKA
+Airbus|1970, Toulouse|Flugzeuge, gebaut in mehreren Ländern Europas.|Große Teile fliegen mit einem eigenen Frachter namens Beluga durch Europa.|Airbus
+Boeing|1916, Arlington|Der große US-Gegner von Airbus.|Zwei Abstürze der 737 MAX lösten 2019 eine tiefe Krise aus.|Boeing
+Rheinmetall|1889, Düsseldorf|Panzertechnik, Munition und Flugabwehr.|Seit 2022 stark gewachsen, seit 2023 im DAX.|Rheinmetall
+Lockheed Martin|1995, Bethesda|Größter Rüstungskonzern der Welt, unter anderem F-35.|Die geheime Entwicklungsabteilung heißt Skunk Works.|Lockheed Martin
+SpaceX|2002, Texas|Raketen, die wieder landen, und das Satelliteninternet Starlink.|Die ersten drei Starts scheiterten, der vierte rettete die Firma.|SpaceX
+Trumpf|1923, Ditzingen|Laser und Werkzeugmaschinen, liefert den Laser für ASML.|Familienbetrieb und typischer deutscher Weltmarktführer.|Trumpf (Unternehmen)
+#Handel und Marken
+Walmart|1962, Bentonville|Größter Händler und größter privater Arbeitgeber der Welt.|In Deutschland gab Walmart 2006 auf.|Walmart
+Costco|1983, Issaquah|Großmarkt mit Mitgliedskarte.|Der Gewinn kommt vor allem aus den Mitgliedsbeiträgen. Der Hotdog kostet seit den 1980ern 1,50 Dollar.|Costco
+Aldi|1913, Essen und Mülheim|Discounter, geteilt in Nord und Süd.|In den USA gehört Trader Joe’s zu Aldi Nord.|Aldi
+Schwarz-Gruppe|1930, Neckarsulm|Lidl und Kaufland, größter Händler Europas.|Den Namen Lidl kaufte Dieter Schwarz einem Lehrer für 1.000 Mark ab.|Schwarz-Gruppe
+Ikea|1943, Delft|Möbel zum Selberaufbauen.|Der Name steht für Ingvar Kamprad, den Hof Elmtaryd und das Dorf Agunnaryd.|Ikea
+Otto|1949, Hamburg|Vom Versandkatalog zum Onlinehändler.|Der erste Katalog hatte 14 Seiten und handgeklebte Fotos.|Otto Group
+Zalando|2008, Berlin|Mode im Netz.|Begann mit Flipflops.|Zalando
+Inditex|1985, Arteixo, Spanien|Zara und weitere Modeketten.|Neue Entwürfe kommen in wenigen Wochen in die Läden.|Inditex
+H&M|1947, Stockholm|Günstige Mode weltweit.|H stand für Hennes, schwedisch: ihres. Erst mit dem Kauf von Mauritz kam Herrenmode.|H&M
+Nike|1964, Beaverton|Größte Sportmarke der Welt.|Das Logo kostete 35 Dollar, gezeichnet von einer Studentin.|Nike
+Adidas|1949, Herzogenaurach|Sportmarke mit drei Streifen.|Die Streifen kaufte Adi Dassler 1951 einer finnischen Firma ab.|Adidas
+Puma|1948, Herzogenaurach|Gegründet vom Bruder Rudolf Dassler.|Pelé band sich 1970 vor laufenden Kameras die Puma-Schuhe zu.|Puma SE
+LVMH|1987, Paris|Louis Vuitton, Dior, Moët, Hennessy und rund 70 weitere Marken.|Die Marken sollen bewusst wie eigene kleine Häuser wirken.|LVMH
+Hermès|1837, Paris|Luxustaschen und Seidentücher.|Eine Birkin-Tasche kann man meist nicht einfach kaufen, man bekommt sie angeboten.|Hermès (Unternehmen)
+Rolex|1905, Genf|Die bekannteste Luxusuhr.|Gehört einer Stiftung und veröffentlicht keine Zahlen.|Rolex
+Lego|1932, Billund, Dänemark|Steine, die seit 1958 zusammenpassen.|2003 stand die Firma kurz vor der Pleite.|Lego
+Disney|1923, Burbank|Filme, Parks und Marken wie Marvel, Pixar und Star Wars.|Die Parks bringen einen großen Teil des Gewinns.|The Walt Disney Company
+#Essen und Trinken
+Coca-Cola|1892, Atlanta|Das bekannteste Getränk der Welt.|Die Firma verkauft vor allem Sirup, abfüllen tun andere.|The Coca-Cola Company
+PepsiCo|1965, Purchase|Pepsi, Lay’s, Doritos und mehr.|1989 bekam Pepsi von der Sowjetunion alte Kriegsschiffe als Bezahlung.|PepsiCo
+Nestlé|1866, Vevey, Schweiz|Größter Lebensmittelkonzern der Welt.|Steht immer wieder wegen Babynahrung und Wasserrechten in der Kritik.|Nestlé
+Unilever|1929, London|Dove, Knorr und viele weitere Alltagsmarken.|Entstand aus Margarine und Seife, beides braucht Pflanzenfett.|Unilever
+McDonald’s|1940, Chicago|Schnellrestaurants in über 100 Ländern.|Das Geschäft sind auch Immobilien: Viele Betreiber zahlen Miete an den Konzern.|McDonald’s
+Starbucks|1971, Seattle|Kaffeehauskette.|Benannt nach dem Steuermann aus Moby Dick.|Starbucks
+Red Bull|1984, Fuschl am See|Energydrinks und riesiges Marketing.|Vorbild war ein thailändischer Muntermacher für Arbeiter.|Red Bull
+Ferrero|1946, Alba, Italien|Nutella, Kinder, Rocher.|Nutella entstand, weil Kakao nach dem Krieg knapp und Haselnüsse billig waren.|Ferrero
+Haribo|1920, Bonn|Goldbären.|Hans Riegel Bonn, daraus wurde der Name.|Haribo
+Dr. Oetker|1891, Bielefeld|Backpulver, Pudding, Pizza.|August Oetker verkaufte Backpulver in Tütchen für genau ein Pfund Mehl.|Dr. Oetker
+AB InBev|2008, Löwen, Belgien|Größter Bierbrauer der Welt, auch Beck’s.|Braut etwa jedes vierte Bier weltweit.|Anheuser-Busch InBev
+#Geld und Versicherung
+JPMorgan Chase|1799, New York|Größte Bank der USA.|J. P. Morgan rettete 1907 fast allein das US-Finanzsystem.|JPMorgan Chase
+Goldman Sachs|1869, New York|Investmentbank, berät und handelt für Konzerne und Staaten.|Viele frühere Mitarbeiter wurden Minister oder Notenbanker.|Goldman Sachs
+Berkshire Hathaway|1839, Omaha|Beteiligungskonzern, groß gemacht von Warren Buffett.|Die A-Aktie wurde nie geteilt und kostet mehr als viele Häuser.|Berkshire Hathaway
+BlackRock|1988, New York|Größter Vermögensverwalter der Welt, bekannt für iShares-ETFs.|Das Geld gehört den Anlegern, die Stimmrechte übt meist BlackRock aus.|BlackRock
+Vanguard|1975, Malvern|Machte billige Indexfonds groß.|Die Firma gehört ihren eigenen Fonds, also indirekt den Anlegern.|Vanguard Group
+Visa|1958, San Francisco|Zahlungsnetz, keine Bank.|Verdient an jeder Buchung einen winzigen Anteil.|Visa Inc.
+PayPal|1998, San José|Bezahlen im Netz.|Aus dem Gründerteam kamen YouTube, LinkedIn und Tesla-Geldgeber. Man nennt sie PayPal-Mafia.|PayPal
+Allianz|1890, München|Einer der größten Versicherer der Welt.|Versicherte 1906 Schäden beim Erdbeben von San Francisco.|Allianz SE
+Munich Re|1880, München|Versichert die Versicherungen.|Sammelt seit Jahrzehnten Daten zu Naturkatastrophen.|Münchener Rück
+Deutsche Bank|1870, Frankfurt|Größte Bank Deutschlands.|Finanzierte früh die Bagdadbahn.|Deutsche Bank
+Sparkassen|1778, überall|Rund 350 öffentliche Banken mit demselben roten S.|Jede gehört ihrer Stadt oder ihrem Kreis.|Sparkasse
+#Chemie, Medizin, Energie
+BASF|1865, Ludwigshafen|Größter Chemiekonzern der Welt.|Am Stammsitz fließt der Abfall einer Anlage als Rohstoff in die nächste. Das heißt Verbund.|BASF
+Bayer|1863, Leverkusen|Medikamente und Pflanzenschutz, bekannt durch Aspirin.|Der Kauf von Monsanto 2018 brachte Tausende Klagen.|Bayer AG
+Merck|1668, Darmstadt|Älteste noch bestehende Pharmafirma der Welt.|Die US-Firma Merck wurde im Ersten Weltkrieg abgespalten.|Merck KGaA
+BioNTech|2008, Mainz|Entwickelte einen der ersten mRNA-Impfstoffe gegen Corona.|Die Adresse passt: An der Goldgrube 12.|Biontech
+Pfizer|1849, New York|Pharmakonzern, gegründet von zwei Schwaben.|Viagra war eigentlich als Herzmittel gedacht.|Pfizer
+Novo Nordisk|1923, Bagsværd, Dänemark|Insulin und die Abnehmspritze Wegovy.|War zeitweise mehr wert als die gesamte jährliche Wirtschaftsleistung Dänemarks.|Novo Nordisk
+Roche|1896, Basel|Medikamente gegen Krebs und Diagnostik.|Machte früher ein Vermögen mit Valium.|Roche
+Fielmann|1972, Hamburg|Brillenkette.|Machte Kassenbrillen schick und den Nulltarif bekannt.|Fielmann
+Saudi Aramco|1933, Dhahran|Der größte Ölkonzern der Welt, gehört fast ganz dem Staat.|Der Gewinn übertrifft in guten Jahren den der größten Tech-Firmen.|Saudi Aramco
+ExxonMobil|1999, Texas|Nachfolger von Rockefellers Standard Oil.|Eigene Forscher sagten die Erderwärmung schon um 1980 recht genau voraus.|ExxonMobil
+Shell|1907, London|Öl, Gas und Tankstellen.|Der Name kommt vom Handel mit Muscheln.|Shell plc
+RWE|1898, Essen|Stromerzeuger, früher Kohle, heute auch viel Wind.|Beim Hambacher Forst wurde die Firma zum Symbol des Kohlestreits.|RWE
+#Dienste und Verkehr
+Deutsche Bahn|1994, Berlin|Entstand aus Bundesbahn und Reichsbahn.|Eine Aktiengesellschaft, die zu 100 Prozent dem Bund gehört.|Deutsche Bahn
+DHL Group|1969, Bonn|Post und Pakete weltweit.|DHL sind die Anfangsbuchstaben der drei Gründer: Dalsey, Hillblom, Lynn.|DHL Group
+Lufthansa|1953, Köln|Größte deutsche Fluggesellschaft.|Der Kranich im Logo stammt schon von 1918.|Lufthansa
+Deutsche Telekom|1995, Bonn|Telefon und Internet.|Der größte Teil des Geldes kommt inzwischen aus den USA.|Deutsche Telekom
+Vonovia|2001, Bochum|Größter Vermieter Deutschlands.|Entstand unter anderem aus alten Eisenbahnerwohnungen.|Vonovia
+@filme|kunst|Filme|kunst
+#Klassiker
+Casablanca|1942, USA|Ein Barbesitzer in Marokko trifft seine große Liebe wieder.|Spiels noch einmal, Sam, sagt im Film niemand.|Casablanca (Film)
+Citizen Kane|1941, USA|Reporter suchen die Bedeutung des letzten Wortes eines Medienzaren.|Die Tiefenschärfe war damals revolutionär: Vorne und hinten ist alles scharf.|Citizen Kane
+Die zwölf Geschworenen|1957, USA|Ein einziger Geschworener zweifelt an der Schuld.|Die Brennweiten werden immer länger, der Raum wirkt dadurch immer enger.|Die zwölf Geschworenen (1957)
+M|1931, Deutschland|Polizei und Unterwelt jagen gleichzeitig einen Kindermörder.|Ein gepfiffenes Lied verrät den Täter, einer der ersten Leitmotiveinsätze im Tonfilm.|M (1931)
+Die sieben Samurai|1954, Japan|Arme Bauern heuern Krieger an.|Wurde als Western Die glorreichen Sieben neu verfilmt.|Die sieben Samurai
+2001: Odyssee im Weltraum|1968, Großbritannien und USA|Ein Bordcomputer wird zur Gefahr.|Zwischen Knochen und Raumschiff liegt der wohl größte Zeitsprung der Filmgeschichte.|2001: Odyssee im Weltraum
+Zwei glorreiche Halunken|1966, Italien|Drei Männer suchen einen Goldschatz im Bürgerkrieg.|Gedreht in Spanien, Musik von Ennio Morricone.|Zwei glorreiche Halunken
+Das Boot|1981, Deutschland|Die Enge und Angst in einem deutschen U-Boot.|Die Schauspieler blieben monatelang ohne Sonne, um blass auszusehen.|Das Boot (Film)
+#Große Kinofilme
+Pulp Fiction|1994, USA|Mehrere Gangstergeschichten greifen ineinander, nicht in der richtigen Reihenfolge.|Was im Koffer ist, wird nie verraten.|Pulp Fiction
+Fight Club|1999, USA|Ein müder Angestellter gründet einen geheimen Club.|Fiel im Kino durch und wurde erst auf DVD zum Kult.|Fight Club (Film)
+Matrix|1999, USA|Die Welt ist nicht, was sie scheint.|Der grüne Code sind gespiegelte Zeichen aus einem Sushi-Kochbuch.|Matrix (Film)
+Inception|2010, USA und Großbritannien|Diebe steigen in Träume ein.|Der drehende Flur war echt gebaut.|Inception
+Interstellar|2014, USA und Großbritannien|Eine Reise durch ein Wurmloch, um die Menschheit zu retten.|Für das Schwarze Loch rechnete der Physiker Kip Thorne mit.|Interstellar
+The Dark Knight|2008, USA|Batman gegen den Joker.|Heath Ledger bekam den Oscar nach seinem Tod.|The Dark Knight
+Schindlers Liste|1993, USA|Ein Unternehmer rettet jüdische Zwangsarbeiter.|Spielberg nahm dafür kein Honorar.|Schindlers Liste
+Die Verurteilten|1994, USA|Ein Unschuldiger im Gefängnis gibt nicht auf.|An der Kasse schwach, seit Jahren an der Spitze der IMDb-Liste.|Die Verurteilten
+Goodfellas|1990, USA|Aufstieg und Fall eines echten Gangsters.|Die lange Kamerafahrt durch die Küche des Copacabana ist legendär.|GoodFellas – Drei Jahrzehnte in der Mafia
+Das Schweigen der Lämmer|1991, USA|Eine FBI-Schülerin sucht Hilfe bei einem Kannibalen.|Anthony Hopkins ist nur rund 16 Minuten zu sehen und gewann den Oscar.|Das Schweigen der Lämmer (Film)
+Sieben|1995, USA|Zwei Ermittler jagen einen Mörder, der nach den Todsünden vorgeht.|Das Studio wollte das Ende ändern, Brad Pitt weigerte sich.|Sieben (1995)
+Gladiator|2000, USA und Großbritannien|Ein General wird Sklave und kämpft in Rom.|Historisch frei erfunden, aber Commodus trat wirklich in der Arena auf.|Gladiator (2000)
+The Wolf of Wall Street|2013, USA|Aktienbetrug, Partys und der Absturz.|Beruht auf den Erinnerungen des echten Jordan Belfort.|The Wolf of Wall Street
+Oppenheimer|2023, USA und Großbritannien|Der Vater der Atombombe und sein Gewissen.|Die Explosion entstand ohne Computerbilder.|Oppenheimer (2023)
+Dune|2021, USA|Ein junger Adliger auf dem Wüstenplaneten.|Das Buch von 1965 galt lange als unverfilmbar.|Dune (2021)
+#Weniger bekannt
+Coherence|2013, USA|Ein Abendessen, ein Komet und plötzlich stimmt nichts mehr.|An fünf Abenden gedreht, die Schauspieler kannten die Handlung nicht.|Coherence (Film)
+Primer|2004, USA|Zwei Ingenieure bauen aus Versehen eine Zeitmaschine.|Kostete etwa 7.000 Dollar und erklärt nichts.|Primer (Film)
+Triangle|2009, Großbritannien und Australien|Freunde betreten ein leeres Schiff.|Achte auf den Namen des Schiffes.|Triangle – Die Angst kommt in Wellen
+The Man from Earth|2007, USA|Ein Professor behauptet, 14.000 Jahre alt zu sein.|Spielt fast ganz in einem Zimmer.|The Man from Earth
+Nightcrawler|2014, USA|Ein Mann filmt nachts Unfälle für das Fernsehen und kennt keine Grenzen.|Jake Gyllenhaal nahm dafür stark ab.|Nightcrawler – Jede Nacht hat ihren Preis
+Prisoners|2013, USA|Ein Vater sucht seine Tochter mit allen Mitteln.|Vom späteren Dune-Regisseur Denis Villeneuve.|Prisoners (2013)
+Enemy|2013, Kanada|Ein Lehrer entdeckt seinen Doppelgänger.|Das letzte Bild diskutieren Fans bis heute.|Enemy (2013)
+Oldboy|2003, Südkorea|15 Jahre eingesperrt, ohne zu wissen warum.|Der Kampf im Flur ist eine einzige Einstellung.|Oldboy (2003)
+Memories of Murder|2003, Südkorea|Zwei Polizisten jagen einen Serienmörder.|Der echte Täter wurde erst 2019 gefunden.|Memories of Murder
+Parasite|2019, Südkorea|Eine arme Familie schleicht sich bei einer reichen ein.|Erster nicht englischsprachiger Film mit dem Hauptoscar.|Parasite (2019)
+Burning|2018, Südkorea|Eine Frau verschwindet, ein Verdacht bleibt.|Nach einer Kurzgeschichte von Haruki Murakami.|Burning (2018)
+City of God|2002, Brasilien|Kindheit zwischen Drogenbanden in Rio.|Viele Darsteller kamen selbst aus den Favelas.|City of God
+Das Leben der Anderen|2006, Deutschland|Ein Stasi-Offizier hört ein Künstlerpaar ab.|Oscar als bester fremdsprachiger Film.|Das Leben der Anderen
+Lola rennt|1998, Deutschland|20 Minuten, um 100.000 Mark zu besorgen, dreimal erzählt.|Machte Regisseur Tom Tykwer weltweit bekannt.|Lola rennt
+Victoria|2015, Deutschland|Eine Nacht in Berlin läuft aus dem Ruder.|140 Minuten ohne einen einzigen Schnitt.|Victoria (2015)
+Who Am I|2014, Deutschland|Junge Hacker spielen mit den Falschen.|Ein deutscher Thriller mit doppeltem Boden.|Who Am I – Kein System ist sicher
+Der Untergang|2004, Deutschland|Die letzten Tage im Führerbunker.|Die Wutrede wurde zum Meme mit tausend falschen Untertiteln.|Der Untergang
+Die Jagd|2012, Dänemark|Ein Erzieher wird zu Unrecht beschuldigt.|Mads Mikkelsen gewann dafür in Cannes.|Die Jagd (2012)
+Der Rausch|2020, Dänemark|Vier Lehrer testen, ob ein leichter Pegel das Leben verbessert.|Die Tochter des Regisseurs starb kurz nach Drehbeginn, der Film ist ihr gewidmet.|Der Rausch (2020)
+Der unsichtbare Gast|2016, Spanien|Ein Geschäftsmann, ein verschlossenes Zimmer, eine Leiche.|Wurde in mehreren Ländern neu verfilmt.|Der unsichtbare Gast
+Wild Tales|2014, Argentinien|Sechs Geschichten über Menschen, die ausrasten.|Schwarzer Humor von der ersten Minute an.|Wild Tales – Jeder dreht mal durch!
+In den Gängen|2018, Deutschland|Liebe zwischen Gabelstapler und Getränkemarkt.|Ein leiser Film über Arbeit und Einsamkeit.|In den Gängen
+Moon|2009, Großbritannien|Ein Mann arbeitet allein auf dem Mond.|Regie führte der Sohn von David Bowie.|Moon (Film)
+Ex Machina|2014, Großbritannien|Ein Programmierer testet eine Roboterfrau.|Oscar für die besten Effekte trotz kleinem Budget.|Ex Machina (Film)
+Upgrade|2018, Australien|Ein Gelähmter bekommt einen Chip, der seinen Körper steuert.|Die Kamera ist bei Kämpfen fest an den Darsteller gekoppelt.|Upgrade (Film)
+Whiplash|2014, USA|Ein Schlagzeuger und sein brutaler Lehrer.|In 19 Tagen gedreht.|Whiplash (Film)
+The Big Short|2015, USA|Ein paar Außenseiter wetten gegen den Häusermarkt.|Erklärt Finanzprodukte mit Promis in der Badewanne.|The Big Short (Film)
+Margin Call|2011, USA|36 Stunden in einer Bank vor dem Crash.|Erinnert stark an Lehman Brothers.|Der große Crash – Margin Call
+Perfect Blue|1997, Japan|Ein Popstar verliert den Halt zwischen Rolle und Wirklichkeit.|Zeichentrick für Erwachsene, oft als Vorbild für Black Swan genannt.|Perfect Blue
+Chihiros Reise ins Zauberland|2001, Japan|Ein Mädchen landet im Badehaus der Geister.|Oscar als bester Animationsfilm.|Chihiros Reise ins Zauberland
+Akira|1988, Japan|Motorradbanden und übersinnliche Kräfte in Neo-Tokio.|Gezeichnet mit über 160.000 Einzelbildern.|Akira (Film)
+Stalker|1979, Sowjetunion|Drei Männer gehen durch eine verbotene Zone.|Langsam, rätselhaft und Vorbild für eine ganze Spielereihe.|Stalker (Film)
+Komm und sieh|1985, Sowjetunion|Der Krieg durch die Augen eines Jungen.|Gilt als einer der härtesten Antikriegsfilme.|Komm und sieh
+#Noch mehr Filme
+Ziemlich beste Freunde|2011, Frankreich|Ein Gelähmter und sein Pfleger aus der Vorstadt.|Beruht auf einer wahren Freundschaft.|Ziemlich beste Freunde
+Die fabelhafte Welt der Amélie|2001, Frankreich|Eine schüchterne Kellnerin macht heimlich andere glücklich.|Paris wurde digital aufgeräumt und eingefärbt.|Die fabelhafte Welt der Amélie
+Hass|1995, Frankreich|24 Stunden mit drei Freunden in der Banlieue.|In Schwarz-Weiß gedreht, der Premierminister ließ sein Kabinett den Film ansehen.|Hass (1995)
+Léon – Der Profi|1994, Frankreich|Ein Auftragsmörder nimmt ein Mädchen auf.|Das Verhältnis der beiden wird heute kritischer gesehen.|Léon – Der Profi
+Das Leben ist schön|1997, Italien|Ein Vater erklärt seinem Sohn das KZ als Spiel.|Roberto Benigni kletterte bei den Oscars über die Sitze.|Das Leben ist schön (1997)
+Pans Labyrinth|2006, Spanien und Mexiko|Ein Mädchen flieht aus dem Faschismus in eine dunkle Märchenwelt.|Guillermo del Toro verzichtete auf sein Honorar.|Pans Labyrinth
+Toni Erdmann|2016, Deutschland|Ein Vater nervt seine Tochter mit falschen Zähnen.|Kritiker in Cannes liebten ihn, einen Preis gab es nicht.|Toni Erdmann
+Good Bye, Lenin!|2003, Deutschland|Die Mutter darf nicht erfahren, dass es die DDR nicht mehr gibt.|Danach waren Spreewaldgurken plötzlich Kult.|Good Bye, Lenin!
+Im Westen nichts Neues|2022, Deutschland|Ein Schüler zieht begeistert in den Ersten Weltkrieg.|Vier Oscars.|Im Westen nichts Neues (2022)
+Fargo|1996, USA|Ein verpfuschter Plan im Schnee von Minnesota.|Behauptet am Anfang, wahr zu sein. Das stimmt nicht.|Fargo (Film)
+No Country for Old Men|2007, USA|Ein Mann findet Drogengeld und wird gejagt.|Fast ganz ohne Filmmusik.|No Country for Old Men (Film)
+The Big Lebowski|1998, USA|Der Dude will nur seinen Teppich zurück.|Fans gründeten eine eigene Religion, den Dudeismus.|The Big Lebowski
+There Will Be Blood|2007, USA|Ein Ölsucher verliert alles Menschliche.|Die ersten 14 Minuten kommen fast ohne Worte aus.|There Will Be Blood
+Taxi Driver|1976, USA|Ein schlafloser Taxifahrer dreht durch.|Redest du mit mir? war improvisiert.|Taxi Driver
+Shining|1980, Großbritannien und USA|Eine Familie allein im Winterhotel.|Eine Szene wurde weit über hundertmal wiederholt.|Shining (1980)
+Alien|1979, Großbritannien und USA|Ein Raumschiff hat einen Passagier zu viel.|Das Wesen entwarf der Schweizer H. R. Giger.|Alien – Das unheimliche Wesen aus einer fremden Welt
+Das Ding aus einer anderen Welt|1982, USA|In einer Antarktisstation kann jeder das Monster sein.|Damals verrissen, heute ein Meisterwerk des Horrors.|Das Ding aus einer anderen Welt (1982)
+Blade Runner|1982, USA|Ein Polizist jagt künstliche Menschen.|Es gibt sieben Fassungen.|Blade Runner
+Donnie Darko|2001, USA|Ein Jugendlicher, ein Hase und das Ende der Welt.|Kam kurz nach dem 11. September ins Kino und ging unter.|Donnie Darko
+Memento|2000, USA|Ein Mann ohne Kurzzeitgedächtnis sucht einen Mörder, rückwärts erzählt.|Farbszenen laufen rückwärts, schwarz-weiße vorwärts.|Memento (Film)
+Prestige|2006, USA und Großbritannien|Zwei Zauberer zerstören sich gegenseitig.|David Bowie spielt Nikola Tesla.|Prestige – Die Meister der Magie
+Zodiac|2007, USA|Die Jagd nach dem echten Zodiac-Killer.|Regisseur David Fincher recherchierte den Fall selbst.|Zodiac – Die Spur des Killers
+Gone Girl|2014, USA|Eine Frau verschwindet, der Ehemann wird verdächtigt.|Ab der Mitte ist alles anders.|Gone Girl – Das perfekte Opfer
+Vergiss mein nicht!|2004, USA|Ein Paar lässt die Erinnerung aneinander löschen.|Der englische Titel ist eine Gedichtzeile.|Vergiss mein nicht! (2004)
+Her|2013, USA|Ein Mann verliebt sich in sein Betriebssystem.|Spielt ungefähr in unserer Gegenwart.|Her (Film)
+Die Truman Show|1998, USA|Ein Mann merkt, dass sein Leben eine Fernsehsendung ist.|Kam vor Big Brother.|Die Truman Show
+Get Out|2017, USA|Ein Wochenende bei den Eltern der Freundin wird zum Albtraum.|Oscar für das Drehbuch.|Get Out (Film)
+Hereditary|2018, USA|Eine Familie erbt etwas Schreckliches.|Die Puppenhäuser spiegeln, dass jemand anderes die Fäden zieht.|Hereditary – Das Vermächtnis
+Der Leuchtturm|2019, USA|Zwei Leuchtturmwärter verlieren den Verstand.|Fast quadratisches Bild, gedreht mit alten Objektiven.|Der Leuchtturm (2019)
+Everything Everywhere All at Once|2022, USA|Eine Waschsalonbesitzerin rettet das Multiversum.|Die Effekte machte ein winziges Team.|Everything Everywhere All at Once
+Ip Man|2008, Hongkong|Der spätere Lehrer von Bruce Lee gegen die Besatzer.|Zeigt den Kampfstil Wing Chun.|Ip Man
+In the Mood for Love|2000, Hongkong|Zwei Nachbarn merken, dass ihre Ehepartner sie betrügen.|Gilt oft als einer der schönsten Filme überhaupt.|In the Mood for Love
+The Raid|2011, Indonesien|Ein Polizeitrupp kämpft sich durch ein Hochhaus.|Machte die Kampfkunst Pencak Silat bekannt.|The Raid
+RRR|2022, Indien|Zwei Freiheitskämpfer, völlig übertrieben und mitreißend.|Oscar für das Lied Naatu Naatu.|RRR (Film)
+Nader und Simin|2011, Iran|Eine Trennung und eine Lüge, bei der jeder recht hat.|Oscar und Goldener Bär.|Nader und Simin – Eine Trennung
+Die letzten Glühwürmchen|1988, Japan|Zwei Geschwister im Krieg.|Lief im Doppelprogramm mit dem fröhlichen Totoro.|Die letzten Glühwürmchen
+Your Name|2016, Japan|Zwei Jugendliche tauschen im Schlaf die Körper.|Die Orte gibt es wirklich, Fans reisen hin.|Your Name. – Gestern, heute und für immer
+@serien|kunst|Serien|kunst
+#Bekannt
+Breaking Bad|2008, USA|Ein Chemielehrer wird zum Drogenproduzenten.|Jede Farbe der Kleidung ist geplant.|Breaking Bad
+Die Sopranos|1999, USA|Ein Mafiaboss geht zur Therapie.|Das abrupte Ende spaltet Fans bis heute.|Die Sopranos
+The Wire|2002, USA|Baltimore aus Sicht von Polizei, Dealern, Hafen, Schule und Presse.|Der Autor war Polizeireporter.|The Wire
+Game of Thrones|2011, USA|Adelshäuser kämpfen um einen Thron.|Die Rote Hochzeit hat ein echtes Vorbild in Schottland.|Game of Thrones
+Better Call Saul|2015, USA|Wie aus einem kleinen Anwalt Saul Goodman wurde.|Über 50 Emmy-Nominierungen, kein einziger Sieg.|Better Call Saul
+Sherlock|2010, Großbritannien|Sherlock Holmes im heutigen London.|Jede Folge ist so lang wie ein Film.|Sherlock (Fernsehserie)
+Chernobyl|2019, USA und Großbritannien|Fünf Folgen über die Katastrophe von 1986.|Einige Figuren stehen für viele echte Wissenschaftler.|Chernobyl (Fernsehserie)
+Peaky Blinders|2013, Großbritannien|Eine Bande im Birmingham der 1920er.|Es gab sie wirklich, aber früher und kleiner.|Peaky Blinders – Gangs of Birmingham
+Black Mirror|2011, Großbritannien|Jede Folge ein neuer Albtraum über Technik.|Der Titel meint den schwarzen, ausgeschalteten Bildschirm.|Black Mirror
+Squid Game|2021, Südkorea|Verschuldete spielen Kinderspiele auf Leben und Tod.|Der Autor bekam zehn Jahre lang nur Absagen.|Squid Game
+#Weniger bekannt
+Dark|2017, Deutschland|Ein verschwundener Junge und ein Atomkraftwerk führen durch die Zeit.|Der Stammbaum ist so verworren, dass Netflix eine eigene Hilfsseite baute.|Dark (Fernsehserie)
+Mr. Robot|2015, USA|Ein Hacker will einen Konzern stürzen.|Die gezeigten Hacks sind ungewöhnlich realistisch.|Mr. Robot
+Severance|2022, USA|Angestellte trennen ihr Gedächtnis in Arbeit und Privatleben.|Regie führt oft Ben Stiller.|Severance (Fernsehserie)
+Utopia|2013, Großbritannien|Fans eines Comics geraten in eine echte Verschwörung.|Auffällig durch knallige Farben und Musik.|Utopia (britische Fernsehserie)
+Fleabag|2016, Großbritannien|Eine Londonerin redet ständig mit dem Publikum.|Entstand aus einem Ein-Personen-Theaterstück.|Fleabag
+Succession|2018, USA|Die Kinder eines Medienmoguls kämpfen um die Nachfolge.|Lose angelehnt an echte Medienfamilien.|Succession (Fernsehserie)
+Mindhunter|2017, USA|Zwei FBI-Leute befragen Serienmörder und erfinden das Profiling.|Beruht auf dem Buch von John Douglas.|Mindhunter (Fernsehserie)
+4 Blocks|2017, Deutschland|Ein Clan in Berlin-Neukölln.|Machte deutsche Gangsterserien international bekannt.|4 Blocks
+Der Tatortreiniger|2011, Deutschland|Schotty putzt, wo andere gestorben sind, und kommt ins Gespräch.|Der NDR versteckte die erste Staffel zuerst im Nachtprogramm.|Der Tatortreiniger
+Babylon Berlin|2017, Deutschland|Ein Kommissar im Berlin von 1929.|War beim Start die teuerste deutsche Serie.|Babylon Berlin
+Haus des Geldes|2017, Spanien|Der Überfall auf die Banknotendruckerei.|In Spanien schon abgesetzt, bevor Netflix sie weltberühmt machte.|Haus des Geldes
+Bojack Horseman|2014, USA|Ein abgehalfterter Serienstar mit Pferdekopf.|Beginnt albern und wird eine der ernstesten Serien über Depression.|BoJack Horseman
+Death Note|2006, Japan|Ein Schüler findet ein Heft, das tötet.|Reines Gedankenduell zwischen zwei Genies.|Death Note
+Monster|2004, Japan|Ein Arzt rettet ein Kind, das zum Mörder wird.|Spielt größtenteils in Deutschland.|Monster (Manga)
+Attack on Titan|2013, Japan|Menschen leben hinter Mauern, draußen warten Riesen.|Fans fühlen sich bei den Mauern an Nördlingen erinnert, eine Stadt nahe Augsburg.|Attack on Titan
+Over the Garden Wall|2014, USA|Zwei Brüder verlaufen sich in einem seltsamen Wald.|Nur rund 110 Minuten insgesamt, perfekt für den Herbst.|Hinter der Gartenmauer

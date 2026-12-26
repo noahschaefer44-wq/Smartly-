@@ -1,0 +1,147 @@
+@stoffe|natur|Supplements, Doping und Drogen|koerper
+#Supplements mit guten Belegen
+Kreatin|Muskel und Kraft|Füllt den schnellen Energiespeicher im Muskel auf. Eines der am besten untersuchten Mittel überhaupt.|Es hilft, ATP aus Phosphokreatin nachzuliefern, vor allem bei kurzen, harten Sätzen. Das Gewicht steigt anfangs durch Wasser im Muskel. Bei Nierenkrankheit vorher zum Arzt.|Kreatin
+Koffein|Wachheit und Leistung|Blockiert die Müdigkeitsbremse Adenosin und verbessert Ausdauer und Konzentration.|Die EU-Behörde EFSA hält bis 400 Milligramm am Tag für gesunde Erwachsene für unbedenklich. Später am Tag kostet es Schlaf.|Coffein
+Eiweißpulver|Bequemes Protein|Nichts Magisches, nur eine einfache Art, auf genug Eiweiß zu kommen.|Whey hat viel Leucin und wird schnell verdaut. Über den Tag zählt die Gesamtmenge mehr als der Zeitpunkt.|Molkenprotein
+Beta-Alanin|Hohe Wiederholungen|Erhöht Carnosin im Muskel, das Säure abpuffert. Nützt bei Belastungen von etwa einer bis vier Minuten.|Das Kribbeln auf der Haut heißt Parästhesie und gilt als harmlos. Für schwere Einzelversuche bringt es kaum etwas.|Beta-Alanin
+#Supplements mit gemischten Belegen
+L-Citrullin|Durchblutung|Der Körper macht daraus Arginin und daraus Stickstoffmonoxid, das Gefäße weitet. Daher der Pump.|Es wirkt besser als Arginin selbst, weil es Darm und Leber umgeht. Die Leistungseffekte sind klein und Studien uneinig. Vorsicht mit Blutdruckmitteln.|Citrullin
+Citrullinmalat|Citrullin plus Apfelsäure|Dieselbe Idee, gebunden an Malat aus dem Energiestoffwechsel.|Oft steht 2:1 auf der Packung, Analysen fanden aber teils weniger Citrullin. Ob Malat selbst etwas bringt, ist offen.|Citrullin
+Ashwagandha|Stress|Eine Pflanze aus dem Ayurveda, die in kleinen Studien Stress senkt.|Es gibt Berichte über Leberschäden. Das Bundesinstitut für Risikobewertung rät unter anderem Schwangeren und Leberkranken ab.|Schlafbeere
+Taurin|Energydrinks|Kommt natürlich im Körper vor. Der wache Effekt im Energydrink stammt vor allem vom Koffein.|Der Name kommt vom Stier, weil man es zuerst in Ochsengalle fand.|Taurin
+BCAA|Meist überflüssig|Drei Aminosäuren, die schon in jedem Eiweiß stecken.|Ohne die übrigen essentiellen Aminosäuren kann der Körper kein neues Muskeleiweiß bauen.|Verzweigtkettige Aminosäuren
+Omega-3|Herz und Entzündung|Wichtige Fette aus Fisch oder Algen.|Hohe Mengen können das Risiko für Vorhofflimmern erhöhen.|Omega-3-Fettsäuren
+Magnesium|Muskeln und Nerven|Sinnvoll bei Mangel. Gegen normale Krämpfe hilft es weniger, als viele denken.|Zu viel aus Tabletten führt meist zuerst zu Durchfall.|Magnesium
+Pre-Workout|Mischpulver|Meist Koffein, Citrullin und Beta-Alanin in bunter Verpackung.|Proprietary Blend heißt: Die genauen Mengen verrät der Hersteller nicht.|Nahrungsergänzungsmittel
+Testo-Booster|Werbung|Pflanzenmittel wie Tribulus erhöhen Testosteron bei Gesunden praktisch nicht.|In Kontrollen fanden Labore in solchen Produkten immer wieder nicht genannte Wirkstoffe.|Nahrungsergänzungsmittel
+#Doping
+Anabole Steroide|Verboten im Sport|Künstliche Verwandte des Testosterons, die Muskeln wachsen lassen.|Mögliche Folgen: verdickter Herzmuskel, Schlaganfall, Unfruchtbarkeit, Brustwachstum, Depression. Handel und Besitz größerer Mengen sind in Deutschland strafbar.|Anabolikum
+EPO|Ausdauer|Ein Hormon, das mehr rote Blutkörperchen bildet. Prägte den Radsport der 1990er.|Das Blut wird dicker, die Gefahr für Thrombosen steigt. Für Nierenkranke ist es ein wichtiges Medikament.|Erythropoetin
+Wachstumshormon|HGH|Wird für Muskelaufbau missbraucht, eigentlich Medizin für echten Mangel.|Kann Organe und Knochen wachsen lassen und Diabetes auslösen.|Somatropin
+SARMs|Graumarkt|Sollen wie Steroide nur am Muskel wirken. Keines ist als Medikament zugelassen.|Leberschäden sind beschrieben, der Langzeiteffekt ist unbekannt. Im Sport verboten.|Selektive Androgenrezeptor-Modulatoren
+Clenbuterol|Fettabbau|Ein Asthmamittel, in Deutschland für Tiere und Menschen bekannt, als Abnehmmittel missbraucht.|Herzrasen und Zittern sind typisch. Einige Sportler führten positive Tests auf belastetes Fleisch zurück.|Clenbuterol
+Bromantan|Sowjetische Forschung|Ein Mittel aus Russland gegen Erschöpfung, das wach macht und angeblich nicht aufputscht.|Fiel 1996 bei den Olympischen Spielen in Atlanta auf und steht auf der Verbotsliste. Außerhalb Russlands nicht zugelassen, unabhängige Studien sind dünn.|Bromantan
+Staatsdoping der DDR|Geschichte|Tausende Sportler, auch Minderjährige, bekamen Hormone, oft als Vitamine getarnt.|Oral-Turinabol, die blauen Pillen. Viele Opfer leiden bis heute.|Doping in der DDR
+#Medikamente und Nootropika
+Adderall|Amphetamine, USA|Ein Medikament gegen ADHS, in Deutschland nicht zugelassen. Wird in den USA als Lerndroge missbraucht.|Es erhöht Dopamin und Noradrenalin. Gesunde fühlen sich oft klüger, schneiden in Tests aber kaum besser ab. Risiken: Abhängigkeit, Herzprobleme, Psychose.|Adderall
+Ritalin|Methylphenidat|Das bekannteste ADHS-Mittel in Deutschland, nur auf Betäubungsmittelrezept.|Hemmt die Wiederaufnahme von Dopamin statt es wie Amphetamin freizusetzen.|Methylphenidat
+Modafinil|Wachmacher|Zugelassen gegen Narkolepsie. In der Tech-Szene als Hirndoping bekannt geworden.|Kann schwere Hautreaktionen auslösen und macht die Antibabypille unzuverlässig.|Modafinil
+Cerebrolysin|Gemisch aus Schweinehirn|Eiweißstücke aus Schweinehirn, in einigen Ländern nach Schlaganfall als Infusion genutzt.|Große Auswertungen fanden für den Schlaganfall wahrscheinlich keinen klaren Nutzen. Selbst spritzen ist wegen Infektionen gefährlich.|Cerebrolysin
+Piracetam|Das erste Nootropikum|Dafür erfand Corneliu Giurgea 1972 das Wort Nootropikum.|Bei Gesunden ist ein Nutzen nicht überzeugend belegt.|Piracetam
+Semax und Selank|Russische Peptide|Nasensprays, die in Russland verwendet und im Netz als Hirnbooster verkauft werden.|Fast alle Studien stammen aus Russland. In der EU nicht zugelassen, Reinheit unklar.|Semax
+Semaglutid|Ozempic, Wegovy|Ahmt ein Sättigungshormon nach. Gegen Diabetes und starkes Übergewicht.|Neben Fett geht auch Muskelmasse verloren. Nur mit Arzt, Fälschungen sind im Umlauf.|Semaglutid
+#Drogen
+Alkohol|Legal|Die verbreitetste Droge in Deutschland, wirkt erst enthemmend, dann betäubend.|Wirkt auf GABA und Glutamat. Schwerer Entzug kann tödlich sein und gehört in ärztliche Hände.|Ethanol
+Nikotin|Legal|Macht sehr schnell abhängig, das Krebsrisiko kommt aber vor allem vom Rauch.|Erreicht beim Rauchen in wenigen Sekunden das Gehirn, genau das macht so süchtig.|Nicotin
+Cannabis|Teilweise legal|Entspannt, verändert Zeitgefühl und Gedächtnis. In Deutschland seit April 2024 für Erwachsene begrenzt erlaubt.|Bei Jugendlichen und bei Veranlagung steigt das Risiko für Psychosen.|Cannabis als Rauschmittel
+Kokain|Illegal|Aus der Kokapflanze, wirkt kurz und aufputschend, danach folgt das Loch.|Zusammen mit Alkohol entsteht Cocaethylen, das das Herz noch stärker belastet. Bis etwa 1903 steckte Koka in Coca-Cola.|Kokain
+Amphetamin|Illegal|Speed hält wach und unterdrückt Hunger.|Im Zweiten Weltkrieg nahmen deutsche Soldaten das verwandte Methamphetamin als Pervitin.|Amphetamin
+MDMA|Illegal|Ecstasy löst Nähe und Euphorie aus, danach oft ein Tief.|Gefahr durch Überhitzung und falsches Trinken. Pillen enthalten sehr unterschiedliche Mengen, deshalb gibt es in einigen Städten Drug-Checking.|MDMA
+LSD|Illegal|Verändert Wahrnehmung und Denken für viele Stunden.|Albert Hofmann entdeckte die Wirkung 1943 und fuhr dabei mit dem Fahrrad nach Hause.|LSD
+Psilocybin|Illegal, in Forschung|Der Wirkstoff der Zauberpilze. Wird gegen schwere Depression erforscht.|Studien laufen mit enger Begleitung, das ist nicht mit Eigenversuchen vergleichbar.|Psilocybin
+Ketamin|Medikament und Droge|Ein Narkosemittel, das in kleiner Menge das Gefühl vom eigenen Körper löst.|Dauerkonsum kann die Blase zerstören. Ein Verwandter ist als Nasenspray gegen Depression zugelassen.|Ketamin
+Lachgas|Trend|Kurzer Rausch aus Ballons, lange als harmlos abgetan.|Es macht Vitamin B12 unbrauchbar, bei häufigem Konsum drohen Nervenschäden und Lähmungen.|Distickstoffmonoxid
+Heroin und Fentanyl|Illegal|Opioide gegen Schmerz mit extrem hohem Suchtrisiko.|Sie lähmen die Atmung. Fentanyl ist etwa 50-mal stärker als Heroin. Naloxon kann eine Überdosis stoppen: 112 rufen.|Fentanyl
+GHB und GBL|Illegal oder Industriechemikalie|Als K.-o.-Tropfen gefürchtet.|Zwischen Rausch und Atemstillstand liegt sehr wenig, mit Alkohol wird es schnell lebensgefährlich.|4-Hydroxybutansäure
+Kratom|Grauzone|Blätter aus Südostasien, wenig wirkt anregend, viel dämpfend.|Wirkt an Opioidrezeptoren und kann abhängig machen.|Kratom
+Fliegenpilz|Giftig|Der rot-weiße Pilz aus dem Märchen. Seit einigen Jahren als Gummibärchen im Netz beworben.|Muscimol wirkt ganz anders als Psilocybin. Vergiftungen sind unberechenbar.|Fliegenpilz
+@muskeln|natur|Muskeln und Training|koerper
+#Oberkörper
+Brust|Pectoralis major|Drückt und führt die Arme vor den Körper. Typisch: Bankdrücken, Liegestütze, Dips.|Der obere Anteil arbeitet bei schräger Bank stärker mit.|Musculus pectoralis major
+Breiter Rücken|Latissimus dorsi|Zieht die Arme nach unten und hinten. Typisch: Klimmzüge, Latzug, Rudern.|Der flächenmäßig größte Muskel des Rückens.|Musculus latissimus dorsi
+Trapez|Trapezius|Hebt, senkt und zieht die Schulterblätter zusammen. Typisch: Rudern, Schulterheben, Face Pulls.|Besteht aus drei Teilen mit verschiedenen Aufgaben, der untere wird meist vergessen.|Musculus trapezius
+Schulter|Deltoideus|Drei Köpfe: vorne, seitlich, hinten. Typisch: Überkopfdrücken, Seitheben, Reverse Flys.|Die Breite kommt vom seitlichen Kopf.|Musculus deltoideus
+Rotatorenmanschette|Vier kleine Muskeln|Halten den Oberarmkopf in der Pfanne.|Schmerzen kommen oft von hier, wenn Drücken viel und Ziehen wenig trainiert wird.|Rotatorenmanschette
+Bizeps|Biceps brachii|Beugt den Ellbogen und dreht die Handfläche nach oben. Typisch: Curls, Klimmzüge im Untergriff.|Der Brachialis darunter ist der stärkere Beuger.|Musculus biceps brachii
+Trizeps|Triceps brachii|Streckt den Arm und macht den größten Teil des Oberarms aus. Typisch: Dips, Trizepsdrücken.|Der lange Kopf wird bei Übungen über Kopf stärker gedehnt.|Musculus triceps brachii
+Unterarme|Beuger und Strecker|Greifen und Halten. Typisch: Kreuzheben, Hängen an der Stange, Farmers Walk.|Griffkraft hängt in Studien auffällig mit Gesundheit im Alter zusammen.|Unterarm
+#Rumpf und Beine
+Bauch|Rectus abdominis|Beugt den Oberkörper. Sichtbar wird er über wenig Körperfett, stark über Training.|Wie viele Päckchen man sieht, ist angeboren.|Musculus rectus abdominis
+Rückenstrecker|Erector spinae|Hält die Wirbelsäule aufrecht. Typisch: Kreuzheben, Rückenstrecken.|Wichtig für alle, die viel sitzen.|Musculus erector spinae
+Po|Gluteus maximus|Streckt die Hüfte, der kräftigste Muskel des Körpers. Typisch: Kniebeugen, Hip Thrusts.|Nur wegen ihm kann der Mensch dauerhaft aufrecht laufen.|Musculus gluteus maximus
+Oberschenkel vorne|Quadriceps|Streckt das Knie. Typisch: Kniebeugen, Beinpresse, Ausfallschritte.|Einer der vier Köpfe zieht über die Hüfte und arbeitet bei Kniebeugen wenig.|Musculus quadriceps femoris
+Oberschenkel hinten|Beinbeuger|Beugt das Knie und streckt die Hüfte. Typisch: rumänisches Kreuzheben, Beincurls.|Nordic Curls senken in Studien das Risiko für Zerrungen deutlich.|Ischiocrurale Muskulatur
+Wade|Gastrocnemius und Soleus|Drückt den Fuß nach unten. Typisch: Wadenheben im Stehen und Sitzen.|Im Sitzen arbeitet vor allem der Soleus.|Musculus triceps surae
+#So funktioniert Aufbau
+Progression|Grundregel|Der Muskel wächst nur, wenn er langsam mehr zu tun bekommt.|Mehr Gewicht, mehr Wiederholungen oder saubere Technik zählen alle.|Krafttraining
+Nah ans Versagen|Intensität|Wichtig ist, dass die letzten Wiederholungen schwer sind.|Zwischen etwa 5 und 30 Wiederholungen wächst der Muskel ähnlich, wenn der Satz hart genug ist.|Hypertrophie
+Volumen|Sätze pro Woche|Mehr Sätze bringen mehr, aber nur bis man sich nicht mehr erholt.|Übersichten sehen für viele rund zehn Sätze pro Muskel und Woche als guten Richtwert.|Trainingsvolumen
+Proteinsynthese|Bauvorgang im Muskel|Training sendet das Signal, Eiweiß liefert die Steine. Beides zusammen lässt Muskeln wachsen.|Ribosomen lesen mRNA und verketten Aminosäuren. Leucin schaltet über mTOR den Bau an, nach dem Training bleibt er etwa ein bis zwei Tage erhöht.|Proteinbiosynthese
+Schlaf und Pause|Erholung|Gewachsen wird in der Pause, nicht beim Training.|Schlafmangel senkt Kraft und Testosteron schon nach wenigen Nächten.|Regeneration (Physiologie)
+Muskelkater|Kleine Risse|Er entsteht vor allem durch ungewohnte, bremsende Bewegungen.|Kein guter Maßstab für ein gutes Training.|Muskelkater
+Muskelgedächtnis|Wiederaufbau|Verlorene Muskeln kommen schneller zurück als beim ersten Mal.|Vermutlich bleiben die zusätzlich gebildeten Zellkerne lange erhalten.|Muskelgedächtnis
+@bar|genuss|Hinter der Bar|koerper
+#Klassiker
+Old Fashioned|Whiskey, Zucker, Bitter|Der Urahn aller Cocktails: rühren, auf einen großen Eiswürfel, Orangenschale dazu.|Rühren statt schütteln, weil nichts Trübes drin ist.|Old Fashioned (Cocktail)
+Negroni|Gin, roter Wermut, Campari|Drei gleiche Teile, gerührt, auf Eis.|Entstanden um 1919 in Florenz, als ein Graf Gin statt Soda wollte.|Negroni (Cocktail)
+Martini|Gin, trockener Wermut|Sehr kalt gerührt, mit Olive oder Zitronenschale.|Bond bestellt geschüttelt. Das macht ihn trüber und wässriger.|Martini (Cocktail)
+Daiquiri|Rum, Limette, Zucker|Mit ihm testen Profis eine Bar, weil man nichts verstecken kann.|Lieblingsfamilie: Aus dem Sour-Prinzip stark, sauer, süß entstehen Dutzende Drinks.|Daiquiri
+Margarita|Tequila, Orangenlikör, Limette|Ein Sour mit Salzrand.|Nur den halben Rand salzen, dann kann jeder wählen.|Margarita (Cocktail)
+Mojito|Rum, Minze, Limette, Soda|Minze nur andrücken, nicht zermahlen, sonst wird es bitter.|In die Hand klatschen reicht oft, um das Aroma zu lösen.|Mojito
+Whiskey Sour|Whiskey, Zitrone, Zucker, Eiweiß|Eiweiß macht den Schaum. Erst ohne, dann mit Eis schütteln.|Diese Technik heißt Dry Shake.|Whiskey Sour
+Espresso Martini|Wodka, Espresso, Kaffeelikör|Frischer Espresso und kräftiges Schütteln machen die Crema.|Erfunden in den 1980ern in London von Dick Bradsell.|Espresso Martini
+Moscow Mule|Wodka, Ginger Beer, Limette|Serviert im Kupferbecher.|Eine Werbeidee: Jemand wurde Wodka nicht los, jemand anderes Ginger Beer.|Moscow Mule
+Aperol Spritz|Prosecco, Aperol, Soda|Drei Teile, zwei Teile, ein Teil.|Spritz kommt vom Spritzen: Österreicher verdünnten in Venedig den starken Wein.|Spritz
+#Ohne Alkohol
+Virgin Mojito|Minze, Limette, Soda|Ein Schuss kalter Schwarztee ersetzt die Tiefe des Rums.|Gerbstoffe aus Tee geben alkoholfreien Drinks Körper.|Mojito
+Shirley Temple|Ginger Ale, Grenadine|Der bekannteste alkoholfreie Klassiker, benannt nach einem Kinderstar.|Grenadine ist eigentlich Sirup aus Granatapfel, nicht Kirsche.|Shirley Temple (Cocktail)
+#Tricks
+Rühren oder schütteln|Grundregel|Klare Drinks rühren, alles mit Saft, Sahne oder Ei schütteln.|Schütteln kühlt schneller, bringt Luft hinein und verdünnt mehr.|Cocktail
+Gutes Eis|Wichtiger als gedacht|Große Würfel schmelzen langsamer und verwässern weniger.|Klares Eis entsteht, wenn Wasser nur von einer Seite gefriert.|Eiswürfel
+Zuckersirup|Vorbereitung|Zucker und Wasser eins zu eins lösen, fertig. Kristallzucker löst sich kalt schlecht.|Reicher Sirup im Verhältnis zwei zu eins hält länger.|Zuckersirup
+Schichten|Dichte nutzen|Süßes ist schwerer und sinkt. Langsam über einen Löffelrücken gießen.|Deshalb liegt Grenadine im Tequila Sunrise immer unten.|Pousse Café
+Zeste|Duft|Schale über dem Glas knicken. Die Öle riecht man bei jedem Schluck.|Der größte Teil von Geschmack ist Geruch.|Zeste
+Salz|Geheimwaffe|Ein paar Tropfen Salzlösung nehmen Bitterkeit und heben Frucht.|Salz unterdrückt bitteren Geschmack auf der Zunge.|Speisesalz
+@religionen|kultur|Weitere Religionen und Sekten|menschen
+#Weniger bekannte Religionen
+Sikhismus|Punjab, 15. Jh.|Ein Gott, Gleichheit aller Menschen und ehrliche Arbeit. Viele Männer tragen Turban.|Im Goldenen Tempel in Amritsar bekommt jeder täglich kostenlos Essen.|Sikhismus
+Jainismus|Indien|Oberstes Gebot ist Gewaltlosigkeit, sogar gegen Insekten.|Strenge Mönche fegen den Weg vor sich, um kein Tier zu zertreten.|Jainismus
+Zoroastrismus|Altes Persien|Eine der ältesten Religionen der Welt mit Gut gegen Böse, Himmel und Gericht.|Freddie Mercurys Familie gehörte zu den Parsen, also dieser Religion.|Zoroastrismus
+Bahaitum|Persien, 19. Jh.|Alle Religionen stammen aus einer Quelle, Ziel ist die Einheit der Menschheit.|Im Iran werden die Anhänger bis heute verfolgt.|Bahaitum
+Shinto|Japan|Überall wohnen Kami, also Geister oder Götter, in Bergen, Bäumen und Ahnen.|Viele Japaner feiern Geburt nach Shinto und Beerdigung nach Buddhismus.|Shintō
+Daoismus|China|Leben im Einklang mit dem Dao, dem Weg. Handeln ohne Zwang heißt Wu wei.|Yin und Yang gehören in diese Gedankenwelt.|Daoismus
+Jesiden|Nordirak|Eine eigene Religion mit dem Engel Pfau. Man wird nur durch Geburt Jeside.|2014 verübte der IS einen Völkermord an ihnen. Viele leben heute in Deutschland.|Jesiden
+Drusen|Libanon, Syrien, Israel|Eine geheime Lehre, die nur Eingeweihte ganz kennen.|Eintreten kann man seit rund 1.000 Jahren nicht mehr.|Drusen
+Voodoo|Westafrika und Haiti|Geister, Tänze und Heilung. Mit Puppen und Nadeln hat das fast nichts zu tun.|In Benin gibt es dafür einen gesetzlichen Feiertag.|Voodoo
+Rastafari|Jamaika, 1930er|Verehrt Haile Selassie von Äthiopien und die Rückkehr nach Afrika.|Bob Marley machte die Religion weltweit bekannt. Haile Selassie selbst war Christ.|Rastafari
+Mormonen|USA, 1830|Kirche Jesu Christi der Heiligen der Letzten Tage, gegründet von Joseph Smith.|Neben der Bibel gilt das Buch Mormon. Die Mehrehe gab die Kirche 1890 auf.|Kirche Jesu Christi der Heiligen der Letzten Tage
+Zeugen Jehovas|USA, 1870er|Bekannt durch Haustürbesuche. Sie feiern keine Geburtstage und lehnen Bluttransfusionen ab.|In der NS-Zeit kamen viele ins KZ, weil sie den Kriegsdienst verweigerten.|Zeugen Jehovas
+Amische|USA, aus der Schweiz|Leben bewusst einfach, meist ohne Auto und Stromnetz.|Jugendliche entscheiden selbst, ob sie sich taufen lassen.|Amische
+Pastafarianismus|USA, 2005|Die Kirche des Fliegenden Spaghettimonsters ist Satire auf religiöse Sonderrechte.|In Österreich erstritt jemand ein Führerscheinfoto mit Nudelsieb.|Fliegendes Spaghettimonster
+#Sekten und umstrittene Gruppen
+Scientology|USA, 1954|Gegründet vom Science-Fiction-Autor L. Ron Hubbard, Kurse kosten viel Geld.|In Deutschland beobachtet der Verfassungsschutz die Organisation. Sie selbst sieht sich als Kirche.|Scientology
+Peoples Temple|Jonestown, 1978|Über 900 Tote in Guyana auf Befehl von Jim Jones.|Ein Drittel der Opfer waren Kinder.|Peoples Temple
+Aum Shinrikyo|Japan, 1995|Verübte einen Giftgasanschlag in der Tokioter U-Bahn.|Mitglieder waren auch gut ausgebildete Wissenschaftler.|Ōmu Shinrikyō
+Heaven’s Gate|USA, 1997|Eine UFO-Gruppe, deren Mitglieder gemeinsam starben, weil sie auf ein Raumschiff hofften.|Die Webseite wird bis heute von früheren Mitgliedern gepflegt.|Heaven’s Gate (Neue religiöse Bewegung)
+Colonia Dignidad|Chile, 1961|Eine deutsche Sektensiedlung mit Zwang, Missbrauch und einem Folterlager der Diktatur.|Gründer Paul Schäfer wurde erst 2005 gefasst.|Colonia Dignidad
+Manson Family|USA, 1969|Charles Manson brachte Anhänger zu Morden, unter anderem an Sharon Tate.|Er selbst war bei den meisten Taten nicht dabei und wurde trotzdem verurteilt.|Manson Family
+NXIVM|USA, 1998|Getarnt als Coaching-Firma, dahinter Ausbeutung.|Der Gründer bekam 2020 eine Strafe von 120 Jahren.|NXIVM
+@philosophen|kunst|Philosophen|menschen
+#Antike
+Heraklit|um 500 v. Chr.|Alles fließt. Man steigt nie zweimal in denselben Fluss.|Einheit entsteht aus Gegensätzen, geordnet durch den Logos.|Heraklit
+Platon|428 bis 348 v. Chr.|Hinter den Dingen stehen vollkommene Ideen. Bekannt ist sein Höhlengleichnis.|Staatsideal: Philosophen sollen herrschen. Popper sah darin einen Vorläufer totalitären Denkens.|Platon
+Aristoteles|384 bis 322 v. Chr.|Er ordnete fast alles Wissen seiner Zeit und erfand die formale Logik.|Tugend ist die Mitte zwischen zwei Extremen, etwa Mut zwischen Feigheit und Tollkühnheit.|Aristoteles
+Epikur|341 bis 270 v. Chr.|Glück ist vor allem die Abwesenheit von Schmerz und Angst.|Der Tod geht uns nichts an: Solange wir sind, ist er nicht da.|Epikur
+Diogenes|4. Jh. v. Chr.|Lebte in einem Fass und bat Alexander den Großen nur, ihm aus der Sonne zu gehen.|Die Kyniker wollten zeigen, wie wenig man wirklich braucht.|Diogenes von Sinope
+Konfuzius|551 bis 479 v. Chr.|Gute Ordnung entsteht durch Vorbild, Respekt und Pflichten.|Er formulierte die Goldene Regel lange vor der Aufklärung.|Konfuzius
+#Neuzeit
+Descartes|1596 bis 1650|Ich denke, also bin ich: das Einzige, woran er nicht zweifeln konnte.|Er trennte Geist und Körper. Wie beide zusammenwirken, ist als Leib-Seele-Problem offen.|René Descartes
+Spinoza|1632 bis 1677|Gott und Natur sind dasselbe.|Wurde mit 23 aus der jüdischen Gemeinde ausgeschlossen und schliff Linsen.|Baruch de Spinoza
+Hobbes|1588 bis 1679|Ohne Staat lebt der Mensch im Krieg aller gegen alle.|Im Leviathan geben alle Macht ab und bekommen dafür Sicherheit.|Thomas Hobbes
+Locke|1632 bis 1704|Leben, Freiheit und Eigentum gehören dem Menschen von Natur aus.|Prägte die Unabhängigkeitserklärung der USA.|John Locke
+Hume|1711 bis 1776|Dass die Sonne morgen aufgeht, ist Gewohnheit, kein Beweis.|Aus dem, was ist, folgt nicht, was sein soll. Das heißt Humes Gesetz.|David Hume
+Rousseau|1712 bis 1778|Der Mensch ist von Natur aus gut, die Gesellschaft verdirbt ihn.|Schrieb ein berühmtes Erziehungsbuch und gab seine eigenen Kinder ins Findelhaus.|Jean-Jacques Rousseau
+Mill|1806 bis 1873|Jeder darf tun, was er will, solange er anderen nicht schadet.|Utilitarismus: Richtig ist, was das meiste Glück bringt. Kritiker fragen nach den Rechten Einzelner.|John Stuart Mill
+Hegel|1770 bis 1831|Geschichte entwickelt sich durch Widersprüche, die in etwas Höherem aufgehen.|Das Schema These, Antithese, Synthese hat er selbst so kaum benutzt.|Georg Wilhelm Friedrich Hegel
+Schopenhauer|1788 bis 1860|Hinter allem steckt ein blinder Wille, der nie satt wird.|Sein Text über Eristik sammelt 38 Kunstgriffe, um recht zu behalten.|Arthur Schopenhauer
+Kierkegaard|1813 bis 1855|Man versteht das Leben rückwärts, muss es aber vorwärts leben.|Gilt als Vater des Existenzialismus.|Søren Kierkegaard
+#20. Jahrhundert
+Wittgenstein|1889 bis 1951|Die Grenzen meiner Sprache bedeuten die Grenzen meiner Welt.|Widerlegte später seine eigene frühe Theorie: Bedeutung ist Gebrauch.|Ludwig Wittgenstein
+Heidegger|1889 bis 1976|Wer ernst nimmt, dass er stirbt, lebt eigentlicher.|Hauptwerk Sein und Zeit. Seine NSDAP-Mitgliedschaft belastet sein Werk bis heute.|Martin Heidegger
+Sartre|1905 bis 1980|Der Mensch ist zur Freiheit verurteilt.|Existenz geht der Essenz voraus: Wir sind zuerst da und machen uns dann selbst.|Jean-Paul Sartre
+Camus|1913 bis 1960|Das Leben hat keinen Sinn, und trotzdem kann man glücklich sein.|Man muss sich Sisyphos als glücklichen Menschen vorstellen.|Albert Camus
+Simone de Beauvoir|1908 bis 1986|Man kommt nicht als Frau zur Welt, man wird es.|Das andere Geschlecht von 1949 wurde zur Grundlage des modernen Feminismus.|Simone de Beauvoir
+Hannah Arendt|1906 bis 1975|Prägte den Ausdruck von der Banalität des Bösen.|Gemeint war nicht, dass das Böse harmlos ist, sondern dass es durch Gedankenlosigkeit entsteht.|Hannah Arendt
+Popper|1902 bis 1994|Eine Theorie ist nur wissenschaftlich, wenn man sie widerlegen könnte.|Paradox der Toleranz: Grenzenlose Toleranz gegenüber Intoleranten schafft Toleranz ab.|Karl Popper
+Rawls|1921 bis 2002|Denk dir eine Gesellschaft aus, ohne zu wissen, wer du darin bist.|Dieser Schleier des Nichtwissens soll faire Regeln liefern. Nozick hielt mit Freiheit und Eigentum dagegen.|John Rawls
+Foucault|1926 bis 1984|Macht steckt nicht nur im Staat, sondern in Schulen, Kliniken und Normen.|Bild dafür ist das Panopticon: Wer sich beobachtet fühlt, kontrolliert sich selbst.|Michel Foucault

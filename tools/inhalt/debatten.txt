@@ -1,0 +1,131 @@
+@tempolimit|tempolimit|Soll es auf Autobahnen ein allgemeines Tempolimit geben?|Heute gilt ohne Schild nur eine Richtgeschwindigkeit von 130. Diskutiert wird meist über ein festes Limit von 130.
++Sicherheit|Weniger Tempo heißt kürzerer Bremsweg und geringere Unterschiede zwischen den Autos. Das senkt das Risiko schwerer Unfälle.|unfall,sicher,tote,bremsweg|2
++Klima ohne Kosten|Langsamer fahren spart sofort CO2 und kostet fast nichts, nur Schilder.|klima,co2,umwelt,sprit|1
++Ruhiger Verkehr|Gleichmäßiges Tempo bedeutet weniger Drängeln und weniger Stau.|stau,stress,drängel,ruhig|3
+-Kleiner Klimaeffekt|Die Bundesanstalt für Straßenwesen kommt nur auf 1,3 bis 2 Millionen Tonnen CO2 im Jahr. Mit mehr E-Autos wird es noch weniger.|klima,co2,umwelt,sprit|2
+-Autobahnen sind schon sicher|Pro gefahrenem Kilometer sind Autobahnen sicherer als Landstraßen. Dort müsste man ansetzen.|unfall,sicher,tote,landstraße|1
+-Flexible Schilder statt Pauschalverbot|Anzeigen, die sich nach Verkehr und Wetter richten, helfen gezielter als ein Limit nachts auf leerer Strecke.|freiheit,stau,schild,nacht|3
+*BASt-Studie von 2025: Tempo 130 spart je nach Befolgung 1,3 bis 2,0 Millionen Tonnen CO2 pro Jahr.
+*Umweltbundesamt 2023: 4,5 Millionen Tonnen, dort sind mehr Straßen und Verhaltensänderungen eingerechnet.
+?ADAC-Standpunkt, April 2026|https://assets.adac.de/image/upload/v1776860121/ADAC-eV/Verkehrspolitik/PDFs/tempolimit-autobahn-adac-sp_efqlnn.pdf
+@rente|rente|Soll das Rentenalter an die Lebenserwartung gekoppelt werden?|Bisher steigt die Regelaltersgrenze bis 67. Kommission und Koalition wollen sie ab 2032 an die Lebenserwartung koppeln. Beschlossen ist das noch nicht.
++Weniger Last für Junge|Wenn Leute länger leben und gleich lang arbeiten, zahlen immer weniger Junge für immer mehr Rentner.|jung,beitrag,generation,geld|1
++Automatisch statt Dauerstreit|Eine feste Regel nimmt das Thema aus dem Wahlkampf und macht es planbar.|plan,politik,regel,streit|3
++Gewonnene Jahre teilen|Nur ein Teil der zusätzlichen Lebenszeit geht in Arbeit, der Rest bleibt als längere Rente.|länger,leben,fair,jahre|2
+-Es gibt andere Wege|Man könnte mehr Gruppen einzahlen lassen, etwa Beamte und Selbstständige, bevor alle länger arbeiten.|beitrag,beamte,geld,jung|1
+-Nicht alle leben gleich lang|Wer wenig verdient oder körperlich arbeitet, stirbt im Schnitt früher. Die Kopplung trifft diese Leute am härtesten.|länger,leben,fair,arm|3
+-Manche Berufe gehen nicht so lange|Dachdecker oder Pflegekräfte schaffen es oft jetzt schon nicht bis zur Grenze. Für sie ist es eine Rentenkürzung.|dach,pflege,körper,beruf|2
+*Nach geltendem Recht liegt die Regelaltersgrenze ab Jahrgang 1964 bei 67 Jahren.
+*Die Alterssicherungskommission übergab am 23. Juni 2026 insgesamt 33 Empfehlungen.
+*Stand 21. Dezember 2026 war die Reform noch nicht beschlossen.
+?Deutsche Rentenversicherung: Vorschläge zur Reform|https://www.deutsche-rentenversicherung.de/DRV/DE/Rente/Rentenreform/vorschlaege-zur-rentenreform
+?abgeordnetenwatch, 18.12.2026|https://www.abgeordnetenwatch.de/bundestag/21/abstimmungen/ablehnung-eines-antrags-der-linken-zur-regelaltersgrenze-bei-der-rente-beschlussempfehlung
+@wehrpflicht|wehrpflicht|Soll die Wehrpflicht zurückkommen?|Seit 1. Januar 2026 ist der Dienst freiwillig, 18-jährige Männer müssen aber einen Fragebogen ausfüllen. Eine Pflicht müsste der Bundestag eigens beschließen.
++Abschreckung braucht Leute|Die Bundeswehr will deutlich wachsen. Freiwillige allein reichen dafür womöglich nicht.|soldat,russland,verteidig,abschreck|1
++Lasten gerecht verteilen|Sicherheit geht alle an, nicht nur die, die sich melden.|gerecht,alle,pflicht,fair|2
++Zusammenhalt|Ein Dienst bringt Menschen zusammen, die sich sonst nie treffen würden.|gesellschaft,zusammen,gemein|3
+-Freiwilligkeit wirkt|Die Truppe hatte im Herbst 2026 mit rund 190.000 Soldaten den höchsten Stand seit 13 Jahren.|soldat,personal,freiwillig,verteidig|1
+-Eingriff in die Freiheit|Der Staat nimmt jungen Leuten Lebenszeit, ausgerechnet denen, die ohnehin viele Lasten tragen.|freiheit,jung,pflicht,zwang|2
+-Eine moderne Armee braucht Profis|Komplizierte Technik lernt man nicht in ein paar Monaten. Ausbilder und Kasernen fehlen ebenfalls.|technik,profi,kaserne,ausbild|3
+*Die Wehrpflicht ist seit 2011 ausgesetzt, steht aber weiter im Grundgesetz.
+*Das Wehrdienst-Modernisierungsgesetz gilt seit 1. Januar 2026.
+?Bundesregierung: Fragen zum neuen Wehrdienst|https://www.bundesregierung.de/breg-de/aktuelles/antworten-zum-neuer-wehrdienst-2397476
+?Yahoo Nachrichten, November 2026|https://de.nachrichten.yahoo.com/zukunft-gucken-pistorius-l%C3%A4sst-hintert%C3%BCr-130415306.html
+@migration|migration|Sollen die Grenzkontrollen innerhalb der EU bleiben?|Seit 12. Juni 2026 gelten neue gemeinsame Asylregeln. Deutschland hielt seine Kontrollen an den Binnengrenzen zunächst trotzdem aufrecht.
++Der Staat muss wissen, wer kommt|Solange die Außengrenzen nicht zuverlässig funktionieren, braucht es eigene Kontrollen.|kontrolle,sicher,außengrenze,wer|1
++Schleuser werden gefasst|Kontrollen treffen auch Schmuggel und gesuchte Straftäter.|schleus,schmuggel,kriminal,polizei|2
++Kommunen entlasten|Viele Städte melden, dass Wohnungen, Schulen und Betreuung am Limit sind.|stadt,kommun,wohn,schule|3
+-Offene Grenzen sind der Kern der EU|Die gemeinsamen Regeln sollen Kontrollen im Inneren gerade überflüssig machen.|europa,schengen,außengrenze,regel|1
+-Teuer für Pendler und Firmen|Staus an der Grenze kosten Zeit und Geld und binden viel Polizei.|stau,pendler,polizei,wirtschaft|2
+-Das eigentliche Problem liegt woanders|Schnellere Verfahren, Arbeitserlaubnis und mehr Wohnungen helfen Städten mehr als Schlagbäume.|arbeit,wohn,verfahren,kommun|3
+*Die neuen EU-Asylregeln, kurz GEAS, sind seit dem 12. Juni 2026 anwendbar.
+*2025 wurden in der EU 669.365 Asyl-Erstanträge registriert.
+?ZDFheute, 12.06.2026|https://www.zdfheute.de/politik/neue-eu-asylregeln-treten-in-kraft-100.html
+?LTO, 11.06.2026|https://www.lto.de/recht/nachrichten/n/eu-asylreform-geas-in-kraft-lager-aussengrenze-grenzkontrolle-dublin
+@atomkraft|atomkraft|Soll Deutschland wieder auf Atomkraft setzen?|Die letzten drei deutschen Atomkraftwerke gingen im April 2023 vom Netz.
++Wenig CO2|Kernkraft erzeugt im Betrieb kaum Treibhausgase und braucht wenig Fläche.|klima,co2,fläche|1
++Strom bei jedem Wetter|Sie liefert auch, wenn kein Wind weht und keine Sonne scheint.|wind,sonne,wetter,sicher|2
++Andere Länder bauen weiter|Frankreich und andere setzen darauf. Deutschland kauft notfalls deren Strom.|frankreich,ausland,import|3
+-Neubau dauert zu lange|Neue Reaktoren brauchen oft weit über zehn Jahre und werden teurer als geplant. Für die Klimaziele kommt das zu spät.|klima,co2,teuer,kosten,jahre|1
+-Schlecht regelbar im Wechselspiel|Zu viel Wind und Sonne passen schnelle Speicher und Gaskraftwerke besser als träge Großkraftwerke.|wind,sonne,speicher,wetter|2
+-Müll ohne Endlager|Hoch radioaktiver Abfall muss sehr lange sicher liegen. Ein Endlager dafür gibt es in Deutschland noch nicht.|müll,endlager,abfall,risiko|3
+*Am 15. April 2023 wurden Isar 2, Emsland und Neckarwestheim 2 abgeschaltet.
+@ki-schule|ki|Soll KI bei Hausaufgaben erlaubt sein?|Schulen gehen sehr unterschiedlich damit um.
++Gehört zum späteren Beruf|Wer damit umgehen kann, ist im Vorteil. Das muss man üben.|beruf,zukunft,üben,arbeit|1
++Nachhilfe für alle|Wer sich keinen Lehrer leisten kann, bekommt trotzdem Erklärungen.|nachhilfe,arm,erklär,geld|2
++Verbote funktionieren nicht|Niemand kann sicher erkennen, ob ein Text von einer KI stammt.|verbot,erkennen,kontroll|3
+-Denken lernt man durch Denken|Wer sich den Text schreiben lässt, übt genau das nicht, worum es geht.|üben,denken,lernen,beruf|1
+-Klingt richtig, ist aber oft falsch|Ohne eigenes Wissen merkt man die Fehler nicht.|fehler,falsch,erklär,wissen|2
+-Noten werden unfair|Bewertet wird dann, wer das bessere Werkzeug hat.|note,fair,erkennen,geld|3
+@mieten-kaufen|immobilienrendite|Ist Kaufen besser als Mieten?|Es geht um die eigene Wohnung zum Selberwohnen, nicht um eine Geldanlage zum Vermieten.
++Am Ende gehört dir etwas|Die Rate baut Vermögen auf, die Miete ist weg.|vermögen,eigentum,rate,miete|1
++Schutz im Alter|Eine abbezahlte Wohnung senkt die Kosten in der Rente deutlich.|alter,rente,sicher|2
++Freiheit in den eigenen Wänden|Umbauen, Haustier, keine Kündigung wegen Eigenbedarf.|kündigung,umbau,frei|3
+-Auch Kaufen verbrennt Geld|Zinsen, Notar, Grunderwerbsteuer und Reparaturen bekommst du nie zurück.|zins,notar,steuer,rate,vermögen|1
+-Alles auf eine Karte|Fast das ganze Vermögen steckt in einem Haus an einem Ort. Ein ETF streut über tausende Firmen.|risiko,etf,streu,alter|2
+-Mieter sind beweglich|Neuer Job, Trennung, Kinder: Ein Umzug ist leichter als ein Verkauf.|umzug,job,frei,flexibel|3
+@schach-sport|schach-regeln|Ist Schach ein Sport?|Das Internationale Olympische Komitee erkennt den Weltschachbund an, olympisch ist Schach aber nicht.
++Es ist Wettkampf mit Training|Profis trainieren täglich, haben Trainer, Ligen und Weltranglisten.|training,liga,wettkampf,profi|1
++Es kostet echte Kraft|Stundenlange Konzentration treibt Puls und Stress nach oben. Viele Profis achten auf Fitness.|körper,puls,fit,kraft|2
++Auch andere Sportarten brauchen wenig Bewegung|Beim Schießen steht man auch fast still.|schieß,bewegung,still|3
+-Wettkampf allein reicht nicht|Auch Kochwettbewerbe haben Regeln und Sieger, ohne Sport zu sein.|wettkampf,regel,liga|1
+-Der Körper entscheidet nicht|Der Zug bleibt gleich gut, egal wer die Figur bewegt.|körper,puls,bewegung,kraft|2
+-Beim Schießen zählt die Ausführung|Ruhige Hand und Atmung bestimmen das Ergebnis. Beim Schach könnte ein Helfer ziehen.|schieß,hand,still|3
+@werk-autor|wagner|Kann man Kunst von ihrem Künstler trennen?|Wagner schrieb große Musik und judenfeindliche Texte. Dieselbe Frage stellt sich bei vielen anderen.
++Das Werk steht für sich|Musik klingt gleich, egal wer sie schrieb. Man kann sie lieben und den Menschen ablehnen.|musik,werk,klingt,mensch|1
++Sonst bleibt wenig übrig|Viele große Künstler waren keine guten Menschen. Streicht man alle, verliert man halbe Museen.|museum,alle,früher,streich|2
++Er verdient nichts mehr daran|Bei Toten unterstützt man mit dem Hören niemanden.|geld,tot,unterstütz|3
+-Haltung steckt oft im Werk|Manche Forscher finden Wagners Vorurteile auch in seinen Figuren.|musik,werk,figur,vorurteil|1
+-Ehrung ist etwas anderes als Verbot|Niemand muss streichen. Aber Denkmal und Festspiele feiern auch die Person.|museum,ehrung,denkmal,streich|2
+-Betroffene hören mit|Für Überlebende und ihre Familien ist diese Musik mit dem Terror verbunden.|opfer,israel,betroffen,tot|3
+@buero-dresscode|dresscode|Braucht es im Büro noch einen Dresscode?|Viele Firmen haben die Krawatte abgeschafft, manche verlangen weiter Hemd oder Sakko.
++Respekt vor Kunden|Ordentliche Kleidung zeigt: Du bist mir wichtig.|kunde,respekt,eindruck|1
++Klare Regel, weniger Stress|Wer weiß, was gilt, muss morgens nicht raten.|regel,stress,einfach|2
++Trennt Arbeit und Freizeit|Mit dem Umziehen schaltet man auch im Kopf um.|freizeit,kopf,arbeit|3
+-Leistung zählt, nicht der Kragen|Kunden wollen gute Arbeit. Ein T-Shirt macht niemanden schlechter.|kunde,leistung,eindruck|1
+-Dresscodes kosten Geld|Anzüge sind teuer, besonders in der Ausbildung.|geld,teuer,ausbildung,regel|2
+-Wohlfühlen macht produktiver|Wer sich verkleidet fühlt, denkt an den Kragen statt an die Aufgabe.|wohl,bequem,kopf,arbeit|3
+@wahlalter|wahlsystem|Soll man bei der Bundestagswahl ab 16 wählen dürfen?|Bei der Europawahl 2024 durfte man in Deutschland ab 16 wählen, bei der Bundestagswahl gilt 18.
++Betroffen, aber ohne Stimme|Klima, Rente und Schulden treffen Junge am längsten.|zukunft,klima,rente,jung|1
++Alt genug für anderes|Mit 16 darf man arbeiten und zahlt Steuern.|arbeit,steuer,ausbildung,reif|2
++Früh üben bleibt hängen|Wer noch in der Schule zum ersten Mal wählt, kann dort darüber sprechen.|schule,üben,gewohn|3
+-Auch Kinder sind betroffen|Betroffenheit allein kann das Alter nicht festlegen. Irgendwo braucht es eine Grenze.|zukunft,grenze,jung,kind|1
+-Rechte und Pflichten zusammen|Volljährig wird man mit 18, dann haftet man auch voll. Das passt zueinander.|pflicht,reif,volljährig,steuer|2
+-Leicht zu beeinflussen|Kritiker fürchten, dass Eltern, Lehrer oder kurze Videos zu viel Einfluss haben.|tiktok,einfluss,schule,eltern|3
+*Artikel 38 des Grundgesetzes legt 18 Jahre fest. Eine Änderung braucht zwei Drittel in Bundestag und Bundesrat.
+@falschmeldungen|propaganda|Sollen Plattformen Falschmeldungen löschen?|Es geht um falsche, aber nicht verbotene Aussagen. Strafbares muss ohnehin entfernt werden.
++Lügen verbreiten sich schnell|Bis die Richtigstellung kommt, haben Millionen die falsche Fassung gesehen.|schnell,verbreit,million|1
++Falsches kann verletzen|Bei Gesundheit oder Gewaltaufrufen entsteht echter Schaden.|schaden,gesundheit,gefahr|2
++Plattformen wählen sowieso aus|Ihr Algorithmus entscheidet längst, was groß wird. Also tragen sie Verantwortung.|algorithmus,auswahl,verantwort|3
+-Hinweise statt Löschen|Zusätzliche Informationen erreichen auch Leute, die dem Löschen misstrauen.|hinweis,schnell,misstrau,verbreit|1
+-Wahrheit ist manchmal erst später klar|Was heute falsch aussieht, stellt sich gelegentlich als richtig heraus.|wahr,irrtum,später,schaden|2
+-Zu viel Macht für Konzerne|Wenige Firmen sollten nicht festlegen, was gesagt werden darf.|macht,konzern,meinung,zensur|3
+@true-crime|gladbeck|Ist True Crime als Unterhaltung in Ordnung?|Podcasts und Serien erzählen echte Verbrechen, oft ohne die Familien zu fragen.
++Aufmerksamkeit kann helfen|Alte Fälle kommen wieder ins Gespräch, manchmal melden sich Zeugen.|fall,zeuge,lösen,hinweis|1
++Man lernt Warnzeichen kennen|Viele hören zu, um Betrug und Gefahr besser zu erkennen.|lernen,warn,erkennen|2
++Einblick in Justiz und Polizei|Gute Formate zeigen auch Fehler von Behörden.|polizei,justiz,gericht|3
+-Leid wird zur Ware|Angehörige müssen erleben, wie mit dem schlimmsten Tag ihres Lebens Geld verdient wird.|familie,opfer,geld,leid|1
+-Verzerrtes Bild|Man hält Morde für häufiger, als sie sind, und fürchtet sich vor dem Falschen.|angst,häufig,warn|2
+-Der Täter wird zum Star|Bekannt wird sein Name, nicht der des Opfers.|täter,star,name,justiz|3
+@alkoholwerbung|bier|Soll Werbung für Alkohol verboten werden?|Tabakwerbung ist in Deutschland stark eingeschränkt, Alkohol darf weiter beworben werden.
++Schützt Jugendliche|Werbung verknüpft Trinken mit Freundschaft und Erfolg. Das prägt früh.|jugend,jung,kinder|1
++Alkohol richtet großen Schaden an|Krankheiten, Unfälle und Gewalt zahlen am Ende alle.|schaden,krank,unfall,gesund|2
++Bei Tabak ging es auch|Die Einschränkungen dort wurden akzeptiert.|tabak,zigaretten|3
+-Regeln gibt es schon|Werbung darf sich nicht an Minderjährige richten. Man müsste das nur besser kontrollieren.|jugend,kinder,regel|1
+-Erwachsene entscheiden selbst|Ein legales Produkt muss man auch zeigen dürfen.|freiheit,erwachsen,schaden,legal|2
+-Vereine und Feste hängen daran|Viele Sportvereine und Volksfeste leben von Brauereien.|verein,sport,fest,geld,tabak|3
+@kleiner-mercedes|a-klasse|Braucht Mercedes überhaupt ein kleines Auto?|Für die A-Klasse ist laut auto motor und sport ab 2028 ein Nachfolger angekündigt.
++Einstieg für junge Käufer|Wer mit der A-Klasse anfängt, kauft später vielleicht eine E-Klasse.|jung,einstieg,käufer|1
++Stückzahl hält Werke am Laufen|Viele verkaufte Autos verteilen die Entwicklungskosten.|werk,stück,kosten,arbeit|2
++Passt in die Stadt|Parkplätze werden nicht größer, viele Autos schon.|stadt,park,klein|3
+-Der Stern verliert Glanz|Wenn jeder einen fährt, ist er weniger besonders.|marke,luxus,stern,jung|1
+-An kleinen Autos verdient man wenig|Technik kostet fast gleich viel, der Preis ist aber niedriger.|gewinn,preis,kosten,geld|2
+-Das können andere besser|VW und Audi haben mehr Erfahrung in dieser Klasse.|vw,audi,golf,klein|3
+?auto motor und sport: Nachfolger 2028|https://www.auto-motor-und-sport.de/neuheiten/neue-mercedes-a-klasse-fuenftes-mma-modell-ab-2028/
+@waffenrecht|waffenrecht|Braucht Deutschland ein strengeres Waffenrecht?|Legal bekommt eine scharfe Schusswaffe nur, wer Zuverlässigkeit, Sachkunde und ein Bedürfnis nachweist, etwa Jäger und Sportschützen.
++Weniger Waffen, weniger Risiko|Auch legale Waffen wurden schon für Amokläufe benutzt. Jede Waffe weniger zu Hause senkt das Risiko.|amok,risiko,sicher,weniger|1
++Kontrollen haben Lücken|Zwischen zwei Prüfungen kann viel passieren, etwa eine schwere Krise.|kontroll,prüf,behörde,lücke|2
++Großkaliber braucht kein Sport|Schießsport ginge auch mit kleineren Kalibern oder Lichtgewehren.|sport,schütz,kaliber,hobby|3
+-Illegale Waffen sind das größere Problem|Ein strengeres Gesetz trifft die, die sich ohnehin daran halten.|illegal,kriminell,risiko,weniger|1
+-Regeln besser umsetzen statt verschärfen|Den Behörden fehlt Personal, nicht der Paragraf.|kontroll,behörde,personal,prüf|2
+-Tradition und Naturschutz|Schützenvereine und Jagd gehören für viele zum Leben, und Jäger halten Wildbestände im Gleichgewicht.|jagd,verein,sport,schütz|3
