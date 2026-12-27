@@ -8,58 +8,122 @@ struct HeuteAnsicht: View {
     @State private var pfad: [Ziel] = Startwunsch.pfad
 
     var body: some View {
-        let thema = inhalte.themaDesTages(.now)
+        let thema = inhalte.themaDesTages(.now), serie = modell.stand.serie()
         NavigationStack(path: $pfad) {
             ScrollView {
-                VStack(alignment: .leading, spacing: 24) {
-                    VStack(alignment: .leading, spacing: 2) {
-                        Text("Smartly").font(.saira(.largeTitle, fett: true)).accessibilityAddTraits(.isHeader)
-                        Strich().stroke(Farbe.slimely, style: .init(lineWidth: 3, lineCap: .round))
-                            .frame(width: 118, height: 9).accessibilityHidden(true)
-                    }
-                    Button { pfad.append(.thema(thema.id)) } label: {
-                        VStack(alignment: .leading, spacing: 16) {
-                            Slimely(name: inhalte.bereich(von: thema.id)?.slimely ?? "s00")
-                                .scaleEffect(modell.stand.slimelyGroesse / 1.6)
-                                .frame(maxWidth: .infinity).frame(height: 200)
-                            Text(thema.titel).font(.saira(.title, fett: true))
-                            Text(thema.unbekannt ?? thema.kurz).font(.saira(.title3))
+                VStack(alignment: .leading, spacing: 40) {
+                    VStack(alignment: .leading, spacing: 20) {
+                        HStack(alignment: .firstTextBaseline) {
+                            VStack(alignment: .leading, spacing: 2) {
+                                Text("Smartly").font(.saira(.largeTitle, fett: true)).accessibilityAddTraits(.isHeader)
+                                Strich().stroke(Farbe.slimely, style: .init(lineWidth: 3, lineCap: .round))
+                                    .frame(width: 118, height: 9).accessibilityHidden(true)
+                            }
+                            Spacer()
+                            if serie > 1 { Text("\(serie) Tage in Folge").font(.saira(.subheadline)).foregroundStyle(Farbe.leise) }
                         }
-                        .multilineTextAlignment(.leading).contentShape(.rect)
-                    }
-                    Button("Lesen") { pfad.append(.thema(thema.id)) }.buttonStyle(HauptKnopf())
-                    VStack(spacing: 0) {
-                        if let id = modell.stand.letztes, id != thema.id, let t = inhalte.thema(id) {
-                            NavigationLink(value: Ziel.thema(id)) { Zeile(titel: t.titel, unten: "Zuletzt gelesen", slimely: inhalte.bereich(von: id)?.slimely) }
-                            Divider()
+                        NavigationLink(value: Ziel.thema(thema.id)) {
+                            Tagesthema(thema: thema, slimely: inhalte.bereich(von: thema.id)?.slimely ?? "s00")
                         }
-                        Button {
-                            if let t = inhalte.themen.randomElement() { pfad.append(.thema(t.id)) }
-                        } label: { Zeile(titel: "Zufallsthema", unten: "Eins von \(inhalte.themen.count) eigenen", slimely: "s01") }
-                        if let archiv {
-                            Divider()
+                    }
+                    Block(titel: "Weißt du es?") {
+                        NavigationLink(value: Ziel.quiz) { Zeile(titel: "Quiz über alles", unten: "Endlos Fragen aus jedem Bereich", slimely: "s01") }
+                    }
+                    ForEach(inhalte.kataloge.filter(\.hatPoster)) { k in Posterreihe(katalog: k) }
+                    Block(titel: "Treiben lassen") {
+                        VStack(spacing: 0) {
+                            if let id = modell.stand.letztes, id != thema.id, let t = inhalte.thema(id) {
+                                NavigationLink(value: Ziel.thema(id)) { Zeile(titel: t.titel, unten: "Zuletzt gelesen", slimely: inhalte.bereich(von: id)?.slimely) }
+                                Divider()
+                            }
+                            if let archiv {
+                                Button {
+                                    // Die bekannteren Seiten kommen häufiger dran.
+                                    if let k = (0..<6).compactMap({ _ in archiv.koepfe.randomElement() }).max(by: { $0.rang < $1.rang }) { pfad.append(.artikel(k.nr)) }
+                                } label: { Zeile(titel: "Irgendwohin", unten: "Eine von \(Zahlen.schreibe(Double(archiv.koepfe.count))) Seiten", slimely: "weltall") }
+                                Divider()
+                                NavigationLink(value: Ziel.zeitmaschine(1989)) { Zeile(titel: "Zeitmaschine", unten: "Ein Jahr wählen und sehen, was war", slimely: "geschichte") }
+                                Divider()
+                            }
                             Button {
-                                // Die bekannteren Seiten kommen häufiger dran.
-                                if let k = (0..<6).compactMap({ _ in archiv.koepfe.randomElement() }).max(by: { $0.rang < $1.rang }) { pfad.append(.artikel(k.nr)) }
-                            } label: { Zeile(titel: "Irgendwohin", unten: "Eine von \(Zahlen.schreibe(Double(archiv.koepfe.count))) Seiten", slimely: "weltall") }
-                            Divider()
-                            NavigationLink(value: Ziel.zeitmaschine(1989)) { Zeile(titel: "Zeitmaschine", unten: "Ein Jahr wählen und sehen, was war", slimely: "geschichte") }
+                                if let t = inhalte.themen.randomElement() { pfad.append(.thema(t.id)) }
+                            } label: { Zeile(titel: "Zufallsthema", unten: "Eins von \(inhalte.themen.count) aus den Kursen", slimely: "s02") }
                         }
-                        ForEach(inhalte.kataloge.filter(\.hatPoster)) { k in
-                            Divider()
-                            NavigationLink(value: Ziel.katalog(k.id)) { Zeile(titel: k.titel, unten: "\(k.eintraege.count) zum Entdecken", slimely: k.slimely) }
-                        }
-                    }
-                    let serie = modell.stand.serie()
-                    if serie > 0 {
-                        Text(serie == 1 ? "Heute schon etwas gelesen" : "\(serie) Tage in Folge dabei")
-                            .font(.saira(.subheadline)).foregroundStyle(Farbe.leise)
                     }
                 }
                 .padding(24)
             }
             .background(.white)
             .mitZielen()
+        }
+    }
+}
+
+/// Aufmacher: Foto zum Thema, Slimely sitzt auf der unteren Kante.
+private struct Tagesthema: View {
+    let thema: Thema
+    let slimely: String
+    @Environment(\.archiv) private var archiv
+    @Environment(AppModell.self) private var modell
+    @State private var bild: Artikelbild?
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 0) {
+            Farbe.slimely.opacity(0.16)
+                .overlay { if let bild { Archivbild(bild: bild).aspectRatio(contentMode: .fill) } }
+                .frame(height: 260).clipShape(.rect(cornerRadius: 20))
+                .overlay(alignment: .bottomTrailing) {
+                    Slimely(name: slimely).frame(width: 116 * modell.stand.slimelyGroesse / 1.6, height: 104, alignment: .bottom).offset(x: -12, y: 22)
+                }
+            Text(thema.titel).font(.saira(.title, fett: true)).padding(.top, 24).accessibilityAddTraits(.isHeader)
+            Text(thema.unbekannt ?? thema.kurz).font(.saira(.body)).foregroundStyle(Farbe.leise).padding(.top, 4)
+            Text("Lesen").font(.saira(.body, fett: true)).foregroundStyle(.white)
+                .frame(maxWidth: .infinity, minHeight: 52).background(Farbe.text, in: .capsule).padding(.top, 20)
+        }
+        .multilineTextAlignment(.leading).frame(maxWidth: .infinity, alignment: .leading)
+        .task(id: archiv == nil) {
+            guard let archiv, let k = archiv.kopf(titel: thema.wiki) else { return }
+            let alle = await Task.detached { archiv.artikel(k.nr)?.bilder ?? [] }.value
+            // Ein Foto im Querformat füllt den Aufmacher, ein Schriftzug nicht.
+            func foto(_ b: Artikelbild) -> Bool { let d = b.datei.lowercased(); return !d.contains(".svg") && !d.contains("logo") && !d.hasSuffix(".png") }
+            bild = alle.first { foto($0) && $0.breite >= $0.hoehe } ?? alle.first(where: foto)
+        }
+    }
+}
+
+/// Jeden Tag andere Poster, zum Wischen
+private struct Posterreihe: View {
+    let katalog: Katalog
+    @Environment(\.inhalte) private var inhalte
+
+    private var heute: [Katalog.Eintrag] {
+        let e = katalog.eintraege, tag = Int(Date.now.timeIntervalSinceReferenceDate / 86_400)
+        return e.isEmpty ? [] : (0..<min(12, e.count)).map { e[(tag * 7 + $0) % e.count] }
+    }
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 12) {
+            HStack(alignment: .firstTextBaseline) {
+                Text(katalog.titel).font(.saira(.title2, fett: true)).accessibilityAddTraits(.isHeader)
+                Spacer()
+                NavigationLink(value: Ziel.katalog(katalog.id)) { Text("Alle \(katalog.eintraege.count)").foregroundStyle(Farbe.leise).frame(minWidth: 44, minHeight: 44, alignment: .trailing) }
+                    .accessibilityLabel("Alle \(katalog.titel)")
+            }
+            ScrollView(.horizontal) {
+                LazyHStack(alignment: .top, spacing: 12) {
+                    ForEach(heute) { e in
+                        NavigationLink(value: Ziel.eintrag(katalog.id, e.id)) {
+                            VStack(alignment: .leading, spacing: 8) {
+                                Poster(titel: e.titel, url: inhalte.poster(zu: e.wiki)).accessibilityHidden(true).frame(width: 128, height: 192)
+                                Text(e.titel).font(.saira(.footnote, fett: true)).lineLimit(2, reservesSpace: true).multilineTextAlignment(.leading)
+                            }
+                            .frame(width: 128, alignment: .leading)
+                        }
+                    }
+                }
+                .scrollTargetLayout()
+            }
+            .scrollIndicators(.hidden).scrollTargetBehavior(.viewAligned).scrollClipDisabled()
         }
     }
 }

@@ -51,6 +51,13 @@ final class ArchivTests: XCTestCase {
         XCTAssertNil(p.paket(2))
     }
 
+    func testFrageVerraetNichts() {
+        func k(_ t: String, _ u: String) throws -> Seitenkopf { try XCTUnwrap(Archiv.register(Data([t, u, "0", "", "", "0", "", "", "", "900", "0", "0", "1", "", "", ""].joined(separator: "\t").utf8)).first) }
+        XCTAssertTrue(try Archiv.fragbar(k("Pablo Escobar", "Kolumbianischer Drogenbaron und Schmuggler")))
+        XCTAssertFalse(try Archiv.fragbar(k("Aufstand der Gruppe Wagner", "Meuterei der Söldnertruppe Wagner im Juni 2023")))
+        XCTAssertFalse(try Archiv.fragbar(k("Mafia", "Kurz")))
+    }
+
     func testSuche() throws {
         let a = try Self.archiv()
         XCTAssertEqual(a.suche("golf").map(\.nr), [0])

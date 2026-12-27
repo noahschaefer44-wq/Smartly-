@@ -377,6 +377,29 @@ public final class Archiv: Sendable {
         return p.subdata(in: p.startIndex + o.ab ..< p.startIndex + o.ab + o.gross)
     }
 
+    /// Frage aus dem Verzeichnis: eine Beschreibung, vier Titel aus derselben Rubrik. So reicht das Quiz über alle Bereiche.
+    public func frage<Z: RandomNumberGenerator>(mindestrang: Int = 500, zufall: inout Z) -> (seite: Seitenkopf, schritt: Schritt)? {
+        for _ in 0..<60 {
+            guard let r = rubriken.randomElement(using: &zufall), jeRubrik.indices.contains(r.id) else { return nil }
+            // Die Rubrik ist nach Bekanntheit sortiert.
+            let topf = jeRubrik[r.id].prefix(120).map { koepfe[$0] }.filter { $0.rang >= mindestrang && Self.fragbar($0) }
+            guard let k = topf.randomElement(using: &zufall) else { continue }
+            var andere: [Seitenkopf] = []
+            for x in topf.shuffled(using: &zufall) where andere.count < 3 && x.istPerson == k.istPerson && x.unten != k.unten && x.titel != k.titel { andere.append(x) }
+            guard andere.count == 3 else { continue }
+            let antworten = [k.titel] + andere.map(\.titel)
+            return (k, Schritt(inhalt: .auswahl(frage: (k.istPerson ? "Wer ist gemeint? " : "Was ist gemeint? ") + k.unten, antworten: antworten, richtig: 0, erklaerung: "\(k.titel): \(k.unten)")))
+        }
+        return nil
+    }
+
+    /// Die Beschreibung muss etwas sagen und darf den Titel nicht verraten.
+    static func fragbar(_ k: Seitenkopf) -> Bool {
+        guard k.unten.count >= 24, !k.unten.contains("·"), !k.unten.hasSuffix(",") else { return false }
+        let b = falte(k.unten)
+        return !falte(k.titel).split(whereSeparator: { !$0.isLetter && !$0.isNumber }).contains { $0.count > 3 && b.contains($0.prefix(6)) }
+    }
+
     public func rubriken(in bereich: String) -> [Rubrik] { rubriken.filter { $0.bereich == bereich && $0.anzahl > 0 } }
     public func seiten(in rubrik: Int) -> [Seitenkopf] { jeRubrik.indices.contains(rubrik) ? jeRubrik[rubrik].map { koepfe[$0] } : [] }
     public func anzahl(in bereich: String) -> Int { rubriken.lazy.filter { $0.bereich == bereich }.map(\.anzahl).reduce(0, +) }

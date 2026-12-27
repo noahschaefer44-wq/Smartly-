@@ -88,7 +88,7 @@ extension EnvironmentValues {
 
 /// Alles, wohin man in der App gehen kann.
 enum Ziel: Hashable {
-    case bereich(String), kurs(String), thema(String), debatte(String), wochenquiz, wiederholen, sprungspiel, partien
+    case bereich(String), kurs(String), thema(String), debatte(String), wochenquiz, wiederholen, sprungspiel, partien, quiz
     case katalog(String), eintrag(String, String)
     case artikel(Int), rubrik(Int), marken, rangliste(String), vergleich(Int, Int?), zeitmaschine(Int), mythen, debatten
     case top(String), modelle, schach
@@ -103,6 +103,7 @@ extension View {
             case let .kurs(id): KursAnsicht(id: id)
             case let .thema(id): Themenseite(id: id)
             case let .debatte(id): DebattenStart(id: id)
+            case .quiz: Allesquiz()
             case .wochenquiz: Wochenquiz()
             case .wiederholen: WiederholenAnsicht()
             case .sprungspiel: SprungspielAnsicht()
@@ -141,6 +142,7 @@ enum Startwunsch {
         case "debatte" where t.count == 2: [.debatte(t[1])]
         case "katalog" where t.count == 2: [.katalog(t[1])]
         case "eintrag" where t.count == 3: [.eintrag(t[1], t[2])]
+        case "quiz": [.quiz]
         case "wochenquiz": [.wochenquiz]
         case "sprungspiel": [.sprungspiel]
         case "partien": [.partien]
@@ -187,6 +189,7 @@ struct Hauptansicht: View {
             Tab("Ich", systemImage: "person", value: 4) { IchAnsicht() }
         }
         .overlay(alignment: .bottom) { HoerLeiste().padding(.bottom, 62) }
+        .buttonStyle(RuhigerKnopf())
         .tint(Farbe.text)
         .font(.saira(.body))
         .foregroundStyle(Farbe.text)

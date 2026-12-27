@@ -40,6 +40,15 @@ struct HauptKnopf: ButtonStyle {
     }
 }
 
+/// Für alle anderen Knöpfe. Der Standardstil malt bei eingeschalteten „Tastenformen“ graue Klötze hinter jede Zeile.
+struct RuhigerKnopf: ButtonStyle {
+    @Environment(\.isEnabled) private var aktiv
+    func makeBody(configuration: Configuration) -> some View {
+        configuration.label.contentShape(.rect).opacity(!aktiv ? 0.4 : configuration.isPressed ? 0.55 : 1)
+            .animation(.easeOut(duration: 0.12), value: configuration.isPressed)
+    }
+}
+
 struct Slimely: View {
     let name: String
     var body: some View {

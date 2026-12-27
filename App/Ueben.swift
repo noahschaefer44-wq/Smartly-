@@ -9,6 +9,8 @@ struct UebenAnsicht: View {
         NavigationStack {
             ScrollView {
                 VStack(spacing: 0) {
+                    NavigationLink(value: Ziel.quiz) { Zeile(titel: "Quiz über alles", unten: "Endlos Fragen aus jedem Bereich", slimely: "s01") }
+                    Divider()
                     NavigationLink(value: Ziel.mythen) { Zeile(titel: "Mythos oder wahr", unten: "Wischen, dann kommt die Auflösung", slimely: "s02") }
                     Divider()
                     NavigationLink(value: Ziel.debatten) { Zeile(titel: "Debattieren", unten: "Such dir eine Seite aus, Slimely nimmt die andere", slimely: "reden") }
@@ -117,6 +119,67 @@ struct Wochenquiz: View {
         .background(.white)
         .navigationTitle("Wochenquiz").navigationBarTitleDisplayMode(.inline)
         .onAppear { if fragen.isEmpty { fragen = inhalte.wochenquiz(.now, fertig: modell.stand.fertig) } }
+    }
+}
+
+/// Endloses Quiz: abwechselnd eine eigene Frage und eine aus dem großen Verzeichnis
+struct Allesquiz: View {
+    private struct Runde { let schritt: Schritt, ziel: Ziel, titel: String, thema: String? }
+    @Environment(\.inhalte) private var inhalte
+    @Environment(\.archiv) private var archiv
+    @Environment(AppModell.self) private var modell
+    @AppStorage("quizRekord") private var rekord = 0
+    @State private var runde: Runde?
+    @State private var nr = 0
+    @State private var richtig = 0
+    @State private var reihe = 0
+    @State private var beantwortet = false
+    @State private var gesehen: Set<String> = []
+
+    var body: some View {
+        ScrollView {
+            if let r = runde {
+                VStack(alignment: .leading, spacing: 20) {
+                    HStack {
+                        Text(nr == 0 ? "Frage 1" : "\(richtig) von \(nr) richtig")
+                        Spacer()
+                        Text(reihe > 1 ? "\(reihe) in Folge" : rekord > 1 ? "Rekord: \(rekord) in Folge" : "")
+                    }
+                    .font(.saira(.subheadline)).monospacedDigit().foregroundStyle(Farbe.leise)
+                    SchrittAnsicht(schritt: r.schritt) { gut in
+                        guard !beantwortet else { return }
+                        beantwortet = true
+                        nr += 1
+                        richtig += gut ? 1 : 0
+                        reihe = gut ? reihe + 1 : 0
+                        rekord = max(rekord, reihe)
+                        if let t = r.thema { modell.stand.thema(t, richtig: gut) }
+                    }
+                    .id(r.titel)
+                    if beantwortet { NavigationLink(value: r.ziel) { Zeile(titel: r.titel, unten: "Nachlesen") } }
+                }
+                .padding(24)
+            }
+        }
+        .background(.white)
+        .navigationTitle("Quiz über alles").navigationBarTitleDisplayMode(.inline)
+        .safeAreaInset(edge: .bottom) {
+            if beantwortet { Button("Nächste Frage") { neu() }.buttonStyle(HauptKnopf()).padding(.horizontal, 24).padding(.bottom, 8) }
+        }
+        .onAppear { if runde == nil { neu() } }
+    }
+
+    private func neu() {
+        beantwortet = false
+        var z = SystemRandomNumberGenerator()
+        for _ in 0..<20 {
+            let r: Runde
+            if nr % 2 == 1, let f = archiv?.frage(zufall: &z) { r = .init(schritt: f.schritt, ziel: .artikel(f.seite.nr), titel: f.seite.titel, thema: nil) }
+            else if let t = inhalte.themen.randomElement() { r = .init(schritt: t.aufgabe, ziel: .thema(t.id), titel: t.titel, thema: t.id) }
+            else { return }
+            if gesehen.insert(r.titel).inserted { runde = r; return }
+        }
+        gesehen = []
     }
 }
 

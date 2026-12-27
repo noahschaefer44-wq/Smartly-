@@ -45,6 +45,11 @@ jobs:
           foto 18-rangliste -zeige rangliste:auto-stark; foto 19-panzer -zeige rangliste:panzer
           foto 20-mythen -zeige mythen; foto 21-testosteron -zeige eintrag:doping:testosteron; foto 22-frau -zeige katalog:frau
           foto 23-ecke -zeige eintrag:doping:testosteron -ecke YES -eckmodus gegenseite -eckfrage "Ich finde das gut"; foto 24-dialekt -zeige katalog:bairisch
+          foto 100-heute; foto 101-quiz -zeige quiz
+          # Tastenformen in den Bedienungshilfen: Der Nutzer hat sie an.
+          xcrun simctl spawn "$id" defaults write com.apple.Accessibility ButtonShapesEnabled -bool true || true
+          foto 102-heute-formen; foto 103-entdecken-formen -tab 1; foto 104-spielen-formen -tab 3; foto 105-pate-formen -tab 1 -artikel "Der Pate (Film)"; foto 106-debatte-formen -zeige debatte:tempolimit -debattenseite pro; foto 107-ich-formen -tab 4
+          xcrun simctl spawn "$id" defaults write com.apple.Accessibility ButtonShapesEnabled -bool false || true
           foto 90-filme -zeige katalog:filme; foto 91-film -zeige eintrag:filme:inception; foto 92-serien -zeige katalog:serien
           foto 93-pate -tab 1 -artikel "Der Pate (Film)"; foto 94-filmliste -tab 1 -rubrik Filme; foto 941-filmliste -tab 1 -rubrik Filme; foto 942-serienliste -tab 1 -rubrik Serien; foto 95-mafia -tab 1 -rubrik "Mafia und Banden"; foto 96-bond -tab 1 -artikel "James Bond 007: Skyfall"
           foto 80-debattenstart -zeige debatte:tempolimit
