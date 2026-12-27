@@ -39,18 +39,18 @@ struct SlimelyAnsicht: View {
     @Environment(\.inhalte) private var inhalte
     @Environment(AppModell.self) private var modell
     @State private var pfad: [Ziel] = Startwunsch.slimelypfad
-    @State private var satz = "Schön, dass du da bist."
+    @State private var satz: String?
 
     private static let saetze = ["Schön, dass du da bist.", "Das kitzelt ein bisschen.", "Worüber wollen wir reden?", "Du machst das gut.", "Ich hab heute schon viel gelesen.", "Lass dir Zeit.", "Magst du mir etwas erklären?", "Ich höre gern zu."]
 
     var body: some View {
-        let s = modell.stand
+        let s = modell.stand, zuletzt = s.verlauf.first?.titel
         NavigationStack(path: $pfad) {
             ScrollView {
                 VStack(alignment: .leading, spacing: 32) {
                     VStack(spacing: 12) {
-                        Text(satz).font(.saira(.body)).foregroundStyle(Farbe.leise).multilineTextAlignment(.center).contentTransition(.opacity)
-                        LebenderSlimely { withAnimation { satz = Self.saetze.filter { $0 != satz }.randomElement() ?? satz } }
+                        Text(satz ?? zuletzt.map { "Du warst gerade bei „\($0)“. Magst du mir davon erzählen?" } ?? Self.saetze[0]).font(.saira(.body)).foregroundStyle(Farbe.leise).multilineTextAlignment(.center).contentTransition(.opacity)
+                        LebenderSlimely(thema: zuletzt) { withAnimation { satz = Self.saetze.filter { $0 != satz }.randomElement() } }
                             .frame(width: 190 * s.slimelyGroesse / 1.3, height: 180)
                         VStack(spacing: 6) {
                             HStack {

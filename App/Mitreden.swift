@@ -51,8 +51,8 @@ struct SchnellkursAnsicht: View {
             }
             .background(Farbe.grund)
             .navigationTitle(k.titel).navigationBarTitleDisplayMode(.inline)
-            .environment(\.akzent, Farbe.bereich("genuss"))
             .safeAreaInset(edge: .bottom) { knopf(k).padding(.horizontal, 24).padding(.bottom, 8) }
+            .environment(\.akzent, Farbe.bereich("genuss"))
             .onAppear {
                 modell.stand.besucht("m:" + k.id, k.titel)
                 if UserDefaults.standard.bool(forKey: "kursstart") { beginne(k); nr = 3 }

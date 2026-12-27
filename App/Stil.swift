@@ -183,35 +183,33 @@ struct Weiterlinks: View {
     }
 }
 
-/// Farbiger Kopf einer Seite. Reicht bis unter die Uhr und bleibt es beim Ziehen nach unten.
+/// Farbiger Kopf einer Seite. Er beginnt unter der Leiste, damit Uhr und Knöpfe auf jeder Farbe lesbar bleiben.
 struct Farbkopf: View {
     let titel: String
     var oben: String?
     var unten: String?
     let farbe: Color
     var slimely: String?
-    /// Seitenrand der umgebenden Liste, damit die Farbe bis an die Kante geht
-    var rand: CGFloat = 24
 
     var body: some View {
         HStack(alignment: .bottom, spacing: 12) {
             VStack(alignment: .leading, spacing: 4) {
-                if let oben { Text(oben).font(.saira(.footnote)).opacity(0.85) }
+                if let oben { Text(oben).font(.saira(.footnote)).opacity(0.9) }
                 Text(titel).font(.saira(.largeTitle, fett: true)).minimumScaleFactor(0.7).accessibilityAddTraits(.isHeader)
-                if let unten, !unten.isEmpty { Text(unten).opacity(0.9) }
+                if let unten, !unten.isEmpty { Text(unten).opacity(0.92) }
             }
             .padding(.vertical, 20)
             Spacer(minLength: 0)
             if let slimely { Slimely(name: slimely).frame(width: 92, height: 84, alignment: .bottom).offset(y: 12) }
         }
         .foregroundStyle(.white).multilineTextAlignment(.leading)
-        .frame(maxWidth: .infinity, alignment: .leading).padding(.horizontal, rand)
-        .background(alignment: .bottom) { farbe.padding(.top, -1200) }
-        .padding(.horizontal, -rand)
+        .frame(maxWidth: .infinity, alignment: .leading).padding(.horizontal, 20)
+        .background(farbe, in: .rect(cornerRadius: 20))
+        .padding(.top, 4)
     }
 }
 
-/// Gehört zum Farbkopf: helle Uhr und helle Knöpfe, solange die Farbe oben zu sehen ist.
+/// Gehört zum Farbkopf: färbt die Hauptknöpfe und zeigt den Titel oben erst, wenn der Kopf weggescrollt ist.
 private struct Farbseite: ViewModifier {
     let farbe: Color
     let titel: String
@@ -220,7 +218,6 @@ private struct Farbseite: ViewModifier {
         content
             .environment(\.akzent, farbe)
             .onScrollGeometryChange(for: Bool.self) { $0.contentOffset.y + $0.contentInsets.top < 70 } action: { _, neu in ueberKopf = neu }
-            .toolbarColorScheme(ueberKopf ? .dark : nil, for: .navigationBar)
             .toolbar { ToolbarItem(placement: .principal) { Text(titel).font(.saira(.headline, fett: true)).lineLimit(1).opacity(ueberKopf ? 0 : 1).accessibilityHidden(ueberKopf) } }
     }
 }

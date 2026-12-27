@@ -16,7 +16,7 @@ struct ArtikelAnsicht: View {
             let k = archiv.koepfe[nr], r = archiv.rubriken[k.rubrik], b = inhalte.bereiche.first { $0.id == r.bereich }
             ScrollView {
                 LazyVStack(alignment: .leading, spacing: 20) {
-                    Farbkopf(titel: k.titel, oben: [b?.titel, r.titel].compactMap { $0 }.joined(separator: " › "), unten: k.unten, farbe: Farbe.bereich(r.bereich), rand: 20)
+                    Farbkopf(titel: k.titel, oben: [b?.titel, r.titel].compactMap { $0 }.joined(separator: " › "), unten: k.unten, farbe: Farbe.bereich(r.bereich))
                     if let a = artikel {
                         if !Startwunsch.nurText, let m = inhalte.modell(seite: k.titel) { AutoAnsicht(namen: [m]) }
                         if !Startwunsch.nurText, let p = inhalte.poster(zu: a.wiki) { Poster(titel: k.titel, url: p).frame(maxWidth: 220).frame(maxWidth: .infinity) }

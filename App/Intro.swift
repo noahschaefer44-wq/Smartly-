@@ -10,10 +10,10 @@ struct Intro: View {
     @State private var seite = UserDefaults.standard.integer(forKey: "introseite")
 
     private static let wege: [(String, String, String)] = [
-        ("sun.max", "Heute", "Dein Thema des Tages und was an diesem Tag früher passiert ist."),
-        ("square.grid.2x2", "Entdecken", "Alle Bereiche und die Suche. Die Uhr oben zeigt deinen Verlauf."),
-        ("bubble.left.and.bubble.right", "Slimely", "Hier redest und debattierst du mit mir und lernst, bei neuen Themen mitzureden."),
-        ("globe.europe.africa", "Karte", "Wo etwas passiert ist. Tipp auf ein Land."),
+        ("sun.max", "Heute", "Dein Thema des Tages."),
+        ("square.grid.2x2", "Entdecken", "Alle Bereiche, Suche und Verlauf."),
+        ("bubble.left.and.bubble.right", "Slimely", "Reden, debattieren, mitreden lernen."),
+        ("globe.europe.africa", "Karte", "Tipp auf ein Land."),
         ("puzzlepiece", "Spielen", "Quiz, Mythen, Schach und mehr."),
     ]
 
@@ -24,7 +24,7 @@ struct Intro: View {
                 if seite < 2 { Button("Überspringen") { schluss() }.foregroundStyle(Farbe.leise).frame(minHeight: 44) }
             }
             .padding(.horizontal, 24)
-            LebenderSlimely(stimmung: seite == 2 ? .happy : .calm).frame(height: seite == 0 ? 230 : 130).padding(.top, seite == 0 ? 60 : 0)
+            LebenderSlimely(stimmung: seite == 2 ? .happy : .calm).frame(height: seite == 0 ? 230 : 100).padding(.top, seite == 0 ? 60 : 0)
             ScrollView {
                 VStack(alignment: .leading, spacing: 20) {
                     switch seite {
