@@ -20,7 +20,8 @@ struct ArtikelAnsicht: View {
                     if let a = artikel {
                         if !Startwunsch.nurText, let m = inhalte.modell(seite: k.titel) { AutoAnsicht(namen: [m]) }
                         if !Startwunsch.nurText, let p = inhalte.poster(zu: a.wiki) { Poster(titel: k.titel, url: p).frame(maxWidth: 220).frame(maxWidth: .infinity) }
-                        if !Startwunsch.nurText, !a.bilder.isEmpty { Galerie(bilder: a.bilder, vollbild: $vollbild) }
+                        // Neben dem Poster ist ein einzelner Schriftzug überflüssig.
+                        if !Startwunsch.nurText, !a.bilder.isEmpty, inhalte.poster(zu: a.wiki) == nil || a.bilder.count > 1 { Galerie(bilder: a.bilder, vollbild: $vollbild) }
                         StufenWahl()
                         if let t = inhalte.top[k.titel] {
                             TopText(seite: t, auto: archiv.bereich(von: nr) == "autos")
