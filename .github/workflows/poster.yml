@@ -1,0 +1,12 @@
+name: Posteradressen suchen
+on: { workflow_dispatch: {} }
+permissions: { contents: read }
+jobs:
+  suchen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v5
+      - run: python3 tools/archiv/poster.py tools/archiv/poster_titel.json roh.json
+      - uses: actions/upload-artifact@v4
+        with: { name: poster, path: roh.json }
