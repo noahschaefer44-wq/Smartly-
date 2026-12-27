@@ -2,7 +2,21 @@ import Foundation
 
 public struct InkPoint: Hashable, Sendable { public var x: Double, y: Double; public init(_ x: Double, _ y: Double) { self.x = x; self.y = y } }
 /// Fertige Fläche: Vieleck und Farbe als 0xRRGGBB.
-public struct InkShape: Sendable { public var points: [InkPoint]; public var color: UInt32; public var alpha: Double; public init(_ points: [InkPoint], _ color: UInt32, alpha: Double = 1) { self.points = points; self.color = color; self.alpha = alpha } }
+public struct InkShape: Sendable {
+    public var points: [InkPoint]; public var color: UInt32; public var alpha: Double
+    /// Strichstärke. 0 heißt gefüllte Fläche.
+    public var strich = 0.0
+    public var offen = false
+    /// Bekommt unten rechts eine dunklere und oben links eine hellere Kante
+    public var schattiert = false
+    /// Breite der hellen und dunklen Kante, passend zur Größe der Fläche
+    public var kante: Double {
+        var (a, b, c, d) = (Double.infinity, -Double.infinity, Double.infinity, -Double.infinity)
+        for p in points { a = min(a, p.x); b = max(b, p.x); c = min(c, p.y); d = max(d, p.y) }
+        return min(6, max(0.8, min(b - a, d - c) * 0.1))
+    }
+    public init(_ points: [InkPoint], _ color: UInt32, alpha: Double = 1) { self.points = points; self.color = color; self.alpha = alpha }
+}
 
 /// Tuschestriche mit schwankender Breite. Alle kleinen Bilder und Slimely werden damit gezeichnet.
 public enum InkEngine {
@@ -54,6 +68,70 @@ public enum InkEngine {
         (0..<8).map { let a = Double($0) * .pi / 4; return InkPoint(x + rx * cos(a), y + ry * sin(a)) }
     }
     public static func dot(_ x: Double, _ y: Double, _ rx: Double, _ ry: Double, _ color: UInt32) -> InkShape { let o = oval(x, y, rx, ry); return InkShape(smooth(o + [o[0]]), color) }
+
+    // MARK: Feine Kurzschrift für die Szenen
+
+    /// Geschlossene weiche Kurve ohne Knick am Anfang
+    static func ring(_ p: [InkPoint]) -> [InkPoint] {
+        guard p.count > 2 else { return p }
+        let s = smooth([p[p.count - 1]] + p + [p[0], p[1]])
+        return Array(s[7..<(s.count - 8)])
+    }
+
+    /// Wie `draw`, nur mit sauberen Kanten: Umriss in dunklerem Ton der Fläche, dazu Schattierung.
+    /// b weiche Fläche, p eckige Fläche, r Rechteck x,y b,h, d Oval, o nur der Rand davon, l Linie, z Zahnrad x,y Radius,Zähne,
+    /// a Fläche ohne Rand, m Fäustling x,y Größe,Winkel. Minus bei der Größe spiegelt den Daumen.
+    public static func fein(_ code: String, eigen: UInt32) -> [InkShape] {
+        var out: [InkShape] = []
+        for part in code.split(separator: ";") {
+            let words = part.split(separator: " ")
+            guard let head = words.first, head.count >= 3, let roh = colors[head[head.index(after: head.startIndex)]], let w = Double(head.dropFirst(2)) else { continue }
+            let c = roh == SlimeSzene.eigen ? eigen : roh, rand = SlimeArt.mix(c, 0x0A1230, roh == 0xFFFFFF || roh == 0xFFF3DE ? 0.78 : 0.68)
+            let p = words.dropFirst().compactMap { s -> InkPoint? in
+                let n = s.split(separator: ","); guard n.count == 2, let x = Double(n[0]), let y = Double(n[1]) else { return nil }
+                return InkPoint(x, y)
+            }
+            func flaeche(_ v: [InkPoint], _ f: UInt32 = 0xFFFFFFFF, schatten: Bool = true) {
+                var a = InkShape(v, f == 0xFFFFFFFF ? c : f)
+                a.schattiert = schatten
+                out.append(a)
+                if w > 0 { var l = InkShape(v, rand); l.strich = w; out.append(l) }
+            }
+            func linie(_ v: [InkPoint], _ f: UInt32, _ b: Double, offen: Bool = true) { var l = InkShape(v, f); l.strich = b; l.offen = offen; out.append(l) }
+            switch head.first {
+            case "b" where p.count > 2: flaeche(ring(p))
+            case "a" where p.count > 2: out.append(InkShape(ring(p), c))
+            case "p" where p.count > 2: flaeche(p)
+            case "r" where p.count == 2:
+                let (x, y, b, h) = (p[0].x, p[0].y, p[1].x, p[1].y), e = min(b, h) * 0.24
+                var v: [InkPoint] = []
+                for (mx, my, s) in [(x + b - e, y + e, -0.5), (x + b - e, y + h - e, 0.0), (x + e, y + h - e, 0.5), (x + e, y + e, 1.0)] {
+                    for i in 0...4 { let a = (s + Double(i) / 8) * .pi; v.append(InkPoint(mx + e * cos(a), my + e * sin(a))) }
+                }
+                flaeche(v)
+            case "d" where p.count == 2: flaeche(kreis(p[0], p[1].x, p[1].y))
+            case "o" where p.count == 2:
+                linie(kreis(p[0], p[1].x, p[1].y), rand, w + 2.4, offen: false); linie(kreis(p[0], p[1].x, p[1].y), c, w, offen: false)
+            case "l" where p.count > 1:
+                let v = p.count > 2 ? smooth(p) : p
+                if w >= 4 { linie(v, rand, w + 3.6) }
+                linie(v, c, w)
+            case "z" where p.count == 2:
+                let n = max(5, Int(p[1].y)), r = p[1].x
+                flaeche((0..<(n * 4)).map { i in let a = Double(i) / Double(n * 4) * 2 * .pi, k = i % 4 < 2 ? r : r * 0.76; return InkPoint(p[0].x + k * cos(a), p[0].y + k * sin(a)) })
+            case "m" where p.count == 2:
+                let k = abs(p[1].x) / 16, sp = p[1].x < 0 ? -1.0 : 1, a = p[1].y / 180 * .pi
+                func lege(_ v: [(Double, Double)]) -> [InkPoint] { v.map { let x = $0.0 * k * sp, y = $0.1 * k; return InkPoint(p[0].x + x * cos(a) - y * sin(a), p[0].y + x * sin(a) + y * cos(a)) } }
+                flaeche(ring(lege([(-12, -9), (-2, -14), (9, -12), (14, -2), (13, 9), (4, 15), (-7, 14), (-14, 5)])))
+                flaeche(ring(lege([(-14, -3), (-20, -13), (-16, -21), (-8, -18), (-3, -8), (-7, -1)])))
+                linie(smooth(lege([(-11, -5), (-7, -2), (-4, -7)])), c, w + 1.6)
+                linie(smooth(lege([(5, -7), (8, 0), (6, 7)])), rand, max(1.4, w * 0.6))
+            default: continue
+            }
+        }
+        return out
+    }
+    static func kreis(_ m: InkPoint, _ rx: Double, _ ry: Double) -> [InkPoint] { (0..<36).map { let a = Double($0) / 18 * .pi; return InkPoint(m.x + rx * cos(a), m.y + ry * sin(a)) } }
 
     // MARK: Kurzschrift des Katalogs
 

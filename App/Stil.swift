@@ -82,9 +82,18 @@ struct RuhigerKnopf: ButtonStyle {
 }
 
 struct Slimely: View {
+    /// Name einer Szene oder eines der alten Bilder aus den Inhalten
     let name: String
+    private static let alte = ["s00": "frei", "s01": "frei", "s02": "krimi", "s03": "schule", "reden": "sprache", "menschen": "politik", "koerper": "koerper"]
     var body: some View {
-        Image(name).resizable().scaledToFit().accessibilityHidden(true)
+        let id = Self.alte[name] ?? name
+        Canvas { g, size in
+            var m = SlimeSzene.Moment(farbe: Farbe.zahl(SlimeSzene.heimat[id] ?? id).map(SlimeSzene.ton) ?? SlimeTint.blue.color)
+            if name == "s04" { m.stimmung = .asleep }
+            g.buehne(SlimeSzene.buehne(name == "s04" ? nil : SlimeSzene[id] ?? SlimeSzene["frei"], m), size)
+        }
+        .aspectRatio(SlimeSzene.rahmen.width / SlimeSzene.rahmen.height, contentMode: .fit)
+        .accessibilityHidden(true)
     }
 }
 
@@ -140,8 +149,8 @@ struct Zeile: View {
     var fertig = false
     var body: some View {
         HStack(spacing: 12) {
-            if let bereich { Bereichsslimely(bereich: bereich, titel: [titel]).frame(width: 60) }
-            else if let slimely { Slimely(name: slimely).frame(width: 48, height: 48) }
+            if let bereich { Bereichsslimely(bereich: bereich, titel: [titel]).frame(width: 68) }
+            else if let slimely { Slimely(name: slimely).frame(width: 68) }
             VStack(alignment: .leading, spacing: 2) {
                 Text(titel).font(.saira(.body, fett: true)).foregroundStyle(Farbe.text)
                 if let unten { Text(unten).font(.saira(.footnote)).foregroundStyle(Farbe.leise) }
@@ -206,7 +215,7 @@ struct Farbkopf: View {
             }
             .padding(.vertical, 20)
             Spacer(minLength: 0)
-            if let bereich { Bereichsslimely(bereich: bereich, titel: szene, lebt: true).frame(width: 124).offset(x: 12, y: 8).padding(.leading, -12) }
+            if let bereich { Bereichsslimely(bereich: bereich, titel: szene, leben: .wach).frame(width: 150).offset(x: 12, y: 8).padding(.leading, -16) }
         }
         .foregroundStyle(.white).multilineTextAlignment(.leading)
         .frame(maxWidth: .infinity, alignment: .leading).padding(.horizontal, 20)

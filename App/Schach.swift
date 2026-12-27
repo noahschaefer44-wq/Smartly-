@@ -21,7 +21,7 @@ struct SchachAnsicht: View {
         ScrollView {
             VStack(alignment: .leading, spacing: 20) {
                 HStack(spacing: 14) {
-                    Slimely(name: denkt ? "s03" : "s00").frame(width: 72, height: 72)
+                    Slimely(name: "schach").frame(width: 92)
                     Text(satz).font(.saira(.title3, fett: true)).frame(maxWidth: .infinity, alignment: .leading)
                 }
                 .frame(minHeight: 76)

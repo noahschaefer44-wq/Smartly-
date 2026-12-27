@@ -26,16 +26,25 @@ public enum SlimeArt {
     private static let happy = p([(100, 14), (130, 22), (150, 48), (156, 84), (160, 116), (156, 138), (140, 142), (126, 136), (112, 146), (98, 138), (84, 147), (70, 137), (56, 142), (44, 136), (40, 114), (44, 84), (50, 48), (70, 22)])
     private static let asleep = p([(100, 84), (138, 88), (166, 106), (182, 132), (192, 152), (186, 169), (162, 172), (140, 167), (120, 174), (98, 169), (76, 175), (54, 167), (32, 172), (12, 166), (8, 150), (18, 130), (34, 106), (62, 88)])
 
+    private static let pfuetze = p([(100, 150), (138, 152), (172, 156), (198, 162), (212, 168), (204, 175), (176, 177), (146, 176), (122, 179), (100, 177), (76, 179), (52, 176), (22, 177), (-6, 174), (-12, 167), (4, 161), (30, 156), (64, 152)])
+
     /// `plain`: gerader Mund, so schaut er vom App-Symbol.
     /// `inside`: Zeichnung aus dem Katalog, die er gerade verschluckt hat. `blink` schließt die Augen, `look` verschiebt den Blick, `talk` öffnet den Mund (0…1).
-    public static func shapes(_ mood: SlimeMood, color c: UInt32 = 0x5B8DEF, inside: String? = nil, gear: SlimeGear = .none, blink: Bool = false, look: Double = 0, talk: Double = 0, shadow: Bool = true, plain: Bool = false) -> [InkShape] {
+    public static func shapes(_ mood: SlimeMood, color c: UInt32 = 0x5B8DEF, inside: String? = nil, gear: SlimeGear = .none, blink: Bool = false, look: Double = 0, talk: Double = 0, shadow: Bool = true, plain: Bool = false, schmelze: Double = 0, lacht: Bool = false, traurig: Bool = false) -> [InkShape] {
         let ink = mix(c, 0x0A1230, 0.72), low = mix(c, 0x0A1230, 0.16), cheek = mix(c, 0xFF7FA0, 0.62)
-        let body: [InkPoint], top: Double, eye: Double, gap: Double
+        var body: [InkPoint], top: Double, eye: Double, gap: Double
         switch mood {
         case .calm: (body, top, eye, gap) = (calm, 46, 112, 32)
         case .sulky: (body, top, eye, gap) = (sulky, 92, 134, 32)
         case .happy: (body, top, eye, gap) = (happy, 14, 78, 27)
         case .asleep: (body, top, eye, gap) = (asleep, 84, 130, 32)
+        }
+        if schmelze > 0 {
+            // Alle Umrisse haben 18 Punkte, deshalb lässt sich jeder in die Pfütze überführen.
+            body = zip(body, pfuetze).map { InkPoint($0.x + ($1.x - $0.x) * schmelze, $0.y + ($1.y - $0.y) * schmelze) }
+            top += (156 - top) * schmelze
+            eye += (165 - eye) * schmelze
+            gap += (40 - gap) * schmelze
         }
         func fill(_ v: [(Double, Double)], _ color: UInt32, _ alpha: Double = 1) -> InkShape { InkShape(InkEngine.smooth(p(v + [v[0]])), color, alpha: alpha) }
         func line(_ v: [(Double, Double)], _ w: Double, _ seed: Int, _ color: UInt32) -> InkShape { InkShape(InkEngine.stroke(p(v), width: w, seed: seed), color) }
@@ -45,28 +54,32 @@ public enum SlimeArt {
         if shadow { out.append(mood == .happy ? fill([(60, 178), (100, 174), (140, 178), (100, 184)], 0, 0.10) : fill([(20, 176), (100, 170), (180, 176), (100, 184)], 0, 0.09)) }
         out.append(InkShape(ring, c))
         if mood == .happy { out.append(fill([(48, 110), (70, 124), (100, 128), (132, 122), (154, 106), (158, 132), (140, 140), (112, 143), (84, 144), (56, 140), (44, 130)], low)) }
-        else { out.append(fill([(22, 146), (58, 156), (100, 160), (144, 156), (180, 146), (180, 164), (160, 168), (124, 170), (100, 166), (78, 171), (38, 169), (20, 162)], low)) }
+        else if schmelze < 0.25 { out.append(fill([(22, 146), (58, 156), (100, 160), (144, 156), (180, 146), (180, 164), (160, 168), (124, 170), (100, 166), (78, 171), (38, 169), (20, 162)], low)) }
         if let inside {
             let side = mood == .sulky || mood == .asleep ? 32.0 : 56.0, x0 = 100 - side / 2, y0 = top + 6
             for s in InkEngine.draw(inside) { out.append(InkShape(s.points.map { InkPoint(x0 + $0.x / 100 * side, y0 + $0.y / 100 * side) }, s.color)) }
             out.append(InkShape(ring, c, alpha: 0.28))
         }
         let hx = mood == .happy ? 64.0 : mood == .calm ? 62 : 58, hy = top + (mood == .calm || mood == .happy ? 24 : 16)
+        if schmelze > 0.62 { out.append(InkShape(InkEngine.stroke(body + [body[0]], width: 5, seed: 3), ink)); out.append(fill([(46, 160), (74, 156), (96, 157), (70, 161)], 0xFFFFFF, 0.8)); return out }
         out.append(fill([(hx - 8, hy + 12), (hx - 3, hy - 3), (hx + 14, hy - 13), (hx + 16, hy - 7), (hx + 5, hy + 2), (hx, hy + 14)], 0xFFFFFF)); out.append(dot(hx - 8, hy + 23, 3.6, 4.4, 0xFFFFFF))
         out.append(InkShape(InkEngine.stroke(body + [body[0]], width: 5, seed: 3), ink))
         for (i, x) in [100 - gap, 100 + gap].enumerated() {
             if mood == .asleep { out.append(line([(x - 9, eye), (x, eye + 5), (x + 9, eye)], 4.4, 30 + i, ink)) }
-            else if mood == .happy { out.append(line([(x - 10, eye + 4), (x, eye - 7), (x + 10, eye + 4)], 5, 30 + i, ink)) }
+            else if mood == .happy || lacht { out.append(line([(x - 10, eye + 4), (x, eye - 7), (x + 10, eye + 4)], 5, 30 + i, ink)) }
             else if blink { out.append(line([(x - 9, eye + 1), (x, eye + 4), (x + 9, eye + 1)], 4.4, 30 + i, ink)) }
             else {
                 let e = x + look
                 out += [dot(e, eye, 9, mood == .calm ? 11.5 : 8, ink), dot(e - 3, eye - 4, 3.4, 4, 0xFFFFFF), dot(e + 3, eye + 5, 1.7, 1.7, 0xFFFFFF)]
             }
             if mood == .sulky { out.append(i == 0 ? line([(x - 13, eye - 16), (x + 12, eye - 9)], 4.6, 40, ink) : line([(x - 12, eye - 9), (x + 13, eye - 16)], 4.6, 41, ink)) }
+            if traurig, mood == .calm { out.append(i == 0 ? line([(x - 13, eye - 14), (x + 10, eye - 21)], 4.2, 42, ink) : line([(x - 10, eye - 21), (x + 13, eye - 14)], 4.2, 43, ink)) }
             out.append(dot(x + (i == 0 ? -13 : 13), eye + 15, 8, 4.6, cheek))
         }
         let mouth = mix(c, 0x5A1030, 0.75)
-        if talk > 0.08, mood != .asleep { out += [dot(100, eye + 13, 5 + 3 * talk, 3 + 7 * talk, mouth)] }
+        if lacht, mood == .calm { out += InkEngine.blob(p([(86, eye + 5), (100, eye + 8), (114, eye + 5), (107, eye + 21), (93, eye + 21)]), mouth, width: 3, seed: 50, ink: ink) + [dot(100, eye + 17, 6, 3.4, 0xFF8FA8)] }
+        else if traurig, mood == .calm { out.append(line([(91, eye + 15), (100, eye + 9), (109, eye + 15)], 3.8, 50, ink)) }
+        else if talk > 0.08, mood != .asleep { out += [dot(100, eye + 13, 5 + 3 * talk, 3 + 7 * talk, mouth)] }
         else {
             switch mood {
             case .calm: out.append(plain ? line([(92, eye + 10), (100, eye + 10.5), (108, eye + 10)], 3.6, 50, ink) : line([(91, eye + 7), (95, eye + 13), (100, eye + 8), (105, eye + 13), (109, eye + 7)], 3.6, 50, ink))

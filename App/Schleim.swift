@@ -119,86 +119,128 @@ struct SquishStyle: ButtonStyle {
 }
 
 
-/// Slimely bei der Sache. Neue Farbe steigt von unten in ihm hoch, dann ploppt der Gegenstand auf.
-struct Bereichsslimely: View {
-    let bereich: String?
-    /// Titel von Rubrik oder Seite. Passt einer zu einer eigenen Szene, etwa Raumfahrt, gewinnt sie.
-    var titel: [String] = []
-    /// Bewegt: atmet, blinzelt und wechselt die Farbe sichtbar. In Listen steht er still.
-    var lebt = false
-    var stimmung: SlimeMood?
-    @Environment(\.accessibilityReduceMotion) private var ruhig
-    @State private var alt = SlimeTint.blue.color
-    @State private var seit: Date?
-
-    private var szene: SlimeSzene? { SlimeSzene.fuer(bereich: bereich, titel: titel) }
-    private var farbe: UInt32 { Farbe.zahl(bereich).map(SlimeSzene.ton) ?? SlimeTint.blue.color }
-
-    var body: some View {
-        let s = szene, f = farbe
-        Group {
-            if lebt, !ruhig {
-                TimelineView(.animation(minimumInterval: 1 / 30)) { t in
-                    let v = seit.map { t.date.timeIntervalSince($0) } ?? 0
-                    let jetzt = t.date.timeIntervalSinceReferenceDate
-                    Canvas { g, size in Self.male(&g, size, s, stimmung, f, alt: alt, fuellung: min(1, max(0, (v - 0.25) / 0.8)), auftritt: Self.feder((v - 0.85) / 0.55), zeit: jetzt) }
-                }
-            } else { Canvas { g, size in Self.male(&g, size, s, stimmung, f, alt: f, fuellung: 1, auftritt: 1, zeit: nil) } }
-        }
-        .aspectRatio(SlimeSzene.rahmen.width / SlimeSzene.rahmen.height, contentMode: .fit)
-        .onAppear { if seit == nil { seit = .now } }
-        .onChange(of: bereich) { a, _ in alt = Farbe.zahl(a).map(SlimeSzene.ton) ?? SlimeTint.blue.color; seit = .now }
-        .accessibilityHidden(true)
-    }
-
-    /// Schwingt kurz über und kommt zur Ruhe
-    private static func feder(_ t: Double) -> Double { t <= 0 ? 0 : t >= 1.6 ? 1 : 1 - exp(-5 * t) * cos(8 * t) }
-
-    private static func male(_ g: inout GraphicsContext, _ size: CGSize, _ s: SlimeSzene?, _ stimmung: SlimeMood?, _ f: UInt32, alt: UInt32, fuellung: Double, auftritt: Double, zeit: Double?) {
+extension GraphicsContext {
+    /// Zeichnet die fertige Bühne: Flächen mit Licht- und Schattenkante, saubere Umrisse.
+    func buehne(_ schichten: [Schicht], _ size: CGSize) {
         let r = SlimeSzene.rahmen, k = min(size.width / r.width, size.height / r.height)
-        g.translateBy(x: (size.width - r.width * k) / 2 - r.x * k, y: size.height - (r.y + r.height) * k)
-        g.scaleBy(x: k, y: k)
-        let atem = zeit.map { 1 + 0.016 * sin($0 * 1.9) } ?? 1, wippen = zeit.map { sin($0 * 1.9) * 1.6 } ?? 0
-        let grund = g
-        func ding(_ vorn: Bool) {
-            guard let s, auftritt > 0.01 else { return }
-            var h = grund
-            h.translateBy(x: 100, y: 170 + (vorn ? wippen : -wippen))
-            h.scaleBy(x: auftritt, y: auftritt)
-            h.translateBy(x: -100, y: -170)
-            h.ink(Szenenlager.ding(s, vorn, f))
+        var grund = self
+        grund.translateBy(x: (size.width - r.width * k) / 2 - r.x * k, y: size.height - (r.y + r.height) * k)
+        grund.scaleBy(x: k, y: k)
+        for s in schichten {
+            var g = grund
+            let l = s.lage
+            g.concatenate(CGAffineTransform(a: l.a, b: l.b, c: l.c, d: l.d, tx: l.x, ty: l.y))
+            g.opacity = min(1, max(0, s.deckung))
+            for f in s.formen {
+                let p = Path { p in p.addLines(f.points.map { CGPoint(x: $0.x, y: $0.y) }); if !f.offen { p.closeSubpath() } }
+                let farbe = GraphicsContext.Shading.color(Color(ink: f.color, f.alpha))
+                if f.strich > 0 { g.stroke(p, with: farbe, style: .init(lineWidth: f.strich, lineCap: .round, lineJoin: .round)); continue }
+                g.fill(p, with: farbe)
+                // Auf Kacheln und Knöpfen sind die Kanten unter einem halben Punkt breit, da lohnt es nicht.
+                guard f.schattiert, f.kante * k > 0.45 else { continue }
+                var h = g
+                h.clip(to: p)
+                func kante(_ x: Double, _ y: Double, _ c: Color) {
+                    var q = Path(CGRect(x: -500, y: -500, width: 1300, height: 1300))
+                    q.addPath(p, transform: CGAffineTransform(translationX: x, y: y))
+                    h.fill(q, with: .color(c), style: FillStyle(eoFill: true))
+                }
+                kante(-f.kante, -f.kante * 1.1, Color(ink: 0x0A1230, 0.17))
+                kante(f.kante * 0.7, f.kante * 0.8, .white.opacity(0.3))
+            }
         }
-        ding(false)
-        var h = grund
-        h.translateBy(x: 100, y: 174 - (s?.hoch ?? 0) * min(1, auftritt))
-        h.scaleBy(x: 2 - atem, y: atem)
-        h.translateBy(x: -100, y: -174)
-        let blinzelt = zeit.map { $0.truncatingRemainder(dividingBy: 4.3) < 0.15 } ?? false, m = stimmung ?? s?.stimmung ?? .calm
-        if fuellung < 1 {
-            h.ink(Szenenlager.koerper(m, alt, blinzelt))
-            // Die neue Farbe steigt mit einer kleinen Welle.
-            let y = 184 - fuellung * 190
-            h.clip(to: Path { p in
-                p.move(to: CGPoint(x: -40, y: 260))
-                for x in stride(from: -40.0, through: 240, by: 8) { p.addLine(to: CGPoint(x: x, y: y + 5 * sin(x / 18 + (zeit ?? 0) * 7))) }
-                p.addLine(to: CGPoint(x: 240, y: 260))
-            })
-        }
-        h.ink(Szenenlager.koerper(m, f, blinzelt))
-        ding(true)
     }
 }
 
-/// Fertig geglättete Flächen, damit 24 Kacheln beim Scrollen nichts kosten
-@MainActor private enum Szenenlager {
-    private static var fertig: [String: [InkShape]] = [:]
-    static func koerper(_ m: SlimeMood, _ f: UInt32, _ blinzelt: Bool) -> [InkShape] { hole("k\(m.rawValue)\(f)\(blinzelt)") { SlimeArt.shapes(m, color: f, blink: blinzelt) } }
-    static func ding(_ s: SlimeSzene, _ vorn: Bool, _ f: UInt32) -> [InkShape] { hole("d\(s.id)\(vorn)\(f)") { s.zeichnung(vorn: vorn, farbe: f) } }
-    private static func hole(_ k: String, _ baue: () -> [InkShape]) -> [InkShape] {
-        if let x = fertig[k] { return x }
-        if fertig.count > 240 { fertig = [:] }
-        let x = baue()
-        fertig[k] = x
-        return x
+/// Slimely bei der Sache. Wechselt der Bereich, zerfließt er und entsteht in der neuen Farbe wieder. Antippen: Er benutzt, was er in der Hand hat.
+struct Bereichsslimely: View {
+    enum Leben { case still, ruhig, wach }
+    let bereich: String?
+    /// Titel von Rubrik oder Seite. Passt einer zu einer eigenen Szene, etwa Raumfahrt, gewinnt sie.
+    var titel: [String] = []
+    /// still: ein Bild. ruhig: bewegt sich nur, wenn `anstoss` sich ändert. wach: atmet, blinzelt, lässt sich antippen.
+    var leben = Leben.still
+    var anstoss = 0
+    var traurig = false
+    @Environment(\.accessibilityReduceMotion) private var ohneBewegung
+    @State private var alt = SlimeTint.blue.color
+    @State private var seit: Date?
+    @State private var tat: Date?
+    @State private var laeuft = false
+    @State private var tipp = 0
+
+    var body: some View {
+        let s = SlimeSzene.fuer(bereich: bereich, titel: titel) ?? SlimeSzene["frei"]
+        let f = Self.farbe(bereich)
+        let bewegt = !ohneBewegung && (leben == .wach || laeuft)
+        TimelineView(.animation(minimumInterval: 1 / 30, paused: !bewegt)) { t in
+            Canvas { g, size in
+                var m = SlimeSzene.Moment(farbe: f, alt: alt)
+                m.traurig = traurig
+                if bewegt {
+                    m.zeit = t.date.timeIntervalSinceReferenceDate
+                    m.aktion = tat.map { t.date.timeIntervalSince($0) }
+                    if leben == .wach { m.seit = seit.map { max(0, t.date.timeIntervalSince($0) - 0.35) } ?? 0 }
+                }
+                g.buehne(SlimeSzene.buehne(s, m), size)
+            }
+        }
+        .aspectRatio(SlimeSzene.rahmen.width / SlimeSzene.rahmen.height, contentMode: .fit)
+        .onAppear { if seit == nil { seit = .now } }
+        .onChange(of: bereich) { a, _ in alt = Self.farbe(a); seit = .now }
+        .onChange(of: anstoss) { benutze() }
+        .modifier(Anfassen(an: leben == .wach) { tipp += 1; benutze() })
+        .sensoryFeedback(.impact(flexibility: .soft), trigger: tipp)
+        .accessibilityHidden(leben != .wach).accessibilityLabel("Slimely")
+    }
+
+    private static func farbe(_ b: String?) -> UInt32 { Farbe.zahl(b).map(SlimeSzene.ton) ?? SlimeTint.blue.color }
+
+    private func benutze() {
+        guard tat.map({ Date.now.timeIntervalSince($0) > SlimeSzene.dauer }) ?? true else { return }
+        tat = .now
+        laeuft = true
+        Task { try? await Task.sleep(for: .seconds(SlimeSzene.dauer + 0.1)); laeuft = false }
+    }
+}
+
+/// Antippen und Ziehen. Beim Ziehen dehnt er sich und schwappt zurück, das Scrollen geht trotzdem.
+struct Anfassen: ViewModifier {
+    let an: Bool
+    let getippt: () -> Void
+    @Environment(\.accessibilityReduceMotion) private var ruhig
+    @State private var zug = CGSize.zero
+    func body(content: Content) -> some View {
+        let hoch = max(-0.3, min(0.4, -zug.height / 260)), breit = min(0.3, abs(zug.width) / 420)
+        if an {
+            content
+                .scaleEffect(x: 1 + breit - hoch * 0.4, y: 1 + hoch - breit * 0.3, anchor: .bottom)
+                .rotationEffect(.degrees(ruhig ? 0 : Double(zug.width) / 16), anchor: .bottom)
+                .contentShape(.rect)
+                .onTapGesture(perform: getippt)
+                .simultaneousGesture(DragGesture(minimumDistance: 12).onChanged { g in withAnimation(.interactiveSpring) { zug = g.translation } }
+                    .onEnded { _ in withAnimation(ruhig ? nil : .spring(duration: 0.8, bounce: 0.65)) { zug = .zero } })
+                .accessibilityAddTraits(.isButton)
+                .accessibilityAction(.default, getippt)
+        } else { content }
+    }
+}
+
+/// Sagt reihum einer Kachel, dass sie dran ist. So bewegt sich in „Entdecken“ immer nur ein Slimely.
+struct Reihum<Inhalt: View>: View {
+    let anzahl: Int
+    @ViewBuilder let inhalt: (_ dran: Int, _ runde: Int) -> Inhalt
+    @Environment(\.accessibilityReduceMotion) private var ruhig
+    @State private var dran = -1
+    @State private var runde = 0
+    var body: some View {
+        inhalt(dran, runde).task {
+            while !Task.isCancelled, !ruhig, anzahl > 0 {
+                try? await Task.sleep(for: .seconds(3.2))
+                guard !Task.isCancelled else { return }
+                dran = (dran + 5) % anzahl
+                runde += 1
+            }
+        }
     }
 }

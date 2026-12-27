@@ -65,7 +65,7 @@ struct SchnellkursAnsicht: View {
 
     private func start(_ k: Schnellkurs) -> some View {
         VStack(alignment: .leading, spacing: 20) {
-            Bereichsslimely(bereich: k.bereich, titel: [k.titel], lebt: true).frame(maxWidth: .infinity).frame(height: 190)
+            Bereichsslimely(bereich: k.bereich, titel: [k.titel], leben: .wach).frame(maxWidth: .infinity).frame(height: 190)
             Text(k.titel).font(.saira(.largeTitle, fett: true)).accessibilityAddTraits(.isHeader)
             Text(k.worum).font(.saira(.title3))
             VStack(alignment: .leading, spacing: 8) {

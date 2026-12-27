@@ -1,24 +1,70 @@
 import Foundation
 
-/// Slimely bei der Sache: im Auto, mit Schwert, am Rednerpult. Eine Szene je Bereich, dazu eigene für einzelne Themen.
-public struct SlimeSzene: Hashable, Sendable {
+/// Verschiebung, Drehung und Größe einer Schicht
+public struct Lage: Equatable, Sendable {
+    public var a = 1.0, b = 0.0, c = 0.0, d = 1.0, x = 0.0, y = 0.0
+    public init() {}
+    public func dann(_ n: Lage) -> Lage {
+        var r = Lage()
+        (r.a, r.b, r.c, r.d) = (n.a * a + n.c * b, n.b * a + n.d * b, n.a * c + n.c * d, n.b * c + n.d * d)
+        (r.x, r.y) = (n.a * x + n.c * y + n.x, n.b * x + n.d * y + n.y)
+        return r
+    }
+    public static func weg(_ x: Double, _ y: Double) -> Lage { var l = Lage(); (l.x, l.y) = (x, y); return l }
+    static func um(_ m: InkPoint, grad: Double = 0, sx: Double = 1, sy: Double = 1) -> Lage {
+        var l = Lage()
+        let w = grad / 180 * .pi
+        (l.a, l.b, l.c, l.d) = (cos(w) * sx, sin(w) * sx, -sin(w) * sy, cos(w) * sy)
+        return weg(-m.x, -m.y).dann(l).dann(weg(m.x, m.y))
+    }
+}
+
+public struct Schicht: Sendable {
+    public let formen: [InkShape]
+    public let lage: Lage
+    public let deckung: Double
+}
+
+/// Slimely bei der Sache: im Cabrio, im Panzerturm, am Rednerpult. Eine Szene je Bereich, viele eigene für einzelne Themen.
+public struct SlimeSzene: Sendable {
+    enum Ebene: String, Sendable { case h, v, k }
+    /// Was ein Teil tut, wenn Slimely ihn benutzt. Dampf, Flackern und Wippen laufen leise weiter.
+    enum Bewegung: String, Sendable { case fest, dreh, schwing, hieb, heb, rueck, dampf, flacker, wipp, wackel, funke, flieg }
+    struct Teil: Sendable {
+        let ebene: Ebene, bewegung: Bewegung, um: InkPoint, menge: Double, code: String, mitte: InkPoint
+    }
+
     public let id: String
     /// Wörter im Titel einer Rubrik oder Seite, bei denen die Szene statt der des Bereichs erscheint
     public let woerter: [String]
-    public let stimmung: SlimeMood
-    /// So viel höher sitzt er, damit das Gesicht über dem Gegenstand bleibt
     public let hoch: Double
-    public let hinten: String
-    public let vorn: String
+    public let gross: Double
+    let innen: String
+    let teile: [Teil]
 
     public static let eigen: UInt32 = 0x1000000
-    /// Zeichenfläche mit Platz für alles, was er in der Hand hält
-    public static let rahmen = (x: -34.0, y: -56.0, width: 268.0, height: 256.0)
+    /// Zeichenfläche mit Platz für alles, was um ihn herum ist
+    public static let rahmen = (x: -52.0, y: -62.0, width: 304.0, height: 264.0)
+    /// So lange benutzt er seinen Gegenstand
+    public static let dauer = 1.7
 
-    public static let alle: [SlimeSzene] = roh.split(separator: "\n").compactMap { z in
-        let p = z.trimmingCharacters(in: .whitespaces).components(separatedBy: "|")
-        guard p.count == 6 else { return nil }
-        return .init(id: p[0], woerter: p[1].components(separatedBy: ",").filter { !$0.isEmpty }, stimmung: SlimeMood(rawValue: p[2]) ?? .calm, hoch: Double(p[3]) ?? 0, hinten: p[4], vorn: p[5])
+    public static let alle: [SlimeSzene] = SzenenListe.roh.components(separatedBy: "\n@").compactMap { block in
+        let z = block.split(separator: "\n").map { $0.trimmingCharacters(in: .whitespaces) }.filter { !$0.isEmpty }
+        guard let p = z.first?.trimmingCharacters(in: ["@"]).components(separatedBy: "|"), p.count == 4 else { return nil }
+        let m = p[2].split(separator: " ").compactMap { Double($0) }
+        let teile = z.dropFirst().compactMap { t -> Teil? in
+            let s = t.components(separatedBy: " : ")
+            guard s.count == 2 else { return nil }
+            let w = s[0].split(separator: " ").map(String.init)
+            guard let e = Ebene(rawValue: w[0]) else { return nil }
+            let o = w.count > 2 ? w[2].split(separator: ",").compactMap { Double($0) } : []
+            let alle = InkEngine.fein(s[1], eigen: 0).flatMap(\.points)
+            guard !alle.isEmpty else { return nil }
+            let xs = alle.map(\.x), ys = alle.map(\.y)
+            return Teil(ebene: e, bewegung: w.count > 1 ? Bewegung(rawValue: w[1]) ?? .fest : .fest, um: o.count == 2 ? InkPoint(o[0], o[1]) : InkPoint(100, 100),
+                        menge: w.count > 3 ? Double(w[3]) ?? 0 : 0, code: s[1], mitte: InkPoint((xs.min()! + xs.max()!) / 2, (ys.min()! + ys.max()!) / 2))
+        }
+        return .init(id: p[0], woerter: p[1].split(separator: ",").map(String.init), hoch: m.first ?? 0, gross: m.count > 1 ? m[1] : 1, innen: SzenenListe.innen[p[3]] ?? "", teile: teile)
     }
     private static let nachId = Dictionary(alle.map { ($0.id, $0) }) { a, _ in a }
 
@@ -32,9 +78,105 @@ public struct SlimeSzene: Hashable, Sendable {
     }
     public static subscript(_ id: String) -> SlimeSzene? { nachId[id] }
 
-    /// Der Gegenstand vor oder hinter ihm, Ärmchen in seiner Farbe
-    public func zeichnung(vorn v: Bool, farbe: UInt32) -> [InkShape] {
-        InkEngine.draw(v ? vorn : hinten).map { $0.color == Self.eigen ? InkShape($0.points, farbe, alpha: $0.alpha) : $0 }
+    /// Zu welchem Bereich eine Themenszene farblich gehört
+    public static let heimat = ["weltall": "technik", "panzer": "bundeswehr", "gewehr": "waffen", "flugzeug": "technik", "hubschrauber": "bundeswehr", "schiff": "katastrophen", "musik": "kunst", "rap": "kunst", "film": "kunst",
+                                "fussball": "koerper", "mafia": "krimi", "boxen": "koerper", "dino": "natur", "medizin": "koerper", "tiere": "natur", "hunde": "natur", "essen": "genuss", "getraenke": "genuss", "uhren": "genuss",
+                                "schule": "technik", "polizei": "krimi", "taucher": "natur", "aegypten": "geschichte", "wikinger": "geschichte", "bauen": "technik", "ki": "technik", "zug": "katastrophen", "motorrad": "autos",
+                                "rennwagen": "autos", "handy": "netz", "schach": "spiele"]
+
+    // MARK: Bühne
+
+    public struct Moment: Sendable {
+        public var farbe: UInt32, alt: UInt32
+        /// Sekunden seit dem Wechsel in diesen Bereich. Ab 2,4 ist alles an seinem Platz.
+        public var seit = 99.0
+        /// Laufende Uhr. Leer heißt: Er steht still.
+        public var zeit: Double?
+        /// Sekunden, seit er seinen Gegenstand benutzt
+        public var aktion: Double?
+        public var stimmung = SlimeMood.calm
+        public var traurig = false
+        /// Mütze oder Brille aus dem Schrank, nur wenn er keine Szene mit eigenem Hut spielt
+        public var sache = SlimeGear.none
+        public init(farbe: UInt32, alt: UInt32? = nil) { self.farbe = farbe; self.alt = alt ?? farbe }
+    }
+
+    /// Zerfließen, Farbe wechseln, neu aufsteigen
+    static func ablauf(_ v: Double) -> (schmelze: Double, farbe: Double) {
+        func weich(_ x: Double) -> Double { let t = min(1, max(0, x)); return t * t * (3 - 2 * t) }
+        if v < 0.55 { return (weich(v / 0.5), 0) }
+        let auf = min(1, max(0, (v - 0.85) / 0.75))
+        return (1 - (1 - exp(-6 * auf) * cos(7 * auf)) / (1 - exp(-6) * cos(7)), weich((v - 0.5) / 0.4))
+    }
+    static func feder(_ t: Double) -> Double { t <= 0 ? 0 : t >= 1.4 ? 1 : 1 - exp(-6 * t) * cos(9 * t) }
+
+    public static func buehne(_ s: SlimeSzene?, _ m: Moment) -> [Schicht] {
+        let (schmelze, misch) = ablauf(m.seit), farbe = misch >= 1 ? m.farbe : SlimeArt.mix(m.alt, m.farbe, misch)
+        let a = m.aktion.flatMap { $0 >= 0 && $0 < dauer ? $0 : nil }, huelle = a.map { sin(.pi * $0 / dauer) } ?? 0
+        let da = feder((m.seit - 1.25) / 0.5), atem = m.zeit.map { 0.016 * sin($0 * 1.9) } ?? 0
+        let druck = huelle * 0.05 * sin((a ?? 0) * 11)
+        // Beim Zerfließen ist er so groß wie allein, erst danach steigt er in Auto oder Turm.
+        let g = 1 + ((s?.gross ?? 1) - 1) * min(1, da), hoch = (s?.hoch ?? 0) * da
+        let koerper = Lage.um(InkPoint(100, 174), sx: g * (1 - atem + druck), sy: g * (1 + atem - druck)).dann(.weg(0, -hoch))
+        var aus: [Schicht] = []
+
+        func lege(_ e: Ebene) {
+            guard let s else { return }
+            for (n, t) in s.teile.enumerated() where t.ebene == e {
+                let auf = feder((m.seit - 1.25 - 0.3 * Double(n) / Double(s.teile.count)) / 0.5)
+                guard auf > 0.01, let (l, deckung) = lage(t, m.zeit, a, huelle) else { continue }
+                let ploppt = auf == 1 ? l : l.dann(.um(t.mitte, sx: auf, sy: auf))
+                aus.append(.init(formen: Lager.fein(t.code, m.farbe), lage: e == .k ? ploppt.dann(koerper) : ploppt, deckung: deckung))
+            }
+        }
+        lege(.h)
+        let blinzelt = m.zeit.map { $0.truncatingRemainder(dividingBy: 4.3) < 0.15 } ?? false
+        let f = Lager.koerper(m.stimmung, farbe, blinzelt: blinzelt, lacht: huelle > 0.15 && m.stimmung == .calm, traurig: m.traurig, sache: m.sache, schmelze: abs(schmelze) < 0.02 ? 0 : schmelze)
+        if let s, !s.innen.isEmpty, m.stimmung == .calm, m.seit > 1.5, f.count > 4 {
+            aus.append(.init(formen: Array(f[0..<3]), lage: koerper, deckung: 1))
+            let sicht = min(1, (m.seit - 1.5) / 0.6), z = m.zeit ?? 1.3
+            let plaetze: [(x: Double, y: Double, k: Double)] = [(100, 71, 0.27), (47, 141, 0.2), (151, 143, 0.23)]
+            for (i, p) in plaetze.enumerated() {
+                let d = Double(i) * 2.1
+                let l = Lage.um(InkPoint(50, 50), grad: 14 * sin(z * 0.6 + d) + huelle * 70, sx: p.k, sy: p.k).dann(.weg(p.x - 50 + 4 * sin(z * 0.5 + d), p.y - 50 + 3 * cos(z * 0.7 + d)))
+                aus.append(.init(formen: Lager.fein(s.innen, m.farbe), lage: l.dann(koerper), deckung: sicht))
+            }
+            // Eine dünne Schicht Schleim darüber, so liegt alles sichtbar in ihm und nicht auf ihm.
+            aus.append(.init(formen: [InkShape(f[1].points, farbe, alpha: 0.36)] + f[3...], lage: koerper, deckung: 1))
+        } else { aus.append(.init(formen: f, lage: koerper, deckung: 1)) }
+        lege(.k)
+        lege(.v)
+        return aus
+    }
+
+    private static func lage(_ t: Teil, _ zeit: Double?, _ a: Double?, _ huelle: Double) -> (Lage, Double)? {
+        let z = zeit ?? 0, m = t.menge, lebt = zeit != nil
+        switch t.bewegung {
+        case .fest: return (Lage(), 1)
+        case .dreh:
+            let p = (a ?? 0) / dauer
+            return (.um(t.um, grad: m * p * p * (3 - 2 * p)), 1)
+        case .schwing: return (.um(t.um, grad: m * sin((a ?? 0) * 10) * huelle + (lebt ? m * 0.1 * sin(z * 1.3) : 0)), 1)
+        case .hieb:
+            guard let a else { return (.um(t.um, grad: lebt ? 1.5 * sin(z * 1.3) : 0), 1) }
+            func weich(_ x: Double) -> Double { let t = min(1, max(0, x)); return t * t * (3 - 2 * t) }
+            return (.um(t.um, grad: m * (-0.3 * weich(a / 0.35) + 1.3 * weich((a - 0.4) / 0.18) - weich((a - 0.95) / 0.6))), 1)
+        case .heb: return (.weg(0, a.map { -m * pow(sin($0 / dauer * 2 * .pi), 2) } ?? (lebt ? 1.5 * sin(z * 1.7) : 0)), 1)
+        case .rueck: return (.weg(a.map { $0 > 0.3 ? m * exp(-($0 - 0.3) * 5) : 0 } ?? 0, 0), 1)
+        case .dampf:
+            let p = lebt ? (z * 0.42 + abs(t.um.x) * 0.137).truncatingRemainder(dividingBy: 1) : 0.4
+            return (.weg(5 * sin(p * 5 + t.um.x), -m * p), min(1, p * 5) * (1 - p) * 1.1)
+        case .flacker: return (.um(t.um, grad: lebt ? 2 * sin(z * 7) : 0, sx: 1, sy: lebt ? 1 + 0.05 * sin(z * 9) + 0.18 * huelle : 1), 1)
+        case .wipp: return (.weg(0, lebt ? m * sin(z * 1.6 + t.um.x / 40) : 0), 1)
+        case .wackel: return (.weg(0, m * sin((a ?? 0) * 40) * huelle), 1)
+        case .funke:
+            guard huelle > 0.03 else { return nil }
+            return (.um(t.um, sx: 0.55 + 0.5 * huelle, sy: 0.55 + 0.5 * huelle), min(1, huelle * 1.6))
+        case .flieg:
+            guard let a, a > 0.3 else { return nil }
+            let p = min(1, (a - 0.3) / 1.0)
+            return (.weg(m * p, -34 * sin(p * .pi)), p < 0.75 ? 1 : (1 - p) * 4)
+        }
     }
 
     /// Heller, kräftiger Ton zur Bereichsfarbe, damit er auf der Farbe und auf Weiß gut aussieht
@@ -45,48 +187,26 @@ public struct SlimeSzene: Hashable, Sendable {
         let f = [(q, x, 0), (x, q, 0), (0, q, x), (0, x, q), (x, 0, q), (q, 0, x)][min(5, Int(k))]
         return [f.0, f.1, f.2].reduce(0) { $0 << 8 | UInt32((($1 + m) * 255).rounded()) }
     }
+}
 
-    // id | Wörter | Stimmung | hoch | dahinter | davor. Kurzschrift wie in `InkEngine.draw`, auf derselben Fläche wie Slimely.
-    static let roh = """
-    autos||happy|2|iZ5 176,140 196,92 200,92|bR4 -24,150 -20,138 4,132 40,130 160,130 196,134 222,144 228,166 218,178 -16,178 -28,168;aO0 -20,156 100,152 222,156 222,163 100,160 -20,163;iK4 138,132 146,112 160,104 170,112 166,126;dK4 28,178 21,21;dS3 28,178 10,10;dK4 172,178 21,21;dS3 172,178 10,10;dY3 216,150 7,7
-    waffen||calm|0||bS4 190,-30 200,-12 200,104 180,104 180,-12;iW3 190,-14 190,96;bH4 160,102 220,102 222,114 158,114;bD4 184,114 196,114 196,140 184,140;dH3 190,146 8,8;bX4 158,128 176,118 200,120 204,134 186,140 164,142;dR5 14,140 38,38;dW4 14,140 24,24;dH4 14,140 9,9
-    bundeswehr||calm|0||bF5 34,74 36,30 66,4 100,-4 134,4 164,30 166,74 186,84 184,92 100,80 16,92 14,84;iK3 40,60 100,50 160,60;iD4 34,90 46,140;iD4 166,90 154,140;bX4 174,140 196,120 184,84 170,78 166,88 172,112 160,130
-    geschichte||calm|0|bR4 60,24 50,-18 74,-44 100,-50 126,-44 150,-18 140,24 120,4 100,-2 80,4|bH5 42,84 44,44 68,24 100,18 132,24 156,44 158,84 146,86 142,62 100,54 58,62 54,86;dR3 100,38 6,6;bC4 166,102 212,94 218,156 172,164;iN3 176,114 204,110;iN3 178,126 206,122;iN3 180,138 202,135;bX4 154,132 172,126 180,140 162,148
-    politik||calm|20||bN5 34,138 166,138 158,196 42,196;bD5 22,128 178,128 176,142 24,142;iZ5 40,130 48,120;iZ5 160,130 152,120;dZ3 51,115 8,8;dZ3 149,115 8,8;dW3 100,168 16,16;iB4 91,168 98,175 110,161
-    krimi||calm|0||bN5 44,58 52,24 78,6 100,2 122,6 148,24 156,58 100,48;bD4 30,68 44,50 100,44 156,50 170,68 150,74 100,62 50,74;iD4 100,2 100,46;iD9 178,146 210,186;dL5 160,124 28,28;iW4 144,116 156,104;bX4 172,164 188,150 204,160 194,178
-    katastrophen||calm|0||bR5 40,72 44,32 70,8 100,2 130,8 156,32 160,72 190,80 188,90 100,74 12,90 10,80;bH4 84,58 84,28 100,18 116,28 116,58 100,66;bO4 188,176 168,152 180,118 190,132 200,96 220,138 222,160 208,178;aY0 194,174 184,156 194,136 204,152 204,170;bZ4 -10,126 18,116 24,130 -4,142;iL6 -14,136 -26,146;iL5 -12,140 -22,162
-    koerper||happy|0||bR4 48,46 100,38 152,46 153,58 100,50 47,58;iZ8 6,20 194,20;bZ4 -12,-10 8,-10 8,50 -12,50;bZ4 192,-10 212,-10 212,50 192,50;bZ4 -26,2 -12,2 -12,38 -26,38;bZ4 212,2 226,2 226,38 212,38;bX4 42,70 28,40 32,14 46,14 48,38 58,62;bX4 158,70 172,40 168,14 154,14 152,38 142,62
-    psychologie||calm|0|dW4 152,34 9,8;dW4 170,14 13,11|bW4 130,-14 138,-44 168,-52 196,-50 218,-34 216,-8 196,6 166,8 142,4;bM3 150,-20 156,-36 172,-42 190,-40 202,-28 200,-10 184,-4 164,-6;iK3 176,-42 174,-24 178,-6;iK2.5 160,-26 170,-22;iK2.5 184,-30 194,-24;iK2.5 160,-14 170,-12;iK2.5 184,-16 194,-14
-    technik||calm|0||bZ5 40,94 160,94 164,112 158,130 118,130 100,118 82,130 42,130 36,112;dL3 68,112 19,14;dL3 132,112 19,14;iW3 58,108 66,102;iW3 122,108 130,102;dK0 68,113 6,8;dK0 132,113 6,8;bW4 180,86 200,86 200,116 224,166 216,178 164,178 156,166 180,116;aT0 172,140 208,140 220,166 214,174 166,174 160,166;dW2 184,158 5,5;dW2 198,150 4,4;dT2 190,70 6,6;dT2 200,52 4,4
-    natur||happy|0|iG7 -14,190 -18,150;iG7 6,192 0,140;iG7 206,192 212,146;iG7 224,192 230,156|iG5 100,18 104,-10;bG4 104,-10 122,-34 148,-34 136,-12;bG4 104,-6 86,-26 64,-24 76,-6;dW3 22,166 9,9;dW3 38,176 9,9;dW3 32,190 9,9;dW3 14,188 9,9;dW3 8,174 9,9;dY3 23,179 7,7;iG6 170,196 176,166;iG6 186,196 190,172;bO3 184,58 200,38 214,50 200,66;bO3 184,60 174,42 164,54 172,68;iK3 180,50 186,72
-    geld||calm|0||bZ5 62,44 60,-32 100,-38 140,-32 138,44;bZ5 36,54 40,42 100,38 160,42 164,54 100,50;aR0 62,30 100,26 138,30 138,42 100,37 62,42;dH4 132,112 19,19;aL0 120,108 132,96 144,108 134,124 122,120;dK0 132,113 7,9;iH3 150,120 160,150;bH4 172,172 222,172 222,184 172,184;bH4 168,160 218,160 218,172 168,172;bH4 174,148 224,148 224,160 174,160;bH4 170,136 220,136 220,148 170,148;dH4 14,170 18,18;iD4 14,160 14,180
-    spiele||calm|0||bC5 14,152 186,152 204,190 -4,190;aD0 14,153 48,153 42,170 8,170;aD0 83,153 117,153 118,170 82,170;aD0 152,153 186,153 194,170 158,170;aD0 42,170 82,170 80,188 34,188;aD0 118,170 158,170 166,188 120,188;bW4 -14,172 -8,146 -16,128 -6,110 8,110 18,128 10,146 16,172;dW4 1,102 10,10;bZ4 186,166 194,138 182,110 197,116 205,98 213,116 228,110 216,138 224,166;dH3 205,92 6,6
-    videospiele||happy|0||bZ5 30,140 60,128 140,128 170,140 188,182 168,192 144,168 56,168 32,192 12,182;iW6 58,140 58,158;iW6 49,149 67,149;dR2 138,142 5,5;dB2 150,152 5,5;dG2 126,152 5,5;bX4 26,146 14,152 18,170 34,166;bX4 174,146 186,152 182,170 166,166
-    kunst||calm|0||bR5 38,62 34,36 60,16 110,6 160,20 172,46 150,54 100,50 60,58;iR6 108,8 112,-8;bN5 -28,150 -18,120 12,112 40,126 46,150 30,160 34,178 8,186 -18,176;dR2 -10,142 6,6;dY2 6,126 6,6;dB2 26,136 6,6;dG2 -6,162 6,6;iD6 178,172 206,96;bO3 200,98 206,72 214,68 216,100;bX4 160,144 180,132 194,142 180,156
-    kultur||calm|0||bK4 100,142 70,130 68,162 100,150;bK4 100,142 130,130 132,162 100,150;dK3 100,146 8,8;bW4 160,120 212,120 208,146 198,158 174,158 164,146;iW6 212,126 224,130 220,144 208,146;bW4 150,162 222,162 212,172 160,172;iS4 178,108 174,96 182,84;iS4 194,108 190,96 198,84;aN0 166,122 206,122 204,130 168,130
-    sprache||happy|0||bW5 -26,-4 -20,-34 14,-46 50,-36 56,-8 44,14 36,34 20,20 -8,16;iR7 2,4 14,-30 26,4;iR5 7,-6 21,-6;bL5 146,8 152,-26 184,-42 218,-32 228,-4 216,20 190,26 172,44 170,24;iU6 170,-20 206,-20 172,8 208,8
-    genuss||happy|0||bL4 172,46 216,46 218,72 208,94 196,98 192,98 180,94 170,72;aR0 174,66 214,66 212,78 204,90 194,94 184,90 176,78;iS5 194,98 194,134;bS4 176,136 212,136 212,142 176,142;bX4 154,132 176,112 196,114 196,126 176,132;bY4 -22,176 34,134 46,176;dO2 4,168 6,5;dO2 26,160 5,5;dO2 32,172 3,3
-    netz||calm|0||bK4 42,98 158,98 158,106 152,124 118,126 104,108 96,108 82,126 48,124 42,106;iW4 56,106 66,116;iW4 124,106 134,116;bZ5 174,76 214,76 216,150 172,150;aL0 180,86 208,86 208,138 180,138;bR3 194,126 182,112 184,102 194,106 204,102 206,112;bX4 158,142 176,128 188,144 172,156;bR3 226,60 216,48 218,40 226,44 234,40 234,50;bR3 212,38 204,28 206,22 212,25 219,22 219,30
-    mythen||calm|0|aY0 72,-22 128,-22 176,120 24,120|bL4 74,-32 78,-50 100,-56 122,-50 126,-32;bS5 34,-24 60,-36 100,-38 140,-36 166,-24 140,-12 100,-8 60,-12;dY2 64,-24 5,4;dR2 100,-20 5,4;dY2 136,-24 5,4;iW3 52,20 46,34;iW3 150,14 154,28
-    ueberleben||calm|0|bG5 -30,170 10,90 48,170|bR4 40,70 100,58 160,70 160,82 100,70 40,82;bR4 158,72 184,66 180,78 188,90 160,84;iD8 166,190 220,172;iD8 166,172 220,190;bO4 192,176 174,158 182,132 190,142 198,112 212,142 214,162 204,176;aY0 194,174 186,160 194,146 202,160 200,172;iD4 150,150 188,106;bW3 184,108 186,96 198,96 200,106 192,112;bX4 134,152 150,140 162,150 150,162
-    deutschland||happy|0||bE5 54,38 62,6 84,-8 100,0 116,-10 138,8 146,38 100,30;bE5 26,46 54,34 100,28 146,34 174,46 140,54 100,46 60,54;iR5 58,28 100,20 142,28;iW5 138,24 150,-10 168,-26;iN10 166,176 186,158 206,138 214,120 200,108 188,120 190,132;iN10 212,176 192,158 172,138 164,120 178,108 190,120;iN10 170,130 164,154 176,172 190,176 204,172 214,154 208,130;dW0 168,146 2,2;dW0 210,146 2,2;dW0 190,176 2,2;dW0 178,110 2,2;dW0 200,110 2,2
-    europa||happy|0|iW4 -30,40 10,-10 70,-36 130,-42|bS4 134,-48 176,-56 194,-48 180,-38 140,-34;bR4 150,-46 140,-20 154,-22 170,-46;bR3 136,-46 126,-60 136,-62 148,-48;dB5 186,142 32,32;aG0 168,124 184,116 194,126 184,138 188,150 176,156 166,142;aG0 200,132 212,138 210,152 200,150;aG0 184,160 196,158 192,170;bX4 142,138 158,128 166,142 152,152
-    rekorde||happy|0||bH5 154,60 214,60 210,92 196,110 172,110 158,92;iH6 156,66 138,70 146,92 162,94;iH6 212,66 230,70 222,92 206,94;bH4 178,110 190,110 194,130 174,130;bD4 164,130 204,130 206,146 162,146;iW6 180,76 188,70 188,98;bX4 146,130 160,128 170,144 154,152;dY2 -4,30 5,5;dY2 14,0 4,4;dY2 -16,70 4,4
-    weltall|weltall,raumfahrt,raketen,astronauten,planeten,sterne,mond,mars,apollo,nasa,astronomie,saturn,galaxien,weltraum|calm|0|bL5 100,196 50,190 12,160 -6,116 -2,68 24,26 62,2 100,-6 138,2 176,26 202,68 206,116 188,160 150,190|bW5 182,40 190,4 204,-20 218,4 226,40;bR4 182,28 170,54 184,48;bR4 226,28 238,54 224,48;dB3 204,14 8,8;bO3 192,46 204,72 216,46;dY2 -20,-20 5,5;dY2 10,-44 4,4;dY2 -28,40 3,3;bZ4 58,182 142,182 138,196 62,196
-    panzer|panzer,kampfpanzer,schutzenpanzer|calm|24||iF16 124,122 226,104;iK3 220,96 222,112;bF5 30,146 40,122 160,122 172,146;bF5 -14,170 6,144 194,144 216,170 200,184 0,184;bZ5 -10,178 210,178 218,190 204,200 -4,200 -18,190;dS3 14,190 8,8;dS3 56,190 8,8;dS3 100,190 8,8;dS3 144,190 8,8;dS3 186,190 8,8
-    flugzeug|flugzeuge,kampfflugzeuge,luftfahrt,hubschrauber,piloten,luftwaffe,flugzeug,airlines|happy|10|bR4 -28,96 -8,92 16,140 -6,146|bL5 -26,140 20,132 180,130 220,146 226,160 200,176 60,178 -10,164;bR5 60,154 140,154 170,176 90,184;dY3 206,150 6,6;iK5 232,118 230,196;dK2 230,157 6,6;bD4 50,38 100,28 150,38 153,54 100,44 47,54;dL4 80,38 14,12;dL4 120,38 14,12
-    schiff|schiffe,kriegsschiffe,seefahrt,marine,uboote,schiffbruche,schiffsunglucke,titanic,piraten,seenot|calm|16||bN5 -16,140 100,150 216,140 190,186 10,186;iC6 -4,156 100,164 204,156;bW5 50,60 52,38 100,28 148,38 150,60;bU5 42,68 100,56 158,68 154,78 100,68 46,78;dH2 100,46 7,7;iB6 -30,192 0,184 30,194 60,184 90,194 120,184 150,194 180,184 210,194 232,186
-    musik|musik,musiker,rapper,sanger,sangerinnen,bands,komponisten,rap,hiphop,alben,lieder,pop,rock|happy|0||iD9 118,142 210,66;bO5 60,168 70,140 98,140 112,128 130,140 124,160 104,176 78,186;dK2 98,156 10,10;iW2 92,162 204,72;bD4 202,72 212,54 226,64 216,78;dK3 -10,40 8,6;iK4 -3,38 -3,4;iK4 -3,4 16,12;dK3 22,0 7,5;iK4 28,-2 28,-30
-    film|filme,serien,film,schauspieler,regisseure,kino,fernsehen|happy|0||bR5 158,110 222,110 214,178 166,178;iW6 176,114 178,174;iW6 204,114 202,174;dY3 166,102 10,9;dC3 184,96 11,10;dY3 202,98 11,10;dC3 216,104 9,8;bZ5 -26,122 46,122 46,168 -26,168;bW4 -28,108 42,90 46,102 -24,120;iK6 -12,104 -6,114;iK6 8,99 14,109;iK6 28,94 34,104
-    fussball|fussball,sport,olympia,sportler,fussballspieler,vereine|happy|0||dW5 178,160 28,28;bK2 178,148 190,157 185,170 171,170 166,157;iK3 178,148 178,134;iK3 190,157 204,152;iK3 185,170 194,182;iK3 171,170 162,182;iK3 166,157 152,152;bR4 48,44 100,36 152,44 153,57 100,49 47,57
-    mafia|mafia,banden,gangster,kartelle,drogenbarone,clans|calm|0||bZ5 50,48 56,8 82,-6 100,4 118,-6 144,8 150,48 100,40;bZ5 18,60 50,44 100,38 150,44 182,60 146,66 100,56 54,66;iW6 52,38 100,30 148,38;bK4 92,152 108,152 112,178 100,190 88,178;bD5 150,184 146,160 166,150 178,140 194,142 214,112 226,120 208,152 206,168 190,176 178,192 160,194;iC3 160,176 216,120;dK2 176,164 5,4
-    dino|dinosaurier,urzeit,fossilien,tyrannosaurus|happy|0|bG5 150,150 196,150 226,120 232,84 236,130 214,172 160,176|bG5 40,64 44,18 72,-16 110,-26 150,-14 176,8 174,30 150,34 160,70 100,54;bO4 60,2 48,-16 68,-16;bO4 82,-18 78,-38 96,-26;dW3 124,2 9,9;dK0 127,3 4,4;bW2 150,34 156,44 162,33;bW2 164,32 169,41 173,30
-    medizin|medizin,krankheiten,medikamente,arzte,organe,krankheit,viren,impfung|calm|0||bW5 48,58 54,24 100,16 146,24 152,58 100,48;iR7 100,24 100,46;iR7 88,35 112,35;iZ5 58,130 62,160 100,172 138,160 142,130;iZ5 100,172 104,184;dS4 108,190 11,9;bW4 176,84 204,84 206,160 174,160;aR0 178,120 202,120 204,156 176,156;iK2 180,104 190,104;iK2 180,114 190,114
-    tiere|tiere,raubtiere,hunde,katzen,vogel,haustiere,saugetiere|happy|0||bN5 44,46 26,8 34,-12 60,16;bN5 156,46 174,8 166,-12 140,16;aP0 44,36 36,8 52,22;aP0 156,36 164,8 148,22;iN9 176,150 206,132 216,96 204,84;dD3 100,92 7,5;iK2.5 60,96 28,90;iK2.5 60,102 28,106;iK2.5 140,96 172,90;iK2.5 140,102 172,106
-    essen|gerichte,kochen,kuche,kase,speisen,essen,restaurants,gewurze|happy|0||bW5 54,40 44,8 60,-22 84,-22 100,-38 118,-22 142,-22 156,8 146,40 100,32;bW4 54,52 56,36 100,28 144,36 146,52 100,44;bZ5 158,140 226,140 218,170 166,170;iZ8 226,146 236,140;iR6 170,132 180,120 190,132 202,118 212,132;iS4 184,108 180,94 188,82;iS4 202,108 198,94 206,82
-    getraenke|wein,bier,whisky,cocktails,spirituosen,gin,champagner,sekt|happy|0||bL4 172,46 216,46 218,72 208,94 196,98 192,98 180,94 170,72;aR0 174,66 214,66 212,78 204,90 194,94 184,90 176,78;iS5 194,98 194,134;bS4 176,136 212,136 212,142 176,142;bX4 154,132 176,112 196,114 196,126 176,132;bE5 -18,184 -18,120 -8,104 -8,76 10,76 10,104 20,120 20,184;bC3 -16,132 18,132 18,162 -16,162;bD3 -8,76 10,76 10,64 -8,64
-    uhren|uhren,uhr,zeit,uhrenmarken|calm|0||bN5 170,78 206,78 206,106 170,106;bN5 170,158 206,158 206,190 170,190;dH5 188,132 32,32;dW3 188,132 23,23;iK4 188,132 188,116;iK4 188,132 200,138;iH5 220,132 226,132;bX4 142,136 158,124 164,140 152,152
-    schule|schule,bildung,wissen,philosophen,philosophie,erfinder,forscher,wissenschaftler,mathematik|happy|0||bZ5 100,-20 170,6 100,30 30,6;bZ5 62,20 100,34 138,20 138,44 100,54 62,44;iH4 100,4 160,12 166,40;bH3 160,40 172,40 174,58 158,58;bR4 154,146 190,138 226,146 226,184 190,176 154,184;aW0 160,150 186,143 186,170 160,177;aW0 194,143 220,150 220,177 194,170
-    polizei|polizei,agenten,geheimdienste,spione,ermittler,bka,fbi|calm|0||bU5 46,54 38,30 66,8 100,2 134,8 162,30 154,54 100,44;bK4 44,64 50,52 100,42 150,52 156,64 100,58;dH3 100,28 10,10;bU4 158,150 172,112 212,112 222,150;aB0 166,146 176,120 208,120 214,146;iY4 190,100 190,84;iY4 212,104 222,92;iY4 170,104 160,92
-    """
+extension SlimeSzene: Hashable {
+    public static func == (a: Self, b: Self) -> Bool { a.id == b.id }
+    public func hash(into h: inout Hasher) { h.combine(id) }
+}
+
+/// Fertig geglättete Flächen, damit nicht jedes Bild neu gerechnet wird
+private enum Lager {
+    private static let schloss = NSLock()
+    nonisolated(unsafe) private static var fertig: [String: [InkShape]] = [:]
+    static func fein(_ code: String, _ f: UInt32) -> [InkShape] { hole("\(f)" + code) { InkEngine.fein(code, eigen: f) } }
+    static func koerper(_ m: SlimeMood, _ f: UInt32, blinzelt: Bool, lacht: Bool, traurig: Bool, sache: SlimeGear, schmelze: Double) -> [InkShape] {
+        let baue = { SlimeArt.shapes(m, color: f, gear: schmelze == 0 ? sache : .none, blink: blinzelt, schmelze: schmelze, lacht: lacht, traurig: traurig) }
+        return schmelze == 0 ? hole("\(m.rawValue)\(f)\(blinzelt)\(lacht)\(traurig)\(sache.rawValue)", baue) : baue()
+    }
+    private static func hole(_ k: String, _ baue: () -> [InkShape]) -> [InkShape] {
+        if let x = schloss.withLock({ fertig[k] }) { return x }
+        let x = baue()
+        schloss.withLock { if fertig.count > 900 { fertig = [:] }; fertig[k] = x }
+        return x
+    }
 }

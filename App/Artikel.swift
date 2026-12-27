@@ -75,7 +75,7 @@ struct ArtikelAnsicht: View {
     private func kurzfassung(_ kurz: String, _ mehr: String?, _ ziel: Ziel) -> some View {
         NavigationLink(value: ziel) {
             HStack(alignment: .top, spacing: 12) {
-                Slimely(name: "s00").frame(width: 44, height: 44)
+                Slimely(name: "schule").frame(width: 56)
                 VStack(alignment: .leading, spacing: 6) {
                     Text(kurz).font(.saira(.title3))
                     if let mehr { Text(mehr).foregroundStyle(Farbe.leise).lineLimit(4) }

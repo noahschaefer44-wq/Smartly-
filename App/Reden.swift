@@ -478,7 +478,7 @@ struct Redeleiste: View {
         HStack(spacing: 12) {
             Button { rede.tippe() } label: {
                 HStack(spacing: 12) {
-                    Slimely(name: rede.lage == .spricht ? "reden" : "s00").frame(width: 64, height: 64)
+                    Slimely(name: rede.lage == .spricht ? "reden" : "s00").frame(width: 84)
                         .scaleEffect(ruhig || rede.lage != .hoert ? 1 : 1 + CGFloat(rede.pegel) * 0.18, anchor: .bottom)
                     VStack(alignment: .leading, spacing: 2) {
                         Text(rede.lage == .hoert ? "Ich höre zu" : rede.lage == .denkt ? "Ich überlege" : "Ich rede").font(.saira(.body, fett: true))

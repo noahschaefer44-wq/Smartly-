@@ -58,7 +58,7 @@ struct EintragAnsicht: View {
                     } else if let bild = UIImage(named: "\(k.id)-\(e.id)") {
                         Image(uiImage: bild).resizable().scaledToFit().clipShape(.rect(cornerRadius: 16)).accessibilityLabel(e.titel)
                     } else {
-                        Bereichsslimely(bereich: k.bereich, titel: [k.titel], lebt: true).frame(maxWidth: .infinity).frame(height: 170).padding(.vertical, 12)
+                        Bereichsslimely(bereich: k.bereich, titel: [k.titel], leben: .wach).frame(maxWidth: .infinity).frame(height: 170).padding(.vertical, 12)
                             .background(Farbe.flaeche, in: .rect(cornerRadius: 20))
                     }
                     if let a = artikel { Eckdaten(zeilen: a.steckbrief) }

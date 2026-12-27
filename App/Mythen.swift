@@ -40,7 +40,7 @@ struct MythenAnsicht: View {
     private func frage(_ k: Mythos) -> some View {
         VStack(spacing: 24) {
             VStack(spacing: 20) {
-                Bereichsslimely(bereich: k.bereich, lebt: true).frame(height: 160)
+                Bereichsslimely(bereich: k.bereich, leben: .wach).frame(height: 160)
                 Text(k.aussage).font(.saira(.title, fett: true)).multilineTextAlignment(.center).minimumScaleFactor(0.7)
             }
             .padding(24).frame(maxWidth: .infinity, maxHeight: .infinity).background(Farbe.flaeche, in: .rect(cornerRadius: 28))

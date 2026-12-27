@@ -30,9 +30,9 @@ struct HeuteAnsicht: View {
                     }
                     Jahrestage()
                     VStack(spacing: 0) {
-                        NavigationLink(value: Ziel.mitreden) { Zeile(titel: "Mitreden", unten: "Wein, Uhren, Oper: in Minuten die richtigen Sätze", slimely: "s03") }
+                        NavigationLink(value: Ziel.mitreden) { Zeile(titel: "Mitreden", unten: "Wein, Uhren, Oper: in Minuten die richtigen Sätze", slimely: "genuss") }
                         Divider()
-                        NavigationLink(value: Ziel.quiz) { Zeile(titel: "Quiz über alles", unten: "Bilder raten, schätzen, vier Antworten", slimely: "s01") }
+                        NavigationLink(value: Ziel.quiz) { Zeile(titel: "Quiz über alles", unten: "Bilder raten, schätzen, vier Antworten", slimely: "schule") }
                     }
                     ForEach(inhalte.kataloge.filter(\.hatPoster)) { k in Posterreihe(katalog: k) }
                     Block(titel: "Treiben lassen") {
@@ -52,7 +52,7 @@ struct HeuteAnsicht: View {
                             }
                             Button {
                                 if let t = inhalte.themen.randomElement() { pfad.append(.thema(t.id)) }
-                            } label: { Zeile(titel: "Zufallsthema", unten: "Eins von \(inhalte.themen.count) aus den Kursen", slimely: "s02") }
+                            } label: { Zeile(titel: "Zufallsthema", unten: "Eins von \(inhalte.themen.count) aus den Kursen", slimely: "spiele") }
                         }
                     }
                 }
@@ -79,7 +79,7 @@ private struct Tagesthema: View {
                 .overlay { if let bild { Archivbild(bild: bild).aspectRatio(contentMode: .fill) } }
                 .frame(height: 260).clipShape(.rect(cornerRadius: 20))
                 .overlay(alignment: .bottomTrailing) {
-                    Bereichsslimely(bereich: bereich?.id, titel: [thema.titel], lebt: true).frame(width: 148).offset(x: -6, y: 18)
+                    Bereichsslimely(bereich: bereich?.id, titel: [thema.titel], leben: .wach).frame(width: 148).offset(x: -6, y: 18)
                 }
             if let bereich { Text(bereich.titel).font(.saira(.subheadline, fett: true)).foregroundStyle(Farbe.leise).padding(.top, 20) }
             Text(thema.titel).font(.saira(.title, fett: true)).accessibilityAddTraits(.isHeader)
@@ -185,11 +185,13 @@ struct EntdeckenAnsicht: View {
         NavigationStack(path: $pfad) {
             ScrollView {
                 if suche.trimmingCharacters(in: .whitespaces).isEmpty {
+                    let sortiert = inhalte.bereiche.sorted { $0.titel.localizedStandardCompare($1.titel) == .orderedAscending }
+                    Reihum(anzahl: sortiert.count) { dran, runde in
                     LazyVGrid(columns: [.init(.adaptive(minimum: 150), spacing: 12)], spacing: 12) {
-                        ForEach(inhalte.bereiche.sorted { $0.titel.localizedStandardCompare($1.titel) == .orderedAscending }) { b in
+                        ForEach(Array(sortiert.enumerated()), id: \.element.id) { i, b in
                             NavigationLink(value: Ziel.bereich(b.id)) {
                                 VStack(spacing: 6) {
-                                    Bereichsslimely(bereich: b.id).frame(height: 96)
+                                    Bereichsslimely(bereich: b.id, leben: .ruhig, anstoss: i == dran ? runde : 0).frame(height: 104)
                                     Text(b.titel).font(.saira(.subheadline, fett: true)).multilineTextAlignment(.center)
                                     Text(Zahlen.schreibe(Double(b.kurse.flatMap(\.themen).count + inhalte.kataloge(in: b.id).flatMap(\.eintraege).count + (archiv?.anzahl(in: b.id) ?? 0))) + " Seiten").monospacedDigit().font(.saira(.footnote)).foregroundStyle(Farbe.leise)
                                 }
@@ -197,6 +199,7 @@ struct EntdeckenAnsicht: View {
                                 .background(Farbe.flaeche, in: .rect(cornerRadius: 18))
                             }
                         }
+                    }
                     }
                     .padding(16)
                 } else {

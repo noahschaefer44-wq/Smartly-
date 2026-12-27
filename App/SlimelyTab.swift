@@ -3,35 +3,33 @@ import SwiftUI
 
 extension Lernstand { var schleim: SlimeLook { SlimeLook(color: schleimfarbe.color, gear: schleimsache) } }
 
-/// Slimely zum Anfassen: Antippen freut ihn, Ziehen dehnt ihn.
+/// Slimely selbst, in deiner Farbe und mit deiner Sache aus dem Schrank. Antippen: Er winkt und lacht.
 struct LebenderSlimely: View {
     @Environment(AppModell.self) private var modell
     @Environment(\.accessibilityReduceMotion) private var ruhig
     var stimmung = SlimeMood.calm
-    /// Titel der Seite, die er gerade verschluckt hat
+    /// Titel der Seite, über die gerade geredet wird. Dann spielt er die passende Szene.
     var thema: String?
+    var bereich: String?
     var beimAntippen: () -> Void = {}
-    @State private var zug = CGSize.zero
-    @State private var froh = false
-    @State private var stups = 0
+    @State private var tat: Date?
+    @State private var tipp = 0
 
     var body: some View {
-        let hoch = max(-0.35, min(0.5, -zug.height / 260)), breit = max(-0.2, min(0.35, abs(zug.width) / 420))
-        SlimeView(mood: froh ? .happy : stimmung, look: modell.stand.schleim, inside: thema.flatMap(PictureBook.match).flatMap(PictureBook.code))
-            .scaleEffect(x: 1 + breit - hoch * 0.4, y: 1 + hoch - breit * 0.3, anchor: .bottom)
-            .rotationEffect(.degrees(ruhig ? 0 : Double(zug.width) / 14), anchor: .bottom)
-            .contentShape(.rect)
-            .onTapGesture { freue(); beimAntippen() }
-            .gesture(DragGesture(minimumDistance: 6).onChanged { g in withAnimation(.interactiveSpring) { zug = g.translation } }
-                .onEnded { _ in withAnimation(ruhig ? nil : .spring(duration: 0.8, bounce: 0.65)) { zug = .zero }; stups += 1 })
-            .sensoryFeedback(.impact(flexibility: .soft), trigger: stups)
-            .accessibilityAction { freue(); beimAntippen() }
-    }
-
-    private func freue() {
-        stups += 1
-        froh = true
-        Task { try? await Task.sleep(for: .seconds(1.6)); froh = false }
+        let look = modell.stand.schleim
+        let szene = SlimeSzene.fuer(bereich: bereich, titel: thema.map { [$0] } ?? [])
+        TimelineView(.animation(minimumInterval: 1 / 30, paused: ruhig)) { t in
+            Canvas { g, size in
+                var m = SlimeSzene.Moment(farbe: look.color)
+                m.sache = szene == nil ? look.gear : .none
+                m.stimmung = szene == nil ? stimmung : .calm
+                if !ruhig { m.zeit = t.date.timeIntervalSinceReferenceDate; m.aktion = tat.map { t.date.timeIntervalSince($0) } }
+                g.buehne(SlimeSzene.buehne(szene ?? SlimeSzene["frei"], m), size)
+            }
+        }
+        .modifier(Anfassen(an: true) { tipp += 1; tat = .now; beimAntippen() })
+        .sensoryFeedback(.impact(flexibility: .soft), trigger: tipp)
+        .accessibilityElement().accessibilityLabel("Slimely")
     }
 }
 
@@ -51,7 +49,7 @@ struct SlimelyAnsicht: View {
                     VStack(spacing: 12) {
                         Text(satz ?? zuletzt.map { "Du warst gerade bei „\($0)“. Magst du mir davon erzählen?" } ?? Self.saetze[0]).font(.saira(.body)).foregroundStyle(Farbe.leise).multilineTextAlignment(.center).contentTransition(.opacity)
                         LebenderSlimely(thema: zuletzt) { withAnimation { satz = Self.saetze.filter { $0 != satz }.randomElement() } }
-                            .frame(width: 190 * s.slimelyGroesse / 1.3, height: 180)
+                            .frame(maxWidth: .infinity).frame(height: 190 * s.slimelyGroesse / 1.15)
                         VStack(spacing: 6) {
                             HStack {
                                 Text("Level \(s.level)").font(.saira(.title3, fett: true))
@@ -65,11 +63,11 @@ struct SlimelyAnsicht: View {
                         }
                     }
                     VStack(spacing: 0) {
-                        NavigationLink(value: Ziel.gespraech) { Zeile(titel: "Reden", unten: "Über jedes Thema, per Stimme oder getippt", slimely: "reden") }
+                        NavigationLink(value: Ziel.gespraech) { Zeile(titel: "Reden", unten: "Über jedes Thema, per Stimme oder getippt", slimely: "sprache") }
                         Divider()
-                        NavigationLink(value: Ziel.debatten) { Zeile(titel: "Debattieren", unten: "Such dir eine Seite aus, ich nehme die andere", slimely: "menschen") }
+                        NavigationLink(value: Ziel.debatten) { Zeile(titel: "Debattieren", unten: "Such dir eine Seite aus, ich nehme die andere", slimely: "politik") }
                         Divider()
-                        NavigationLink(value: Ziel.mitreden) { Zeile(titel: "Mitreden", unten: "\(inhalte.schnellkurse.count) Schnellkurse, ab zwei Minuten", slimely: "s03") }
+                        NavigationLink(value: Ziel.mitreden) { Zeile(titel: "Mitreden", unten: "\(inhalte.schnellkurse.count) Schnellkurse, ab zwei Minuten", slimely: "genuss") }
                     }
                     Schrank()
                     Color.clear.frame(height: 20)
@@ -134,7 +132,7 @@ struct GespraechAnsicht: View {
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 14) {
-                LebenderSlimely(stimmung: .calm, thema: seite?.titel).frame(maxWidth: .infinity).frame(height: saetze.isEmpty ? 170 : 110)
+                LebenderSlimely(thema: seite?.titel, bereich: seite.flatMap { archiv?.bereich(von: $0.nr) }).frame(maxWidth: .infinity).frame(height: saetze.isEmpty ? 200 : 130)
                 if saetze.isEmpty {
                     Text("Nenn mir einfach ein Thema, einen Menschen oder ein Ding. Ich suche mir die passende Seite dazu.").foregroundStyle(Farbe.leise)
                     ForEach(["Erzähl mir etwas über Rolex", "Warum ist die Titanic gesunken?", "Was macht der Porsche 911 anders?"], id: \.self) { v in

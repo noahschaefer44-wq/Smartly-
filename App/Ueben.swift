@@ -9,21 +9,21 @@ struct UebenAnsicht: View {
         NavigationStack {
             ScrollView {
                 VStack(spacing: 0) {
-                    NavigationLink(value: Ziel.quiz) { Zeile(titel: "Quiz über alles", unten: "Bilder raten, schätzen, vier Antworten", slimely: "s01") }
+                    NavigationLink(value: Ziel.quiz) { Zeile(titel: "Quiz über alles", unten: "Bilder raten, schätzen, vier Antworten", slimely: "schule") }
                     Divider()
-                    NavigationLink(value: Ziel.mythen) { Zeile(titel: "Mythos oder wahr", unten: "Wischen, dann kommt die Auflösung", slimely: "s02") }
+                    NavigationLink(value: Ziel.mythen) { Zeile(titel: "Mythos oder wahr", unten: "Wischen, dann kommt die Auflösung", slimely: "mythen") }
                     Divider()
-                    NavigationLink(value: Ziel.sprungspiel) { Zeile(titel: "Sprungspiel", unten: "Von einem Thema zum anderen, mit möglichst wenigen Denksprüngen", slimely: "weltall") }
+                    NavigationLink(value: Ziel.sprungspiel) { Zeile(titel: "Sprungspiel", unten: "Von einem Thema zum anderen, mit möglichst wenigen Denksprüngen", slimely: "europa") }
                     Divider()
-                    NavigationLink(value: Ziel.schach) { Zeile(titel: "Schach gegen Slimely", unten: "Drei Stufen, mit Zugvorschlag und Zurücknehmen", slimely: "s03") }
+                    NavigationLink(value: Ziel.schach) { Zeile(titel: "Schach gegen Slimely", unten: "Drei Stufen, mit Zugvorschlag und Zurücknehmen", slimely: "schach") }
                     Divider()
-                    NavigationLink(value: Ziel.modelle) { Zeile(titel: "Zum Drehen", unten: "Autos, Flugzeuge, Panzer, Herz und mehr in 3D", slimely: "s01") }
+                    NavigationLink(value: Ziel.modelle) { Zeile(titel: "Zum Drehen", unten: "Autos, Flugzeuge, Panzer, Herz und mehr in 3D", slimely: "rennwagen") }
                     Divider()
-                    NavigationLink(value: Ziel.partien) { Zeile(titel: "Schach nachspielen", unten: "Eröffnungen und die Opernpartie", slimely: "s03") }
+                    NavigationLink(value: Ziel.partien) { Zeile(titel: "Schach nachspielen", unten: "Eröffnungen und die Opernpartie", slimely: "geschichte") }
                     Divider()
-                    NavigationLink(value: Ziel.katalog("strategien")) { Zeile(titel: "Strategien", unten: "Catan, Monopoly, Schach, Debatte und mehr", slimely: "s03") }
+                    NavigationLink(value: Ziel.katalog("strategien")) { Zeile(titel: "Strategien", unten: "Catan, Monopoly, Schach, Debatte und mehr", slimely: "spiele") }
                     Divider()
-                    NavigationLink(value: Ziel.wochenquiz) { Zeile(titel: "Wochenquiz", unten: "Zehn Fragen, jede Woche neu", slimely: "s00") }
+                    NavigationLink(value: Ziel.wochenquiz) { Zeile(titel: "Wochenquiz", unten: "Zehn Fragen, jede Woche neu", slimely: "rekorde") }
                     if n > 0 {
                         Divider()
                         NavigationLink(value: Ziel.wiederholen) { Zeile(titel: "Auffrischen", unten: n == 1 ? "1 Frage von früher" : "\(n) Fragen von früher", slimely: "s04") }
@@ -131,6 +131,7 @@ struct Allesquiz: View {
     @State private var runde: Runde?
     @State private var nr = 0
     @State private var punkte = 0
+    @State private var richtig = 0
     @State private var reihe = 0
     @State private var ergebnis: Bool?
     @State private var gesehen: Set<String> = []
@@ -145,7 +146,7 @@ struct Allesquiz: View {
                             Text(reihe > 1 ? "\(reihe) in Folge" : rekord > 1 ? "Rekord: \(rekord) in Folge" : "")
                         }
                         Spacer()
-                        Bereichsslimely(bereich: bereich(r.ziel), titel: rubrik(r.ziel), lebt: true, stimmung: ergebnis == true ? .happy : ergebnis == false ? .sulky : .calm).frame(width: 104)
+                        Bereichsslimely(bereich: bereich(r.ziel), titel: rubrik(r.ziel), leben: .wach, anstoss: richtig, traurig: ergebnis == false).frame(width: 104)
                         Spacer()
                         Text("\(punkte) Punkte").contentTransition(.numericText())
                     }
@@ -192,6 +193,7 @@ struct Allesquiz: View {
         guard ergebnis == nil else { return }
         withAnimation(.snappy) { ergebnis = gut; punkte += p }
         nr += 1
+        if gut { richtig += 1 }
         reihe = gut ? reihe + 1 : 0
         rekord = max(rekord, reihe)
         // Eigene Themen zählen ihre Punkte selbst.
