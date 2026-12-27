@@ -24,7 +24,7 @@
 
 ## Offen
 
-1. Auf dem echten iPhone prüfen: Ladezeit des Archivs, Stimme, lokale KI, Gespräch per Mikrofon (`App/Reden.swift`: Pausen, ins Wort fallen, Kopfhörer)
+1. Auf dem echten iPhone prüfen: Nachladen bei geschlossener App, wie flüssig Slimely läuft, Ladezeit des Archivs, Stimme, lokale KI, Gespräch per Mikrofon (`App/Reden.swift`: Pausen, ins Wort fallen, Kopfhörer)
 2. Aktuelle Seiten mit „Stand Dezember 2026“ ab und zu auffrischen (Politik, KI, Raumfahrt, Klima)
 3. Mehr Top-Seiten: Regeln und Werkzeuge in `tools/inhalt/top`, dann `top.py`, jede Seite von jemand anderem gegenprüfen lassen
 4. Schärfere Bilder für offline
