@@ -160,6 +160,7 @@ struct AutoAnsicht: View {
     @State private var lack: Int?
     @State private var auto = AutoModell()
     @State private var bereit = false
+    @Environment(Nachladen.self) private var nach
 
     private static let lacke: [(name: String, farbe: UIColor)] = [
         ("Weiß", UIColor(white: 0.93, alpha: 1)), ("Schwarz", UIColor(white: 0.03, alpha: 1)),
@@ -172,6 +173,17 @@ struct AutoAnsicht: View {
             if namen.count > 1 {
                 Picker("Generation", selection: $nr) { ForEach(namen.indices, id: \.self) { Text(namen[$0]).tag($0) } }.pickerStyle(.segmented)
             }
+            if nach.fehlend.contains(where: { $0.name == "Wissen/\(namen[nr]).usdz" }) {
+                VStack(spacing: 8) { ProgressView(); Text("Das 3D-Modell lädt noch, im WLAN geht es von allein.").font(.saira(.footnote)).foregroundStyle(Farbe.leise) }
+                    .frame(maxWidth: .infinity, minHeight: 120).background(Farbe.flaeche, in: .rect(cornerRadius: 20))
+                    .task(id: nr) { await nach.vorziehen("Wissen/\(namen[nr]).usdz") }
+            } else { modell }
+            if namen.count > 1 || !namen[nr].hasPrefix("m") { Text(inhalte.modelle[namen[nr]]?.titel ?? namen[nr]).font(.saira(.subheadline, fett: true)) }
+            if !(inhalte.modelle[namen[nr]]?.lack ?? []).isEmpty { farbwahl }
+        }
+    }
+
+    private var modell: some View {
             RealityView { inhalt in
                 bereit = false
                 inhalt.camera = .virtual
@@ -193,10 +205,6 @@ struct AutoAnsicht: View {
             .overlay { if !bereit { ProgressView() } }
             .background(namen[nr].hasPrefix("m") ? Farbe.flaeche : .white, in: .rect(cornerRadius: 20))
             .accessibilityLabel("Drehbares 3D-Modell: \(inhalte.modelle[namen[nr]]?.titel ?? namen[nr])")
-            if namen.count > 1 || !namen[nr].hasPrefix("m") { Text(inhalte.modelle[namen[nr]]?.titel ?? namen[nr]).font(.saira(.subheadline, fett: true)) }
-            if !(inhalte.modelle[namen[nr]]?.lack ?? []).isEmpty { farbwahl }
-        }
-        .onChange(of: lack) { auto.lackiere(lack.map { Self.lacke[$0].farbe }) }
     }
 
     private var farbwahl: some View {
@@ -224,7 +232,7 @@ final class AutoModell {
         let e: Entity
         do {
             // Große Modelle liegen beim Archiv, die ersten vier direkt in der App.
-            if let url = Bundle.main.url(forResource: "Wissen/" + name, withExtension: "usdz") { e = try await Entity(contentsOf: url) } else { e = try await Entity(named: name, in: .main) }
+            if name.hasPrefix("m"), let url = Nachladen.ort("Wissen/\(name).usdz") { e = try await Entity(contentsOf: url) } else { e = try await Entity(named: name, in: .main) }
         } catch { Self.protokoll.error("\(name) lädt nicht: \(error)"); return nil }
         Self.protokoll.notice("\(name) geladen in \(Date().timeIntervalSince(start), format: .fixed(precision: 1)) s")
         flaechen = []

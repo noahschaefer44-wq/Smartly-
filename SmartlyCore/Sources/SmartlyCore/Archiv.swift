@@ -19,8 +19,10 @@ public struct Seitenkopf: Identifiable, Hashable, Sendable {
     public let rang: Int
     public let grossesBild: Bool
     public let bild: Bildort?
+    /// Textblock und Platz darin. Mehrere Seiten sind zusammen gepackt, das spart ein Viertel.
     let ab: Int
     let gross: Int
+    let platz: Int
     public var id: Int { nr }
 
     public static func == (a: Self, b: Self) -> Bool { a.nr == b.nr }
@@ -260,6 +262,18 @@ final class Pakete: @unchecked Sendable {
     }
 }
 
+/// Die letzten entpackten Textblöcke. Verwandte Seiten liegen oft im selben.
+final class Blocklager: @unchecked Sendable {
+    private let schloss = NSLock()
+    private var liste: [(ab: Int, daten: Data)] = []
+    func hole(_ ab: Int, _ lies: () -> Data?) -> Data? {
+        if let d = schloss.withLock({ liste.first { $0.ab == ab }?.daten }) { return d }
+        guard let d = lies() else { return nil }
+        schloss.withLock { liste.insert((ab, d), at: 0); if liste.count > 6 { liste.removeLast() } }
+        return d
+    }
+}
+
 /// Wert, der erst beim ersten Gebrauch entsteht
 final class Spaeter<W: Sendable>: @unchecked Sendable {
     private let schloss = NSLock(), baue: @Sendable () -> W
@@ -308,6 +322,7 @@ public final class Archiv: Sendable {
     private let texte: Data
     private let bilder: Pakete
     private let entpacken: Entpacker
+    private let bloecke = Blocklager()
     private let suchtext: [UInt8]
     private let suchanfang: [Int32]
 
@@ -390,7 +405,7 @@ public final class Archiv: Sendable {
                 aus.append(.init(nr: aus.count, titel: s(0), unten: s(1), rubrik: z(2) ?? 0, jahr: z(3), ende: z(4), istPerson: z(5) == 1,
                                  land: feld[6].isEmpty ? nil : s(6), breite: z(7).map { Double($0) / 1000 }, laenge: z(8).map { Double($0) / 1000 },
                                  rang: z(9) ?? 0, grossesBild: z(10) == 1, bild: paket.map { .init(paket: $0, ab: z(14) ?? 0, gross: z(15) ?? 0) },
-                                 ab: z(11) ?? 0, gross: z(12) ?? 0))
+                                 ab: z(11) ?? 0, gross: z(12) ?? 0, platz: feld.count > 16 ? z(16) ?? 0 : 0))
             }
         }
         return aus
@@ -398,10 +413,16 @@ public final class Archiv: Sendable {
 
     static func falte(_ s: String) -> String { Inhalte.falte(s) }
 
+    static func zeile(_ n: Int, in d: Data) -> Data? {
+        var von = d.startIndex
+        for _ in 0..<n { guard let i = d[von...].firstIndex(of: 10) else { return nil }; von = i + 1 }
+        return d[von..<(d[von...].firstIndex(of: 10) ?? d.endIndex)]
+    }
+
     public func artikel(_ nr: Int) -> Artikel? {
         guard koepfe.indices.contains(nr) else { return nil }
         let k = koepfe[nr]
-        guard k.ab + k.gross <= texte.count, let roh = entpacken(texte.subdata(in: texte.startIndex + k.ab ..< texte.startIndex + k.ab + k.gross)) else { return nil }
+        guard k.ab + k.gross <= texte.count, let block = bloecke.hole(k.ab, { entpacken(texte.subdata(in: texte.startIndex + k.ab ..< texte.startIndex + k.ab + k.gross)) }), let roh = Self.zeile(k.platz, in: block) else { return nil }
         return try? JSONDecoder().decode(Artikel.self, from: roh)
     }
 

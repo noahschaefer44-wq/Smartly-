@@ -58,7 +58,9 @@ public enum InkEngine {
     // MARK: Kurzschrift des Katalogs
 
     public static let colors: [Character: UInt32] = ["A": 0xFFC777, "O": 0xF2A23F, "C": 0xFFF3DE, "W": 0xFFFFFF, "K": 0x1B1206, "B": 0x5B8DEF, "R": 0xE2503F, "G": 0x8CC152, "N": 0xB98A52, "D": 0x8A5A30, "S": 0xD9D6CE,
-                                                     "M": 0xD98AC0, "L": 0xCFE0FF, "Y": 0xFFE38A, "Z": 0x5C5C62, "T": 0x4FB3A5, "P": 0xF0C6B4]
+                                                     "M": 0xD98AC0, "L": 0xCFE0FF, "Y": 0xFFE38A, "Z": 0x5C5C62, "T": 0x4FB3A5, "P": 0xF0C6B4, "F": 0x66753F, "I": 0x8E7CC3, "H": 0xE0B040, "U": 0x2F4B7C, "E": 0x3E7048,
+                                                     // Platzhalter für Slimelys eigene Farbe, für seine Ärmchen
+                                                     "X": SlimeSzene.eigen]
     /// Eine Zeichnung auf 100 × 100. b Fläche mit Rand, a Fläche, i Strich, d Oval. Unlesbares wird ausgelassen.
     public static func draw(_ code: String) -> [InkShape] {
         var out: [InkShape] = []
@@ -66,7 +68,7 @@ public enum InkEngine {
             let words = part.split(separator: " ")
             guard let head = words.first, head.count >= 3, let color = colors[head[head.index(after: head.startIndex)]], let w = Double(head.dropFirst(2)), (0...30).contains(w) else { continue }
             let p = words.dropFirst().prefix(60).compactMap { s -> InkPoint? in
-                let n = s.split(separator: ","); guard n.count == 2, let x = Double(n[0]), let y = Double(n[1]), abs(x) < 200, abs(y) < 200 else { return nil }
+                let n = s.split(separator: ","); guard n.count == 2, let x = Double(n[0]), let y = Double(n[1]), abs(x) < 300, abs(y) < 300 else { return nil }
                 return InkPoint(x, y)
             }
             switch head.first {

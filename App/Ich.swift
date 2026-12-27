@@ -43,7 +43,7 @@ struct IchAnsicht: View {
                     Block(titel: "Verzeichnis") {
                         if let archiv { Text("\(Zahlen.schreibe(Double(archiv.koepfe.count))) Seiten auf dem iPhone, Wikipedia-Stand \(archiv.stand). Bilder werden mit Internet schärfer nachgeladen.") }
                         else { Text(modell.archivFehler ?? "Lädt noch").foregroundStyle(Farbe.leise) }
-                        BildpaketStand()
+                        Nachladestand()
                         Text("Vorlesestimme: Supertonic 3 von Supertone, Lizenz OpenRAIL-M. Kartenumrisse: Natural Earth. Poster laden beim ersten Ansehen von Wikipedia und TVmaze (CC BY-SA), die Rechte liegen bei den Studios.").font(.saira(.footnote)).foregroundStyle(Farbe.leise)
                     }
                     Block(titel: "Mitteilungen") {

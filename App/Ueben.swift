@@ -145,7 +145,7 @@ struct Allesquiz: View {
                             Text(reihe > 1 ? "\(reihe) in Folge" : rekord > 1 ? "Rekord: \(rekord) in Folge" : "")
                         }
                         Spacer()
-                        LebenderSlimely(stimmung: ergebnis == true ? .happy : ergebnis == false ? .sulky : .calm).frame(width: 76, height: 64)
+                        Bereichsslimely(bereich: bereich(r.ziel), titel: rubrik(r.ziel), lebt: true, stimmung: ergebnis == true ? .happy : ergebnis == false ? .sulky : .calm).frame(width: 104)
                         Spacer()
                         Text("\(punkte) Punkte").contentTransition(.numericText())
                     }
@@ -174,6 +174,18 @@ struct Allesquiz: View {
         .sensoryFeedback(trigger: ergebnis) { _, e in e == true ? .success : nil }
         .onAppear { if runde == nil { neu() } }
         .task(id: archiv == nil) { if archiv != nil, let a = UserDefaults.standard.string(forKey: "quizart") { nr = a == "bild" ? 1 : 3; neu() } }
+    }
+
+    private func bereich(_ z: Ziel) -> String? {
+        switch z {
+        case let .thema(id): inhalte.bereich(von: id)?.id
+        case let .artikel(n): archiv?.bereich(von: n)
+        default: nil
+        }
+    }
+
+    private func rubrik(_ z: Ziel) -> [String] {
+        if case let .artikel(n) = z, let archiv { [archiv.rubriken[archiv.koepfe[n].rubrik].titel] } else { [] }
     }
 
     private func fertig(_ gut: Bool, _ p: Int) {

@@ -1,0 +1,436 @@
+{
+ "quelle": "https://raw.githubusercontent.com/noahschaefer44-wq/Smartly-/b5db06f1518f6cfd31b5abc16515b58f2cbf1805/teile/",
+ "dateien": [
+  {
+   "name": "Wissen/bilder-1.bin",
+   "groesse": 87997142,
+   "summe": "3769d5573af1e1eb624720bd56797dd48102a2fc140af3b2db344e81b771bc2b"
+  },
+  {
+   "name": "Wissen/bilder-2.bin",
+   "groesse": 87991816,
+   "summe": "8df1772b40f8f8539cc472036c225f4ef77f0bc717ffaee88a58bcff52c2c3e9"
+  },
+  {
+   "name": "Wissen/bilder-3.bin",
+   "groesse": 87997212,
+   "summe": "dcbfe6960e195c5f340ab4989434177bb966fb56ee7f8501d5c18496fdc4de39"
+  },
+  {
+   "name": "Stimme/onnx/unicode_indexer.json",
+   "url": "https://huggingface.co/Supertone/supertonic-3/resolve/3cadd1ee6394adea1bd021217a0e650ede09a323/onnx/unicode_indexer.json",
+   "groesse": 277676,
+   "summe": "9bf7346e43883a81f8645c81224f786d43c5b57f3641f6e7671a7d6c493cb24f"
+  },
+  {
+   "name": "Stimme/onnx/duration_predictor.onnx",
+   "url": "https://huggingface.co/Supertone/supertonic-3/resolve/3cadd1ee6394adea1bd021217a0e650ede09a323/onnx/duration_predictor.onnx",
+   "groesse": 3700147,
+   "summe": "c3eb91414d5ff8a7a239b7fe9e34e7e2bf8a8140d8375ffb14718b1c639325db"
+  },
+  {
+   "name": "Stimme/onnx/text_encoder.onnx",
+   "url": "https://huggingface.co/Supertone/supertonic-3/resolve/3cadd1ee6394adea1bd021217a0e650ede09a323/onnx/text_encoder.onnx",
+   "groesse": 36416150,
+   "summe": "c7befd5ea8c3119769e8a6c1486c4edc6a3bc8365c67621c881bbb774b9902ff"
+  },
+  {
+   "name": "Stimme/onnx/vocoder.onnx",
+   "url": "https://huggingface.co/Supertone/supertonic-3/resolve/3cadd1ee6394adea1bd021217a0e650ede09a323/onnx/vocoder.onnx",
+   "groesse": 101424195,
+   "summe": "085de76dd8e8d5836d6ca66826601f615939218f90e519f70ee8a36ed2a4c4ba"
+  },
+  {
+   "name": "Stimme/onnx/vector_estimator.onnx",
+   "url": "https://huggingface.co/Supertone/supertonic-3/resolve/3cadd1ee6394adea1bd021217a0e650ede09a323/onnx/vector_estimator.onnx",
+   "groesse": 256534781,
+   "summe": "883ac868ea0275ef0e991524dc64f16b3c0376efd7c320af6b53f5b780d7c61c"
+  },
+  {
+   "name": "Stimme/voice_styles/M1.json",
+   "url": "https://huggingface.co/Supertone/supertonic-3/resolve/3cadd1ee6394adea1bd021217a0e650ede09a323/voice_styles/M1.json",
+   "groesse": 291748,
+   "summe": "e35604687f5d23694b8e91593a93eec0e4eca6c0b02bb8ed69139ab2ea6b0a5b"
+  },
+  {
+   "name": "Stimme/voice_styles/M2.json",
+   "url": "https://huggingface.co/Supertone/supertonic-3/resolve/3cadd1ee6394adea1bd021217a0e650ede09a323/voice_styles/M2.json",
+   "groesse": 292055,
+   "summe": "b76cbf62bac707c710cf0ae5aba5e31eea1a6339a9734bfae33ab98499534a50"
+  },
+  {
+   "name": "Stimme/voice_styles/F1.json",
+   "url": "https://huggingface.co/Supertone/supertonic-3/resolve/3cadd1ee6394adea1bd021217a0e650ede09a323/voice_styles/F1.json",
+   "groesse": 292046,
+   "summe": "bbdec6ee00231c2c742ad05483df5334cab3b52fda3ba38e6a07059c4563dbc2"
+  },
+  {
+   "name": "Stimme/voice_styles/F3.json",
+   "url": "https://huggingface.co/Supertone/supertonic-3/resolve/3cadd1ee6394adea1bd021217a0e650ede09a323/voice_styles/F3.json",
+   "groesse": 290794,
+   "summe": "12f6ef2573baa2defa1128069cb59f203e3ab67c92af77b42df8a0e3a2f7c6ab"
+  },
+  {
+   "name": "Stimme/voice_styles/F5.json",
+   "url": "https://huggingface.co/Supertone/supertonic-3/resolve/3cadd1ee6394adea1bd021217a0e650ede09a323/voice_styles/F5.json",
+   "groesse": 291479,
+   "summe": "45966e73316415626cf41a7d1c6f3b4c70dbc1ba2bee5c1978ef0ce33244fc8d"
+  },
+  {
+   "name": "Stimme/voice_styles/M3.json",
+   "url": "https://huggingface.co/Supertone/supertonic-3/resolve/3cadd1ee6394adea1bd021217a0e650ede09a323/voice_styles/M3.json",
+   "groesse": 290198,
+   "summe": "ea1ac35ccb91b0d7ecad533a2fbd0eec10c91513d8951e3b25fbba99954e159b"
+  },
+  {
+   "name": "Wissen/m00.usdz",
+   "groesse": 1722186,
+   "summe": "53cd4137e25be4ae1904be90f5cae0056e9e7801ee13df22e94d89f53c6725a2"
+  },
+  {
+   "name": "Wissen/m01.usdz",
+   "groesse": 1928673,
+   "summe": "a074ee5cef71a084c2e5472d615ce37534b539d3165439a5e2859b10bcbd27c5"
+  },
+  {
+   "name": "Wissen/m02.usdz",
+   "groesse": 6629754,
+   "summe": "1b60fc8d838a3f122c403b59057edc1870b26e078a3b1dd2ebfd90ded8eb2af8"
+  },
+  {
+   "name": "Wissen/m03.usdz",
+   "groesse": 1363722,
+   "summe": "11c6cc5ff7001d1b6173284c026d5041f9436c139207bb3c406b26cc5c8a1594"
+  },
+  {
+   "name": "Wissen/m05.usdz",
+   "groesse": 5386866,
+   "summe": "efa036e23dea9bcf201b4fd38164afd96fadde795db169485a231ce568d56731"
+  },
+  {
+   "name": "Wissen/m06.usdz",
+   "groesse": 4267326,
+   "summe": "d3ab15ece16218f323abb1de7858700e6f4fe0388284dc8ec04e21d568505f8b"
+  },
+  {
+   "name": "Wissen/m07.usdz",
+   "groesse": 7702640,
+   "summe": "88a45436751ea24a0948c89ef53a92647e1e8d0aab8dbb93ca7f3f8499871a73"
+  },
+  {
+   "name": "Wissen/m08.usdz",
+   "groesse": 4942465,
+   "summe": "2d4fcb3e9d21d212080d1f8a700fcf7c9ca37d564a090dbc7f652268738306dd"
+  },
+  {
+   "name": "Wissen/m09.usdz",
+   "groesse": 1339802,
+   "summe": "af6a1a2a53e371d6fd3201e43f16f6deadd8e6aeab99dc3cbd2153dd9f3c3525"
+  },
+  {
+   "name": "Wissen/m10.usdz",
+   "groesse": 1625228,
+   "summe": "f070cbe0a1fde221c846d1e44a6406f23681f824e545aedacaeeb273ab73f163"
+  },
+  {
+   "name": "Wissen/m11.usdz",
+   "groesse": 5669177,
+   "summe": "d755a1574f9a6564b33301c3e8dfe3876afbcbd2ae0003393128a66811e73933"
+  },
+  {
+   "name": "Wissen/m12.usdz",
+   "groesse": 7237922,
+   "summe": "a336322b0551eeb5aae19c65904a06650a6f971a0454e9f1fcf09718a64834da"
+  },
+  {
+   "name": "Wissen/m13.usdz",
+   "groesse": 1805314,
+   "summe": "691d9d436278e3aa0d90bc0e8bfb9dd1db20aaa0fdbca494850d2619b9ec0bc0"
+  },
+  {
+   "name": "Wissen/m14.usdz",
+   "groesse": 3004982,
+   "summe": "4536e3d0db321dd7476f956527ebc129a84e5770212ddb277b5002c3b6565cfc"
+  },
+  {
+   "name": "Wissen/m15.usdz",
+   "groesse": 7352986,
+   "summe": "66171a3c549c59bba7b39e5c965198158a1c00eed89e6c211beb652d44499c20"
+  },
+  {
+   "name": "Wissen/m16.usdz",
+   "groesse": 7579338,
+   "summe": "bbe24a9be728da936461d1eb4f025b53ef378d1dcd9aa56b85de5be2607cf41a"
+  },
+  {
+   "name": "Wissen/m17.usdz",
+   "groesse": 4800490,
+   "summe": "d38bf9eba7b9bdd87f7a1125665c93c9de828b411942459a057b65319d6f3b34"
+  },
+  {
+   "name": "Wissen/m18.usdz",
+   "groesse": 7412077,
+   "summe": "68c7b620099ceac15d14f7f110233670aecf77063aad431a192667a77f6c64bc"
+  },
+  {
+   "name": "Wissen/m19.usdz",
+   "groesse": 2972971,
+   "summe": "453c292390ab9c5146ff8fdfefff409d75aa6c0b497451dcae8c8ad164c6c809"
+  },
+  {
+   "name": "Wissen/m20.usdz",
+   "groesse": 6019826,
+   "summe": "abf12cae48730d690d2f8af77ae7cdd868d26e828833624be515878ca2695499"
+  },
+  {
+   "name": "Wissen/m21.usdz",
+   "groesse": 7984822,
+   "summe": "c9142e55cce22dda31e2ea08cfdf7a904b9a056be23a23c564a8255a82d0fd44"
+  },
+  {
+   "name": "Wissen/m22.usdz",
+   "groesse": 4468715,
+   "summe": "255b89e8a6fa6cd04510132886e99cd2509d739c615f2abc82edcbd49462ad7e"
+  },
+  {
+   "name": "Wissen/m23.usdz",
+   "groesse": 8580898,
+   "summe": "54d96ea74dc7fa2b64b9a6052b33798127edf793846355e0e818456e5f1cd84b"
+  },
+  {
+   "name": "Wissen/m24.usdz",
+   "groesse": 1504209,
+   "summe": "4af8f591c4fef0eb1b0b66aebf6c58461f1f7853a8d409f2b4602486623367d4"
+  },
+  {
+   "name": "Wissen/m25.usdz",
+   "groesse": 1052552,
+   "summe": "a4a58917f0ab887cb4578bb3832babe86769e34751d805d29bfb5fb16c645b65"
+  },
+  {
+   "name": "Wissen/m26.usdz",
+   "groesse": 1945857,
+   "summe": "2d7d3bf15f2207a557a0473a9fca0612545826cc5cdfbf755800d249654a05f0"
+  },
+  {
+   "name": "Wissen/m27.usdz",
+   "groesse": 1290795,
+   "summe": "83cc84a8a7ac881d2a7ac238da2cb71f1e7008072ac008636f5f2db1c73c6823"
+  },
+  {
+   "name": "Wissen/m28.usdz",
+   "groesse": 6246136,
+   "summe": "c7897e54b711a1ded16395dc4878fbffe074cadb7cb20191c9911a9a7d0b45e1"
+  },
+  {
+   "name": "Wissen/m29.usdz",
+   "groesse": 1316792,
+   "summe": "32ebcfa8b932607313cbd22416e4c95f90f853f0eae3c3fdb5e672b2a8dd52ed"
+  },
+  {
+   "name": "Wissen/m30.usdz",
+   "groesse": 1246924,
+   "summe": "8f665ecf6c5c3445fddde16854e70b1014fc351824e60092c4c698c386db706d"
+  },
+  {
+   "name": "Wissen/m31.usdz",
+   "groesse": 1250123,
+   "summe": "36eff65d657b6346a4a4576e37f66a5a50f53b49d85b2c9bc2e3d16df6f2bff5"
+  },
+  {
+   "name": "Wissen/m32.usdz",
+   "groesse": 1562287,
+   "summe": "4619935b8aa824c233a2e7b0831884446602e4ae9d384072021789f03c777a09"
+  },
+  {
+   "name": "Wissen/m33.usdz",
+   "groesse": 2855115,
+   "summe": "a509e49993960dff740ffb0422190a54c45bc6b180b214db86efb5c9d5c19aee"
+  },
+  {
+   "name": "Wissen/m34.usdz",
+   "groesse": 3216911,
+   "summe": "14c3cd6dcd07f1c9f22d348dca237340fac0899b2c61d33779381e123b98382a"
+  },
+  {
+   "name": "Wissen/m35.usdz",
+   "groesse": 1558323,
+   "summe": "fd9d6089fc281c2b97bdfc6f59f2d86e3a816cfe80864776a3d2f1d577da826a"
+  },
+  {
+   "name": "Wissen/m36.usdz",
+   "groesse": 1821568,
+   "summe": "a07ab88561135815440928e107197eac3e0f82ef1ce0b8d242ba3d8ad05c731d"
+  },
+  {
+   "name": "Wissen/m37.usdz",
+   "groesse": 2546374,
+   "summe": "077701fd6a024b4a78081a4ea419be89db39c374244abb0aa7188e10b3b1d0a2"
+  },
+  {
+   "name": "Wissen/m38.usdz",
+   "groesse": 5156515,
+   "summe": "e582996d1ef99753f195bcb2ac4eaa7aae1a732c6432404e279d9b25ec0346fe"
+  },
+  {
+   "name": "Wissen/m39.usdz",
+   "groesse": 2573688,
+   "summe": "6574b2f0d00351e8eb23c1fa690ad717ed01063257a49a5ff6a25b41fa6dae4f"
+  },
+  {
+   "name": "Wissen/m40.usdz",
+   "groesse": 1860698,
+   "summe": "1987bfae397d721432195c6c664b5484fcd4ebb5e9b9c9c002058f66c8117816"
+  },
+  {
+   "name": "Wissen/m41.usdz",
+   "groesse": 2665400,
+   "summe": "394718a1ffaf361341d5b1cbff91c602e9609a3339687b8309ffef2a63c78fea"
+  },
+  {
+   "name": "Wissen/m42.usdz",
+   "groesse": 4643424,
+   "summe": "1d7e718eeefbe9bc6bb6ed304f656ce07d2c4d95b6d63038f3f8ce35611591c0"
+  },
+  {
+   "name": "Wissen/m43.usdz",
+   "groesse": 1297805,
+   "summe": "4148290803986439b33695984967e0bf20d2fa8b428acf3cd5bfd5c1cbd0fc2f"
+  },
+  {
+   "name": "Wissen/m44.usdz",
+   "groesse": 3664687,
+   "summe": "692c2072f1dc3d16e130f28ce5b3498ffc12fe75aab43d2159783a6acc08b73e"
+  },
+  {
+   "name": "Wissen/m45.usdz",
+   "groesse": 2908231,
+   "summe": "e799802aecca5b0427375aefc91483a1f9ea1555b616d21f5f6fc91ed8536454"
+  },
+  {
+   "name": "Wissen/m46.usdz",
+   "groesse": 1927579,
+   "summe": "e5b8d0c3b39896810d1f50edf2b062eaec6b58cfbe47559f72357e361345ec3a"
+  },
+  {
+   "name": "Wissen/m47.usdz",
+   "groesse": 3612518,
+   "summe": "b0937c209584d60a4d7563ceec5e737792aa487987c59388dfb880023d79e44f"
+  },
+  {
+   "name": "Wissen/m48.usdz",
+   "groesse": 3040595,
+   "summe": "56390dfacc59ec8bea0999331dd17740427a021c5ce5f44cad8a0749bada6e38"
+  },
+  {
+   "name": "Wissen/m49.usdz",
+   "groesse": 4975821,
+   "summe": "f2ad961a6825c865ae1bf3d90a2cbfc86cbcca19dbc0e51b5b9fc966fbe460e3"
+  },
+  {
+   "name": "Wissen/m50.usdz",
+   "groesse": 1899774,
+   "summe": "17b2ec05f94c7765e57cd97a7a8b4b535713bd2a86780231f69a7a35a3f47120"
+  },
+  {
+   "name": "Wissen/m51.usdz",
+   "groesse": 5013105,
+   "summe": "093e07569aebd4db844aca8c0ae389f74054094cb14a6ad24324d5d04cef42cf"
+  },
+  {
+   "name": "Wissen/m52.usdz",
+   "groesse": 808426,
+   "summe": "147f44e5a898d2017ec949f2168fa7327fb31cc65bb1eb327629ef2306f8c4a6"
+  },
+  {
+   "name": "Wissen/m53.usdz",
+   "groesse": 1416537,
+   "summe": "786f461ec99528daed6123660a9f152b6e32516c74ede8f39a7db322ea19a25b"
+  },
+  {
+   "name": "Wissen/m54.usdz",
+   "groesse": 1865860,
+   "summe": "2c8b5863f095feac92aeee2c06de779f1158e9d25f2573b0f53a1dcf0c29409e"
+  },
+  {
+   "name": "Wissen/m55.usdz",
+   "groesse": 4258106,
+   "summe": "3ff7e977812e29f999a66c13f1dea1a91282e19810327bb37656d50ba650e6cd"
+  },
+  {
+   "name": "Wissen/m56.usdz",
+   "groesse": 552996,
+   "summe": "14639275aa2d08e20505bf2afda13f66ed62ebf6caefddef625e7ccaf53d350f"
+  },
+  {
+   "name": "Wissen/m57.usdz",
+   "groesse": 5666583,
+   "summe": "1fa8627887a5602d94d48ee5547165192d7e9613ccc612742ada4d59c1c00575"
+  },
+  {
+   "name": "Wissen/m58.usdz",
+   "groesse": 4182850,
+   "summe": "3711ba5d34dab06ab4f0b282678d0717e09eab7334f7f0d4740003ca3833fb38"
+  },
+  {
+   "name": "Wissen/m59.usdz",
+   "groesse": 4845698,
+   "summe": "f29f5378f2fdbc0031fc3ec8a1ddbdb539d16c181af34ed3e7c1ff6cd2bcd660"
+  },
+  {
+   "name": "Wissen/m60.usdz",
+   "groesse": 4074229,
+   "summe": "b1853b1b92cb5b281267850b8253a5677b5bdb742f0cbe0fdad6274c621bff70"
+  },
+  {
+   "name": "Wissen/m61.usdz",
+   "groesse": 2601572,
+   "summe": "a77ad132ee8a0bbccada20d12b41e40a261c64bfce1a5f073c4bc460fa92cbf9"
+  },
+  {
+   "name": "Wissen/m62.usdz",
+   "groesse": 6401144,
+   "summe": "022d30977ff42f98ac1a521cea456dcee17b3283270bbd3fe7d30ad17b1b5085"
+  },
+  {
+   "name": "Wissen/m63.usdz",
+   "groesse": 693571,
+   "summe": "7f1f2cc125a91c6e52d0f2f9d4ec427c13efa7fe8683851bd31ad8e309143067"
+  },
+  {
+   "name": "Wissen/bilder-4.bin",
+   "groesse": 87999627,
+   "summe": "7c9e6c813177939707ad9c90a49a7e9520a96a8d39ed92c897c6bf947ec40bf4"
+  },
+  {
+   "name": "Wissen/bilder-5.bin",
+   "groesse": 87997930,
+   "summe": "1a6f3faadb6c8483d3751459be6405b2abc7ef7cdb488a3594d5547b2980e47f"
+  },
+  {
+   "name": "Wissen/bilder-6.bin",
+   "groesse": 87988261,
+   "summe": "10f285b94827c6d468770835c495b0d9b9248066a9b122f526624c5045280640"
+  },
+  {
+   "name": "Wissen/bilder-7.bin",
+   "groesse": 87997341,
+   "summe": "0d3a7cae2e8ff93f650b4f76b48f76f124a6611557ae6fc30b930bf6df3eeba3"
+  },
+  {
+   "name": "Wissen/bilder-8.bin",
+   "groesse": 87998707,
+   "summe": "3cd2a3e1110f153732b6e4c0d1abb1ff5ae944f6c469cd38a4462f17d4c70e14"
+  },
+  {
+   "name": "Wissen/bilder-9.bin",
+   "groesse": 87998926,
+   "summe": "fb6fcc22c448b78bfd3619ae46a312460908cbc45a9d87481c7076e664e8aa84"
+  },
+  {
+   "name": "Wissen/bilder-10.bin",
+   "groesse": 84922684,
+   "summe": "d4ad8d7ac0d8afc2d8aa398e97372b20b3dc5f9496fe641fff300f2ae11b8eb8"
+  }
+ ]
+}

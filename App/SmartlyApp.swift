@@ -15,14 +15,16 @@ struct SmartlyApp: App {
     var body: some Scene {
         WindowGroup {
             if let inhalte = modell.inhalte {
-                Hauptansicht().environment(modell).environment(Hoerer.gemeinsam).environment(Bildpakete.gemeinsam).environment(\.inhalte, inhalte).environment(\.archiv, modell.archiv)
-                    .task { await modell.archivLaden(); await Bildpakete.gemeinsam.lade() }
+                Hauptansicht().environment(modell).environment(Hoerer.gemeinsam).environment(Nachladen.gemeinsam).environment(\.inhalte, inhalte).environment(\.archiv, modell.archiv)
+                    .task { await modell.archivLaden(); await Nachladen.gemeinsam.lade() }
                     .task { await Posterlager.gemeinsam.vorladen(inhalte.kataloge.filter(\.hatPoster).flatMap(\.eintraege).compactMap { inhalte.poster(zu: $0.wiki) }) }
             } else {
                 ContentUnavailableView("Inhalte fehlen", systemImage: "tray",
                                        description: Text(modell.ladefehler ?? "Der Ordner Content ist nicht in der App."))
             }
         }
+        // iOS weckt Smartly kurz, wenn im Hintergrund etwas fertig geladen ist.
+        .backgroundTask(.urlSession(Nachladen.kennung)) { _ = await Nachladen.gemeinsam }
     }
 }
 
@@ -47,7 +49,7 @@ final class AppModell {
         guard archiv == nil, archivFehler == nil else { return }
         guard let ordner = Bundle.main.url(forResource: "Wissen", withExtension: nil) else { archivFehler = "Der Ordner Wissen ist nicht in der App."; return }
         let ergebnis = await Task.detached(priority: .userInitiated) {
-            Result { try Archiv(ordner: ordner, nachgeladen: Bildpakete.ordner) { try? ($0 as NSData).decompressed(using: .zlib) as Data } }
+            Result { try Archiv(ordner: ordner, nachgeladen: Nachladen.wissen) { try? ($0 as NSData).decompressed(using: .lzma) as Data } }
         }.value
         switch ergebnis {
         case let .success(a): archiv = a

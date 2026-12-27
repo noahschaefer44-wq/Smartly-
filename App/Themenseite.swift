@@ -16,7 +16,7 @@ struct Themenseite: View {
             let s = inhalte.seiten[id], b = inhalte.bereich(von: id)
             ScrollView {
                 VStack(alignment: .leading, spacing: 36) {
-                    Farbkopf(titel: t.titel, oben: [b?.titel, inhalte.kurs(von: id)?.titel].compactMap { $0 }.joined(separator: " › "), farbe: Farbe.bereich(b?.id), slimely: b?.slimely)
+                    Farbkopf(titel: t.titel, oben: [b?.titel, inhalte.kurs(von: id)?.titel].compactMap { $0 }.joined(separator: " › "), farbe: Farbe.bereich(b?.id), bereich: b?.id, szene: [t.titel, inhalte.kurs(von: id)?.titel ?? ""])
                     Eckdaten(zeilen: s?.steckbrief?.map { [$0.titel, $0.text] } ?? artikel?.steckbrief ?? [])
                     if let a = artikel, !a.bilder.isEmpty, s?.modelle == nil, t.werkzeug != .motor { Galerie(bilder: a.bilder, vollbild: $vollbild) } else { Medienkopf(thema: t) }
                     StufenWahl()
@@ -45,7 +45,7 @@ struct Themenseite: View {
                 }
                 .padding(.horizontal, 24).padding(.bottom, 88)
             }
-            .overlay(alignment: .bottomTrailing) { SlimelyEcke(wissen: wissen(t, s)) }
+            .overlay(alignment: .bottomTrailing) { SlimelyEcke(wissen: wissen(t, s), bereich: b?.id, titel: [t.titel]) }
             .task(id: archiv == nil) { if let n = nummer { artikel = archiv?.artikel(n) } }
             .fullScreenCover(item: $vollbild) { n in if let a = artikel { Vollbild(bilder: a.bilder, start: n) } }
             .background(Farbe.grund)
@@ -159,7 +159,7 @@ struct Medienkopf: View {
         } else if let bild = UIImage(named: thema.id) {
             Image(uiImage: bild).resizable().scaledToFit().clipShape(.rect(cornerRadius: 16)).accessibilityLabel(thema.titel)
         } else {
-            Slimely(name: inhalte.bereich(von: thema.id)?.slimely ?? "s00")
+            Bereichsslimely(bereich: inhalte.bereich(von: thema.id)?.id, titel: [thema.titel])
                 .frame(maxWidth: .infinity).frame(height: 180).padding(.vertical, 12)
                 .background(Farbe.flaeche, in: .rect(cornerRadius: 20))
         }
@@ -255,7 +255,7 @@ private struct SprungBlock: View {
                     if let z = inhalte.thema(n.id) {
                         NavigationLink(value: Ziel.thema(n.id)) {
                             HStack(spacing: 12) {
-                                Slimely(name: inhalte.bereich(von: n.id)?.slimely ?? "s00").frame(width: 44, height: 44)
+                                Bereichsslimely(bereich: inhalte.bereich(von: n.id)?.id).frame(width: 56)
                                 VStack(alignment: .leading, spacing: 2) {
                                     Text("„\(n.satz)“")
                                     Text(z.titel).font(.saira(.footnote, fett: true)).foregroundStyle(Farbe.leise)

@@ -118,3 +118,87 @@ struct SquishStyle: ButtonStyle {
     }
 }
 
+
+/// Slimely bei der Sache. Neue Farbe steigt von unten in ihm hoch, dann ploppt der Gegenstand auf.
+struct Bereichsslimely: View {
+    let bereich: String?
+    /// Titel von Rubrik oder Seite. Passt einer zu einer eigenen Szene, etwa Raumfahrt, gewinnt sie.
+    var titel: [String] = []
+    /// Bewegt: atmet, blinzelt und wechselt die Farbe sichtbar. In Listen steht er still.
+    var lebt = false
+    var stimmung: SlimeMood?
+    @Environment(\.accessibilityReduceMotion) private var ruhig
+    @State private var alt = SlimeTint.blue.color
+    @State private var seit: Date?
+
+    private var szene: SlimeSzene? { SlimeSzene.fuer(bereich: bereich, titel: titel) }
+    private var farbe: UInt32 { Farbe.zahl(bereich).map(SlimeSzene.ton) ?? SlimeTint.blue.color }
+
+    var body: some View {
+        let s = szene, f = farbe
+        Group {
+            if lebt, !ruhig {
+                TimelineView(.animation(minimumInterval: 1 / 30)) { t in
+                    let v = seit.map { t.date.timeIntervalSince($0) } ?? 0
+                    let jetzt = t.date.timeIntervalSinceReferenceDate
+                    Canvas { g, size in Self.male(&g, size, s, stimmung, f, alt: alt, fuellung: min(1, max(0, (v - 0.25) / 0.8)), auftritt: Self.feder((v - 0.85) / 0.55), zeit: jetzt) }
+                }
+            } else { Canvas { g, size in Self.male(&g, size, s, stimmung, f, alt: f, fuellung: 1, auftritt: 1, zeit: nil) } }
+        }
+        .aspectRatio(SlimeSzene.rahmen.width / SlimeSzene.rahmen.height, contentMode: .fit)
+        .onAppear { if seit == nil { seit = .now } }
+        .onChange(of: bereich) { a, _ in alt = Farbe.zahl(a).map(SlimeSzene.ton) ?? SlimeTint.blue.color; seit = .now }
+        .accessibilityHidden(true)
+    }
+
+    /// Schwingt kurz über und kommt zur Ruhe
+    private static func feder(_ t: Double) -> Double { t <= 0 ? 0 : t >= 1.6 ? 1 : 1 - exp(-5 * t) * cos(8 * t) }
+
+    private static func male(_ g: inout GraphicsContext, _ size: CGSize, _ s: SlimeSzene?, _ stimmung: SlimeMood?, _ f: UInt32, alt: UInt32, fuellung: Double, auftritt: Double, zeit: Double?) {
+        let r = SlimeSzene.rahmen, k = min(size.width / r.width, size.height / r.height)
+        g.translateBy(x: (size.width - r.width * k) / 2 - r.x * k, y: size.height - (r.y + r.height) * k)
+        g.scaleBy(x: k, y: k)
+        let atem = zeit.map { 1 + 0.016 * sin($0 * 1.9) } ?? 1, wippen = zeit.map { sin($0 * 1.9) * 1.6 } ?? 0
+        let grund = g
+        func ding(_ vorn: Bool) {
+            guard let s, auftritt > 0.01 else { return }
+            var h = grund
+            h.translateBy(x: 100, y: 170 + (vorn ? wippen : -wippen))
+            h.scaleBy(x: auftritt, y: auftritt)
+            h.translateBy(x: -100, y: -170)
+            h.ink(Szenenlager.ding(s, vorn, f))
+        }
+        ding(false)
+        var h = grund
+        h.translateBy(x: 100, y: 174 - (s?.hoch ?? 0) * min(1, auftritt))
+        h.scaleBy(x: 2 - atem, y: atem)
+        h.translateBy(x: -100, y: -174)
+        let blinzelt = zeit.map { $0.truncatingRemainder(dividingBy: 4.3) < 0.15 } ?? false, m = stimmung ?? s?.stimmung ?? .calm
+        if fuellung < 1 {
+            h.ink(Szenenlager.koerper(m, alt, blinzelt))
+            // Die neue Farbe steigt mit einer kleinen Welle.
+            let y = 184 - fuellung * 190
+            h.clip(to: Path { p in
+                p.move(to: CGPoint(x: -40, y: 260))
+                for x in stride(from: -40.0, through: 240, by: 8) { p.addLine(to: CGPoint(x: x, y: y + 5 * sin(x / 18 + (zeit ?? 0) * 7))) }
+                p.addLine(to: CGPoint(x: 240, y: 260))
+            })
+        }
+        h.ink(Szenenlager.koerper(m, f, blinzelt))
+        ding(true)
+    }
+}
+
+/// Fertig geglättete Flächen, damit 24 Kacheln beim Scrollen nichts kosten
+@MainActor private enum Szenenlager {
+    private static var fertig: [String: [InkShape]] = [:]
+    static func koerper(_ m: SlimeMood, _ f: UInt32, _ blinzelt: Bool) -> [InkShape] { hole("k\(m.rawValue)\(f)\(blinzelt)") { SlimeArt.shapes(m, color: f, blink: blinzelt) } }
+    static func ding(_ s: SlimeSzene, _ vorn: Bool, _ f: UInt32) -> [InkShape] { hole("d\(s.id)\(vorn)\(f)") { s.zeichnung(vorn: vorn, farbe: f) } }
+    private static func hole(_ k: String, _ baue: () -> [InkShape]) -> [InkShape] {
+        if let x = fertig[k] { return x }
+        if fertig.count > 240 { fertig = [:] }
+        let x = baue()
+        fertig[k] = x
+        return x
+    }
+}

@@ -38,7 +38,7 @@ struct HeuteAnsicht: View {
                     Block(titel: "Treiben lassen") {
                         VStack(spacing: 0) {
                             if let id = modell.stand.letztes, id != thema.id, let t = inhalte.thema(id) {
-                                NavigationLink(value: Ziel.thema(id)) { Zeile(titel: t.titel, unten: "Zuletzt gelesen", slimely: inhalte.bereich(von: id)?.slimely) }
+                                NavigationLink(value: Ziel.thema(id)) { Zeile(titel: t.titel, unten: "Zuletzt gelesen", bereich: inhalte.bereich(von: id)?.id) }
                                 Divider()
                             }
                             if let archiv {
@@ -79,7 +79,7 @@ private struct Tagesthema: View {
                 .overlay { if let bild { Archivbild(bild: bild).aspectRatio(contentMode: .fill) } }
                 .frame(height: 260).clipShape(.rect(cornerRadius: 20))
                 .overlay(alignment: .bottomTrailing) {
-                    Slimely(name: bereich?.slimely ?? "s00").frame(width: 116 * modell.stand.slimelyGroesse / 1.6, height: 104, alignment: .bottom).offset(x: -12, y: 22)
+                    Bereichsslimely(bereich: bereich?.id, titel: [thema.titel], lebt: true).frame(width: 148).offset(x: -6, y: 18)
                 }
             if let bereich { Text(bereich.titel).font(.saira(.subheadline, fett: true)).foregroundStyle(Farbe.leise).padding(.top, 20) }
             Text(thema.titel).font(.saira(.title, fett: true)).accessibilityAddTraits(.isHeader)
@@ -188,13 +188,13 @@ struct EntdeckenAnsicht: View {
                     LazyVGrid(columns: [.init(.adaptive(minimum: 150), spacing: 12)], spacing: 12) {
                         ForEach(inhalte.bereiche.sorted { $0.titel.localizedStandardCompare($1.titel) == .orderedAscending }) { b in
                             NavigationLink(value: Ziel.bereich(b.id)) {
-                                VStack(spacing: 4) {
-                                    Slimely(name: b.slimely).frame(height: 76)
+                                VStack(spacing: 6) {
+                                    Bereichsslimely(bereich: b.id).frame(height: 96)
                                     Text(b.titel).font(.saira(.subheadline, fett: true)).multilineTextAlignment(.center)
-                                    Text(Zahlen.schreibe(Double(b.kurse.flatMap(\.themen).count + inhalte.kataloge(in: b.id).flatMap(\.eintraege).count + (archiv?.anzahl(in: b.id) ?? 0))) + " Seiten").monospacedDigit().font(.saira(.footnote)).opacity(0.9)
+                                    Text(Zahlen.schreibe(Double(b.kurse.flatMap(\.themen).count + inhalte.kataloge(in: b.id).flatMap(\.eintraege).count + (archiv?.anzahl(in: b.id) ?? 0))) + " Seiten").monospacedDigit().font(.saira(.footnote)).foregroundStyle(Farbe.leise)
                                 }
                                 .padding(12).frame(maxWidth: .infinity, minHeight: 168, maxHeight: .infinity)
-                                .foregroundStyle(.white).background(Farbe.bereich(b.id), in: .rect(cornerRadius: 18))
+                                .background(Farbe.flaeche, in: .rect(cornerRadius: 18))
                             }
                         }
                     }
@@ -206,7 +206,7 @@ struct EntdeckenAnsicht: View {
                         let eintraege = inhalte.sucheEintraege(suche)
                         ForEach(eintraege.prefix(5)) { f in
                             NavigationLink(value: Ziel.eintrag(f.katalog.id, f.eintrag.id)) {
-                                Zeile(titel: f.eintrag.titel, unten: f.katalog.titel, slimely: f.katalog.slimely)
+                                Zeile(titel: f.eintrag.titel, unten: f.katalog.titel, bereich: f.katalog.bereich)
                             }
                             Divider()
                         }
@@ -237,7 +237,7 @@ struct ThemenZeile: View {
         NavigationLink(value: Ziel.thema(thema.id)) {
             Zeile(titel: thema.titel,
                   unten: zeigtKurs ? inhalte.kurs(von: thema.id)?.titel : thema.frage,
-                  slimely: zeigtKurs ? inhalte.bereich(von: thema.id)?.slimely : nil,
+                  bereich: zeigtKurs ? inhalte.bereich(von: thema.id)?.id : nil,
                   fertig: modell.stand.fertig.contains(thema.id))
         }
         Divider()
@@ -292,10 +292,10 @@ struct BereichAnsicht: View {
             let kataloge = inhalte.kataloge(in: id)
             ScrollView {
                 VStack(spacing: 36) {
-                    Farbkopf(titel: b.titel, farbe: Farbe.bereich(id), slimely: b.slimely)
+                    Farbkopf(titel: b.titel, farbe: Farbe.bereich(id), bereich: id)
                     if let archiv {
                         let n = archiv.topseiten(in: id, inhalte).count
-                        if n > 0 { NavigationLink(value: Ziel.top(id)) { Zeile(titel: "Top-Seiten", unten: "\(n) ausführlich recherchiert, mit Hintergründen und Streitpunkten", slimely: b.slimely) } }
+                        if n > 0 { NavigationLink(value: Ziel.top(id)) { Zeile(titel: "Top-Seiten", unten: "\(n) ausführlich recherchiert, mit Hintergründen und Streitpunkten") } }
                     }
                     if !kataloge.isEmpty {
                         Block(titel: "Selbst geschrieben") {

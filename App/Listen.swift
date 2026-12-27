@@ -66,7 +66,7 @@ private struct Eintragsbild: View {
         else {
             Farbe.flaeche.aspectRatio(seiten, contentMode: .fit).overlay {
                 if let archiv, let n = archiv.nummer(eigen: "k:\(katalog.id)/\(eintrag.id)"), archiv.koepfe[n].bild != nil { Vorschaubild(kopf: archiv.koepfe[n]) }
-                else { Slimely(name: katalog.slimely).padding(16) }
+                else { Bereichsslimely(bereich: katalog.bereich, titel: [katalog.titel, eintrag.titel]).padding(8) }
             }
             .clipShape(.rect(cornerRadius: 12))
         }
@@ -158,7 +158,7 @@ struct VerlaufAnsicht: View {
             NavigationLink(value: z) {
                 HStack(spacing: 12) {
                     if case let .artikel(n) = z, let archiv { Vorschau(kopf: archiv.koepfe[n], seite: 44) }
-                    else { Slimely(name: slimely(z)).frame(width: 44, height: 44) }
+                    else { Bereichsslimely(bereich: bereich(z), titel: [b.titel]).frame(width: 52) }
                     Text(b.titel).font(.saira(.body, fett: true)).multilineTextAlignment(.leading)
                     Spacer(minLength: 0)
                     Text(b.am.formatted(.dateTime.locale(Locale(identifier: "de_DE")).hour().minute())).font(.saira(.footnote)).monospacedDigit().foregroundStyle(Farbe.leise)
@@ -168,12 +168,12 @@ struct VerlaufAnsicht: View {
         }
     }
 
-    private func slimely(_ z: Ziel) -> String {
+    private func bereich(_ z: Ziel) -> String? {
         switch z {
-        case let .thema(id): inhalte.bereich(von: id)?.slimely ?? "s00"
-        case let .eintrag(k, _): inhalte.kataloge.first { $0.id == k }?.slimely ?? "s00"
-        case let .schnellkurs(id): inhalte.schnellkurse.first { $0.id == id }?.slimely ?? "s00"
-        default: "s00"
+        case let .thema(id): inhalte.bereich(von: id)?.id
+        case let .eintrag(k, _): inhalte.kataloge.first { $0.id == k }?.bereich
+        case let .schnellkurs(id): inhalte.schnellkurse.first { $0.id == id }?.bereich
+        default: nil
         }
     }
 

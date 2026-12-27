@@ -50,7 +50,7 @@ struct EintragAnsicht: View {
             let e = k.eintraege[i]
             ScrollView {
                 VStack(alignment: .leading, spacing: 28) {
-                    Farbkopf(titel: e.titel, oben: k.titel, unten: e.unten, farbe: Farbe.bereich(k.bereich), slimely: k.hatPoster ? nil : k.slimely)
+                    Farbkopf(titel: e.titel, oben: k.titel, unten: e.unten, farbe: Farbe.bereich(k.bereich), bereich: k.bereich, szene: [k.titel, e.titel])
                     if k.hatPoster {
                         Poster(titel: e.titel, url: inhalte.poster(zu: e.wiki)).frame(maxWidth: 220).frame(maxWidth: .infinity)
                     } else if let a = artikel, !a.bilder.isEmpty {
@@ -58,7 +58,7 @@ struct EintragAnsicht: View {
                     } else if let bild = UIImage(named: "\(k.id)-\(e.id)") {
                         Image(uiImage: bild).resizable().scaledToFit().clipShape(.rect(cornerRadius: 16)).accessibilityLabel(e.titel)
                     } else {
-                        Slimely(name: k.slimely).frame(maxWidth: .infinity).frame(height: 140).padding(.vertical, 12)
+                        Bereichsslimely(bereich: k.bereich, titel: [k.titel], lebt: true).frame(maxWidth: .infinity).frame(height: 170).padding(.vertical, 12)
                             .background(Farbe.flaeche, in: .rect(cornerRadius: 20))
                     }
                     if let a = artikel { Eckdaten(zeilen: a.steckbrief) }
@@ -83,7 +83,7 @@ struct EintragAnsicht: View {
                 .padding(.horizontal, 24).padding(.bottom, 88)
             }
             .background(Farbe.grund)
-            .overlay(alignment: .bottomTrailing) { SlimelyEcke(wissen: wissen(e)) }
+            .overlay(alignment: .bottomTrailing) { SlimelyEcke(wissen: wissen(e), bereich: k.bereich, titel: [k.titel]) }
             .task(id: archiv == nil) { if let n = archiv?.nummer(eigen: "k:\(katalog)/\(id)") { artikel = archiv?.artikel(n) } }
             .fullScreenCover(item: $vollbild) { n in if let a = artikel { Vollbild(bilder: a.bilder, start: n) } }
             .toolbar { HoerKnopf(titel: e.titel) { [e.titel + "."] + e.alleTexte } }

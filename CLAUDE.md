@@ -15,7 +15,8 @@
 - Liedtexte und Tondateien kommen nicht ins Projekt. Hörproben lädt die App über die Apple-Kennung in `lieder.json`, volle Texte zeigt Apple Music. Gemeinfreie Texte dürfen in `original` stehen.
 - Keine IPA bauen, bis der Nutzer es ausdrücklich sagt. Vorher nur `swift test`, `pruefe` und bei Bedarf Bildschirmfotos.
 - App höchstens 2 bis 5 GB, das meiste liegt auf dem Gerät.
-- GitHub nimmt je Datei höchstens 2 GiB. Die Pakete aus `Content/bildpakete.json` fehlen deshalb in der IPA, die App lädt sie im WLAN nach. Ändert sich eines davon, dort Prüfsumme und Commit nachziehen.
+- Die IPA bleibt unter 500 MB. Drin sind alle Texte und die Vorschaubilder der bekanntesten Seiten, der Rest (Bilder, 3D-Modelle, Stimme, rund 1,5 GB) steht in `Content/nachladen.json` und lädt im WLAN nach (`App/Nachladen.swift`). Ändert sich eine Datei im Zweig `wissen`, dort Commit, Größe und Prüfsumme nachziehen. Bilder sind AVIF (`tools/archiv/kleiner.py`), Texte xz-Blöcke (`tools/archiv/buendeln.py`).
+- Slimely trägt je Bereich Farbe und Gegenstand (`Schleim/Szenen.swift`), Themen wie Raumfahrt oder Panzer haben eigene Szenen über Wörter im Titel. Kacheln in „Entdecken“ bleiben neutral, Farbe hat dort nur Slimely.
 
 - Das Archiv (`Wissen`) und die Stimme liegen nicht in Git, `tools/pakete.sh` holt beide. Neu bauen: `tools/archiv/LIESMICH.md`.
 - Keine Dosierungen, Kuren oder Selbstbehandlung, keine Bauanleitungen für Waffen, keine Bezugsquellen für Drogen.

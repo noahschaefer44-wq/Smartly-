@@ -15,7 +15,7 @@ struct MitredenListe: View {
                     Block(titel: g) {
                         VStack(spacing: 0) {
                             ForEach(gruppen[g]!.sorted { $0.titel < $1.titel }) { k in
-                                NavigationLink(value: Ziel.schnellkurs(k.id)) { Zeile(titel: k.titel, unten: k.worum, slimely: k.slimely, fertig: modell.stand.kurse.contains(k.id)) }
+                                NavigationLink(value: Ziel.schnellkurs(k.id)) { Zeile(titel: k.titel, unten: k.worum, bereich: k.bereich, fertig: modell.stand.kurse.contains(k.id)) }
                                 Divider()
                             }
                         }
@@ -41,6 +41,8 @@ struct SchnellkursAnsicht: View {
     @State private var beantwortet = false
     @State private var stimme = Vorsager()
 
+    private var farbe: Color { Farbe.bereich(inhalte.schnellkurse.first { $0.id == id }?.bereich) }
+
     var body: some View {
         if let k = inhalte.schnellkurse.first(where: { $0.id == id }) {
             ScrollView {
@@ -52,7 +54,7 @@ struct SchnellkursAnsicht: View {
             .background(Farbe.grund)
             .navigationTitle(k.titel).navigationBarTitleDisplayMode(.inline)
             .safeAreaInset(edge: .bottom) { knopf(k).padding(.horizontal, 24).padding(.bottom, 8) }
-            .environment(\.akzent, Farbe.bereich("genuss"))
+            .environment(\.akzent, farbe)
             .onAppear {
                 modell.stand.besucht("m:" + k.id, k.titel)
                 if UserDefaults.standard.bool(forKey: "kursstart") { beginne(k); nr = 3 }
@@ -63,7 +65,7 @@ struct SchnellkursAnsicht: View {
 
     private func start(_ k: Schnellkurs) -> some View {
         VStack(alignment: .leading, spacing: 20) {
-            Slimely(name: k.slimely).frame(maxWidth: .infinity).frame(height: 140)
+            Bereichsslimely(bereich: k.bereich, titel: [k.titel], lebt: true).frame(maxWidth: .infinity).frame(height: 190)
             Text(k.titel).font(.saira(.largeTitle, fett: true)).accessibilityAddTraits(.isHeader)
             Text(k.worum).font(.saira(.title3))
             VStack(alignment: .leading, spacing: 8) {
@@ -74,7 +76,7 @@ struct SchnellkursAnsicht: View {
     }
 
     @ViewBuilder private func karte(_ k: Schnellkurs, _ x: Schnellkurs.Karte) -> some View {
-        ProgressView(value: Double(nr), total: Double(karten.count)).tint(Farbe.bereich("genuss")).accessibilityLabel("Karte \(nr + 1) von \(karten.count)")
+        ProgressView(value: Double(nr), total: Double(karten.count)).tint(farbe).accessibilityLabel("Karte \(nr + 1) von \(karten.count)")
         switch x {
         case let .satz(s):
             oben("Das kannst du sagen")

@@ -32,8 +32,8 @@ jobs:
         run: |
           tools/onnx.sh
           tools/pakete.sh
-          # GitHub nimmt höchstens 2 GiB je Datei. Diese Bildpakete lädt die App beim ersten Start selbst.
-          for n in $(python3 -c "import json;print(*[p['nr'] for p in json.load(open('Content/bildpakete.json'))['pakete']])"); do rm "Wissen/bilder-$n.bin"; done
+          # Alles aus Content/nachladen.json lädt die App selbst, so bleibt die IPA unter 500 MB.
+          tools/schlank.sh
           brew install xcodegen
           xcodegen generate
 
@@ -50,7 +50,7 @@ jobs:
           mkdir Payload
           cp -R build/Build/Products/Release-iphoneos/Smartly.app Payload/
           zip -qry Smartly.ipa Payload
-          ls -l Smartly.ipa; test "$(stat -f %z Smartly.ipa)" -lt 2147483648
+          ls -l Smartly.ipa; test "$(stat -f %z Smartly.ipa)" -lt 500000000
 
       - name: Als Release ablegen
         env:

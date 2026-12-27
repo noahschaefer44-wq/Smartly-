@@ -40,7 +40,7 @@ struct DebattenListe: View {
                 VStack(spacing: 0) {
                     ForEach(inhalte.debatten) { d in
                         NavigationLink(value: Ziel.debatte(d.id)) {
-                            Zeile(titel: d.frage, unten: inhalte.bereich(von: d.thema)?.titel, slimely: inhalte.bereich(von: d.thema)?.slimely,
+                            Zeile(titel: d.frage, unten: inhalte.bereich(von: d.thema)?.titel, bereich: inhalte.bereich(von: d.thema)?.id,
                                   fertig: modell.stand.debattiert.contains(d.id))
                         }
                         Divider()

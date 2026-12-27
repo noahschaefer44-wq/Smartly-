@@ -23,6 +23,16 @@ public struct Schnellkurs: Codable, Identifiable, Hashable, Sendable {
     public let gruppe: String
     public let slimely: String
     public let worum: String
+    /// Farbe und Szene für Slimely
+    public var bereich: String {
+        switch gruppe {
+        case "Auto und Reise": id == "golf" ? "rekorde" : "autos"
+        case "Geld": "geld"
+        case "Kultur": "kunst"
+        case "Stil": "kultur"
+        default: "genuss"
+        }
+    }
     public let saetze: [Satz]
     public let woerter: [Wort]
     public let fragen: [Frage]

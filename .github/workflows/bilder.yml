@@ -10,6 +10,10 @@ on:
       nur:
         description: Nur bestimmte Fotos, zum Beispiel 28|29|32
         default: ""
+      schlank:
+        description: Wie in der IPA, die App lädt den Rest selbst nach
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -20,7 +24,7 @@ jobs:
     timeout-minutes: 40
     steps:
       - uses: actions/checkout@v5
-      - run: tools/onnx.sh && tools/pakete.sh && brew install xcodegen coreutils && xcodegen generate
+      - run: tools/onnx.sh && tools/pakete.sh && if [ "${{ inputs.schlank }}" = true ]; then tools/schlank.sh; fi && brew install xcodegen coreutils && xcodegen generate
       - name: Für den Simulator bauen
         run: |
           set -o pipefail
@@ -53,7 +57,10 @@ jobs:
           foto 123-bildquiz -zeige quiz -quizart bild; foto 124-schaetzen -zeige quiz -quizart schaetzen
           foto 125-bereich -zeige bereich:genuss; foto 126-porsche -tab 1 -artikel "Porsche 911"; foto 127-porsche-dunkel -tab 1 -artikel "Porsche 911" -aussehen dunkel; foto 128-thema -zeige thema:a-klasse
           foto 129-raster -tab 1 -rubrik Porsche -listenart raster; foto 130-gross -tab 1 -rubrik Porsche -listenart gross; foto 131-verlauf -zeige verlauf; foto 132-ich -zeige ich
-          foto 133-filme-zeilen -zeige katalog:filme -posterart zeilen; foto 134-spielen-dunkel -tab 3 -aussehen dunkel; foto 135-debatte-dunkel -zeige debatte:tempolimit -aussehen dunkel
+          foto 133-filme-zeilen -zeige katalog:filme -posterart zeilen; foto 134-spielen-dunkel -tab 3 -aussehen dunkel; foto 136-panzer -tab 1 -artikel "Leopard 2"; foto 137-raumfahrt -tab 1 -artikel "Internationale Raumstation"; foto 138-waffen -zeige bereich:waffen
+          foto 139-autos -zeige bereich:autos
+          for n in 1 2 3 4; do sleep 0.3; timeout 60 xcrun simctl io "$id" screenshot "fotos/139-autos-$n.png" || true; done
+          foto 135-debatte-dunkel -zeige debatte:tempolimit -aussehen dunkel
           # Tastenformen in den Bedienungshilfen: Der Nutzer hat sie an.
           xcrun simctl spawn "$id" defaults write com.apple.Accessibility ButtonShapesEnabled -bool true || true
           foto 102-heute-formen; foto 103-entdecken-formen -tab 1; foto 104-spielen-formen -tab 3; foto 105-pate-formen -tab 1 -artikel "Der Pate (Film)"; foto 106-debatte-formen -zeige debatte:tempolimit -debattenseite pro; foto 107-ich-formen -zeige ich; foto 108-slimely-formen -tab 4; foto 109-bereich-formen -zeige bereich:genuss

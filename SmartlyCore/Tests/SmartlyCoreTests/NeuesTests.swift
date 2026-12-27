@@ -63,12 +63,25 @@ final class NeuesTests: XCTestCase {
         XCTAssertFalse(w.passend("Ich mag Hunde").isEmpty)
     }
 
+    func testTextblock() {
+        let d = Data("eins\nzwei\ndrei".utf8)
+        XCTAssertEqual((0..<4).map { Archiv.zeile($0, in: d).map { String(decoding: $0, as: UTF8.self) } }, ["eins", "zwei", "drei", nil])
+    }
+
+    func testSzenen() {
+        XCTAssertGreaterThan(SlimeSzene.alle.count, 35)
+        for s in SlimeSzene.alle { XCTAssertFalse(s.zeichnung(vorn: true, farbe: 0x112233).isEmpty, s.id); XCTAssertFalse((s.zeichnung(vorn: true, farbe: 1) + s.zeichnung(vorn: false, farbe: 1)).contains { $0.color == SlimeSzene.eigen }) }
+        XCTAssertEqual(SlimeSzene.fuer(bereich: "autos")?.id, "autos")
+        XCTAssertEqual(SlimeSzene.fuer(bereich: "technik", titel: ["Raumfahrt"])?.id, "weltall")
+        XCTAssertNil(SlimeSzene.fuer(bereich: nil, titel: ["Irgendwas"]))
+    }
+
     func testMitEchtemArchiv() throws {
         guard let p = ProcessInfo.processInfo.environment["WISSEN"], let c = ProcessInfo.processInfo.environment["CONTENT"] else { throw XCTSkip("ohne WISSEN") }
         let a = try Archiv(ordner: URL(fileURLWithPath: p)) { d in
             let q = Process(), ein = Pipe(), aus = Pipe()
             q.executableURL = URL(fileURLWithPath: "/usr/bin/python3")
-            q.arguments = ["-c", "import sys,zlib;sys.stdout.buffer.write(zlib.decompress(sys.stdin.buffer.read(),-15))"]
+            q.arguments = ["-c", "import sys,lzma;sys.stdout.buffer.write(lzma.decompress(sys.stdin.buffer.read()))"]
             (q.standardInput, q.standardOutput) = (ein, aus)
             try? q.run()
             DispatchQueue.global().async { ein.fileHandleForWriting.write(d); try? ein.fileHandleForWriting.close() }

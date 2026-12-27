@@ -15,7 +15,12 @@ final class StimmMotor: @unchecked Sendable {
     /// Bis hierhin spricht das Modell selbst schneller. Den Rest macht der fertige Ton, sonst verschluckt es Silben.
     static let eigenesTempo = 1.15
     static let stimmen: [(id: String, name: String)] = [(slimely, "Slimely"), ("M1", "Mann, klar"), ("M2", "Mann, ruhig"), ("F3", "Frau, klar"), ("F1", "Frau, hell"), ("F5", "Frau, warm")]
-    static var ordner: URL? { Bundle.main.url(forResource: "Stimme", withExtension: nil) }
+    /// Die Stimme kommt nach dem ersten Start per WLAN. Bis alle Teile da sind, spricht iOS.
+    static var ordner: URL? {
+        let teile = ["onnx/unicode_indexer.json", "onnx/duration_predictor.onnx", "onnx/text_encoder.onnx", "onnx/vocoder.onnx", "onnx/vector_estimator.onnx"] + stimmen.map { "voice_styles/\($0.id).json" }
+        guard teile.allSatisfy({ Nachladen.ort("Stimme/" + $0) != nil }) else { return nil }
+        return Nachladen.ort("Stimme/" + teile[4])?.deletingLastPathComponent().deletingLastPathComponent()
+    }
 
     enum Fehler: Error { case fehlt, modell, abgebrochen }
 

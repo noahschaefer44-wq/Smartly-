@@ -15,12 +15,14 @@ extension LokaleKI {
 /// Slimely sitzt klein in der Ecke jeder Seite. Antippen öffnet das Gespräch.
 struct SlimelyEcke: View {
     let wissen: Seitenwissen
+    var bereich: String?
+    var titel: [String] = []
     @Environment(Hoerer.self) private var hoerer
     @State private var offen = UserDefaults.standard.bool(forKey: "ecke")
 
     var body: some View {
         Button { offen = true } label: {
-            Slimely(name: "reden").padding(7).frame(width: 60, height: 60)
+            Bereichsslimely(bereich: bereich, titel: titel, lebt: true).padding(5).frame(width: 60, height: 60)
                 .background(Farbe.grund, in: .circle)
                 .overlay { Circle().stroke(Farbe.linie, lineWidth: 1) }
                 .shadow(color: .black.opacity(0.1), radius: 10, y: 3)
