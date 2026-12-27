@@ -45,6 +45,8 @@ jobs:
           foto 18-rangliste -zeige rangliste:auto-stark; foto 19-panzer -zeige rangliste:panzer
           foto 20-mythen -zeige mythen; foto 21-testosteron -zeige eintrag:doping:testosteron; foto 22-frau -zeige katalog:frau
           foto 23-ecke -zeige eintrag:doping:testosteron -ecke YES -eckmodus gegenseite -eckfrage "Ich finde das gut"; foto 24-dialekt -zeige katalog:bairisch
+          foto 90-filme -zeige katalog:filme; foto 91-film -zeige eintrag:filme:inception; foto 92-serien -zeige katalog:serien
+          foto 93-pate -tab 1 -artikel "Der Pate (Film)"; foto 94-filmliste -tab 1 -rubrik Filme; foto 95-mafia -tab 1 -rubrik "Mafia und Banden"; foto 96-bond -tab 1 -artikel "James Bond 007: Skyfall"
           foto 80-debattenstart -zeige debatte:tempolimit
           foto 81-debatte -zeige debatte:tempolimit -debattenseite pro -debattentext "Ich bin dafür.|Weil es dann weniger Unfälle gibt, der Bremsweg ist kürzer."
           foto 82-auswertung -zeige debatte:tempolimit -debattenseite pro -debattentext "Ich bin dafür.|Weil es dann weniger Unfälle gibt, der Bremsweg ist kürzer.|Auf der Landstraße muss man auch etwas tun, das schließt sich nicht aus.|Das Klima profitiert, weil CO2 gespart wird." -debattenschluss YES

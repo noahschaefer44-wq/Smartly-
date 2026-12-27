@@ -8,7 +8,6 @@ struct IchAnsicht: View {
     @Environment(AppModell.self) private var modell
     @AppStorage(Mitteilungen.an) private var mitteilungen = false
     @AppStorage(Mitteilungen.stunde) private var stunde = 19
-    @AppStorage(Poster.schluessel) private var tmdb = ""
     @State private var abgelehnt = false
 
     var body: some View {
@@ -37,14 +36,7 @@ struct IchAnsicht: View {
                         if let archiv { Text("\(Zahlen.schreibe(Double(archiv.koepfe.count))) Seiten auf dem iPhone, Wikipedia-Stand \(archiv.stand). Bilder werden mit Internet schärfer nachgeladen.") }
                         else { Text(modell.archivFehler ?? "Lädt noch").foregroundStyle(Farbe.leise) }
                         BildpaketStand()
-                        Text("Vorlesestimme: Supertonic 3 von Supertone, Lizenz OpenRAIL-M. Kartenumrisse: Natural Earth.").font(.saira(.footnote)).foregroundStyle(Farbe.leise)
-                    }
-                    Block(titel: "Filmposter") {
-                        Text("Poster kommen von The Movie Database. Dafür brauchst du dort ein kostenloses Konto und einen API-Schlüssel (v3).")
-                        SecureField("API-Schlüssel", text: $tmdb).textInputAutocapitalization(.never).autocorrectionDisabled()
-                            .padding(12).frame(minHeight: 48).background(Farbe.flaeche, in: .rect(cornerRadius: 12))
-                        Link("Schlüssel holen", destination: URL(string: "https://www.themoviedb.org/settings/api")!).frame(minHeight: 44)
-                        Text("Diese App nutzt die TMDB-API, ist aber nicht von TMDB unterstützt oder geprüft.").font(.saira(.footnote)).foregroundStyle(Farbe.leise)
+                        Text("Vorlesestimme: Supertonic 3 von Supertone, Lizenz OpenRAIL-M. Kartenumrisse: Natural Earth. Poster laden beim ersten Ansehen von Wikipedia und TVmaze (CC BY-SA), die Rechte liegen bei den Studios.").font(.saira(.footnote)).foregroundStyle(Farbe.leise)
                     }
                     Block(titel: "Mitteilungen") {
                         Toggle("Thema des Tages", isOn: $mitteilungen).tint(Farbe.slimely)

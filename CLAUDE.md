@@ -7,6 +7,7 @@
 - Neue Inhalte nach `INHALTE.md`, immer mit `pruefe` kontrollieren.
 - Zielgerät iPhone 17 Pro mit iOS 26.1. Das lokale Modell hat dort 4.096 Token für alles zusammen, Budget in `Debattentext`.
 - Die KI liefert nie Fakten, sie formuliert nur vorbereitete Argumente um.
+- Jeder Film und jede Serie braucht ein Poster. Ins Projekt kommt nur die Adresse (`Content/poster.json`, Weg in `tools/archiv/poster/LIESMICH.md`), nie das Bild.
 - Liedtexte und Tondateien kommen nicht ins Projekt. Hörproben lädt die App über die Apple-Kennung in `lieder.json`, volle Texte zeigt Apple Music. Gemeinfreie Texte dürfen in `original` stehen.
 - Keine IPA bauen, bis der Nutzer es ausdrücklich sagt. Vorher nur `swift test`, `pruefe` und bei Bedarf Bildschirmfotos.
 - App höchstens 2 bis 5 GB, das meiste liegt auf dem Gerät.

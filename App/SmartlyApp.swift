@@ -18,6 +18,7 @@ struct SmartlyApp: App {
                 Hauptansicht().environment(modell).environment(Hoerer.gemeinsam).environment(Bildpakete.gemeinsam).environment(\.inhalte, inhalte).environment(\.archiv, modell.archiv)
                     .preferredColorScheme(.light)
                     .task { await modell.archivLaden(); await Bildpakete.gemeinsam.lade() }
+                    .task { await Posterlager.gemeinsam.vorladen(inhalte.kataloge.filter(\.hatPoster).flatMap(\.eintraege).compactMap { inhalte.poster(zu: $0.wiki) }) }
             } else {
                 ContentUnavailableView("Inhalte fehlen", systemImage: "tray",
                                        description: Text(modell.ladefehler ?? "Der Ordner Content ist nicht in der App."))

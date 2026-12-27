@@ -309,6 +309,8 @@ public struct Inhalte: Sendable {
     public let mythen: [Mythos]
     /// Wie die Stimme Namen und Fremdwörter sprechen soll
     public let aussprache: [String: String]
+    /// Wikipedia-Titel zu Posteradresse. Die Bilder sind geschützt, deshalb steckt nur die Adresse in der App.
+    public let poster: [String: String]
     public let themen: [Thema]
     private let nachId: [String: Thema]
     private let ort: [String: (Bereich, Kurs)]
@@ -346,13 +348,15 @@ public struct Inhalte: Sendable {
             routen: try datei([Route].self, "routen.json"),
             top: try datei([String: Topseite].self, "top.json"),
             mythen: try datei([Mythos].self, "mythen.json"),
-            aussprache: try datei([String: String].self, "aussprache.json"))
+            aussprache: try datei([String: String].self, "aussprache.json"),
+            poster: try datei([String: String].self, "poster.json"))
     }
 
     private init(bereiche: [Bereich], spruenge: [Sprung], vertiefungen: [Vertiefung], seiten: [Seite], debatten: [Debatte], lieder: [Lied],
                  partien: [Partie], europa: Europakarte, motorTeile: [String: String], modelle: [String: Automodell],
                  kataloge: [Katalog], begriffe: [String: [Punkt]], profi: [String: String],
-                 welt: Weltkarte, deutschland: Deutschlandkarte, routen: [Route], top: [String: Topseite], mythen: [Mythos], aussprache: [String: String]) {
+                 welt: Weltkarte, deutschland: Deutschlandkarte, routen: [Route], top: [String: Topseite], mythen: [Mythos], aussprache: [String: String], poster: [String: String]) {
+        self.poster = poster
         self.bereiche = bereiche
         self.spruenge = spruenge
         self.vertiefungen = Dictionary(vertiefungen.map { ($0.id, $0) }) { a, _ in a }
@@ -383,10 +387,11 @@ public struct Inhalte: Sendable {
     /// Platzhalter, bis die App die echten Inhalte geladen hat.
     public static let leer = Inhalte(bereiche: [], spruenge: [], vertiefungen: [], seiten: [], debatten: [], lieder: [], partien: [],
                                      europa: .init(breite: 1, hoehe: 1, stand: "", laender: []), motorTeile: [:], modelle: [:], kataloge: [], begriffe: [:], profi: [:],
-                                     welt: .leer, deutschland: .leer, routen: [], top: [:], mythen: [], aussprache: [:])
+                                     welt: .leer, deutschland: .leer, routen: [], top: [:], mythen: [], aussprache: [:], poster: [:])
 
     public func thema(_ id: String) -> Thema? { nachId[id] }
     /// Kennung des 3D-Modells zu einer Seite im Verzeichnis
+    public func poster(zu titel: String) -> URL? { poster[titel].flatMap(URL.init(string:)) }
     public func modell(seite: String) -> String? { modelle.first { $0.value.seite == seite }?.key }
     public func bereich(von id: String) -> Bereich? { ort[id]?.0 }
     public func kurs(von id: String) -> Kurs? { ort[id]?.1 }

@@ -28,18 +28,23 @@ struct Vorschau: View {
     let kopf: Seitenkopf
     var seite: CGFloat = 60
     @Environment(\.archiv) private var archiv
+    @Environment(\.inhalte) private var inhalte
     @State private var bild: UIImage?
     @State private var fehlt = false
 
     var body: some View {
         ZStack {
             Farbe.flaeche
-            if let bild { Image(uiImage: bild).resizable().scaledToFill() }
+            if let bild { Image(uiImage: bild).resizable().scaledToFill().frame(width: seite, height: seite, alignment: .top) }
             else if kopf.bild == nil || fehlt { Text(String(kopf.titel.prefix(1))).font(.saira(.title2, fett: true)).foregroundStyle(Farbe.leise) }
         }
         .frame(width: seite, height: seite).clipShape(.rect(cornerRadius: 10))
         .accessibilityHidden(true)
-        .task(id: kopf.nr) { if let o = kopf.bild { bild = await Bildlager.gemeinsam.lies(o, archiv); fehlt = bild == nil } }
+        .task(id: kopf.nr) {
+            // Beim Film sagt das Poster mehr als ein Schriftzug.
+            if let p = inhalte.poster(zu: kopf.titel), let b = await Posterlager.gemeinsam.hole(p) { bild = b; return }
+            if let o = kopf.bild { bild = await Bildlager.gemeinsam.lies(o, archiv); fehlt = bild == nil }
+        }
     }
 }
 

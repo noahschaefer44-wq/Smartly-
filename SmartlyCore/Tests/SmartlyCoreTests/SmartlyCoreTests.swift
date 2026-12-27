@@ -240,6 +240,11 @@ final class SmartlyCoreTests: XCTestCase {
         XCTAssertGreaterThan(Gespraechspause.geduld("Das ist schlecht, weil"), Gespraechspause.geduld("Warum denn?"))
     }
 
+    func testJederFilmHatEinPoster() {
+        for k in i.kataloge where k.hatPoster { for e in k.eintraege { XCTAssertNotNil(i.poster(zu: e.wiki), "\(k.id): \(e.titel)") } }
+        for (t, a) in i.poster { XCTAssertEqual(URL(string: a)?.scheme, "https", t) }
+    }
+
     func testMitschrift() {
         var m = Mitschrift()
         m.nimm("Ich finde das", abschnittZuEnde: false)

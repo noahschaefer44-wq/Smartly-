@@ -1,3 +1,4 @@
+import CryptoKit
 import SmartlyCore
 import SwiftUI
 
@@ -39,7 +40,7 @@ struct KatalogAnsicht: View {
             ForEach(g.eintraege) { e in
                 NavigationLink(value: Ziel.eintrag(k.id, e.id)) {
                     VStack(alignment: .leading, spacing: 4) {
-                        Poster(eintrag: e, serie: k.id == "serien")
+                        Poster(titel: e.titel, url: inhalte.poster(zu: e.wiki)).accessibilityHidden(true)
                         Text(e.titel).font(.saira(.footnote, fett: true)).lineLimit(2).multilineTextAlignment(.leading)
                     }
                     .frame(maxHeight: .infinity, alignment: .top)
@@ -74,7 +75,7 @@ struct EintragAnsicht: View {
                         Text(e.unten).foregroundStyle(Farbe.leise)
                     }
                     if k.hatPoster {
-                        Poster(eintrag: e, serie: k.id == "serien").frame(maxWidth: 240).frame(maxWidth: .infinity)
+                        Poster(titel: e.titel, url: inhalte.poster(zu: e.wiki)).frame(maxWidth: 220).frame(maxWidth: .infinity)
                     } else if let a = artikel, !a.bilder.isEmpty {
                         Galerie(bilder: a.bilder, vollbild: $vollbild)
                     } else if let bild = UIImage(named: "\(k.id)-\(e.id)") {
@@ -138,48 +139,103 @@ extension EintragAnsicht {
     }
 }
 
-/// Filmposter von The Movie Database. Ohne Schlüssel oder Netz steht der Titel auf einer ruhigen Fläche.
+/// Poster von Film, Serie oder Spiel. Beim ersten Ansehen geladen, danach liegt es auf dem iPhone.
 struct Poster: View {
-    static let schluessel = "tmdbSchluessel"
-
-    let eintrag: Katalog.Eintrag
-    let serie: Bool
-    @AppStorage(Poster.schluessel) private var key = ""
-    @State private var url: URL?
+    let titel: String
+    let url: URL?
+    @State private var bild: UIImage?
+    @State private var fehlt = false
+    @State private var versuch = 0
 
     var body: some View {
-        AsyncImage(url: url) { bild in
-            bild.resizable().scaledToFill()
-        } placeholder: {
-            Text(eintrag.titel).font(.saira(.footnote, fett: true)).multilineTextAlignment(.center).padding(8)
-                .frame(maxWidth: .infinity, maxHeight: .infinity).background(Farbe.flaeche)
-        }
-        .aspectRatio(2 / 3, contentMode: .fit)
-        .clipShape(.rect(cornerRadius: 10))
-        .accessibilityHidden(true)
-        .task(id: key) { url = await PosterQuelle.gemeinsam.adresse(eintrag, serie: serie, key: key) }
+        Farbe.flaeche
+            .overlay {
+                if let bild {
+                    // Britische Poster sind quer. Beschnitten fehlten Titel und Gesichter, also ganz zeigen.
+                    if bild.size.width > bild.size.height * 0.85 {
+                        Image(uiImage: bild).resizable().scaledToFill().blur(radius: 18).opacity(0.55)
+                        Image(uiImage: bild).resizable().scaledToFit()
+                    } else { Image(uiImage: bild).resizable().interpolation(.high).scaledToFill() }
+                } else if fehlt || url == nil {
+                    VStack(spacing: 8) {
+                        Text(titel).font(.saira(.footnote, fett: true)).multilineTextAlignment(.center)
+                        if url != nil {
+                            Button("Noch mal laden", systemImage: "arrow.clockwise") { versuch += 1 }.labelStyle(.iconOnly).frame(width: 44, height: 44)
+                        }
+                    }
+                    .foregroundStyle(Farbe.text).padding(8)
+                } else { ProgressView() }
+            }
+            .aspectRatio(2 / 3, contentMode: .fit)
+            .clipShape(.rect(cornerRadius: 10))
+            .task(id: versuch) {
+                guard let url, bild == nil else { return }
+                fehlt = false
+                bild = await Posterlager.gemeinsam.hole(url)
+                // Beim Scrollen wird die Aufgabe abgebrochen, das ist kein Fehler.
+                fehlt = bild == nil && !Task.isCancelled
+            }
+            .accessibilityElement(children: fehlt ? .contain : .ignore).accessibilityLabel("Poster \(titel)")
     }
 }
 
-actor PosterQuelle {
-    static let gemeinsam = PosterQuelle()
-    private var bekannt = UserDefaults.standard.dictionary(forKey: "posterPfade") as? [String: String] ?? [:]
+actor Posterlager {
+    static let gemeinsam = Posterlager()
+    private let merker = NSCache<NSURL, UIImage>()
+    private var offen: [URL: Task<UIImage?, Never>] = [:]
+    private static let ordner = URL.applicationSupportDirectory.appending(path: "Poster", directoryHint: .isDirectory)
+    private static let netz: URLSession = {
+        let k = URLSessionConfiguration.default
+        k.httpMaximumConnectionsPerHost = 4
+        k.timeoutIntervalForRequest = 20
+        k.urlCache = nil
+        k.httpAdditionalHeaders = ["User-Agent": "Smartly/0.1 (private Lern-App; https://github.com/noahschaefer44-wq/Smartly-)"]
+        return URLSession(configuration: k)
+    }()
 
-    private struct Antwort: Decodable {
-        struct Treffer: Decodable { let poster_path: String? }
-        let results: [Treffer]
+    func hole(_ url: URL) async -> UIImage? {
+        if let b = merker.object(forKey: url as NSURL) { return b }
+        if let t = offen[url] { return await t.value }
+        let t = Task.detached(priority: .userInitiated) { await Self.lade(url) }
+        offen[url] = t
+        let b = await t.value
+        offen[url] = nil
+        if let b { merker.setObject(b, forKey: url as NSURL) }
+        return b
     }
 
-    func adresse(_ e: Katalog.Eintrag, serie: Bool, key: String) async -> URL? {
-        let merker = (serie ? "s/" : "f/") + e.id
-        if let p = bekannt[merker] { return URL(string: "https://image.tmdb.org/t/p/w500" + p) }
-        guard !key.isEmpty, var c = URLComponents(string: "https://api.themoviedb.org/3/search/\(serie ? "tv" : "movie")") else { return nil }
-        c.queryItems = [.init(name: "api_key", value: key), .init(name: "query", value: e.titel), .init(name: "language", value: "de-DE")]
-        if let j = e.jahr { c.queryItems?.append(.init(name: serie ? "first_air_date_year" : "year", value: "\(j)")) }
-        guard let url = c.url, let (daten, _) = try? await URLSession.shared.data(from: url),
-              let pfad = try? JSONDecoder().decode(Antwort.self, from: daten).results.first(where: { $0.poster_path != nil })?.poster_path else { return nil }
-        bekannt[merker] = pfad
-        UserDefaults.standard.set(bekannt, forKey: "posterPfade")
-        return URL(string: "https://image.tmdb.org/t/p/w500" + pfad)
+    /// Lädt die Poster der eigenen Listen im WLAN vor, damit sie auch unterwegs da sind.
+    func vorladen(_ urls: [URL]) async {
+        for u in urls where !FileManager.default.fileExists(atPath: Self.datei(u).path) {
+            if Task.isCancelled { return }
+            _ = await Self.lade(u, nurWLAN: true)
+            // Wikipedia bremst sonst.
+            try? await Task.sleep(for: .milliseconds(400))
+        }
+    }
+
+    private static func datei(_ u: URL) -> URL {
+        ordner.appending(path: SHA256.hash(data: Data(u.absoluteString.utf8)).prefix(12).map { String(format: "%02x", $0) }.joined())
+    }
+
+    private static func lade(_ url: URL, nurWLAN: Bool = false) async -> UIImage? {
+        let ziel = datei(url)
+        if let d = try? Data(contentsOf: ziel), let b = UIImage(data: d) { return klein(b) }
+        var frage = URLRequest(url: url)
+        frage.allowsExpensiveNetworkAccess = !nurWLAN
+        for n in 0..<(nurWLAN ? 1 : 3) {
+            if n > 0 { try? await Task.sleep(for: .seconds(n * 2)) }
+            guard let (d, a) = try? await netz.data(for: frage), (a as? HTTPURLResponse)?.statusCode == 200, let b = UIImage(data: d) else { continue }
+            try? FileManager.default.createDirectory(at: ordner, withIntermediateDirectories: true)
+            try? d.write(to: ziel, options: .atomic)
+            return klein(b)
+        }
+        return nil
+    }
+
+    /// Über 720 Punkte Breite braucht kein Poster, sonst frisst die Wand den Speicher.
+    private static func klein(_ b: UIImage) -> UIImage? {
+        let f = min(1, 720 / max(1, b.size.width * b.scale))
+        return f < 1 ? b.preparingThumbnail(of: CGSize(width: b.size.width * b.scale * f, height: b.size.height * b.scale * f)) : b.preparingForDisplay()
     }
 }
