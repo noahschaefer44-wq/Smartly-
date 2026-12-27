@@ -107,9 +107,16 @@ public struct SlimeSzene: Sendable {
         func weich(_ x: Double) -> Double { let t = min(1, max(0, x)); return t * t * (3 - 2 * t) }
         if v < 0.55 { return (weich(v / 0.5), 0) }
         let auf = min(1, max(0, (v - 0.85) / 0.75))
-        return (1 - (1 - exp(-6 * auf) * cos(7 * auf)) / (1 - exp(-6) * cos(7)), weich((v - 0.5) / 0.4))
+        // Kommt mit einem kleinen Schwapp hoch.
+        let hoch: Double = 1 - exp(-6 * auf) * cos(7 * auf), ganz: Double = 1 - exp(-6.0) * cos(7.0)
+        let rest: Double = 1 - hoch / ganz
+        return (rest, weich((v - 0.5) / 0.4))
     }
-    static func feder(_ t: Double) -> Double { t <= 0 ? 0 : t >= 1.4 ? 1 : 1 - exp(-6 * t) * cos(9 * t) }
+    static func feder(_ t: Double) -> Double {
+        if t <= 0 { return 0 }
+        if t >= 1.4 { return 1 }
+        return 1 - exp(-6 * t) * cos(9 * t)
+    }
 
     public static func buehne(_ s: SlimeSzene?, _ m: Moment) -> [Schicht] {
         let (schmelze, misch) = ablauf(m.seit), farbe = misch >= 1 ? m.farbe : SlimeArt.mix(m.alt, m.farbe, misch)
@@ -139,7 +146,9 @@ public struct SlimeSzene: Sendable {
             let plaetze: [(x: Double, y: Double, k: Double)] = [(100, 71, 0.27), (47, 141, 0.2), (151, 143, 0.23)]
             for (i, p) in plaetze.enumerated() {
                 let d = Double(i) * 2.1
-                let l = Lage.um(InkPoint(50, 50), grad: 14 * sin(z * 0.6 + d) + huelle * 70, sx: p.k, sy: p.k).dann(.weg(p.x - 50 + 4 * sin(z * 0.5 + d), p.y - 50 + 3 * cos(z * 0.7 + d)))
+                let grad: Double = 14 * sin(z * 0.6 + d) + huelle * 70
+                let x: Double = p.x - 50 + 4 * sin(z * 0.5 + d), y: Double = p.y - 50 + 3 * cos(z * 0.7 + d)
+                let l = Lage.um(InkPoint(50, 50), grad: grad, sx: p.k, sy: p.k).dann(.weg(x, y))
                 aus.append(.init(formen: Lager.fein(s.innen, m.farbe), lage: l.dann(koerper), deckung: sicht))
             }
             // Eine dünne Schicht Schleim darüber, so liegt alles sichtbar in ihm und nicht auf ihm.
@@ -157,17 +166,28 @@ public struct SlimeSzene: Sendable {
         case .dreh:
             let p = (a ?? 0) / dauer
             return (.um(t.um, grad: m * p * p * (3 - 2 * p)), 1)
-        case .schwing: return (.um(t.um, grad: m * sin((a ?? 0) * 10) * huelle + (lebt ? m * 0.1 * sin(z * 1.3) : 0)), 1)
+        case .schwing:
+            let tat: Double = m * sin((a ?? 0) * 10) * huelle, leise: Double = lebt ? m * 0.1 * sin(z * 1.3) : 0
+            return (.um(t.um, grad: tat + leise), 1)
         case .hieb:
             guard let a else { return (.um(t.um, grad: lebt ? 1.5 * sin(z * 1.3) : 0), 1) }
             func weich(_ x: Double) -> Double { let t = min(1, max(0, x)); return t * t * (3 - 2 * t) }
-            return (.um(t.um, grad: m * (-0.3 * weich(a / 0.35) + 1.3 * weich((a - 0.4) / 0.18) - weich((a - 0.95) / 0.6))), 1)
-        case .heb: return (.weg(0, a.map { -m * pow(sin($0 / dauer * 2 * .pi), 2) } ?? (lebt ? 1.5 * sin(z * 1.7) : 0)), 1)
+            let aus: Double = -0.3 * weich(a / 0.35), schlag: Double = 1.3 * weich((a - 0.4) / 0.18), heim: Double = weich((a - 0.95) / 0.6)
+            return (.um(t.um, grad: m * (aus + schlag - heim)), 1)
+        case .heb:
+            guard let a else { return (.weg(0, lebt ? 1.5 * sin(z * 1.7) : 0), 1) }
+            let s: Double = sin(a / dauer * 2 * Double.pi)
+            return (.weg(0, -m * s * s), 1)
         case .rueck: return (.weg(a.map { $0 > 0.3 ? m * exp(-($0 - 0.3) * 5) : 0 } ?? 0, 0), 1)
         case .dampf:
-            let p = lebt ? (z * 0.42 + abs(t.um.x) * 0.137).truncatingRemainder(dividingBy: 1) : 0.4
-            return (.weg(5 * sin(p * 5 + t.um.x), -m * p), min(1, p * 5) * (1 - p) * 1.1)
-        case .flacker: return (.um(t.um, grad: lebt ? 2 * sin(z * 7) : 0, sx: 1, sy: lebt ? 1 + 0.05 * sin(z * 9) + 0.18 * huelle : 1), 1)
+            let lauf: Double = z * 0.42 + abs(t.um.x) * 0.137
+            let p: Double = lebt ? lauf.truncatingRemainder(dividingBy: 1) : 0.4
+            let deckung: Double = min(1, p * 5) * (1 - p) * 1.1
+            return (.weg(5 * sin(p * 5 + t.um.x), -m * p), deckung)
+        case .flacker:
+            guard lebt else { return (Lage(), 1) }
+            let hoehe: Double = 1 + 0.05 * sin(z * 9) + 0.18 * huelle
+            return (.um(t.um, grad: 2 * sin(z * 7), sx: 1, sy: hoehe), 1)
         case .wipp: return (.weg(0, lebt ? m * sin(z * 1.6 + t.um.x / 40) : 0), 1)
         case .wackel: return (.weg(0, m * sin((a ?? 0) * 40) * huelle), 1)
         case .funke:
@@ -182,11 +202,17 @@ public struct SlimeSzene: Sendable {
 
     /// Heller, kräftiger Ton zur Bereichsfarbe, damit er auf der Farbe und auf Weiß gut aussieht
     public static func ton(_ c: UInt32) -> UInt32 {
-        let v = [16, 8, 0].map { Double((c >> UInt32($0)) & 255) / 255 }, a = v.max()!, b = v.min()!, d = max(a - b, 0.001), l = (a + b) / 2
-        let s = min(1, max(0.42, d / (1 - abs(2 * l - 1)) * 1.05)), h = a == v[0] ? (v[1] - v[2]) / d : a == v[1] ? 2 + (v[2] - v[0]) / d : 4 + (v[0] - v[1]) / d
-        let z = 0.68, q = (1 - abs(2 * z - 1)) * min(s, 0.78), m = z - q / 2, k = (h + 6).truncatingRemainder(dividingBy: 6), x = q * (1 - abs(k.truncatingRemainder(dividingBy: 2) - 1))
+        let v: [Double] = [16, 8, 0].map { (n: UInt32) -> Double in Double((c >> n) & 255) / 255 }
+        let a = v.max()!, b = v.min()!, d = max(a - b, 0.001), l = (a + b) / 2
+        let roh: Double = d / (1 - abs(2 * l - 1)) * 1.05, s: Double = min(1, max(0.42, roh))
+        let h: Double
+        if a == v[0] { h = (v[1] - v[2]) / d } else if a == v[1] { h = 2 + (v[2] - v[0]) / d } else { h = 4 + (v[0] - v[1]) / d }
+        let z: Double = 0.68, q: Double = (1 - abs(2 * z - 1)) * min(s, 0.78), m: Double = z - q / 2
+        let k: Double = (h + 6).truncatingRemainder(dividingBy: 6)
+        let x: Double = q * (1 - abs(k.truncatingRemainder(dividingBy: 2) - 1))
         let f = [(q, x, 0), (x, q, 0), (0, q, x), (0, x, q), (x, 0, q), (q, 0, x)][min(5, Int(k))]
-        return [f.0, f.1, f.2].reduce(0) { $0 << 8 | UInt32((($1 + m) * 255).rounded()) }
+        func byte(_ w: Double) -> UInt32 { UInt32(((w + m) * 255).rounded()) }
+        return byte(f.0) << 16 | byte(f.1) << 8 | byte(f.2)
     }
 }
 

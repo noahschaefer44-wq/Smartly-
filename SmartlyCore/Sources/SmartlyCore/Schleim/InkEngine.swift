@@ -118,10 +118,20 @@ public enum InkEngine {
                 linie(v, c, w)
             case "z" where p.count == 2:
                 let n = max(5, Int(p[1].y)), r = p[1].x
-                flaeche((0..<(n * 4)).map { i in let a = Double(i) / Double(n * 4) * 2 * .pi, k = i % 4 < 2 ? r : r * 0.76; return InkPoint(p[0].x + k * cos(a), p[0].y + k * sin(a)) })
+                let o = p[0]
+                flaeche((0..<(n * 4)).map { i -> InkPoint in
+                    let a: Double = Double(i) / Double(n * 4) * 2 * Double.pi, k: Double = i % 4 < 2 ? r : r * 0.76
+                    return InkPoint(o.x + k * cos(a), o.y + k * sin(a))
+                })
             case "m" where p.count == 2:
                 let k = abs(p[1].x) / 16, sp = p[1].x < 0 ? -1.0 : 1, a = p[1].y / 180 * .pi
-                func lege(_ v: [(Double, Double)]) -> [InkPoint] { v.map { let x = $0.0 * k * sp, y = $0.1 * k; return InkPoint(p[0].x + x * cos(a) - y * sin(a), p[0].y + x * sin(a) + y * cos(a)) } }
+                let ca = cos(a), sa = sin(a), o = p[0]
+                func lege(_ v: [(Double, Double)]) -> [InkPoint] {
+                    v.map { q -> InkPoint in
+                        let x: Double = q.0 * k * sp, y: Double = q.1 * k
+                        return InkPoint(o.x + x * ca - y * sa, o.y + x * sa + y * ca)
+                    }
+                }
                 flaeche(ring(lege([(-12, -9), (-2, -14), (9, -12), (14, -2), (13, 9), (4, 15), (-7, 14), (-14, 5)])))
                 flaeche(ring(lege([(-14, -3), (-20, -13), (-16, -21), (-8, -18), (-3, -8), (-7, -1)])))
                 linie(smooth(lege([(-11, -5), (-7, -2), (-4, -7)])), c, w + 1.6)

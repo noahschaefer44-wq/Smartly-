@@ -41,7 +41,10 @@ public enum SlimeArt {
         }
         if schmelze > 0 {
             // Alle Umrisse haben 18 Punkte, deshalb lässt sich jeder in die Pfütze überführen.
-            body = zip(body, pfuetze).map { InkPoint($0.x + ($1.x - $0.x) * schmelze, $0.y + ($1.y - $0.y) * schmelze) }
+            body = zip(body, pfuetze).map { (a: InkPoint, b: InkPoint) -> InkPoint in
+                let x: Double = a.x + (b.x - a.x) * schmelze, y: Double = a.y + (b.y - a.y) * schmelze
+                return InkPoint(x, y)
+            }
             top += (156 - top) * schmelze
             eye += (165 - eye) * schmelze
             gap += (40 - gap) * schmelze
