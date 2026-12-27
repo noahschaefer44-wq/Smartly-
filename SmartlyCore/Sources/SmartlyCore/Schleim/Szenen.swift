@@ -23,6 +23,7 @@ public struct Schicht: Sendable {
     public let formen: [InkShape]
     public let lage: Lage
     public let deckung: Double
+    public init(formen: [InkShape], lage: Lage, deckung: Double) { self.formen = formen; self.lage = lage; self.deckung = deckung }
 }
 
 /// Slimely bei der Sache: im Cabrio, im Panzerturm, am Rednerpult. Eine Szene je Bereich, viele eigene für einzelne Themen.
