@@ -81,6 +81,11 @@ jobs:
           for i in 1 2 3; do sleep 8; timeout 60 xcrun simctl io "$id" screenshot "fotos/29-hoeren-$i.png" || true; done
           foto 28-a-klasse -zeige thema:a-klasse; sleep 12; timeout 60 xcrun simctl io "$id" screenshot fotos/28-a-klasse-2.png || true; sleep 25; timeout 60 xcrun simctl io "$id" screenshot fotos/28-a-klasse-3.png || true
           xcrun simctl spawn "$id" log show --last 40m --predicate 'subsystem == "app.smartly.lernen"' --style compact 2>/dev/null | tail -120 > fotos/log.txt || true
+          if [ "${{ inputs.schlank }}" = true ]; then
+            (cd build/Build/Products/Debug-iphonesimulator && du -sh Smartly.app && zip -qry /tmp/probe.zip Smartly.app && ls -l /tmp/probe.zip) | tee fotos/groesse.txt
+            for n in 1 2 3 4 5 6; do sleep 30; d=$(xcrun simctl get_app_container "$id" app.smartly.lernen data); date +%T; find "$d/Library/Application Support/Nachgeladen" -type f -size +0 -exec ls -l {} + | awk '{s+=$5;c++}END{print c" Dateien",s/1e6" MB"}'; done | tee -a fotos/groesse.txt
+            timeout 60 xcrun simctl io "$id" screenshot fotos/nachladen.png || true
+          fi
           sips -Z 1100 fotos/*.png >/dev/null
           cp ~/Library/Logs/DiagnosticReports/Smartly* fotos/ 2>/dev/null || true
       - uses: actions/upload-artifact@v4

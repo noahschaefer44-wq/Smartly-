@@ -20,7 +20,7 @@ public struct Seitenwissen: Sendable {
         self.dafuer = dafuer
     }
 
-    static let stopp: Set<String> = ["erzahl", "erzahle", "etwas", "erklar", "erklare", "bitte", "weisst", "kennst", "magst", "lass", "reden", "sprechen", "thema", "der", "die", "das", "und", "oder", "aber", "nicht", "eine", "einen", "einem", "einer", "ist", "sind", "war", "wie", "was", "wer", "warum", "wieso", "wann", "wo", "auch", "noch", "man", "kann", "hat", "haben", "wird", "werden", "sich", "dass", "mit", "von", "für", "denn", "eigentlich", "doch", "mal", "mir", "dir", "ich", "du", "es", "sie", "er", "zu", "auf", "im", "in", "an", "den", "dem", "des", "gibt", "viel", "mehr", "sehr"]
+    static let stopp: Set<String> = ["erzahl", "mir", "mich", "dir", "uber", "mehr", "sag", "sage", "erzahle", "etwas", "erklar", "erklare", "bitte", "weisst", "kennst", "magst", "lass", "reden", "sprechen", "thema", "der", "die", "das", "und", "oder", "aber", "nicht", "eine", "einen", "einem", "einer", "ist", "sind", "war", "wie", "was", "wer", "warum", "wieso", "wann", "wo", "auch", "noch", "man", "kann", "hat", "haben", "wird", "werden", "sich", "dass", "mit", "von", "für", "denn", "eigentlich", "doch", "mal", "mir", "dir", "ich", "du", "es", "sie", "er", "zu", "auf", "im", "in", "an", "den", "dem", "des", "gibt", "viel", "mehr", "sehr"]
 
     /// Wortstämme grob über die ersten sechs Buchstaben. Reicht, um „gefährlich“ und „Gefährlichkeit“ zu verbinden.
     static func staemme(_ t: String) -> [String] {

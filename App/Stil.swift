@@ -214,7 +214,7 @@ struct Farbkopf: View {
             Text(titel).font(.saira(.largeTitle, fett: true)).lineLimit(3).minimumScaleFactor(0.6).accessibilityAddTraits(.isHeader)
             HStack(alignment: .bottom, spacing: 8) {
                 Text(unten ?? "").opacity(0.92).frame(maxWidth: .infinity, alignment: .leading).padding(.bottom, 20)
-                if bereich != nil { Bereichsslimely(bereich: bereich, titel: szene, leben: .wach).frame(width: 168).offset(x: 10, y: 8) }
+                if bereich != nil { Bereichsslimely(bereich: bereich, titel: szene, leben: .wach).frame(width: 168).offset(x: 10, y: 8).padding(.top, (unten ?? "").isEmpty ? -44 : -16) }
             }
         }
         .padding(.top, 18)
