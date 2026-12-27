@@ -21,7 +21,7 @@ struct SlimelyEcke: View {
     var body: some View {
         Button { offen = true } label: {
             Slimely(name: "reden").padding(7).frame(width: 60, height: 60)
-                .background(.white, in: .circle)
+                .background(Farbe.grund, in: .circle)
                 .overlay { Circle().stroke(Farbe.linie, lineWidth: 1) }
                 .shadow(color: .black.opacity(0.1), radius: 10, y: 3)
         }
@@ -70,7 +70,7 @@ struct EckAnsicht: View {
                         }
                     }
                     ForEach(gespraech.verlauf) { s in
-                        Text(s.text).padding(14).foregroundStyle(s.vonMir ? .white : Farbe.text)
+                        Text(s.text).padding(14).foregroundStyle(s.vonMir ? Farbe.grund : Farbe.text)
                             .background(s.vonMir ? Farbe.text : Farbe.flaeche, in: .rect(cornerRadius: 18))
                             .frame(maxWidth: .infinity, alignment: s.vonMir ? .trailing : .leading)
                             .padding(s.vonMir ? .leading : .trailing, 36)
@@ -85,7 +85,7 @@ struct EckAnsicht: View {
             .defaultScrollAnchor(gespraech.verlauf.isEmpty ? .top : .bottom)
             Redeleiste(platzhalter: gespraech.modus == .frage ? "Deine Frage" : "Deine Meinung", eingabe: $eingabe, gesperrt: denkt, rede: rede, fokus: $schreibt, senden: sende)
         }
-        .font(.saira(.body)).foregroundStyle(Farbe.text).background(.white)
+        .font(.saira(.body)).foregroundStyle(Farbe.text).background(Farbe.grund)
         .onDisappear { offen = false; rede.beende() }
         .onAppear { rede.gesagt = { sende($0) } }
         .task { if let f = UserDefaults.standard.string(forKey: "eckfrage"), gespraech.verlauf.isEmpty { sende(f) } }

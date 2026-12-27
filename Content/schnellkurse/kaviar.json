@@ -1,0 +1,98 @@
+{
+ "id": "kaviar",
+ "titel": "Kaviar und Austern",
+ "gruppe": "Genuss",
+ "slimely": "koerper",
+ "worum": "Zwei Klassiker, bei denen viele nur nicken. Du nicht mehr.",
+ "saetze": [
+  {
+   "satz": "Echter Kaviar kommt nur vom Stör.",
+   "dahinter": "Forellen- und Keta-Eier sind Rogen. Lecker, aber kein Kaviar im engen Sinn."
+  },
+  {
+   "satz": "Malossol heißt mild gesalzen.",
+   "dahinter": "Das ist ein Gütezeichen, keine Sorte. Wenig Salz verträgt nur gute Ware."
+  },
+  {
+   "satz": "Heute ist fast alles aus Zucht, und das ist gut so.",
+   "dahinter": "Wilde Störe sind durch Überfischung stark bedroht, der Handel ist streng geregelt."
+  },
+  {
+   "satz": "Kein Silberlöffel.",
+   "dahinter": "Silber kann metallisch schmecken. Man nimmt Perlmutt oder Horn."
+  },
+  {
+   "satz": "Austern schmecken nach dem Meer, aus dem sie kommen.",
+   "dahinter": "Die Franzosen haben dafür ein Wort wie beim Wein: Merroir."
+  }
+ ],
+ "woerter": [
+  {
+   "wort": "Beluga",
+   "laut": "be-LU-ga",
+   "sprache": "de-DE",
+   "heisst": "Größter Stör, größtes Korn, teuerster Kaviar"
+  },
+  {
+   "wort": "Ossetra",
+   "laut": "os-SJOT-ra",
+   "sprache": "ru-RU",
+   "heisst": "Mittelgroßes Korn, nussig"
+  },
+  {
+   "wort": "Sevruga",
+   "laut": "sew-RU-ga",
+   "sprache": "ru-RU",
+   "heisst": "Kleines Korn, kräftig"
+  },
+  {
+   "wort": "Fines de Claire",
+   "laut": "fien dö KLÄR",
+   "sprache": "fr-FR",
+   "heisst": "Austern, die in flachen Klärbecken verfeinert wurden"
+  },
+  {
+   "wort": "Blini",
+   "laut": "BLI-ni",
+   "sprache": "ru-RU",
+   "heisst": "Kleine Hefepfannkuchen"
+  },
+  {
+   "wort": "Belon",
+   "laut": "bö-LONG",
+   "sprache": "fr-FR",
+   "heisst": "Flache europäische Auster aus der Bretagne"
+  }
+ ],
+ "fragen": [
+  {
+   "frage": "Wie isst man Kaviar?",
+   "antwort": "Pur, kühl, kleine Menge. Manche geben ihn auf den Handrücken und schmecken ihn von dort."
+  },
+  {
+   "frage": "Kauen oder schlucken bei Austern?",
+   "antwort": "Zwei-, dreimal kauen. Sonst schmeckst du nur Salzwasser."
+  },
+  {
+   "frage": "Zitrone drauf?",
+   "antwort": "Erlaubt. Kenner essen die erste pur."
+  },
+  {
+   "frage": "Was trinkt man dazu?",
+   "antwort": "Trockenen Champagner, Chablis oder eiskalten Wodka zum Kaviar."
+  }
+ ],
+ "patzer": [
+  {
+   "frage": "Eine Auster essen, die offen steht und sich nicht schließt",
+   "antwort": "Finger weg. Lebende Austern schließen sich, wenn man sie antippt."
+  },
+  {
+   "frage": "Kaviar auf warmes Essen kippen",
+   "antwort": "Hitze zerstört Korn und Geschmack. Erst ganz am Schluss."
+  }
+ ],
+ "mehr": [
+  "Kaviar"
+ ]
+}

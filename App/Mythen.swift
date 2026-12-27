@@ -18,7 +18,7 @@ struct MythenAnsicht: View {
                 else { ende(r) }
             }
         }
-        .padding(24).frame(maxWidth: .infinity, maxHeight: .infinity).background(.white)
+        .padding(24).frame(maxWidth: .infinity, maxHeight: .infinity).background(Farbe.grund)
         .navigationTitle("Mythos oder wahr").navigationBarTitleDisplayMode(.inline)
         .sensoryFeedback(trigger: geloest?.karte.id) { _, n in n == nil ? nil : geloest?.richtig == true ? .success : .error }
         .onAppear { if runde == nil { neu() } }

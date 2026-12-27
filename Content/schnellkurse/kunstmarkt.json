@@ -1,0 +1,105 @@
+{
+ "id": "kunstmarkt",
+ "titel": "Kunst und Auktionen",
+ "gruppe": "Kultur",
+ "slimely": "kunst",
+ "worum": "Du musst Kunst nicht verstehen. Du musst gute Fragen stellen.",
+ "saetze": [
+  {
+   "satz": "Mich interessiert die Provenienz.",
+   "dahinter": "Also wem das Bild gehörte. Eine lückenlose Geschichte macht es wertvoller und schützt vor Raubkunst."
+  },
+  {
+   "satz": "Der Hammerpreis ist nicht der Endpreis.",
+   "dahinter": "Dazu kommt das Aufgeld des Auktionshauses, oft ein Viertel oder mehr."
+  },
+  {
+   "satz": "Ich schaue erst lange hin und lese dann das Schild.",
+   "dahinter": "So sehen Kuratoren auch. Was fällt zuerst auf? Wohin führt der Blick?"
+  },
+  {
+   "satz": "Primärmarkt ist die Galerie, Sekundärmarkt die Auktion.",
+   "dahinter": "In der Galerie wird ein Werk zum ersten Mal verkauft. Danach bestimmt die Nachfrage."
+  },
+  {
+   "satz": "„Das kann mein Kind auch“ stimmt selten.",
+   "dahinter": "Es geht darum, wer es wann zuerst gemacht hat und warum."
+  }
+ ],
+ "woerter": [
+  {
+   "wort": "Provenienz",
+   "laut": "pro-we-ni-ENZ",
+   "sprache": "de-DE",
+   "heisst": "Herkunft und Besitzgeschichte"
+  },
+  {
+   "wort": "Vernissage",
+   "laut": "wer-ni-SAHSCH",
+   "sprache": "fr-FR",
+   "heisst": "Eröffnung einer Ausstellung"
+  },
+  {
+   "wort": "Œuvre",
+   "laut": "öwr",
+   "sprache": "fr-FR",
+   "heisst": "Gesamtwerk eines Künstlers"
+  },
+  {
+   "wort": "Christie's",
+   "laut": "KRIS-tis",
+   "sprache": "en-GB",
+   "heisst": "Londoner Auktionshaus, seit 1766"
+  },
+  {
+   "wort": "Sotheby's",
+   "laut": "SA-the-bis",
+   "sprache": "en-GB",
+   "heisst": "Auktionshaus, 1744 in London gegründet"
+  },
+  {
+   "wort": "Art Basel",
+   "laut": "art BA-sel",
+   "sprache": "de-DE",
+   "heisst": "Wichtigste Messe für moderne Kunst"
+  },
+  {
+   "wort": "Ready-made",
+   "laut": "REDDI-mehd",
+   "sprache": "en-GB",
+   "heisst": "Alltagsding, das zur Kunst erklärt wird, etwa Duchamps Urinal"
+  }
+ ],
+ "fragen": [
+  {
+   "frage": "Und, wie findest du es?",
+   "antwort": "„Mich irritiert die Stelle da.“ Ein Detail nennen ist besser als ein Urteil."
+  },
+  {
+   "frage": "Warum kostet das so viel?",
+   "antwort": "Name, Seltenheit, Zustand, Provenienz und zwei Bieter, die es beide wollen."
+  },
+  {
+   "frage": "Was ist das teuerste Bild?",
+   "antwort": "Das „Salvator Mundi“, Leonardo da Vinci zugeschrieben, brachte 2017 rund 450 Millionen Dollar. Ob es wirklich von ihm ist, ist umstritten."
+  },
+  {
+   "frage": "Lohnt sich Kunst als Anlage?",
+   "antwort": "Selten. Kaufen sollte man, was man gern ansieht."
+  }
+ ],
+ "patzer": [
+  {
+   "frage": "Bilder mit Blitz fotografieren",
+   "antwort": "Fast überall verboten."
+  },
+  {
+   "frage": "Modern und zeitgenössisch verwechseln",
+   "antwort": "Moderne ist grob 1860 bis 1960. Zeitgenössisch ist heute."
+  }
+ ],
+ "mehr": [
+  "Auktion",
+  "Abstrakte Kunst"
+ ]
+}

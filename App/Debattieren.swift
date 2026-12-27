@@ -10,7 +10,7 @@ enum LokaleKI {
         return m.isAvailable && m.supportsLocale(Locale(identifier: "de_DE"))
     }
 
-    static func antwort(_ runde: Debattenrunde, zug: Zug) async -> String {
+    static func antwort(_ runde: Debattenrunde, zug: Zug, hintergrund: [String] = []) async -> String {
         guard bereit else { return runde.rede(zug) }
         do {
             // Themen wie Krieg oder Kriminalität lösen sonst den Filter aus, obwohl nur geprüfter Text umformuliert wird.
@@ -18,7 +18,7 @@ enum LokaleKI {
             let sitzung = LanguageModelSession(
                 model: SystemLanguageModel(guardrails: .permissiveContentTransformations),
                 instructions: anweisung)
-            let eingabe = Debattentext.eingabe(runde, zug: zug)
+            let eingabe = Debattentext.eingabe(runde, zug: zug, hintergrund: hintergrund)
             let a = try await sitzung.respond(
                 to: eingabe,
                 options: GenerationOptions(temperature: 0.6, maximumResponseTokens: Debattentext.maxAntwortToken))
@@ -48,7 +48,7 @@ struct DebattenListe: View {
                 }
                 .padding(.horizontal, 24)
             }
-            .background(.white)
+            .background(Farbe.grund)
             .navigationTitle("Debattieren").navigationBarTitleDisplayMode(.inline)
     }
 }
@@ -81,7 +81,7 @@ struct DebattenStart: View {
                 }
                 .padding(24)
             }
-            .background(.white)
+            .background(Farbe.grund)
             .navigationTitle("Debattieren").navigationBarTitleDisplayMode(.inline)
             .navigationDestination(item: $seite) { DebattenAnsicht(debatte: d, seite: $0, haerte: haerte) }
         }
@@ -91,6 +91,7 @@ struct DebattenStart: View {
 struct DebattenAnsicht: View {
     @Environment(AppModell.self) private var modell
     @Environment(\.inhalte) private var inhalte
+    @Environment(\.archiv) private var archiv
     @State private var runde: Debattenrunde
     @State private var eingabe = ""
     @State private var denkt = false
@@ -122,7 +123,7 @@ struct DebattenAnsicht: View {
             Task { try? await Task.sleep(for: .milliseconds(150)); leser.scrollTo("auswertung", anchor: .top) }
         }
         }
-        .background(.white)
+        .background(Farbe.grund)
         .navigationTitle(runde.ich.name).navigationBarTitleDisplayMode(.inline)
         .toolbar {
             if !runde.beendet {
@@ -145,7 +146,7 @@ struct DebattenAnsicht: View {
 
     @ViewBuilder private func blase(_ b: Beitrag) -> some View {
         if b.wer == .ich {
-            Text(b.text).padding(14).foregroundStyle(.white).background(Farbe.text, in: .rect(cornerRadius: 18))
+            Text(b.text).padding(14).foregroundStyle(Farbe.grund).background(Farbe.text, in: .rect(cornerRadius: 18))
                 .frame(maxWidth: .infinity, alignment: .trailing).padding(.leading, 48)
         } else {
             HStack(alignment: .top, spacing: 8) {
@@ -221,7 +222,9 @@ struct DebattenAnsicht: View {
         rede.ueberlegt()
         let d = durchgang
         Task {
-            let text = await LokaleKI.antwort(runde, zug: zug)
+            let r = runde
+            let h = await Task.detached { [archiv] in r.hintergrund(archiv) }.value
+            let text = await LokaleKI.antwort(runde, zug: zug, hintergrund: h)
             guard d == durchgang else { return }
             if case let .argument(a) = zug { grundlage[runde.verlauf.count] = a }
             runde.antwortet(text, zug: zug)

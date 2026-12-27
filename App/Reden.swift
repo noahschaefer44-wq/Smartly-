@@ -432,7 +432,7 @@ struct Redeleiste: View {
             if regler { stimme }
             if rede.frei { gespraech } else { tippen }
         }
-        .padding(12).background(.white)
+        .padding(12).background(Farbe.grund)
         .onDisappear { rede.beende() }
         // Im Hintergrund soll das Mikrofon nie weiterlaufen.
         .onChange(of: phase) { _, p in if p == .background { rede.beende() } }
@@ -468,7 +468,7 @@ struct Redeleiste: View {
                 if text.isEmpty { fokus.wrappedValue = false; rede.beginne() } else { let t = text; eingabe = ""; senden(t) }
             } label: {
                 Image(systemName: text.isEmpty ? "mic.fill" : "arrow.up").contentTransition(.symbolEffect(.replace))
-                    .frame(width: 48, height: 48).foregroundStyle(.white).background(Farbe.text.opacity(gesperrt ? 0.35 : 1), in: .circle)
+                    .frame(width: 48, height: 48).foregroundStyle(Farbe.grund).background(Farbe.text.opacity(gesperrt ? 0.35 : 1), in: .circle)
             }
             .disabled(gesperrt).accessibilityLabel(text.isEmpty ? "Mit Slimely reden" : "Senden")
         }

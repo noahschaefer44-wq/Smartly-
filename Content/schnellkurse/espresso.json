@@ -1,0 +1,102 @@
+{
+ "id": "espresso",
+ "titel": "Espresso und Kaffee",
+ "gruppe": "Genuss",
+ "slimely": "koerper",
+ "worum": "Günstigster Einstieg ins Kennertum.",
+ "saetze": [
+  {
+   "satz": "Arabica ist fein, Robusta kräftig.",
+   "dahinter": "Arabica hat mehr Säure und Aroma, Robusta mehr Koffein und gibt mehr Crema. Gute Mischungen haben oft beides."
+  },
+  {
+   "satz": "Der Mahlgrad entscheidet.",
+   "dahinter": "Zu fein: bitter. Zu grob: sauer und dünn. Ziel sind etwa 25 bis 30 Sekunden Durchlauf."
+  },
+  {
+   "satz": "Frisch geröstet ist wichtiger als teuer.",
+   "dahinter": "Achte auf das Röstdatum. Zwei bis sechs Wochen danach schmeckt er am besten."
+  },
+  {
+   "satz": "Helle Röstung schmeckt fruchtig, dunkle nach Schokolade.",
+   "dahinter": "Filterkaffee röstet man oft hell, italienischen Espresso dunkel."
+  },
+  {
+   "satz": "In Italien heißt er einfach caffè.",
+   "dahinter": "Du trinkst ihn im Stehen an der Bar, in zwei Schlucken."
+  }
+ ],
+ "woerter": [
+  {
+   "wort": "Crema",
+   "laut": "KREH-ma",
+   "sprache": "it-IT",
+   "heisst": "Goldbrauner Schaum auf dem Espresso"
+  },
+  {
+   "wort": "Ristretto",
+   "laut": "ris-TRET-to",
+   "sprache": "it-IT",
+   "heisst": "Halbe Wassermenge, noch konzentrierter"
+  },
+  {
+   "wort": "Barista",
+   "laut": "ba-RIS-ta",
+   "sprache": "it-IT",
+   "heisst": "Wer Kaffee beruflich zubereitet"
+  },
+  {
+   "wort": "Macchiato",
+   "laut": "mak-KJA-to",
+   "sprache": "it-IT",
+   "heisst": "„Gefleckt“, Espresso mit etwas Milchschaum"
+  },
+  {
+   "wort": "Cortado",
+   "laut": "kor-TA-do",
+   "sprache": "es-ES",
+   "heisst": "Espresso mit gleich viel warmer Milch"
+  },
+  {
+   "wort": "Third Wave",
+   "laut": "thörd WEHW",
+   "sprache": "en-GB",
+   "heisst": "Bewegung, die Kaffee wie Wein behandelt"
+  },
+  {
+   "wort": "Tamper",
+   "laut": "TÄM-per",
+   "sprache": "en-GB",
+   "heisst": "Stempel zum Andrücken des Kaffeemehls"
+  }
+ ],
+ "fragen": [
+  {
+   "frage": "Zucker rein?",
+   "antwort": "In Italien völlig normal. Bei heller Röstung eher nicht."
+  },
+  {
+   "frage": "Hat Espresso mehr Koffein?",
+   "antwort": "Pro Milliliter ja, pro Tasse meist weniger als ein großer Filterkaffee."
+  },
+  {
+   "frage": "Siebträger oder Vollautomat?",
+   "antwort": "Siebträger für das Ritual, Vollautomat für den Montagmorgen."
+  }
+ ],
+ "patzer": [
+  {
+   "frage": "„Expresso“ sagen",
+   "antwort": "Espresso. Ohne x."
+  },
+  {
+   "frage": "Zwei Espressi als „Espressos“ belächeln",
+   "antwort": "Beides steht im Duden. Wer verbessert, macht sich eher unbeliebt."
+  }
+ ],
+ "mehr": [
+  "Espresso",
+  "Kaffee",
+  "Illy (Espresso)"
+ ]
+}

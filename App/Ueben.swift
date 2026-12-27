@@ -9,11 +9,9 @@ struct UebenAnsicht: View {
         NavigationStack {
             ScrollView {
                 VStack(spacing: 0) {
-                    NavigationLink(value: Ziel.quiz) { Zeile(titel: "Quiz über alles", unten: "Endlos Fragen aus jedem Bereich", slimely: "s01") }
+                    NavigationLink(value: Ziel.quiz) { Zeile(titel: "Quiz über alles", unten: "Bilder raten, schätzen, vier Antworten", slimely: "s01") }
                     Divider()
                     NavigationLink(value: Ziel.mythen) { Zeile(titel: "Mythos oder wahr", unten: "Wischen, dann kommt die Auflösung", slimely: "s02") }
-                    Divider()
-                    NavigationLink(value: Ziel.debatten) { Zeile(titel: "Debattieren", unten: "Such dir eine Seite aus, Slimely nimmt die andere", slimely: "reden") }
                     Divider()
                     NavigationLink(value: Ziel.sprungspiel) { Zeile(titel: "Sprungspiel", unten: "Von einem Thema zum anderen, mit möglichst wenigen Denksprüngen", slimely: "weltall") }
                     Divider()
@@ -33,7 +31,7 @@ struct UebenAnsicht: View {
                 }
                 .padding(.horizontal, 24)
             }
-            .background(.white)
+            .background(Farbe.grund)
             .navigationTitle("Spielen")
             .mitZielen()
         }
@@ -78,7 +76,7 @@ struct WiederholenAnsicht: View {
                 .padding(32)
             }
         }
-        .frame(maxWidth: .infinity, maxHeight: .infinity).background(.white)
+        .frame(maxWidth: .infinity, maxHeight: .infinity).background(Farbe.grund)
         .navigationTitle("Auffrischen").navigationBarTitleDisplayMode(.inline)
         .onAppear { if !beantwortet { naechste() } }
     }
@@ -116,70 +114,132 @@ struct Wochenquiz: View {
             }
             .padding(24)
         }
-        .background(.white)
+        .background(Farbe.grund)
         .navigationTitle("Wochenquiz").navigationBarTitleDisplayMode(.inline)
         .onAppear { if fragen.isEmpty { fragen = inhalte.wochenquiz(.now, fertig: modell.stand.fertig) } }
     }
 }
 
-/// Endloses Quiz: abwechselnd eine eigene Frage und eine aus dem großen Verzeichnis
+/// Endloses Quiz: Bilder raten, schätzen und vier Antworten im Wechsel
 struct Allesquiz: View {
-    private struct Runde { let schritt: Schritt, ziel: Ziel, titel: String, thema: String? }
+    private enum Art { case auswahl(Schritt), bild(Seitenkopf, Schritt), schaetzen(Schaetzfrage) }
+    private struct Runde { let art: Art, ziel: Ziel, titel: String, thema: String? }
     @Environment(\.inhalte) private var inhalte
     @Environment(\.archiv) private var archiv
     @Environment(AppModell.self) private var modell
     @AppStorage("quizRekord") private var rekord = 0
     @State private var runde: Runde?
     @State private var nr = 0
-    @State private var richtig = 0
+    @State private var punkte = 0
     @State private var reihe = 0
-    @State private var beantwortet = false
+    @State private var ergebnis: Bool?
     @State private var gesehen: Set<String> = []
 
     var body: some View {
         ScrollView {
             if let r = runde {
                 VStack(alignment: .leading, spacing: 20) {
-                    HStack {
-                        Text(nr == 0 ? "Frage 1" : "\(richtig) von \(nr) richtig")
+                    HStack(alignment: .bottom) {
+                        VStack(alignment: .leading, spacing: 0) {
+                            Text("Frage \(ergebnis == nil ? nr + 1 : nr)")
+                            Text(reihe > 1 ? "\(reihe) in Folge" : rekord > 1 ? "Rekord: \(rekord) in Folge" : "")
+                        }
                         Spacer()
-                        Text(reihe > 1 ? "\(reihe) in Folge" : rekord > 1 ? "Rekord: \(rekord) in Folge" : "")
+                        LebenderSlimely(stimmung: ergebnis == true ? .happy : ergebnis == false ? .sulky : .calm).frame(width: 76, height: 64)
+                        Spacer()
+                        Text("\(punkte) Punkte").contentTransition(.numericText())
                     }
                     .font(.saira(.subheadline)).monospacedDigit().foregroundStyle(Farbe.leise)
-                    SchrittAnsicht(schritt: r.schritt) { gut in
-                        guard !beantwortet else { return }
-                        beantwortet = true
-                        nr += 1
-                        richtig += gut ? 1 : 0
-                        reihe = gut ? reihe + 1 : 0
-                        rekord = max(rekord, reihe)
-                        if let t = r.thema { modell.stand.thema(t, richtig: gut) }
+                    Group {
+                        switch r.art {
+                        case let .auswahl(s): SchrittAnsicht(schritt: s) { fertig($0, $0 ? 10 : 0) }
+                        case let .bild(k, s):
+                            Farbe.flaeche.aspectRatio(1.3, contentMode: .fit).overlay { Vorschaubild(kopf: k) }.clipShape(.rect(cornerRadius: 18))
+                                .accessibilityElement().accessibilityLabel("Bild zur Frage")
+                            SchrittAnsicht(schritt: s) { fertig($0, $0 ? 10 : 0) }
+                        case let .schaetzen(f): SchaetzAnsicht(frage: f) { fertig($0 >= 5, $0) }
+                        }
                     }
                     .id(r.titel)
-                    if beantwortet { NavigationLink(value: r.ziel) { Zeile(titel: r.titel, unten: "Nachlesen") } }
+                    if ergebnis != nil { NavigationLink(value: r.ziel) { Zeile(titel: r.titel, unten: "Nachlesen") } }
                 }
                 .padding(24)
             }
         }
-        .background(.white)
+        .background(Farbe.grund)
         .navigationTitle("Quiz über alles").navigationBarTitleDisplayMode(.inline)
         .safeAreaInset(edge: .bottom) {
-            if beantwortet { Button("Nächste Frage") { neu() }.buttonStyle(HauptKnopf()).padding(.horizontal, 24).padding(.bottom, 8) }
+            if ergebnis != nil { Button("Nächste Frage") { neu() }.buttonStyle(HauptKnopf()).padding(.horizontal, 24).padding(.bottom, 8) }
         }
+        .sensoryFeedback(trigger: ergebnis) { _, e in e == true ? .success : nil }
         .onAppear { if runde == nil { neu() } }
+        .task(id: archiv == nil) { if archiv != nil, let a = UserDefaults.standard.string(forKey: "quizart") { nr = a == "bild" ? 1 : 3; neu() } }
+    }
+
+    private func fertig(_ gut: Bool, _ p: Int) {
+        guard ergebnis == nil else { return }
+        withAnimation(.snappy) { ergebnis = gut; punkte += p }
+        nr += 1
+        reihe = gut ? reihe + 1 : 0
+        rekord = max(rekord, reihe)
+        // Eigene Themen zählen ihre Punkte selbst.
+        if let t = runde?.thema { modell.stand.thema(t, richtig: gut) } else { modell.stand.verdient(p) }
     }
 
     private func neu() {
-        beantwortet = false
+        ergebnis = nil
         var z = SystemRandomNumberGenerator()
         for _ in 0..<20 {
-            let r: Runde
-            if nr % 2 == 1, let f = archiv?.frage(zufall: &z) { r = .init(schritt: f.schritt, ziel: .artikel(f.seite.nr), titel: f.seite.titel, thema: nil) }
-            else if let t = inhalte.themen.randomElement() { r = .init(schritt: t.aufgabe, ziel: .thema(t.id), titel: t.titel, thema: t.id) }
-            else { return }
+            guard let r = ziehe(&z) else { return }
             if gesehen.insert(r.titel).inserted { runde = r; return }
         }
         gesehen = []
+    }
+
+    private func ziehe(_ z: inout SystemRandomNumberGenerator) -> Runde? {
+        switch nr % 4 {
+        case 1: if let f = archiv?.bilderfrage(zufall: &z) { return .init(art: .bild(f.seite, f.schritt), ziel: .artikel(f.seite.nr), titel: f.seite.titel, thema: nil) }
+        case 2: if let f = archiv?.frage(zufall: &z) { return .init(art: .auswahl(f.schritt), ziel: .artikel(f.seite.nr), titel: f.seite.titel, thema: nil) }
+        case 3: if let f = archiv?.schaetzfrage(zufall: &z) { return .init(art: .schaetzen(f), ziel: .artikel(f.nr), titel: f.titel, thema: nil) }
+        default: break
+        }
+        return inhalte.themen.randomElement(using: &z).map { .init(art: .auswahl($0.aufgabe), ziel: .thema($0.id), titel: $0.titel, thema: $0.id) }
+    }
+}
+
+/// Regler zum Schätzen. Je näher dran, desto mehr Punkte.
+struct SchaetzAnsicht: View {
+    let frage: Schaetzfrage
+    let fertig: (Int) -> Void
+    @State private var tipp: Double
+    @State private var offen = false
+
+    init(frage: Schaetzfrage, fertig: @escaping (Int) -> Void) {
+        self.frage = frage
+        self.fertig = fertig
+        _tipp = State(initialValue: (frage.von + frage.bis) / 2)
+    }
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 20) {
+            VStack(alignment: .leading, spacing: 4) {
+                Text(frage.liste).font(.saira(.subheadline)).foregroundStyle(Farbe.leise)
+                Text(frage.titel).font(.saira(.title2, fett: true))
+                Text("Was schätzt du?")
+            }
+            Text(frage.text(frage.gerundet(tipp))).font(.saira(.largeTitle, fett: true)).monospacedDigit().contentTransition(.numericText())
+            Slider(value: $tipp, in: frage.von...max(frage.bis, frage.von + 0.001)).tint(Farbe.slimely).disabled(offen)
+                .accessibilityLabel("Schätzung").accessibilityValue(frage.text(frage.gerundet(tipp)))
+            if offen {
+                let p = frage.punkte(frage.gerundet(tipp))
+                VStack(alignment: .leading, spacing: 4) {
+                    Text("Es sind \(frage.text(frage.wert)).").font(.saira(.title3, fett: true))
+                    Text(p == 10 ? "Fast genau. 10 Punkte." : p >= 5 ? "Nah dran. \(p) Punkte." : p > 0 ? "Ein Stück daneben. \(p) Punkte." : "Weit daneben, aber jetzt weißt du es.").foregroundStyle(Farbe.leise)
+                }
+            } else {
+                Button("Festlegen") { withAnimation { offen = true }; fertig(frage.punkte(frage.gerundet(tipp))) }.buttonStyle(HauptKnopf())
+            }
+        }
     }
 }
 
@@ -224,7 +284,7 @@ struct SprungspielAnsicht: View {
                 .padding(24)
             }
         }
-        .background(.white)
+        .background(Farbe.grund)
         .navigationTitle("Sprungspiel").navigationBarTitleDisplayMode(.inline)
         .onAppear { if spiel == nil { neu() } }
     }

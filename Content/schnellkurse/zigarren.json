@@ -1,0 +1,106 @@
+{
+ "id": "zigarren",
+ "titel": "Zigarren",
+ "gruppe": "Genuss",
+ "slimely": "koerper",
+ "worum": "Ein Ritual mit eigener Sprache. Mitreden geht auch, ohne zu rauchen.",
+ "saetze": [
+  {
+   "satz": "Eine Zigarre pafft man, man inhaliert sie nicht.",
+   "dahinter": "Es geht um den Geschmack im Mund. Gesund ist sie trotzdem nicht, auch Paffen schadet."
+  },
+  {
+   "satz": "Longfiller heißt: ganze Blätter in der Einlage.",
+   "dahinter": "Sie brennt gleichmäßiger und ist meist von Hand gerollt. Shortfiller bestehen aus geschnittenem Tabak."
+  },
+  {
+   "satz": "Das Deckblatt macht viel vom Geschmack aus.",
+   "dahinter": "Es ist das teuerste Blatt der Zigarre. Hell schmeckt oft milder, dunkel eher süß und kräftig. Eine feste Regel ist das nicht."
+  },
+  {
+   "satz": "Kuba ist berühmt, aber Nicaragua und die Dominikanische Republik stehen nicht dahinter zurück.",
+   "dahinter": "Nach der Revolution gingen viele Hersteller ins Exil und nahmen ihr Wissen mit."
+  },
+  {
+   "satz": "Ausgedrückt wird sie nicht.",
+   "dahinter": "Man legt sie ab, sie geht von selbst aus. Drückt man sie aus, stinkt es."
+  }
+ ],
+ "woerter": [
+  {
+   "wort": "Humidor",
+   "laut": "HU-mi-dor",
+   "sprache": "de-DE",
+   "heisst": "Kiste, die Zigarren bei etwa 70 Prozent Luftfeuchte hält"
+  },
+  {
+   "wort": "Robusto",
+   "laut": "ro-BUS-to",
+   "sprache": "es-ES",
+   "heisst": "Kurzes, dickes Format"
+  },
+  {
+   "wort": "Vitola",
+   "laut": "wi-TOH-la",
+   "sprache": "es-ES",
+   "heisst": "Das Format einer Zigarre"
+  },
+  {
+   "wort": "Maduro",
+   "laut": "ma-DU-ro",
+   "sprache": "es-ES",
+   "heisst": "Dunkles, lang fermentiertes Deckblatt"
+  },
+  {
+   "wort": "Cutter",
+   "laut": "KAT-ter",
+   "sprache": "en-GB",
+   "heisst": "Zigarrenschneider"
+  },
+  {
+   "wort": "Ringmaß",
+   "laut": "RING-maß",
+   "sprache": "de-DE",
+   "heisst": "Durchmesser in Vierundsechzigstel Zoll"
+  },
+  {
+   "wort": "Cohiba",
+   "laut": "ko-IE-ba",
+   "sprache": "es-ES",
+   "heisst": "Bekannteste kubanische Marke"
+  }
+ ],
+ "fragen": [
+  {
+   "frage": "Wie schneidet man sie an?",
+   "antwort": "Nur die Kappe, zwei bis drei Millimeter. Zu viel, und das Deckblatt wickelt sich ab."
+  },
+  {
+   "frage": "Womit anzünden?",
+   "antwort": "Mit Gasfeuerzeug oder langem Streichholz. Benzin schmeckt man."
+  },
+  {
+   "frage": "Bauchbinde dranlassen oder ab?",
+   "antwort": "Beides geht. Erst abnehmen, wenn sie warm ist, dann löst sich der Kleber."
+  },
+  {
+   "frage": "Warum ist die Asche so lang?",
+   "antwort": "Bei gut gerollten Longfillern hält sie zwei, drei Zentimeter. Man streift sie ab, bevor sie fällt."
+  }
+ ],
+ "patzer": [
+  {
+   "frage": "Sie wie eine Zigarette abklopfen",
+   "antwort": "Die Asche leicht am Rand abdrehen."
+  },
+  {
+   "frage": "Mit der teuersten anfangen",
+   "antwort": "Milde, kleinere Zigarren verzeihen mehr. Und keine ist ein Muss."
+  }
+ ],
+ "mehr": [
+  "Zigarre",
+  "Montecristo (Zigarre)",
+  "Zigarrenschneider"
+ ]
+}

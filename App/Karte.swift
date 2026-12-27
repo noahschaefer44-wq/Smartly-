@@ -16,7 +16,7 @@ struct KartenAnsicht: View {
                     HStack(spacing: 8) {
                         ForEach(Kartenfilter.allCases, id: \.self) { f in
                             Button(f.name) { filter = f }.font(.saira(.subheadline, fett: true))
-                                .foregroundStyle(filter == f ? .white : Farbe.text).padding(.horizontal, 14).frame(minHeight: 44)
+                                .foregroundStyle(filter == f ? Farbe.grund : Farbe.text).padding(.horizontal, 14).frame(minHeight: 44)
                                 .background(filter == f ? Farbe.text : Farbe.flaeche, in: .capsule)
                                 .accessibilityAddTraits(filter == f ? .isSelected : [])
                         }
@@ -27,7 +27,7 @@ struct KartenAnsicht: View {
                 WeltAnsicht(karte: inhalte.welt, zahlen: zahlen, orte: orte, auswahl: $auswahl) { pfad.append(.artikel($0)) }
                 unten
             }
-            .background(.white)
+            .background(Farbe.grund)
             .navigationTitle("Karte").navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 Menu("Mehr Karten", systemImage: "map") {
@@ -167,7 +167,7 @@ struct WeltAnsicht: View {
                 Divider().frame(width: 28)
                 Button { withAnimation(.snappy) { zoom = max(1, zoom / 1.8) } } label: { Image(systemName: "minus").frame(width: 44, height: 44) }.accessibilityLabel("Kleiner")
             }
-            .background(.white, in: .rect(cornerRadius: 12)).overlay { RoundedRectangle(cornerRadius: 12).stroke(Farbe.linie, lineWidth: 1) }.padding(12)
+            .background(Farbe.grund, in: .rect(cornerRadius: 12)).overlay { RoundedRectangle(cornerRadius: 12).stroke(Farbe.linie, lineWidth: 1) }.padding(12)
         }
         .onAppear {
             guard flaechen.isEmpty else { return }

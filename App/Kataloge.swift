@@ -5,6 +5,8 @@ import SwiftUI
 struct KatalogAnsicht: View {
     let id: String
     @Environment(\.inhalte) private var inhalte
+    @AppStorage("listenart") private var art = Listenart.zeilen
+    @AppStorage("posterart") private var posterart = Listenart.raster
 
     var body: some View {
         if let k = inhalte.kataloge.first(where: { $0.id == id }) {
@@ -12,40 +14,18 @@ struct KatalogAnsicht: View {
                 LazyVStack(alignment: .leading, spacing: 12, pinnedViews: .sectionHeaders) {
                     ForEach(k.gruppen, id: \.titel) { g in
                         Section {
-                            if k.hatPoster { posterwand(k, g) } else { liste(k, g) }
+                            Eintragsliste(katalog: k, eintraege: g.eintraege, art: k.hatPoster ? posterart : art)
                         } header: {
                             Text(g.titel).font(.saira(.title2, fett: true)).accessibilityAddTraits(.isHeader)
-                                .padding(.vertical, 8).frame(maxWidth: .infinity, alignment: .leading).background(.white)
+                                .padding(.vertical, 8).frame(maxWidth: .infinity, alignment: .leading).background(Farbe.grund)
                         }
                     }
                 }
                 .padding(.horizontal, 20).padding(.bottom, 24)
             }
-            .background(.white)
+            .background(Farbe.grund)
             .navigationTitle(k.titel).navigationBarTitleDisplayMode(.inline)
-        }
-    }
-
-    private func liste(_ k: Katalog, _ g: Katalog.Gruppe) -> some View {
-        VStack(spacing: 0) {
-            ForEach(g.eintraege) { e in
-                NavigationLink(value: Ziel.eintrag(k.id, e.id)) { Zeile(titel: e.titel, unten: e.unten) }
-                Divider()
-            }
-        }
-    }
-
-    private func posterwand(_ k: Katalog, _ g: Katalog.Gruppe) -> some View {
-        LazyVGrid(columns: [.init(.adaptive(minimum: 100), spacing: 12)], spacing: 16) {
-            ForEach(g.eintraege) { e in
-                NavigationLink(value: Ziel.eintrag(k.id, e.id)) {
-                    VStack(alignment: .leading, spacing: 4) {
-                        Poster(titel: e.titel, url: inhalte.poster(zu: e.wiki)).accessibilityHidden(true)
-                        Text(e.titel).font(.saira(.footnote, fett: true)).lineLimit(2).multilineTextAlignment(.leading)
-                    }
-                    .frame(maxHeight: .infinity, alignment: .top)
-                }
-            }
+            .toolbar { ListenartKnopf(art: k.hatPoster ? $posterart : $art) }
         }
     }
 }
@@ -55,6 +35,7 @@ struct EintragAnsicht: View {
     let id: String
     @Environment(\.inhalte) private var inhalte
     @Environment(\.archiv) private var archiv
+    @Environment(AppModell.self) private var modell
     @AppStorage("stufe") private var stufe = Stufe.mittel
     @State private var artikel: Artikel?
     @State private var vollbild: Int?
@@ -69,11 +50,7 @@ struct EintragAnsicht: View {
             let e = k.eintraege[i]
             ScrollView {
                 VStack(alignment: .leading, spacing: 28) {
-                    VStack(alignment: .leading, spacing: 4) {
-                        Text(k.titel).font(.saira(.footnote)).foregroundStyle(Farbe.leise)
-                        Text(e.titel).font(.saira(.largeTitle, fett: true)).accessibilityAddTraits(.isHeader)
-                        Text(e.unten).foregroundStyle(Farbe.leise)
-                    }
+                    Farbkopf(titel: e.titel, oben: k.titel, unten: e.unten, farbe: Farbe.bereich(k.bereich), slimely: k.hatPoster ? nil : k.slimely)
                     if k.hatPoster {
                         Poster(titel: e.titel, url: inhalte.poster(zu: e.wiki)).frame(maxWidth: 220).frame(maxWidth: .infinity)
                     } else if let a = artikel, !a.bilder.isEmpty {
@@ -84,6 +61,7 @@ struct EintragAnsicht: View {
                         Slimely(name: k.slimely).frame(maxWidth: .infinity).frame(height: 140).padding(.vertical, 12)
                             .background(Farbe.flaeche, in: .rect(cornerRadius: 20))
                     }
+                    if let a = artikel { Eckdaten(zeilen: a.steckbrief) }
                     if !k.hatPoster { StufenWahl() }
                     Text(e.text).font(.saira(.title3))
                     if let p = e.profi, stufe != .einstieg || k.hatPoster {
@@ -102,14 +80,16 @@ struct EintragAnsicht: View {
                     }
                     Weiterlinks(wiki: e.wiki, titel: e.titel)
                 }
-                .padding(24).padding(.bottom, 64)
+                .padding(.horizontal, 24).padding(.bottom, 88)
             }
-            .background(.white)
+            .background(Farbe.grund)
             .overlay(alignment: .bottomTrailing) { SlimelyEcke(wissen: wissen(e)) }
             .task(id: archiv == nil) { if let n = archiv?.nummer(eigen: "k:\(katalog)/\(id)") { artikel = archiv?.artikel(n) } }
             .fullScreenCover(item: $vollbild) { n in if let a = artikel { Vollbild(bilder: a.bilder, start: n) } }
             .toolbar { HoerKnopf(titel: e.titel) { [e.titel + "."] + e.alleTexte } }
             .navigationTitle(e.titel).navigationBarTitleDisplayMode(.inline)
+            .farbseite(Farbe.bereich(k.bereich), e.titel)
+            .onAppear { modell.stand.besucht("k:\(k.id)/\(e.id)", e.titel) }
         }
     }
 }

@@ -1,0 +1,114 @@
+{
+ "id": "uhren",
+ "titel": "Uhren",
+ "gruppe": "Stil",
+ "slimely": "s03",
+ "worum": "Wer drei Begriffe trennt, wirkt sofort sicher: Chronograph, Chronometer, Komplikation.",
+ "saetze": [
+  {
+   "satz": "Ein Chronograph stoppt, ein Chronometer geht genau.",
+   "dahinter": "Der Chronograph hat eine Stoppfunktion. Chronometer ist ein geprüftes Genauigkeitszeugnis, in der Schweiz meist von der COSC."
+  },
+  {
+   "satz": "Alles, was mehr kann als Stunde, Minute, Sekunde, ist eine Komplikation.",
+   "dahinter": "Datum, Mondphase, zweite Zeitzone. Der ewige Kalender kennt sogar die Schaltjahre."
+  },
+  {
+   "satz": "Mich interessiert eher das Werk als die Marke.",
+   "dahinter": "Eine Manufaktur baut eigene Werke. Andere kaufen zu, etwa bei ETA oder Sellita. Schlecht ist das nicht."
+  },
+  {
+   "satz": "Rolex gehört einer Stiftung.",
+   "dahinter": "Gegründet hat sie der Deutsche Hans Wilsdorf. Heute gehört Rolex der Hans-Wilsdorf-Stiftung."
+  },
+  {
+   "satz": "Quarz ist genauer als jede mechanische Uhr.",
+   "dahinter": "Eine mechanische Uhr weicht ein paar Sekunden am Tag ab, eine Quarzuhr eher im Monat. Mechanik kauft man aus Liebe zum Handwerk."
+  },
+  {
+   "satz": "Glashütte muss sich hinter Genf nicht verstecken.",
+   "dahinter": "In der sächsischen Kleinstadt sitzen A. Lange & Söhne, Glashütte Original und Nomos."
+  }
+ ],
+ "woerter": [
+  {
+   "wort": "Patek Philippe",
+   "laut": "pa-TEK fi-LIEP",
+   "sprache": "fr-FR",
+   "heisst": "Genfer Familienmarke, eine der angesehensten überhaupt"
+  },
+  {
+   "wort": "Audemars Piguet",
+   "laut": "od-MAHR pi-GEH",
+   "sprache": "fr-FR",
+   "heisst": "Hersteller der Royal Oak mit achteckiger Lünette"
+  },
+  {
+   "wort": "Tourbillon",
+   "laut": "tur-bi-JONG",
+   "sprache": "fr-FR",
+   "heisst": "Drehkäfig, der den Einfluss der Schwerkraft ausgleichen soll"
+  },
+  {
+   "wort": "Lünette",
+   "laut": "lü-NET-te",
+   "sprache": "de-DE",
+   "heisst": "Ring um das Glas, bei Taucheruhren drehbar"
+  },
+  {
+   "wort": "Automatik",
+   "laut": "au-to-MA-tik",
+   "sprache": "de-DE",
+   "heisst": "Zieht sich durch die Armbewegung selbst auf"
+  },
+  {
+   "wort": "Gangreserve",
+   "laut": "GANG-re-ser-we",
+   "sprache": "de-DE",
+   "heisst": "Wie lange sie ungetragen weiterläuft"
+  },
+  {
+   "wort": "Jaeger-LeCoultre",
+   "laut": "dschä-GEHR lö-KULTR",
+   "sprache": "fr-FR",
+   "heisst": "Schweizer Manufaktur, bekannt für die Reverso zum Umdrehen"
+  }
+ ],
+ "fragen": [
+  {
+   "frage": "Welche Uhr trägst du?",
+   "antwort": "Ehrlich ist am stärksten: „Eine schlichte, aber ich mag Taucheruhren.“ Dann zurückfragen."
+  },
+  {
+   "frage": "Ist eine Rolex eine Geldanlage?",
+   "antwort": "Einzelne Modelle sind gestiegen, viele wieder gefallen. Darauf verlassen sollte man sich nicht."
+  },
+  {
+   "frage": "Warum gleitet der Sekundenzeiger?",
+   "antwort": "Ein mechanisches Werk macht viele kleine Schritte pro Sekunde. Bei den meisten Quarzuhren springt er im Sekundentakt."
+  },
+  {
+   "frage": "Was ist eine Dresswatch?",
+   "antwort": "Flach, schlicht, meist mit Lederband. Sie verschwindet unter der Manschette."
+  }
+ ],
+ "patzer": [
+  {
+   "frage": "Chronograph und Chronometer verwechseln",
+   "antwort": "Stoppuhr und Genauigkeit. Der Klassiker unter den Patzern."
+  },
+  {
+   "frage": "Nach dem Preis fragen",
+   "antwort": "Lieber: „Schönes Zifferblatt. Was ist das für ein Werk?“"
+  },
+  {
+   "frage": "Nachts um elf das Datum verstellen",
+   "antwort": "Bei vielen mechanischen Uhren greift dann schon die Datumsschaltung. Das kann das Werk beschädigen."
+  }
+ ],
+ "mehr": [
+  "Rolex",
+  "Patek Philippe",
+  "Uhr"
+ ]
+}

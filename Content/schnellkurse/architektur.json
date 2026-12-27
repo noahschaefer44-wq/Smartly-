@@ -1,0 +1,103 @@
+{
+ "id": "architektur",
+ "titel": "Villen, Möbel und Design",
+ "gruppe": "Stil",
+ "slimely": "kunst",
+ "worum": "Du erkennst Bauhaus und den berühmtesten Sessel der Welt.",
+ "saetze": [
+  {
+   "satz": "Form folgt der Funktion.",
+   "dahinter": "Der Satz stammt vom Amerikaner Louis Sullivan. Das Bauhaus hat ihn weltberühmt gemacht."
+  },
+  {
+   "satz": "Weniger ist mehr, hat Mies gesagt.",
+   "dahinter": "Ludwig Mies van der Rohe, letzter Direktor des Bauhauses. Von ihm ist auch der Barcelona-Sessel."
+  },
+  {
+   "satz": "Altbau heißt hohe Decken, Stuck und Dielen.",
+   "dahinter": "Gemeint sind meist Häuser vor 1918, oft aus der Gründerzeit."
+  },
+  {
+   "satz": "Beim Haus zählt die Lage, erst dann die Größe.",
+   "dahinter": "Das Haus kann man umbauen, die Nachbarschaft nicht."
+  },
+  {
+   "satz": "Ein Original erkennt man an Hersteller und Lizenz.",
+   "dahinter": "Den Lounge Chair von Eames baut in Europa Vitra. Nachbauten sind oft an Maßen und Material zu erkennen."
+  }
+ ],
+ "woerter": [
+  {
+   "wort": "Eames",
+   "laut": "iems",
+   "sprache": "en-US",
+   "heisst": "Charles und Ray, Designerpaar aus den USA"
+  },
+  {
+   "wort": "Le Corbusier",
+   "laut": "lö kor-bü-SJEH",
+   "sprache": "fr-FR",
+   "heisst": "Architekt der Moderne, Künstlername"
+  },
+  {
+   "wort": "Mies van der Rohe",
+   "laut": "MIES fan der RO-e",
+   "sprache": "de-DE",
+   "heisst": "Architekt, Glas und Stahl"
+  },
+  {
+   "wort": "Chaiselongue",
+   "laut": "schäs-LONG",
+   "sprache": "fr-FR",
+   "heisst": "Lange Liege, wörtlich „langer Stuhl“"
+  },
+  {
+   "wort": "Enfilade",
+   "laut": "ang-fi-LAHD",
+   "sprache": "fr-FR",
+   "heisst": "Flucht von Zimmern mit Türen in einer Linie"
+  },
+  {
+   "wort": "Penthouse",
+   "laut": "PENT-haus",
+   "sprache": "en-US",
+   "heisst": "Freistehende Wohnung auf dem Dach"
+  },
+  {
+   "wort": "Brutalismus",
+   "laut": "bru-ta-LIS-mus",
+   "sprache": "de-DE",
+   "heisst": "Stil mit rohem Beton, von béton brut"
+  }
+ ],
+ "fragen": [
+  {
+   "frage": "Was ist Bauhaus eigentlich?",
+   "antwort": "Eine Schule, 1919 in Weimar gegründet, 1933 unter Druck der Nazis geschlossen. Als Stilname für jedes weiße Würfelhaus ist es ungenau."
+  },
+  {
+   "frage": "Was macht eine Villa aus?",
+   "antwort": "Frei stehend, repräsentativ, mit Garten. Geschützt ist das Wort nicht."
+  },
+  {
+   "frage": "Altbau oder Neubau?",
+   "antwort": "Altbau hat Charme, Neubau die bessere Dämmung. Aus der Hausverwaltung kannst du da mehr erzählen als die meisten."
+  }
+ ],
+ "patzer": [
+  {
+   "frage": "Jeden weißen Kasten „Bauhaus“ nennen",
+   "antwort": "„Im Stil der klassischen Moderne“ passt fast immer."
+  },
+  {
+   "frage": "Brutalismus mit brutal erklären",
+   "antwort": "Kommt von „brut“, roh."
+  }
+ ],
+ "mehr": [
+  "Bauhaus",
+  "Ludwig Mies van der Rohe",
+  "Le Corbusier",
+  "Villa"
+ ]
+}

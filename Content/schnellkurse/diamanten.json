@@ -1,0 +1,105 @@
+{
+ "id": "diamanten",
+ "titel": "Diamanten und Schmuck",
+ "gruppe": "Stil",
+ "slimely": "geld",
+ "worum": "Vier Buchstaben, und du redest wie ein Juwelier.",
+ "saetze": [
+  {
+   "satz": "Entscheidend sind die vier C: Carat, Colour, Clarity, Cut.",
+   "dahinter": "Gewicht, Farbe, Reinheit, Schliff. Am meisten macht der Schliff aus, er bringt das Funkeln."
+  },
+  {
+   "satz": "Ein Brillant ist ein Schliff, kein Stein.",
+   "dahinter": "Brillant nennt man den runden Schliff mit mindestens 57 Facetten. Diamant ist das Material."
+  },
+  {
+   "satz": "Karat beim Stein ist Gewicht, beim Gold Reinheit.",
+   "dahinter": "Ein Karat sind 0,2 Gramm. 24 Karat Gold ist fast rein, 18 Karat enthält 75 Prozent."
+  },
+  {
+   "satz": "Im Labor gezüchtete sind echte Diamanten.",
+   "dahinter": "Gleicher Kohlenstoff, gleicher Aufbau. Sie sind viel günstiger und lassen sich nur mit Geräten unterscheiden."
+  },
+  {
+   "satz": "„Ein Diamant ist unvergänglich“ war Werbung.",
+   "dahinter": "Den Slogan ließ De Beers Ende der 1940er erfinden. Er hat den Verlobungsring mit Diamant weltweit verbreitet."
+  }
+ ],
+ "woerter": [
+  {
+   "wort": "Facette",
+   "laut": "fa-SET-te",
+   "sprache": "de-DE",
+   "heisst": "Geschliffene kleine Fläche"
+  },
+  {
+   "wort": "Solitär",
+   "laut": "so-li-TÄR",
+   "sprache": "de-DE",
+   "heisst": "Ring mit einem einzelnen Stein"
+  },
+  {
+   "wort": "Pavé",
+   "laut": "pa-WEH",
+   "sprache": "fr-FR",
+   "heisst": "Viele kleine Steine dicht an dicht"
+  },
+  {
+   "wort": "GIA",
+   "laut": "dschi-ei-EI",
+   "sprache": "en-US",
+   "heisst": "Institut, dessen Zertifikate als Maßstab gelten"
+  },
+  {
+   "wort": "Cartier",
+   "laut": "kar-TJEH",
+   "sprache": "fr-FR",
+   "heisst": "Pariser Juwelier, seit 1847"
+  },
+  {
+   "wort": "Lupenrein",
+   "laut": "LU-pen-rein",
+   "sprache": "de-DE",
+   "heisst": "Bei zehnfacher Vergrößerung ohne Einschlüsse"
+  },
+  {
+   "wort": "Bulgari",
+   "laut": "BUL-ga-ri",
+   "sprache": "it-IT",
+   "heisst": "Römischer Juwelier"
+  }
+ ],
+ "fragen": [
+  {
+   "frage": "Woran erkennt man einen guten?",
+   "antwort": "Am Funkeln, also am Schliff. Und am Zertifikat."
+  },
+  {
+   "frage": "Sind Diamanten eine Geldanlage?",
+   "antwort": "Für die meisten nicht. Beim Wiederverkauf bekommst du oft viel weniger."
+  },
+  {
+   "frage": "Was sind Blutdiamanten?",
+   "antwort": "Steine, mit denen Bürgerkriege bezahlt wurden. Seit 2003 soll der Kimberley-Prozess das verhindern, Kritiker halten ihn für löchrig."
+  },
+  {
+   "frage": "Weißgold oder Platin?",
+   "antwort": "Platin ist schwerer und bleibt von Natur aus weiß. Weißgold ist meist mit Rhodium überzogen."
+  }
+ ],
+ "patzer": [
+  {
+   "frage": "Diamant und Brillant gleichsetzen",
+   "antwort": "Material und Schliff."
+  },
+  {
+   "frage": "Glauben, Diamanten gingen nicht kaputt",
+   "antwort": "Sie sind sehr hart, aber spröde. Ein Hammerschlag spaltet sie."
+  }
+ ],
+ "mehr": [
+  "Diamant",
+  "Gold"
+ ]
+}

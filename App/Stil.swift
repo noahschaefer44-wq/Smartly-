@@ -1,16 +1,46 @@
 import SmartlyCore
 import SwiftUI
 
-/// Farben und Schrift wie in Timely.
+/// Grundfarben wie in Timely, dazu eine Farbe je Bereich. Alles folgt Hell und Dunkel.
 enum Farbe {
-    static let text = Color(red: 0x1B / 255, green: 0x1B / 255, blue: 0x1D / 255)
-    static let leise = Color(red: 0x66 / 255, green: 0x66 / 255, blue: 0x6C / 255)
-    static let linie = Color(red: 0xE4 / 255, green: 0xE4 / 255, blue: 0xE7 / 255)
-    static let flaeche = Color(red: 0xF0 / 255, green: 0xF0 / 255, blue: 0xF2 / 255)
-    static let slimely = Color(red: 0x5B / 255, green: 0x8D / 255, blue: 0xEF / 255)
-    static let orange = Color(red: 0xF0 / 255, green: 0xB4 / 255, blue: 0x5B / 255)
-    static let richtig = Color(red: 0x1F / 255, green: 0x7A / 255, blue: 0x4D / 255)
-    static let falsch = Color(red: 0xB3 / 255, green: 0x3A / 255, blue: 0x2E / 255)
+    static let grund = Color(hell: 0xFFFFFF, dunkel: 0x000000)
+    static let text = Color(hell: 0x1B1B1D, dunkel: 0xF2F2F4)
+    static let leise = Color(hell: 0x66666C, dunkel: 0xA2A2A9)
+    static let linie = Color(hell: 0xE4E4E7, dunkel: 0x2E2E32)
+    static let flaeche = Color(hell: 0xF0F0F2, dunkel: 0x1C1C1F)
+    static let slimely = Color(ink: 0x5B8DEF)
+    static let orange = Color(ink: 0xF0B45B)
+    static let richtig = Color(hell: 0x1F7A4D, dunkel: 0x5FC08D)
+    static let falsch = Color(hell: 0xB33A2E, dunkel: 0xF08A7C)
+
+    /// Weiße Schrift hat auf jeder dieser Farben mindestens 4,5 zu 1 Kontrast.
+    private static let bereiche: [String: UInt32] = [
+        "autos": 0xC2352B, "waffen": 0x56616C, "bundeswehr": 0x55692F, "geschichte": 0x8A5A2B, "politik": 0x2F5FC4, "krimi": 0x3B3F8F,
+        "katastrophen": 0xB9480F, "koerper": 0xB8325F, "psychologie": 0x7A3FA0, "technik": 0x0F6E82, "natur": 0x2A7A42, "geld": 0x17735A,
+        "spiele": 0x97580A, "videospiele": 0x5B47C9, "kunst": 0xA3327F, "kultur": 0x9C4A26, "sprache": 0x23699A, "genuss": 0x7B1E3A,
+        "netz": 0xB02A78, "mythen": 0x4A3B8C, "ueberleben": 0x66661C, "deutschland": 0x806000, "europa": 0x1D4FA8, "rekorde": 0xA63C10,
+    ]
+    static func bereich(_ id: String?) -> Color { Color(ink: id.flatMap { bereiche[$0] } ?? 0x3A4252) }
+}
+
+extension Color {
+    init(hell: UInt32, dunkel: UInt32) {
+        func farbe(_ h: UInt32) -> UIColor { UIColor(red: CGFloat((h >> 16) & 255) / 255, green: CGFloat((h >> 8) & 255) / 255, blue: CGFloat(h & 255) / 255, alpha: 1) }
+        self.init(uiColor: UIColor { $0.userInterfaceStyle == .dark ? farbe(dunkel) : farbe(hell) })
+    }
+}
+
+private struct AkzentSchluessel: EnvironmentKey { static let defaultValue: Color? = nil }
+extension EnvironmentValues {
+    /// Farbe des Bereichs, in dem man gerade liest. Färbt Kopf und Hauptknöpfe.
+    var akzent: Color? { get { self[AkzentSchluessel.self] } set { self[AkzentSchluessel.self] = newValue } }
+}
+
+/// Hell, dunkel oder wie das iPhone
+enum Aussehen: String, CaseIterable {
+    case hell, dunkel, automatisch
+    var name: String { ["Hell", "Dunkel", "Wie iPhone"][Self.allCases.firstIndex(of: self)!] }
+    var schema: ColorScheme? { switch self { case .hell: .light; case .dunkel: .dark; case .automatisch: nil } }
 }
 
 extension Font {
@@ -30,12 +60,13 @@ extension Font {
 
 struct HauptKnopf: ButtonStyle {
     @Environment(\.isEnabled) private var aktiv
+    @Environment(\.akzent) private var akzent
     func makeBody(configuration: Configuration) -> some View {
         configuration.label
             .font(.saira(.body, fett: true))
             .frame(maxWidth: .infinity, minHeight: 56)
-            .foregroundStyle(.white)
-            .background(Farbe.text.opacity(aktiv ? 1 : 0.35), in: .capsule)
+            .foregroundStyle(akzent == nil ? Farbe.grund : .white)
+            .background((akzent ?? Farbe.text).opacity(aktiv ? 1 : 0.35), in: .capsule)
             .scaleEffect(configuration.isPressed ? 0.98 : 1)
     }
 }
@@ -147,6 +178,69 @@ struct Weiterlinks: View {
         if let url {
             Link(destination: url) {
                 Label(name, systemImage: bild).font(.saira(.footnote)).foregroundStyle(Farbe.leise).frame(minHeight: 44, alignment: .leading)
+            }
+        }
+    }
+}
+
+/// Farbiger Kopf einer Seite. Reicht bis unter die Uhr und bleibt es beim Ziehen nach unten.
+struct Farbkopf: View {
+    let titel: String
+    var oben: String?
+    var unten: String?
+    let farbe: Color
+    var slimely: String?
+    /// Seitenrand der umgebenden Liste, damit die Farbe bis an die Kante geht
+    var rand: CGFloat = 24
+
+    var body: some View {
+        HStack(alignment: .bottom, spacing: 12) {
+            VStack(alignment: .leading, spacing: 4) {
+                if let oben { Text(oben).font(.saira(.footnote)).opacity(0.85) }
+                Text(titel).font(.saira(.largeTitle, fett: true)).minimumScaleFactor(0.7).accessibilityAddTraits(.isHeader)
+                if let unten, !unten.isEmpty { Text(unten).opacity(0.9) }
+            }
+            .padding(.vertical, 20)
+            Spacer(minLength: 0)
+            if let slimely { Slimely(name: slimely).frame(width: 92, height: 84, alignment: .bottom).offset(y: 12) }
+        }
+        .foregroundStyle(.white).multilineTextAlignment(.leading)
+        .frame(maxWidth: .infinity, alignment: .leading).padding(.horizontal, rand)
+        .background(alignment: .bottom) { farbe.padding(.top, -1200) }
+        .padding(.horizontal, -rand)
+    }
+}
+
+/// Gehört zum Farbkopf: helle Uhr und helle Knöpfe, solange die Farbe oben zu sehen ist.
+private struct Farbseite: ViewModifier {
+    let farbe: Color
+    let titel: String
+    @State private var ueberKopf = true
+    func body(content: Content) -> some View {
+        content
+            .environment(\.akzent, farbe)
+            .onScrollGeometryChange(for: Bool.self) { $0.contentOffset.y + $0.contentInsets.top < 70 } action: { _, neu in ueberKopf = neu }
+            .toolbarColorScheme(ueberKopf ? .dark : nil, for: .navigationBar)
+            .toolbar { ToolbarItem(placement: .principal) { Text(titel).font(.saira(.headline, fett: true)).lineLimit(1).opacity(ueberKopf ? 0 : 1).accessibilityHidden(ueberKopf) } }
+    }
+}
+extension View { func farbseite(_ farbe: Color, _ titel: String) -> some View { modifier(Farbseite(farbe: farbe, titel: titel)) } }
+
+/// Die wichtigsten Zahlen einer Seite als erster Blick
+struct Eckdaten: View {
+    let zeilen: [[String]]
+    static func kurz(_ s: [[String]]) -> [[String]] { Array(s.filter { $0.count == 2 && $0[1].count <= 44 && $0[0].count <= 26 }.prefix(6)) }
+    var body: some View {
+        let z = Self.kurz(zeilen)
+        if z.count > 1 {
+            LazyVGrid(columns: [.init(.flexible(), spacing: 16, alignment: .topLeading), .init(.flexible(), alignment: .topLeading)], alignment: .leading, spacing: 14) {
+                ForEach(z, id: \.self) { p in
+                    VStack(alignment: .leading, spacing: 0) {
+                        Text(p[0]).font(.saira(.footnote)).foregroundStyle(Farbe.leise)
+                        Text(p[1]).font(.saira(.body, fett: true)).fixedSize(horizontal: false, vertical: true)
+                    }
+                    .accessibilityElement(children: .combine)
+                }
             }
         }
     }

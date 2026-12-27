@@ -8,7 +8,7 @@ struct HeuteAnsicht: View {
     @State private var pfad: [Ziel] = Startwunsch.pfad
 
     var body: some View {
-        let thema = inhalte.themaDesTages(.now), serie = modell.stand.serie()
+        let thema = inhalte.themaDesTages(.now, interessen: modell.stand.interessen), serie = modell.stand.serie()
         NavigationStack(path: $pfad) {
             ScrollView {
                 VStack(alignment: .leading, spacing: 40) {
@@ -20,14 +20,19 @@ struct HeuteAnsicht: View {
                                     .frame(width: 118, height: 9).accessibilityHidden(true)
                             }
                             Spacer()
-                            if serie > 1 { Text("\(serie) Tage in Folge").font(.saira(.subheadline)).foregroundStyle(Farbe.leise) }
+                            NavigationLink(value: Ziel.verlauf) { Image(systemName: "clock").font(.title3).frame(width: 44, height: 44) }.accessibilityLabel("Verlauf")
+                            NavigationLink(value: Ziel.ich) { Image(systemName: "person.crop.circle").font(.title3).frame(width: 44, height: 44) }.accessibilityLabel("Ich und Einstellungen")
                         }
+                        if serie > 1 { Text("\(serie) Tage in Folge, Level \(modell.stand.level)").font(.saira(.subheadline)).foregroundStyle(Farbe.leise) }
                         NavigationLink(value: Ziel.thema(thema.id)) {
-                            Tagesthema(thema: thema, slimely: inhalte.bereich(von: thema.id)?.slimely ?? "s00")
+                            Tagesthema(thema: thema, bereich: inhalte.bereich(von: thema.id))
                         }
                     }
-                    Block(titel: "Weißt du es?") {
-                        NavigationLink(value: Ziel.quiz) { Zeile(titel: "Quiz über alles", unten: "Endlos Fragen aus jedem Bereich", slimely: "s01") }
+                    Jahrestage()
+                    VStack(spacing: 0) {
+                        NavigationLink(value: Ziel.mitreden) { Zeile(titel: "Mitreden", unten: "Wein, Uhren, Oper: in Minuten die richtigen Sätze", slimely: "s03") }
+                        Divider()
+                        NavigationLink(value: Ziel.quiz) { Zeile(titel: "Quiz über alles", unten: "Bilder raten, schätzen, vier Antworten", slimely: "s01") }
                     }
                     ForEach(inhalte.kataloge.filter(\.hatPoster)) { k in Posterreihe(katalog: k) }
                     Block(titel: "Treiben lassen") {
@@ -53,7 +58,8 @@ struct HeuteAnsicht: View {
                 }
                 .padding(24)
             }
-            .background(.white)
+            .defaultScrollAnchor(Startwunsch.anker, for: .initialOffset)
+            .background(Farbe.grund)
             .mitZielen()
         }
     }
@@ -62,23 +68,24 @@ struct HeuteAnsicht: View {
 /// Aufmacher: Foto zum Thema, Slimely sitzt auf der unteren Kante.
 private struct Tagesthema: View {
     let thema: Thema
-    let slimely: String
+    let bereich: Bereich?
     @Environment(\.archiv) private var archiv
     @Environment(AppModell.self) private var modell
     @State private var bild: Artikelbild?
 
     var body: some View {
         VStack(alignment: .leading, spacing: 0) {
-            Farbe.slimely.opacity(0.16)
+            Farbe.bereich(bereich?.id)
                 .overlay { if let bild { Archivbild(bild: bild).aspectRatio(contentMode: .fill) } }
                 .frame(height: 260).clipShape(.rect(cornerRadius: 20))
                 .overlay(alignment: .bottomTrailing) {
-                    Slimely(name: slimely).frame(width: 116 * modell.stand.slimelyGroesse / 1.6, height: 104, alignment: .bottom).offset(x: -12, y: 22)
+                    Slimely(name: bereich?.slimely ?? "s00").frame(width: 116 * modell.stand.slimelyGroesse / 1.6, height: 104, alignment: .bottom).offset(x: -12, y: 22)
                 }
-            Text(thema.titel).font(.saira(.title, fett: true)).padding(.top, 24).accessibilityAddTraits(.isHeader)
+            if let bereich { Text(bereich.titel).font(.saira(.subheadline, fett: true)).foregroundStyle(Farbe.leise).padding(.top, 20) }
+            Text(thema.titel).font(.saira(.title, fett: true)).accessibilityAddTraits(.isHeader)
             Text(thema.unbekannt ?? thema.kurz).font(.saira(.body)).foregroundStyle(Farbe.leise).padding(.top, 4)
             Text("Lesen").font(.saira(.body, fett: true)).foregroundStyle(.white)
-                .frame(maxWidth: .infinity, minHeight: 52).background(Farbe.text, in: .capsule).padding(.top, 20)
+                .frame(maxWidth: .infinity, minHeight: 52).background(Farbe.bereich(bereich?.id), in: .capsule).padding(.top, 20)
         }
         .multilineTextAlignment(.leading).frame(maxWidth: .infinity, alignment: .leading)
         .task(id: archiv == nil) {
@@ -88,6 +95,44 @@ private struct Tagesthema: View {
             func foto(_ b: Artikelbild) -> Bool { let d = b.datei.lowercased(); return !d.contains(".svg") && !d.contains("logo") && !d.hasSuffix(".png") }
             bild = alle.first { foto($0) && $0.breite >= $0.hoehe } ?? alle.first(where: foto)
         }
+    }
+}
+
+/// Was an diesem Tag früher passiert ist: das Ereignis groß, Geburtstage darunter
+private struct Jahrestage: View {
+    @Environment(\.inhalte) private var inhalte
+    @Environment(\.archiv) private var archiv
+
+    var body: some View {
+        let c = Calendar.current.dateComponents([.year, .month, .day], from: .now)
+        let alle = inhalte.jahrestage[String(format: "%02d-%02d", c.month ?? 1, c.day ?? 1)] ?? []
+        if !alle.isEmpty {
+            Block(titel: "Heute vor") {
+                VStack(spacing: 0) {
+                    ForEach(alle.prefix(4), id: \.self) { j in
+                        if let k = archiv?.kopf(titel: j.titel) { NavigationLink(value: Ziel.artikel(k.nr)) { zeile(j, k, c.year ?? j.jahr) } } else { zeile(j, nil, c.year ?? j.jahr) }
+                        Divider()
+                    }
+                }
+            }
+        }
+    }
+
+    private func zeile(_ j: Jahrestag, _ k: Seitenkopf?, _ heute: Int) -> some View {
+        HStack(alignment: .top, spacing: 14) {
+            VStack(alignment: .leading, spacing: 0) {
+                Text("\(heute - j.jahr)").font(.saira(.title2, fett: true)).monospacedDigit()
+                Text("Jahren").font(.saira(.footnote)).foregroundStyle(Farbe.leise)
+            }
+            .frame(width: 62, alignment: .leading)
+            VStack(alignment: .leading, spacing: 2) {
+                Text(j.art.map { "\(j.titel) \($0)" } ?? j.titel).font(.saira(.body, fett: true))
+                Text(j.satz).font(.saira(.footnote)).foregroundStyle(Farbe.leise)
+            }
+            Spacer(minLength: 0)
+            if let k { Vorschau(kopf: k, seite: 52) }
+        }
+        .multilineTextAlignment(.leading).padding(.vertical, 10).contentShape(.rect).accessibilityElement(children: .combine)
     }
 }
 
@@ -141,15 +186,15 @@ struct EntdeckenAnsicht: View {
             ScrollView {
                 if suche.trimmingCharacters(in: .whitespaces).isEmpty {
                     LazyVGrid(columns: [.init(.adaptive(minimum: 150), spacing: 12)], spacing: 12) {
-                        ForEach(inhalte.bereiche) { b in
+                        ForEach(inhalte.bereiche.sorted { $0.titel.localizedStandardCompare($1.titel) == .orderedAscending }) { b in
                             NavigationLink(value: Ziel.bereich(b.id)) {
                                 VStack(spacing: 4) {
                                     Slimely(name: b.slimely).frame(height: 76)
                                     Text(b.titel).font(.saira(.subheadline, fett: true)).multilineTextAlignment(.center)
-                                    Text(Zahlen.schreibe(Double(b.kurse.flatMap(\.themen).count + inhalte.kataloge(in: b.id).flatMap(\.eintraege).count + (archiv?.anzahl(in: b.id) ?? 0))) + " Seiten").monospacedDigit().font(.saira(.footnote)).foregroundStyle(Farbe.leise)
+                                    Text(Zahlen.schreibe(Double(b.kurse.flatMap(\.themen).count + inhalte.kataloge(in: b.id).flatMap(\.eintraege).count + (archiv?.anzahl(in: b.id) ?? 0))) + " Seiten").monospacedDigit().font(.saira(.footnote)).opacity(0.9)
                                 }
                                 .padding(12).frame(maxWidth: .infinity, minHeight: 168, maxHeight: .infinity)
-                                .background(Farbe.flaeche, in: .rect(cornerRadius: 18))
+                                .foregroundStyle(.white).background(Farbe.bereich(b.id), in: .rect(cornerRadius: 18))
                             }
                         }
                     }
@@ -171,8 +216,9 @@ struct EntdeckenAnsicht: View {
                     .padding(.horizontal, 24)
                 }
             }
-            .background(.white)
+            .background(Farbe.grund)
             .navigationTitle("Entdecken")
+            .toolbar { NavigationLink(value: Ziel.verlauf) { Label("Verlauf", systemImage: "clock") } }
             .searchable(text: $suche, prompt: "In \(Zahlen.schreibe(Double((archiv?.koepfe.count ?? 0) + inhalte.themen.count))) Seiten suchen")
             .task(id: suche) { funde = archiv?.suche(suche) ?? [] }
             .task(id: archiv == nil) { if let archiv, pfad.isEmpty { pfad = Startwunsch.spaeter(archiv) } }
@@ -200,14 +246,16 @@ struct ThemenZeile: View {
 
 struct TopListe: View {
     let bereich: String
+    @AppStorage("listenart") private var listenart = Listenart.zeilen
     @Environment(\.inhalte) private var inhalte
     @Environment(\.archiv) private var archiv
     var body: some View {
         ScrollView {
-            LazyVStack(spacing: 0) { ForEach(archiv?.topseiten(in: bereich, inhalte) ?? []) { SeitenZeile(kopf: $0) } }.padding(.horizontal, 24)
+            Seitenliste(koepfe: archiv?.topseiten(in: bereich, inhalte) ?? []).padding(24)
         }
-        .background(.white)
+        .background(Farbe.grund)
         .navigationTitle("Top-Seiten").navigationBarTitleDisplayMode(.inline)
+        .toolbar { ListenartKnopf(art: $listenart) }
     }
 }
 
@@ -228,7 +276,7 @@ struct ModellListe: View {
             }
             .padding(24)
         }
-        .background(.white)
+        .background(Farbe.grund)
         .navigationTitle("Zum Drehen").navigationBarTitleDisplayMode(.inline)
     }
 }
@@ -244,7 +292,7 @@ struct BereichAnsicht: View {
             let kataloge = inhalte.kataloge(in: id)
             ScrollView {
                 VStack(spacing: 36) {
-                    Slimely(name: b.slimely).frame(height: 110)
+                    Farbkopf(titel: b.titel, farbe: Farbe.bereich(id), slimely: b.slimely)
                     if let archiv {
                         let n = archiv.topseiten(in: id, inhalte).count
                         if n > 0 { NavigationLink(value: Ziel.top(id)) { Zeile(titel: "Top-Seiten", unten: "\(n) ausführlich recherchiert, mit Hintergründen und Streitpunkten", slimely: b.slimely) } }
@@ -265,8 +313,9 @@ struct BereichAnsicht: View {
                 }
                 .padding(.horizontal, 24).padding(.bottom, 24)
             }
-            .background(.white)
-            .navigationTitle(b.titel)
+            .background(Farbe.grund)
+            .navigationTitle(b.titel).navigationBarTitleDisplayMode(.inline)
+            .farbseite(Farbe.bereich(id), b.titel)
         }
     }
 
@@ -307,7 +356,7 @@ struct KursAnsicht: View {
             ScrollView {
                 VStack(spacing: 0) { ForEach(k.themen) { ThemenZeile(thema: $0) } }.padding(.horizontal, 24)
             }
-            .background(.white)
+            .background(Farbe.grund)
             .navigationTitle(k.titel)
             .safeAreaInset(edge: .bottom) {
                 if let t = k.themen.first(where: { !modell.stand.fertig.contains($0.id) }) {

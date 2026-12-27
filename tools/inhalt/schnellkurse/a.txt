@@ -1,0 +1,142 @@
+# wein|Wein|Genuss|koerper|Du musst keine Trauben kennen. Du musst wissen, worauf man achtet.|Wein,Riesling,Weinbau
+S Ich achte erst auf die Säure, dann auf die Frucht. :: Säure macht Wein frisch und haltbar. Du spürst sie seitlich an der Zunge, dir läuft das Wasser im Mund zusammen.
+S Der braucht noch Luft. :: Junge, kräftige Rotweine wirken nach dem Öffnen oft verschlossen. Im großen Glas oder in der Karaffe öffnen sie sich.
+S Bei Riesling ist Deutschland Weltspitze. :: Mosel, Rheingau, Nahe und Pfalz gehören zu den besten Lagen der Welt dafür. Riesling gibt es von knochentrocken bis edelsüß.
+S Bordeaux ist meistens ein Verschnitt, Burgunder fast immer eine Rebsorte. :: In Bordeaux mischt man vor allem Cabernet Sauvignon und Merlot. Roter Burgunder ist Pinot Noir, weißer Chardonnay.
+S Rot nicht zu warm. :: „Zimmertemperatur“ stammt aus der Zeit vor der Zentralheizung. 16 bis 18 Grad reichen kräftigem Rotwein, leichter darf kühler sein.
+S Mich interessiert, was der Boden macht. :: Damit bist du beim Terroir. Schiefer, Kalk, Hang und Klima prägen einen Wein. Wie stark man das schmeckt, ist umstritten, und genau darüber reden Weinleute gern.
+W Terroir|terr-WAHR|fr-FR|Boden, Klima, Lage und Handwerk, die einen Wein prägen
+W Tannin|ta-NIEN|de-DE|Gerbstoff aus Schale und Kern, macht den Mund trocken
+W Cuvée|kü-WEH|fr-FR|Verschnitt aus mehreren Rebsorten, Lagen oder Fässern
+W Abgang|AB-gang|de-DE|Wie lange der Geschmack nach dem Schlucken bleibt
+W Dekantieren|de-kan-TIE-ren|de-DE|Umfüllen, um Wein vom Bodensatz zu trennen
+W Pinot Noir|pi-no NOAR|fr-FR|Spätburgunder, helle und feine rote Rebsorte
+W Barrique|ba-RIK|fr-FR|Kleines Eichenfass, gibt Vanille und Röstnoten
+W Grand Cru|grang KRÜ|fr-FR|Spitzenlage, je nach Region anders geregelt
+F Wie schmeckt er dir? :: „Schöne Säure, eher dunkle Frucht, und er bleibt lange.“ Drei Beobachtungen: Säure, Frucht, Länge. Mehr braucht es nicht.
+F Der Kellner schenkt dir einen Schluck ein. Was tust du? :: Kurz schwenken, riechen, nicken. Es geht nur darum, ob der Wein einen Fehler hat, etwa Kork. Ob er dir schmeckt, ist nicht gefragt.
+F Woran erkennst du Korkgeschmack? :: Er riecht nach feuchtem Karton oder modrigem Keller. Dann darfst du ihn zurückgeben.
+F Weißwein zu Fisch, Rotwein zu Fleisch? :: Grobe Regel. Wichtiger ist die Soße: Leicht zu leicht, kräftig zu kräftig.
+F Ist alter Wein immer besser? :: Nein. Die meisten Weine sind für die ersten Jahre gemacht. Nur wenige gewinnen durchs Lagern.
+P Das Glas am Kelch halten :: Am Stiel. Die Hand wärmt den Wein, und am Kelch bleiben Fingerabdrücke.
+P „Trocken heißt sauer“ :: Trocken heißt wenig Restzucker. Mit Säure hat das nichts zu tun.
+P Lange Tropfen am Glas als Zeichen für Qualität deuten :: Die „Kirchenfenster“ kommen vor allem vom Alkohol. Über die Qualität sagen sie nichts.
+# champagner|Champagner|Genuss|koerper|Schaumwein ist nicht gleich Champagner. Der Unterschied ist ein guter Gesprächsstoff.|Champagner,Sekt,Champagnersäbel
+S Champagner kommt nur aus der Champagne. :: Der Name ist geschützt. Alles andere heißt anders: Crémant, Cava, Sekt oder Prosecco.
+S Entscheidend ist die zweite Gärung in der Flasche. :: Dabei entsteht die Kohlensäure. Prosecco gärt meist im Tank, deshalb ist er günstiger und fruchtiger.
+S Ich trinke ihn lieber aus dem Weißweinglas. :: In der schmalen Flöte perlt er schön, aber du riechst wenig. Viele Kenner nehmen ein tulpenförmiges Glas.
+S Die meisten sind ohne Jahrgang, und das ist Absicht. :: Das Haus mischt mehrere Jahre, damit er immer gleich schmeckt. Einen Jahrgang gibt es nur aus guten Jahren.
+S Crémant ist oft der bessere Kauf. :: Gleiches Verfahren, andere Region, deutlich günstiger.
+W Brut|brütt|fr-FR|Trocken, höchstens 12 Gramm Zucker je Liter
+W Extra Dry|extra drei|en-GB|Klingt trocken, ist aber etwas süßer als Brut
+W Crémant|kre-MANG|fr-FR|Französischer Schaumwein mit Flaschengärung, nicht aus der Champagne
+W Blanc de Blancs|blang dö BLANG|fr-FR|Nur aus weißen Trauben, meist Chardonnay
+W Blanc de Noirs|blang dö NOAR|fr-FR|Weißer Wein aus dunklen Trauben
+W Millésime|mi-le-SIEM|fr-FR|Jahrgangschampagner
+W Moët|mo-ETT|fr-FR|Champagnerhaus, dessen t man mitspricht
+F Champagner oder Prosecco, was ist der Unterschied? :: Herkunft und Verfahren. Champagner gärt in der Flasche und schmeckt oft nach Brioche, Prosecco gärt im Tank und schmeckt nach Birne und Apfel.
+F Warum schmeckt der nach Brot? :: Er lag lange auf der Hefe. Das gibt Noten von Brioche und Nüssen.
+F Wie öffnet man ihn richtig? :: Korken festhalten, Flasche drehen, langsam kommen lassen. Es soll seufzen, nicht knallen.
+F Trinkt man ihn nur zum Anstoßen? :: Nein, er passt gut zum Essen. Klassisch zu Austern, überraschend gut zu Pommes.
+P Den Korken knallen lassen :: Macht Spaß, kostet aber Kohlensäure und kann ins Auge gehen.
+P „Mo-eh“ sagen :: Bei Moët & Chandon spricht man das t: „mo-ett“.
+P Eiswürfel hineinwerfen :: Verwässert ihn. Nur bei Sorten, die ausdrücklich dafür gemacht sind.
+# whisky|Whisky|Genuss|koerper|Mit fünf Begriffen kommst du durch jede Whiskyrunde.|Single-Malt-Whisky,Whisky,Laphroaig (Whiskybrennerei)
+S Single Malt heißt: eine Brennerei, nur gemälzte Gerste. :: Es heißt nicht, dass er aus einem einzigen Fass kommt. Das wäre ein Single Cask.
+S Das Alter ist das des jüngsten Fasses. :: Steht 12 auf der Flasche, ist nichts darin jünger als zwölf Jahre. Älteres darf dabei sein.
+S Der Rauch kommt vom Torf. :: Beim Trocknen des Malzes wird Torf verbrannt. Berühmt dafür ist die Insel Islay.
+S Ein paar Tropfen Wasser öffnen ihn. :: Bei hohem Alkoholgehalt treten Aromen dann deutlicher hervor. Das ist kein Sakrileg, viele Brennmeister machen es so.
+S Das Fass macht einen großen Teil des Geschmacks. :: Bourbonfässer geben Vanille, Sherryfässer Trockenfrüchte und Würze.
+W Islay|EI-la|en-GB|Schottische Insel, bekannt für rauchigen Whisky
+W Laphroaig|la-FREUG|en-GB|Sehr rauchige Brennerei auf Islay
+W Blend|blend|en-GB|Verschnitt aus Malt- und Grainwhisky
+W Angels' Share|EIN-dschels schähr|en-GB|Was im Fass jedes Jahr verdunstet
+W Cask Strength|kahsk strength|en-GB|Fassstärke, nicht mit Wasser verdünnt
+W Dram|dräm|en-GB|Ein Schluck, ein Glas Whisky
+W Bourbon|BÖR-ben|en-US|US-Whiskey mit mindestens 51 Prozent Mais
+F Whisky oder Whiskey? :: Schotten schreiben ohne e, Iren und die meisten Amerikaner mit.
+F Magst du es rauchig? :: Gute Antwort: „Ja, aber der Rauch darf nicht alles zudecken.“ Oder: „Lieber Speyside, das ist fruchtiger.“
+F Eis oder kein Eis? :: Kälte dämpft Aromen. Bei Bourbon üblich, bei teurem Single Malt eher nicht.
+F Ist älter immer besser? :: Nein. Zu lange im Fass wird er holzig. Alter macht ihn vor allem seltener und teurer.
+P Teuren Single Malt mit Cola mischen :: Dafür gibt es Blends.
+P „Das ist aus einem einzigen Fass“ :: Nur wenn Single Cask draufsteht.
+P Ihn herunterkippen :: Man riecht mehr, als man schmeckt. Kleine Schlucke.
+# zigarren|Zigarren|Genuss|koerper|Ein Ritual mit eigener Sprache. Mitreden geht auch, ohne zu rauchen.|Zigarre,Montecristo (Zigarre),Zigarrenschneider
+S Eine Zigarre pafft man, man inhaliert sie nicht. :: Es geht um den Geschmack im Mund. Gesund ist sie trotzdem nicht, auch Paffen schadet.
+S Longfiller heißt: ganze Blätter in der Einlage. :: Sie brennt gleichmäßiger und ist meist von Hand gerollt. Shortfiller bestehen aus geschnittenem Tabak.
+S Das Deckblatt macht viel vom Geschmack aus. :: Es ist das teuerste Blatt der Zigarre. Hell schmeckt oft milder, dunkel eher süß und kräftig. Eine feste Regel ist das nicht.
+S Kuba ist berühmt, aber Nicaragua und die Dominikanische Republik stehen nicht dahinter zurück. :: Nach der Revolution gingen viele Hersteller ins Exil und nahmen ihr Wissen mit.
+S Ausgedrückt wird sie nicht. :: Man legt sie ab, sie geht von selbst aus. Drückt man sie aus, stinkt es.
+W Humidor|HU-mi-dor|de-DE|Kiste, die Zigarren bei etwa 70 Prozent Luftfeuchte hält
+W Robusto|ro-BUS-to|es-ES|Kurzes, dickes Format
+W Vitola|wi-TOH-la|es-ES|Das Format einer Zigarre
+W Maduro|ma-DU-ro|es-ES|Dunkles, lang fermentiertes Deckblatt
+W Cutter|KAT-ter|en-GB|Zigarrenschneider
+W Ringmaß|RING-maß|de-DE|Durchmesser in Vierundsechzigstel Zoll
+W Cohiba|ko-IE-ba|es-ES|Bekannteste kubanische Marke
+F Wie schneidet man sie an? :: Nur die Kappe, zwei bis drei Millimeter. Zu viel, und das Deckblatt wickelt sich ab.
+F Womit anzünden? :: Mit Gasfeuerzeug oder langem Streichholz. Benzin schmeckt man.
+F Bauchbinde dranlassen oder ab? :: Beides geht. Erst abnehmen, wenn sie warm ist, dann löst sich der Kleber.
+F Warum ist die Asche so lang? :: Bei gut gerollten Longfillern hält sie zwei, drei Zentimeter. Man streift sie ab, bevor sie fällt.
+P Sie wie eine Zigarette abklopfen :: Die Asche leicht am Rand abdrehen.
+P Mit der teuersten anfangen :: Milde, kleinere Zigarren verzeihen mehr. Und keine ist ein Muss.
+# uhren|Uhren|Stil|s03|Wer drei Begriffe trennt, wirkt sofort sicher: Chronograph, Chronometer, Komplikation.|Rolex,Patek Philippe,Uhr
+S Ein Chronograph stoppt, ein Chronometer geht genau. :: Der Chronograph hat eine Stoppfunktion. Chronometer ist ein geprüftes Genauigkeitszeugnis, in der Schweiz meist von der COSC.
+S Alles, was mehr kann als Stunde, Minute, Sekunde, ist eine Komplikation. :: Datum, Mondphase, zweite Zeitzone. Der ewige Kalender kennt sogar die Schaltjahre.
+S Mich interessiert eher das Werk als die Marke. :: Eine Manufaktur baut eigene Werke. Andere kaufen zu, etwa bei ETA oder Sellita. Schlecht ist das nicht.
+S Rolex gehört einer Stiftung. :: Gegründet hat sie der Deutsche Hans Wilsdorf. Heute gehört Rolex der Hans-Wilsdorf-Stiftung.
+S Quarz ist genauer als jede mechanische Uhr. :: Eine mechanische Uhr weicht ein paar Sekunden am Tag ab, eine Quarzuhr eher im Monat. Mechanik kauft man aus Liebe zum Handwerk.
+S Glashütte muss sich hinter Genf nicht verstecken. :: In der sächsischen Kleinstadt sitzen A. Lange & Söhne, Glashütte Original und Nomos.
+W Patek Philippe|pa-TEK fi-LIEP|fr-FR|Genfer Familienmarke, eine der angesehensten überhaupt
+W Audemars Piguet|od-MAHR pi-GEH|fr-FR|Hersteller der Royal Oak mit achteckiger Lünette
+W Tourbillon|tur-bi-JONG|fr-FR|Drehkäfig, der den Einfluss der Schwerkraft ausgleichen soll
+W Lünette|lü-NET-te|de-DE|Ring um das Glas, bei Taucheruhren drehbar
+W Automatik|au-to-MA-tik|de-DE|Zieht sich durch die Armbewegung selbst auf
+W Gangreserve|GANG-re-ser-we|de-DE|Wie lange sie ungetragen weiterläuft
+W Jaeger-LeCoultre|dschä-GEHR lö-KULTR|fr-FR|Schweizer Manufaktur, bekannt für die Reverso zum Umdrehen
+F Welche Uhr trägst du? :: Ehrlich ist am stärksten: „Eine schlichte, aber ich mag Taucheruhren.“ Dann zurückfragen.
+F Ist eine Rolex eine Geldanlage? :: Einzelne Modelle sind gestiegen, viele wieder gefallen. Darauf verlassen sollte man sich nicht.
+F Warum gleitet der Sekundenzeiger? :: Ein mechanisches Werk macht viele kleine Schritte pro Sekunde. Bei den meisten Quarzuhren springt er im Sekundentakt.
+F Was ist eine Dresswatch? :: Flach, schlicht, meist mit Lederband. Sie verschwindet unter der Manschette.
+P Chronograph und Chronometer verwechseln :: Stoppuhr und Genauigkeit. Der Klassiker unter den Patzern.
+P Nach dem Preis fragen :: Lieber: „Schönes Zifferblatt. Was ist das für ein Werk?“
+P Nachts um elf das Datum verstellen :: Bei vielen mechanischen Uhren greift dann schon die Datumsschaltung. Das kann das Werk beschädigen.
+# sportwagen|Sportwagen|Auto und Reise|technik|Hersteller, Motorlage, Klang. Damit kommst du weit.|Porsche 911,Ferrari,Lamborghini,Bugatti Chiron
+S Beim 911 sitzt der Motor hinter der Hinterachse. :: Eigentlich ungünstig, Porsche hat es über Jahrzehnte perfektioniert. Beim Rausbeschleunigen drückt das Gewicht auf die Antriebsräder.
+S Mittelmotor ist für die Balance ideal. :: Das Gewicht liegt nah an der Fahrzeugmitte. So bauen Ferrari und McLaren ihre meisten Supersportler.
+S Leistungsgewicht sagt mehr als PS. :: Entscheidend ist, wie viel Kilo jedes PS bewegen muss. Ein leichter Lotus kann mehr Spaß machen als ein schwerer Kombi mit 600 PS.
+S Lamborghini baute zuerst Traktoren. :: Der Legende nach ärgerte sich Ferruccio Lamborghini über seinen Ferrari und Enzo Ferrari über ihn.
+S Ein Saugmotor hängt anders am Gas als ein Turbo. :: Er bekommt die Luft ohne Lader. Das Ansprechen ist direkter, der Klang oft schöner, die Leistung kommt erst bei hoher Drehzahl.
+S Beim GT3 geht es um die Rennstrecke, beim Turbo um den Alltag. :: Im 911 GT3 arbeitet ein hochdrehender Saugmotor, der Turbo ist schneller aus dem Stand und bequemer.
+W Porsche|POR-sche|de-DE|Stuttgarter Sportwagenmarke, das e wird gesprochen
+W Lamborghini|lam-bor-GIE-ni|it-IT|Italienische Marke mit dem Stier, hartes g
+W Bugatti Chiron|schi-RONG|fr-FR|Supersportler, benannt nach dem Rennfahrer Louis Chiron
+W Koenigsegg|KÖ-nig-segg|sv-SE|Schwedischer Kleinserienhersteller
+W Quattroporte|kwattro-POR-te|it-IT|„Viertürer“, Limousine von Maserati
+W Downforce|DAUN-forß|en-GB|Abtrieb, presst das Auto auf die Straße
+W Pagani|pa-GA-ni|it-IT|Italienische Manufaktur mit Motoren von AMG
+F Ferrari oder Porsche? :: „Ferrari fürs Herz, Porsche für jeden Tag.“ Beide Seiten nicken.
+F Was ist ein Hypercar? :: Grob ab 1000 PS, winzige Stückzahl, Preis in Millionen. Fest geregelt ist das Wort nur im Rennsport.
+F Warum rot bei Ferrari? :: Rot war früher die Rennfarbe Italiens. Deutschland fuhr silbern, England grün, Frankreich blau.
+F Und elektrisch? :: Aus dem Stand kaum zu schlagen. Streit gibt es über Gewicht und Klang.
+P „Porsch“ sagen :: „Por-sche“.
+P Fremde Autos anfassen :: Fragen kostet nichts, ein Fingerabdruck auf Mattlack schon.
+P Alle Lamborghinis für Italiener durch und durch halten :: Die Marke gehört zu Audi und damit zum VW-Konzern.
+# luxusautos|Luxuslimousinen|Auto und Reise|technik|Hier zählt nicht Tempo, sondern Ruhe.|Rolls-Royce Phantom VII,Rolls-Royce Cullinan,Bentley
+S Rolls-Royce fährt man hinten, Bentley fährt man selbst. :: So heißt es seit Jahrzehnten. Beim Bentley sitzt der Besitzer eher am Steuer.
+S Rolls-Royce gehört zu BMW, Bentley zu Volkswagen. :: Beide gehörten lange zusammen. 1998 wurden sie aufgeteilt, eine der verrücktesten Übernahmen der Branche.
+S Die Kühlerfigur heißt Spirit of Ecstasy. :: Es gibt sie seit 1911. Bei neuen Modellen versinkt sie, wenn jemand nach ihr greift.
+S Maybach ist heute die Krone der S-Klasse. :: Wilhelm Maybach war der Weggefährte von Gottlieb Daimler. Früher war es eine eigene Marke.
+S Der Sternenhimmel besteht aus Lichtfasern. :: Bei Rolls-Royce setzt man sie von Hand in den Dachhimmel ein.
+W Maybach|MAI-bach|de-DE|Luxuslinie von Mercedes-Benz
+W Bespoke|bi-SPOHK|en-GB|Nach Kundenwunsch gefertigt
+W Cullinan|KAL-li-nän|en-GB|SUV von Rolls-Royce, benannt nach dem größten je gefundenen Rohdiamanten
+W Coachline|KOHTSCH-lain|en-GB|Von Hand gezogener Zierstreifen
+W Chauffeur|schof-FÖR|fr-FR|Fahrer, wörtlich „Heizer“
+W Waftability|wafta-BI-li-ti|en-GB|Hauseigenes Wort von Rolls-Royce für schwebendes Fahren
+F Warum so teuer? :: Handarbeit, kleine Stückzahl und Sonderwünsche. Viele Kunden geben für Extras noch einmal enorme Summen aus.
+F Phantom oder Ghost? :: Der Phantom ist das Flaggschiff, der Ghost kleiner und zurückhaltender.
+F Wie viel PS hat er? :: Rolls-Royce schrieb früher gern nur „ausreichend“ ins Datenblatt. Eine schöne Antwort bis heute.
+F Gibt es das auch elektrisch? :: Ja, der Spectre. Leise und kräftig war bei Rolls-Royce schon immer das Ziel.
+P „Rolls-Roy-ke“ sagen :: „Rohls reuß“, kurz einfach „Rolls“.
+P Rolls-Royce Motor Cars mit dem Triebwerksbauer verwechseln :: Das sind heute zwei verschiedene Firmen.

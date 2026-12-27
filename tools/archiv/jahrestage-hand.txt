@@ -1,0 +1,45 @@
+04-26|1986|Nuklearkatastrophe von Tschernobyl|In Tschernobyl explodiert nachts um 1:23 Uhr Reaktorblock 4. Es ist der bis dahin schwerste Unfall in der Geschichte der Kernenergie.
+09-11|2001|Terroranschläge am 11. September 2001|Terroristen entführen vier Flugzeuge und steuern zwei davon ins World Trade Center. Fast 3000 Menschen sterben.
+04-15|1912|Titanic (Schiff)|Um 2:20 Uhr sinkt die Titanic auf ihrer ersten Fahrt. Rund 1500 Menschen sterben im Nordatlantik.
+11-09|1989|Berliner Mauer|Günter Schabowski liest einen Zettel vor, wenige Stunden später stehen die Grenzübergänge offen. Die Mauer ist gefallen.
+08-13|1961|Berliner Mauer|In der Nacht riegelt die DDR die Grenze ab. Der Bau der Berliner Mauer beginnt.
+11-22|1963|John F. Kennedy|John F. Kennedy wird in Dallas im offenen Wagen erschossen.
+08-06|1945|Hiroshima|Über Hiroshima explodiert die erste im Krieg eingesetzte Atombombe.
+06-06|1944|Operation Overlord|D-Day: Die Alliierten landen in der Normandie.
+05-08|1945|Zweiter Weltkrieg|Die Wehrmacht kapituliert bedingungslos. Der Krieg in Europa ist vorbei.
+09-01|1939|Zweiter Weltkrieg|Deutschland überfällt Polen. Der Zweite Weltkrieg beginnt.
+07-20|1944|Claus Schenk Graf von Stauffenberg|Stauffenbergs Bombe explodiert in der Wolfsschanze. Hitler überlebt.
+06-28|1914|Attentat von Sarajevo|In Sarajevo wird Thronfolger Franz Ferdinand erschossen. Wenige Wochen später ist Weltkrieg.
+01-28|1986|Challenger (Raumfähre)|Die Raumfähre Challenger zerbricht 73 Sekunden nach dem Start. Alle sieben Menschen an Bord sterben.
+07-14|1789|Französische Revolution|In Paris wird die Bastille gestürmt.
+12-26|2004|Erdbeben im Indischen Ozean 2004|Ein Seebeben vor Sumatra löst Tsunamis aus. Rund 230.000 Menschen sterben.
+03-11|2011|Nuklearkatastrophe von Fukushima|Erdbeben und Tsunami treffen Japan. In Fukushima kommt es zu Kernschmelzen.
+06-03|1998|Eisenbahnunfall von Eschede|Bei Eschede entgleist ein ICE wegen eines gebrochenen Radreifens. 101 Menschen sterben.
+12-17|1903|Brüder Wright|Die Brüder Wright fliegen zwölf Sekunden lang mit Motor.
+10-03|1990|Deutsche Wiedervereinigung|Die DDR tritt der Bundesrepublik bei. Deutschland ist wieder eins.
+06-17|1953|Aufstand vom 17. Juni 1953|In der DDR streiken Hunderttausende. Sowjetische Panzer schlagen den Aufstand nieder.
+08-24|1991|Ukraine|Die Ukraine erklärt sich unabhängig.
+02-24|2022|Russischer Überfall auf die Ukraine seit 2022|Russland greift die Ukraine auf breiter Front an.
+04-12|1961|Juri Alexejewitsch Gagarin|Juri Gagarin umrundet als erster Mensch die Erde im All. Der Flug dauert 108 Minuten.
+10-04|1957|Sputnik 1|Die Sowjetunion schickt den ersten Satelliten in die Umlaufbahn.
+12-24|1968|Apollo 8|Apollo 8 umkreist den Mond. Dabei entsteht das berühmte Foto der aufgehenden Erde.
+01-09|2007|iPhone|Steve Jobs stellt das erste iPhone vor.
+02-04|2004|Facebook|In einem Studentenzimmer in Harvard geht Facebook online.
+04-23|2005|YouTube|Das erste YouTube-Video zeigt einen der Gründer im Zoo.
+07-08|2014|Fußball-Weltmeisterschaft 2014|Deutschland schlägt Brasilien im Halbfinale 7:1.
+07-04|1954|Fußball-Weltmeisterschaft 1954|Das Wunder von Bern: Deutschland schlägt Ungarn 3:2 und wird Weltmeister.
+09-15|2008|Lehman Brothers|Lehman Brothers meldet Insolvenz an. Die Finanzkrise wird weltweit.
+10-29|1929|Weltwirtschaftskrise|Schwarzer Dienstag: Die New Yorker Börse bricht ein.
+10-31|1517|Martin Luther|Martin Luther macht der Überlieferung nach seine 95 Thesen in Wittenberg öffentlich.
+12-25|1991|Sowjetunion|Gorbatschow tritt zurück. Einen Tag später löst sich die Sowjetunion auf.
+06-23|2016|EU-Austritt des Vereinigten Königreichs|Die Briten stimmen mit knapper Mehrheit für den Brexit.
+01-30|1933|Adolf Hitler|Hindenburg ernennt Hitler zum Reichskanzler.
+02-27|1933|Reichstagsbrand|Der Reichstag brennt. Am nächsten Tag werden Grundrechte außer Kraft gesetzt.
+11-20|1945|Nürnberger Prozess gegen die Hauptkriegsverbrecher|In Nürnberg beginnt der Prozess gegen die führenden Nationalsozialisten.
+01-27|1945|KZ Auschwitz|Die Rote Armee befreit Auschwitz. Heute ist das der Gedenktag für die Opfer des Nationalsozialismus.
+05-23|1949|Grundgesetz für die Bundesrepublik Deutschland|Das Grundgesetz wird verkündet. Die Bundesrepublik entsteht.
+12-29|1890|Massaker von Wounded Knee|US-Soldaten töten bei Wounded Knee rund 300 Lakota.
+12-28|1895|Brüder Lumière|In Paris zeigen die Brüder Lumière ihre Filme vor zahlendem Publikum. Das gilt als Geburt des Kinos.
+12-30|1922|Sowjetunion|Die Sowjetunion wird gegründet.
+12-31|1999|Wladimir Wladimirowitsch Putin|Boris Jelzin tritt überraschend zurück. Wladimir Putin übernimmt.
+01-01|2002|Euro|In Deutschland und elf weiteren Ländern kommt das Eurobargeld.

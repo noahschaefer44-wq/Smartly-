@@ -46,7 +46,7 @@ struct VergleichAnsicht: View {
                 .padding(20)
             }
         }
-        .background(.white)
+        .background(Farbe.grund)
         .navigationTitle("Vergleich").navigationBarTitleDisplayMode(.inline)
         .task(id: links) { a = archiv?.artikel(links) }
         .task(id: rechts) { b = rechts.flatMap { archiv?.artikel($0) } }

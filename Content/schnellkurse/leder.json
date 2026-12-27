@@ -1,0 +1,94 @@
+{
+ "id": "leder",
+ "titel": "Hermès und feines Leder",
+ "gruppe": "Stil",
+ "slimely": "kunst",
+ "worum": "Warum eine Tasche mehr kosten kann als ein Auto.",
+ "saetze": [
+  {
+   "satz": "Eine Birkin kauft man nicht einfach, man bekommt sie angeboten.",
+   "dahinter": "Hermès hält sie knapp. Meist kauft man vorher anderes und baut eine Beziehung zur Boutique auf."
+  },
+  {
+   "satz": "Der Name kommt von Jane Birkin.",
+   "dahinter": "Die Sängerin saß in den 1980ern im Flugzeug neben dem Hermès-Chef und klagte über ihre Tasche. Er skizzierte ihr eine."
+  },
+  {
+   "satz": "Hermès begann mit Pferdegeschirr.",
+   "dahinter": "1837 in Paris. Der Gründer stammte aus Krefeld. Der Sattelstich an den Taschen kommt daher."
+  },
+  {
+   "satz": "Das Logo ist bei wirklich teuren Sachen oft klein.",
+   "dahinter": "Das nennt man Quiet Luxury. Bekannt dafür sind Loro Piana und Brunello Cucinelli."
+  },
+  {
+   "satz": "Vollnarbiges Leder bekommt Patina, korrigiertes nicht.",
+   "dahinter": "Die natürliche Oberfläche bleibt erhalten und altert schön."
+  }
+ ],
+ "woerter": [
+  {
+   "wort": "Hermès",
+   "laut": "er-MESS",
+   "sprache": "fr-FR",
+   "heisst": "Pariser Luxushaus, das H ist stumm, das s nicht"
+  },
+  {
+   "wort": "Louis Vuitton",
+   "laut": "lui wüi-TONG",
+   "sprache": "fr-FR",
+   "heisst": "Pariser Koffermacher, seit 1854"
+  },
+  {
+   "wort": "Patina",
+   "laut": "PA-ti-na",
+   "sprache": "de-DE",
+   "heisst": "Schöne Alterung der Oberfläche"
+  },
+  {
+   "wort": "Saffiano",
+   "laut": "saf-FJA-no",
+   "sprache": "it-IT",
+   "heisst": "Geprägtes, kratzfestes Leder"
+  },
+  {
+   "wort": "Loro Piana",
+   "laut": "LO-ro PJA-na",
+   "sprache": "it-IT",
+   "heisst": "Italienisches Haus für Kaschmir und feine Wolle"
+  },
+  {
+   "wort": "Kelly",
+   "laut": "KEL-li",
+   "sprache": "en-US",
+   "heisst": "Hermès-Tasche, benannt nach Grace Kelly"
+  }
+ ],
+ "fragen": [
+  {
+   "frage": "Lohnt sich so eine Tasche?",
+   "antwort": "Einzelne Modelle halten ihren Wert. Gekauft wird aber meist Handwerk und Status."
+  },
+  {
+   "frage": "Wie erkennt man Fälschungen?",
+   "antwort": "An den Nähten. Der Sattelstich ist leicht schräg und nie maschinell gleichmäßig."
+  },
+  {
+   "frage": "Was ist Quiet Luxury?",
+   "antwort": "Teuer, aber ohne Logo. Nur Kenner sehen es."
+  }
+ ],
+ "patzer": [
+  {
+   "frage": "„Her-mes“ wie der Paketdienst sagen",
+   "antwort": "„Er-mess“."
+  },
+  {
+   "frage": "Leder nass auf die Heizung legen",
+   "antwort": "Es wird hart und reißt. Langsam trocknen lassen, dann pflegen."
+  }
+ ],
+ "mehr": [
+  "Hermès (Unternehmen)"
+ ]
+}

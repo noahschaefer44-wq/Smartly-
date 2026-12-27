@@ -1,0 +1,107 @@
+{
+ "id": "oper",
+ "titel": "Oper und Konzert",
+ "gruppe": "Kultur",
+ "slimely": "kunst",
+ "worum": "Wann klatscht man, was sagt man in der Pause? Hier steht es.",
+ "saetze": [
+  {
+   "satz": "Bei der Sinfonie klatscht man erst ganz am Ende.",
+   "dahinter": "Zwischen den Sätzen bleibt es still. Warte, bis die Dirigentin die Arme senkt und sich umdreht."
+  },
+  {
+   "satz": "In der Oper darf man nach einer Arie klatschen.",
+   "dahinter": "Bei Mozart und Verdi üblich. Bei Wagner wartet man bis zum Aktschluss."
+  },
+  {
+   "satz": "Verdi oder Wagner ist eine Typfrage.",
+   "dahinter": "Verdi: Melodie und Gefühl. Wagner: lange Bögen, Leitmotive, vier Stunden und mehr."
+  },
+  {
+   "satz": "Man kann die Handlung ruhig vorher lesen.",
+   "dahinter": "Machen alle. Es geht nicht um die Überraschung, sondern darum, wie es klingt."
+  },
+  {
+   "satz": "Die Inszenierung war mutig.",
+   "dahinter": "Der rettende Satz, wenn du nichts verstanden hast. Dann nachfragen, wie die anderen sie fanden."
+  }
+ ],
+ "woerter": [
+  {
+   "wort": "Arie",
+   "laut": "A-ri-e",
+   "sprache": "de-DE",
+   "heisst": "Solostück, in dem die Handlung stillsteht und das Gefühl singt"
+  },
+  {
+   "wort": "Libretto",
+   "laut": "li-BRET-to",
+   "sprache": "it-IT",
+   "heisst": "Textbuch der Oper"
+  },
+  {
+   "wort": "Ouvertüre",
+   "laut": "u-wer-TÜ-re",
+   "sprache": "de-DE",
+   "heisst": "Vorspiel des Orchesters"
+  },
+  {
+   "wort": "Sopran",
+   "laut": "so-PRAHN",
+   "sprache": "de-DE",
+   "heisst": "Höchste Frauenstimme"
+  },
+  {
+   "wort": "Leitmotiv",
+   "laut": "LEIT-mo-tief",
+   "sprache": "de-DE",
+   "heisst": "Kurze Melodie, die für eine Figur oder Idee steht"
+  },
+  {
+   "wort": "Così fan tutte",
+   "laut": "ko-SI fan TUT-te",
+   "sprache": "it-IT",
+   "heisst": "Oper von Mozart, „So machen es alle“"
+  },
+  {
+   "wort": "Premiere",
+   "laut": "prem-JÄ-re",
+   "sprache": "de-DE",
+   "heisst": "Erste Aufführung"
+  }
+ ],
+ "fragen": [
+  {
+   "frage": "Was zieht man an?",
+   "antwort": "Heute geht viel. Mit dunkler Hose, Hemd und Sakko liegst du nie falsch."
+  },
+  {
+   "frage": "Welche Oper für den Anfang?",
+   "antwort": "Carmen, Die Zauberflöte oder La Bohème. Alle haben Melodien, die du schon kennst."
+  },
+  {
+   "frage": "Warum sterben da alle?",
+   "antwort": "Die ernste Oper liebt das große Gefühl. In der komischen Oper wird geheiratet."
+  },
+  {
+   "frage": "Bravo oder brava?",
+   "antwort": "Bravo für einen Mann, brava für eine Frau, bravi für mehrere. Bravo versteht aber jeder."
+  }
+ ],
+ "patzer": [
+  {
+   "frage": "Zwischen den Sätzen klatschen",
+   "antwort": "Einfach warten, bis viele klatschen."
+  },
+  {
+   "frage": "Zu spät kommen",
+   "antwort": "Man lässt dich oft erst zur Pause hinein."
+  }
+ ],
+ "mehr": [
+  "Oper",
+  "Die Zauberflöte",
+  "Giuseppe Verdi",
+  "Richard Wagner"
+ ]
+}

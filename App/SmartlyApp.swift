@@ -16,7 +16,6 @@ struct SmartlyApp: App {
         WindowGroup {
             if let inhalte = modell.inhalte {
                 Hauptansicht().environment(modell).environment(Hoerer.gemeinsam).environment(Bildpakete.gemeinsam).environment(\.inhalte, inhalte).environment(\.archiv, modell.archiv)
-                    .preferredColorScheme(.light)
                     .task { await modell.archivLaden(); await Bildpakete.gemeinsam.lade() }
                     .task { await Posterlager.gemeinsam.vorladen(inhalte.kataloge.filter(\.hatPoster).flatMap(\.eintraege).compactMap { inhalte.poster(zu: $0.wiki) }) }
             } else {
@@ -93,6 +92,7 @@ enum Ziel: Hashable {
     case artikel(Int), rubrik(Int), marken, rangliste(String), vergleich(Int, Int?), zeitmaschine(Int), mythen, debatten
     case top(String), modelle, schach
     case route(String), routen(String?), deutschland
+    case verlauf, ich, mitreden, schnellkurs(String), gespraech
 }
 
 extension View {
@@ -124,6 +124,11 @@ extension View {
             case .modelle: ModellListe()
             case .schach: SchachAnsicht()
             case .deutschland: DeutschlandAnsicht()
+            case .verlauf: VerlaufAnsicht()
+            case .ich: IchAnsicht()
+            case .mitreden: MitredenListe()
+            case let .schnellkurs(id): SchnellkursAnsicht(id: id)
+            case .gespraech: GespraechAnsicht()
             }
         }
     }
@@ -132,6 +137,8 @@ extension View {
 /// Für Bildschirmfotos im Simulator: `-tab 2` oder `-zeige thema:a-klasse` beim Start mitgeben.
 enum Startwunsch {
     static var nurText: Bool { UserDefaults.standard.bool(forKey: "nurtext") }
+    /// Wie weit unten eine Seite aufgeht, 0 bis 1
+    static var anker: UnitPoint { UnitPoint(x: 0.5, y: UserDefaults.standard.double(forKey: "anker")) }
     static var tab: Int { UserDefaults.standard.integer(forKey: "tab") }
     static var pfad: [Ziel] {
         let t = (UserDefaults.standard.string(forKey: "zeige") ?? "").split(separator: ":").map(String.init)
@@ -152,6 +159,10 @@ enum Startwunsch {
         case "deutschland": [.deutschland]
         case "modelle": [.modelle]
         case "schach": [.schach]
+        case "verlauf": [.verlauf]
+        case "ich": [.ich]
+        case "mitreden": [.mitreden]
+        case "schnellkurs" where t.count == 2: [.schnellkurs(t[1])]
         case "top" where t.count == 2: [.top(t[1])]
         case "route" where t.count == 2: [.route(t[1])]
         case "rangliste" where t.count == 2: [.rangliste(t[1])]
@@ -159,6 +170,8 @@ enum Startwunsch {
         default: []
         }
     }
+
+    static var slimelypfad: [Ziel] { UserDefaults.standard.string(forKey: "slimely") == "reden" ? [.gespraech] : [] }
 
     /// Seiten aus dem Verzeichnis gehen erst auf, wenn es geladen ist: `-artikel "HK MP5"` oder `-vergleich "Porsche 911|VW Golf"`
     static func spaeter(_ a: Archiv) -> [Ziel] {
@@ -178,23 +191,27 @@ struct Hauptansicht: View {
     @State private var tab = Startwunsch.tab
     @Environment(AppModell.self) private var modell
     @Environment(\.scenePhase) private var phase
+    @AppStorage("aussehen") private var aussehen = Aussehen.hell
+    @AppStorage("introFertig") private var introFertig = false
     @Environment(\.inhalte) private var inhalte
 
     var body: some View {
         TabView(selection: $tab) {
             Tab("Heute", systemImage: "sun.max", value: 0) { HeuteAnsicht() }
             Tab("Entdecken", systemImage: "square.grid.2x2", value: 1) { EntdeckenAnsicht() }
+            Tab("Slimely", systemImage: "bubble.left.and.bubble.right", value: 4) { SlimelyAnsicht() }
             Tab("Karte", systemImage: "globe.europe.africa", value: 2) { KartenAnsicht() }
             Tab("Spielen", systemImage: "puzzlepiece", value: 3) { UebenAnsicht() }
-            Tab("Ich", systemImage: "person", value: 4) { IchAnsicht() }
         }
         .overlay(alignment: .bottom) { HoerLeiste().padding(.bottom, 62) }
         .buttonStyle(RuhigerKnopf())
         .tint(Farbe.text)
         .font(.saira(.body))
         .foregroundStyle(Farbe.text)
+        .fullScreenCover(isPresented: .init(get: { !introFertig }, set: { introFertig = !$0 })) { Intro().preferredColorScheme(aussehen.schema) }
+        .preferredColorScheme(aussehen.schema)
         .onChange(of: phase) { _, neu in
-            if neu == .active { Task { await Mitteilungen.planen(inhalte) } }
+            if neu == .active { Task { await Mitteilungen.planen(inhalte, interessen: modell.stand.interessen) } }
         }
     }
 }

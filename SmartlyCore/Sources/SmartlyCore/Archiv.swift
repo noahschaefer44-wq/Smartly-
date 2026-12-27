@@ -260,11 +260,42 @@ final class Pakete: @unchecked Sendable {
     }
 }
 
+/// Wert, der erst beim ersten Gebrauch entsteht
+final class Spaeter<W: Sendable>: @unchecked Sendable {
+    private let schloss = NSLock(), baue: @Sendable () -> W
+    private var fertig: W?
+    init(_ b: @escaping @Sendable () -> W) { baue = b }
+    var werte: W { schloss.withLock { if let fertig { return fertig }; let w = baue(); fertig = w; return w } }
+}
+
+public struct Schaetzfrage: Hashable, Sendable {
+    public let nr: Int
+    public let titel: String, liste: String, einheit: String
+    public let wert: Double, von: Double, bis: Double
+
+    public init(nr: Int, titel: String, liste: String, einheit: String, wert: Double, von: Double, bis: Double) {
+        (self.nr, self.titel, self.liste, self.einheit, self.wert, self.von, self.bis) = (nr, titel, liste, einheit, wert, von, bis)
+    }
+    public func text(_ w: Double) -> String { Zahlen.schreibe(w) + (einheit.isEmpty ? "" : " " + einheit) }
+    /// Der Regler springt in glatten Schritten, etwa einem Zweihundertstel der Spanne.
+    public func gerundet(_ w: Double) -> Double {
+        let roh = max((bis - von) / 200, .leastNormalMagnitude), z = pow(10, floor(log10(roh)))
+        let s = [1, 2, 5, 10].map { $0 * z }.first { $0 >= roh * 0.999 } ?? roh
+        return (w / s).rounded() * s
+    }
+    /// 0 bis 10 Punkte. Zehn Prozent daneben gibt noch volle Punkte.
+    public func punkte(_ tipp: Double) -> Int {
+        let daneben = abs(tipp - wert) / max(abs(wert), .leastNonzeroMagnitude)
+        return daneben <= 0.1 ? 10 : max(0, Int((10 * (1 - (daneben - 0.1) / 0.5)).rounded()))
+    }
+}
+
 public final class Archiv: Sendable {
     public typealias Entpacker = @Sendable (Data) -> Data?
 
     public let koepfe: [Seitenkopf]
     private let nachTitel: [String: Int]
+    private let rufnamen: Spaeter<[String: Int]>
     public let rubriken: [Rubrik]
     public let ranglisten: [Rangliste]
     public let stand: String
@@ -300,6 +331,8 @@ public final class Archiv: Sendable {
         texte = try Data(contentsOf: ordner.appendingPathComponent("texte.bin"), options: .mappedIfSafe)
         bilder = Pakete(anzahl: bei.pakete, orte: [ordner] + (nachgeladen.map { [$0] } ?? []))
         koepfe = try Self.register(Data(contentsOf: ordner.appendingPathComponent("register.tsv")))
+        let alle = koepfe
+        rufnamen = Spaeter { Self.rufnamen(alle) }
         nachTitel = Dictionary(koepfe.map { ($0.titel, $0.nr) }) { a, _ in a }
 
         var r = [[Int]](repeating: [], count: rubriken.count), j: [Int: [Int]] = [:], l: [String: [Int]] = [:]
@@ -391,6 +424,77 @@ public final class Archiv: Sendable {
             return (k, Schritt(inhalt: .auswahl(frage: (k.istPerson ? "Wer ist gemeint? " : "Was ist gemeint? ") + k.unten, antworten: antworten, richtig: 0, erklaerung: "\(k.titel): \(k.unten)")))
         }
         return nil
+    }
+
+    /// Bild zeigen, Titel raten. Bei Autos aus den bekannten Modellen verschiedener Marken, sonst wäre es nicht lösbar.
+    public func bilderfrage<Z: RandomNumberGenerator>(zufall: inout Z) -> (seite: Seitenkopf, schritt: Schritt)? {
+        let gut = rubriken.filter { !$0.marke && Self.bildrubriken.contains($0.titel) && $0.anzahl >= 8 }
+        let marken = rubriken.filter(\.marke)
+        for _ in 0..<40 {
+            var topf: [Seitenkopf]
+            if !marken.isEmpty, gut.isEmpty || Int.random(in: 0..<6, using: &zufall) == 0 {
+                topf = marken.compactMap { r in jeRubrik[r.id].prefix(3).map { koepfe[$0] }.filter { $0.bild != nil && $0.rang > 350 && $0.jahr != nil }.randomElement(using: &zufall) }
+            } else if let r = gut.randomElement(using: &zufall) { topf = jeRubrik[r.id].prefix(40).map { koepfe[$0] }.filter { $0.bild != nil } } else { return nil }
+            guard topf.count >= 4 else { continue }
+            topf.shuffle(using: &zufall)
+            let l = Array(topf.prefix(4))
+            return (l[0], Schritt(inhalt: .auswahl(frage: l[0].istPerson ? "Wer ist das?" : "Was ist das?", antworten: l.map(\.titel), richtig: 0, erklaerung: "\(l[0].titel). \(l[0].unten)")))
+        }
+        return nil
+    }
+    /// Rubriken, bei denen das Bild wirklich die Sache zeigt
+    static let bildrubriken: Set<String> = ["Rennwagen", "Gemälde", "Bauwerke", "Panzer", "Kampfflugzeuge", "Hubschrauber", "Pistolen und Revolver", "Gewehre", "Raubtiere und große Tiere", "Hunde und Katzen", "Tiere", "Hochhäuser und Riesenbauten", "US-Präsidenten", "Kanzler und Bundespräsidenten", "Schauspieler und Regisseure", "Unternehmer und Investoren", "Metropolen", "Kriegsschiffe und U-Boote", "Gerichte der Welt", "Käse"]
+
+    /// Schätzfrage aus den Ranglisten: Zahl, Einheit und Spanne für den Regler
+    public func schaetzfrage<Z: RandomNumberGenerator>(zufall: inout Z) -> Schaetzfrage? {
+        guard let l = ranglisten.filter({ l in
+            let w = l.plaetze.map(\.wert)
+            // Bei zu großer Spanne liegt alles am linken Rand des Reglers.
+            return w.count >= 8 && (w.min() ?? 0) > 0 && (w.max() ?? 0) / (w.min() ?? 1) < 20
+        }).randomElement(using: &zufall), let p = l.plaetze.prefix(30).randomElement(using: &zufall) else { return nil }
+        let w = l.plaetze.map(\.wert)
+        return Schaetzfrage(nr: p.nr, titel: koepfe[p.nr].titel, liste: l.titel, einheit: l.einheit, wert: p.wert, von: (w.min() ?? 0) * 0.6, bis: (w.max() ?? 1) * 1.15)
+    }
+
+    /// Welche Seite meint jemand, der einfach losredet? Die längste passende Wortfolge gewinnt, dann die bekannteste Seite.
+    public func thema(in text: String) -> Seitenkopf? {
+        let w = text.split { !$0.isLetter && !$0.isNumber && $0 != "-" }.map(String.init)
+        for n in stride(from: min(5, w.count), through: 1, by: -1) {
+            var beste: Seitenkopf?
+            for i in 0...(w.count - n) {
+                let teil = Array(w[i..<(i + n)])
+                // Ein einzelnes Wort zählt nur als Hauptwort, sonst wäre „Warum“ schon ein Thema.
+                guard n > 1 ? teil.contains { $0.first?.isUppercase == true } : teil[0].first?.isUppercase == true && !Seitenwissen.stopp.contains(teil[0].lowercased()) && !Self.gruss.contains(teil[0].lowercased()) else { continue }
+                let nr = nachTitel[teil.joined(separator: " ")] ?? rufnamen.werte[Self.stamm(teil)]
+                if let k = nr.map({ koepfe[$0] }), k.rang > (beste?.rang ?? (n > 1 ? 0 : 120)) { beste = k }
+            }
+            if let beste { return beste }
+        }
+        return nil
+    }
+    static let gruss: Set<String> = ["hallo", "hi", "hey", "danke", "bitte", "slimely", "tag", "morgen", "abend", "okay", "ja", "nein", "thema", "seite", "ding", "sache", "mensch", "leute", "erzähl", "erkläre", "erklär", "sag"]
+
+    /// „schwarze Löcher“ und „Schwarzes Loch“ sollen dasselbe ergeben, ebenso „Autos“ und „Auto“.
+    static func stamm(_ w: [String]) -> String {
+        w.map { x in
+            var t = falte(x)
+            for e in ["en", "er", "es", "em", "e", "n", "s"] where t.count - e.count >= 3 && t.hasSuffix(e) { t.removeLast(e.count); break }
+            return t
+        }.joined(separator: " ")
+    }
+
+    /// Zusätzliche Namen: Grundform, Titel ohne Klammer und bei bekannten Leuten der Nachname
+    static func rufnamen(_ k: [Seitenkopf]) -> [String: Int] {
+        var aus: [String: Int] = [:]
+        func setze(_ n: String, _ x: Seitenkopf) { if n.count > 2, x.rang > (aus[n].map { k[$0].rang } ?? -1) { aus[n] = x.nr } }
+        for x in k {
+            let w = x.titel.prefix { $0 != "(" }.split(separator: " ").map(String.init)
+            setze(stamm(w), x)
+            if x.istPerson, w.count > 1, x.rang > 800, let l = w.last { setze(stamm([l]), x) }
+        }
+        let titel = Dictionary(k.map { ($0.titel, $0.nr) }) { a, _ in a }
+        for (n, t) in ["Auto": "Automobil", "Pkw": "Automobil", "Napoleon": "Napoleon Bonaparte", "KI": "Künstliche Intelligenz", "Handy": "Smartphone"] { if let i = titel[t] { aus[stamm([n])] = i } }
+        return aus
     }
 
     /// Die Beschreibung muss etwas sagen und darf den Titel nicht verraten.

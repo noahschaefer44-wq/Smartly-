@@ -1,0 +1,110 @@
+{
+ "id": "whisky",
+ "titel": "Whisky",
+ "gruppe": "Genuss",
+ "slimely": "koerper",
+ "worum": "Mit fünf Begriffen kommst du durch jede Whiskyrunde.",
+ "saetze": [
+  {
+   "satz": "Single Malt heißt: eine Brennerei, nur gemälzte Gerste.",
+   "dahinter": "Es heißt nicht, dass er aus einem einzigen Fass kommt. Das wäre ein Single Cask."
+  },
+  {
+   "satz": "Das Alter ist das des jüngsten Fasses.",
+   "dahinter": "Steht 12 auf der Flasche, ist nichts darin jünger als zwölf Jahre. Älteres darf dabei sein."
+  },
+  {
+   "satz": "Der Rauch kommt vom Torf.",
+   "dahinter": "Beim Trocknen des Malzes wird Torf verbrannt. Berühmt dafür ist die Insel Islay."
+  },
+  {
+   "satz": "Ein paar Tropfen Wasser öffnen ihn.",
+   "dahinter": "Bei hohem Alkoholgehalt treten Aromen dann deutlicher hervor. Das ist kein Sakrileg, viele Brennmeister machen es so."
+  },
+  {
+   "satz": "Das Fass macht einen großen Teil des Geschmacks.",
+   "dahinter": "Bourbonfässer geben Vanille, Sherryfässer Trockenfrüchte und Würze."
+  }
+ ],
+ "woerter": [
+  {
+   "wort": "Islay",
+   "laut": "EI-la",
+   "sprache": "en-GB",
+   "heisst": "Schottische Insel, bekannt für rauchigen Whisky"
+  },
+  {
+   "wort": "Laphroaig",
+   "laut": "la-FREUG",
+   "sprache": "en-GB",
+   "heisst": "Sehr rauchige Brennerei auf Islay"
+  },
+  {
+   "wort": "Blend",
+   "laut": "blend",
+   "sprache": "en-GB",
+   "heisst": "Verschnitt aus Malt- und Grainwhisky"
+  },
+  {
+   "wort": "Angels' Share",
+   "laut": "EIN-dschels schähr",
+   "sprache": "en-GB",
+   "heisst": "Was im Fass jedes Jahr verdunstet"
+  },
+  {
+   "wort": "Cask Strength",
+   "laut": "kahsk strength",
+   "sprache": "en-GB",
+   "heisst": "Fassstärke, nicht mit Wasser verdünnt"
+  },
+  {
+   "wort": "Dram",
+   "laut": "dräm",
+   "sprache": "en-GB",
+   "heisst": "Ein Schluck, ein Glas Whisky"
+  },
+  {
+   "wort": "Bourbon",
+   "laut": "BÖR-ben",
+   "sprache": "en-US",
+   "heisst": "US-Whiskey mit mindestens 51 Prozent Mais"
+  }
+ ],
+ "fragen": [
+  {
+   "frage": "Whisky oder Whiskey?",
+   "antwort": "Schotten schreiben ohne e, Iren und die meisten Amerikaner mit."
+  },
+  {
+   "frage": "Magst du es rauchig?",
+   "antwort": "Gute Antwort: „Ja, aber der Rauch darf nicht alles zudecken.“ Oder: „Lieber Speyside, das ist fruchtiger.“"
+  },
+  {
+   "frage": "Eis oder kein Eis?",
+   "antwort": "Kälte dämpft Aromen. Bei Bourbon üblich, bei teurem Single Malt eher nicht."
+  },
+  {
+   "frage": "Ist älter immer besser?",
+   "antwort": "Nein. Zu lange im Fass wird er holzig. Alter macht ihn vor allem seltener und teurer."
+  }
+ ],
+ "patzer": [
+  {
+   "frage": "Teuren Single Malt mit Cola mischen",
+   "antwort": "Dafür gibt es Blends."
+  },
+  {
+   "frage": "„Das ist aus einem einzigen Fass“",
+   "antwort": "Nur wenn Single Cask draufsteht."
+  },
+  {
+   "frage": "Ihn herunterkippen",
+   "antwort": "Man riecht mehr, als man schmeckt. Kleine Schlucke."
+  }
+ ],
+ "mehr": [
+  "Single-Malt-Whisky",
+  "Whisky",
+  "Laphroaig (Whiskybrennerei)"
+ ]
+}

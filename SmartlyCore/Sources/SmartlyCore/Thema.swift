@@ -309,6 +309,9 @@ public struct Inhalte: Sendable {
     public let mythen: [Mythos]
     /// Wie die Stimme Namen und Fremdwörter sprechen soll
     public let aussprache: [String: String]
+    public let schnellkurse: [Schnellkurs]
+    /// „12-27“ zu Ereignissen und Geburtstagen aus dem Verzeichnis
+    public let jahrestage: [String: [Jahrestag]]
     /// Wikipedia-Titel zu Posteradresse. Die Bilder sind geschützt, deshalb steckt nur die Adresse in der App.
     public let poster: [String: String]
     public let themen: [Thema]
@@ -349,13 +352,18 @@ public struct Inhalte: Sendable {
             top: try datei([String: Topseite].self, "top.json"),
             mythen: try datei([Mythos].self, "mythen.json"),
             aussprache: try datei([String: String].self, "aussprache.json"),
-            poster: try datei([String: String].self, "poster.json"))
+            poster: try datei([String: String].self, "poster.json"),
+            schnellkurse: try alle(Schnellkurs.self, "schnellkurse"),
+            jahrestage: try datei([String: [Jahrestag]].self, "jahrestage.json"))
     }
 
     private init(bereiche: [Bereich], spruenge: [Sprung], vertiefungen: [Vertiefung], seiten: [Seite], debatten: [Debatte], lieder: [Lied],
                  partien: [Partie], europa: Europakarte, motorTeile: [String: String], modelle: [String: Automodell],
                  kataloge: [Katalog], begriffe: [String: [Punkt]], profi: [String: String],
-                 welt: Weltkarte, deutschland: Deutschlandkarte, routen: [Route], top: [String: Topseite], mythen: [Mythos], aussprache: [String: String], poster: [String: String]) {
+                 welt: Weltkarte, deutschland: Deutschlandkarte, routen: [Route], top: [String: Topseite], mythen: [Mythos], aussprache: [String: String], poster: [String: String],
+                 schnellkurse: [Schnellkurs], jahrestage: [String: [Jahrestag]]) {
+        self.schnellkurse = schnellkurse
+        self.jahrestage = jahrestage
         self.poster = poster
         self.bereiche = bereiche
         self.spruenge = spruenge
@@ -387,7 +395,7 @@ public struct Inhalte: Sendable {
     /// Platzhalter, bis die App die echten Inhalte geladen hat.
     public static let leer = Inhalte(bereiche: [], spruenge: [], vertiefungen: [], seiten: [], debatten: [], lieder: [], partien: [],
                                      europa: .init(breite: 1, hoehe: 1, stand: "", laender: []), motorTeile: [:], modelle: [:], kataloge: [], begriffe: [:], profi: [:],
-                                     welt: .leer, deutschland: .leer, routen: [], top: [:], mythen: [], aussprache: [:], poster: [:])
+                                     welt: .leer, deutschland: .leer, routen: [], top: [:], mythen: [], aussprache: [:], poster: [:], schnellkurse: [], jahrestage: [:])
 
     public func thema(_ id: String) -> Thema? { nachId[id] }
     /// Kennung des 3D-Modells zu einer Seite im Verzeichnis
@@ -405,6 +413,16 @@ public struct Inhalte: Sendable {
     }
 
     /// Jeden Tag ein anderes Thema, am selben Tag immer dasselbe.
+    /// Aus den gewählten Bereichen, solange dort genug Themen liegen
+    public func themaDesTages(_ datum: Date, interessen: [String], kalender: Calendar = .current) -> Thema {
+        let t = bereiche.filter { interessen.contains($0.id) }.flatMap(\.kurse).flatMap(\.themen)
+        guard t.count >= 14 else { return themaDesTages(datum, kalender: kalender) }
+        let tag = kalender.dateComponents([.day], from: Date(timeIntervalSinceReferenceDate: 0), to: kalender.startOfDay(for: datum)).day ?? 0
+        var weite = 37 % t.count
+        while weite < 1 || Self.ggt(weite, t.count) != 1 { weite += 1 }
+        return t[((tag % t.count + t.count) % t.count) * weite % t.count]
+    }
+
     public func themaDesTages(_ datum: Date, kalender: Calendar = .current) -> Thema {
         let tag = kalender.dateComponents([.day], from: Date(timeIntervalSinceReferenceDate: 0), to: kalender.startOfDay(for: datum)).day ?? 0
         // Schrittweite ohne gemeinsamen Teiler mit der Anzahl: erst nach allen Themen kommt eines wieder.

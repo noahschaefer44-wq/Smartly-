@@ -1,0 +1,260 @@
+# kaviar|Kaviar und Austern|Genuss|koerper|Zwei Klassiker, bei denen viele nur nicken. Du nicht mehr.|Kaviar
+S Echter Kaviar kommt nur vom Stör. :: Forellen- und Keta-Eier sind Rogen. Lecker, aber kein Kaviar im engen Sinn.
+S Malossol heißt mild gesalzen. :: Das ist ein Gütezeichen, keine Sorte. Wenig Salz verträgt nur gute Ware.
+S Heute ist fast alles aus Zucht, und das ist gut so. :: Wilde Störe sind durch Überfischung stark bedroht, der Handel ist streng geregelt.
+S Kein Silberlöffel. :: Silber kann metallisch schmecken. Man nimmt Perlmutt oder Horn.
+S Austern schmecken nach dem Meer, aus dem sie kommen. :: Die Franzosen haben dafür ein Wort wie beim Wein: Merroir.
+W Beluga|be-LU-ga|de-DE|Größter Stör, größtes Korn, teuerster Kaviar
+W Ossetra|os-SJOT-ra|ru-RU|Mittelgroßes Korn, nussig
+W Sevruga|sew-RU-ga|ru-RU|Kleines Korn, kräftig
+W Fines de Claire|fien dö KLÄR|fr-FR|Austern, die in flachen Klärbecken verfeinert wurden
+W Blini|BLI-ni|ru-RU|Kleine Hefepfannkuchen
+W Belon|bö-LONG|fr-FR|Flache europäische Auster aus der Bretagne
+F Wie isst man Kaviar? :: Pur, kühl, kleine Menge. Manche geben ihn auf den Handrücken und schmecken ihn von dort.
+F Kauen oder schlucken bei Austern? :: Zwei-, dreimal kauen. Sonst schmeckst du nur Salzwasser.
+F Zitrone drauf? :: Erlaubt. Kenner essen die erste pur.
+F Was trinkt man dazu? :: Trockenen Champagner, Chablis oder eiskalten Wodka zum Kaviar.
+P Eine Auster essen, die offen steht und sich nicht schließt :: Finger weg. Lebende Austern schließen sich, wenn man sie antippt.
+P Kaviar auf warmes Essen kippen :: Hitze zerstört Korn und Geschmack. Erst ganz am Schluss.
+# massanzug|Anzug und Schuhe|Stil|menschen|Sitz schlägt Marke. Wer das sagt, hat meistens recht.|Anzug,Smoking,Schuh
+S Die Schulter muss sitzen, alles andere kann ein Schneider ändern. :: Die Naht endet dort, wo deine Schulter endet. An der Schulter zu ändern ist teuer und geht oft schief.
+S Der unterste Knopf bleibt offen. :: Beim Einreiher und bei der Weste. Meist wird das auf König Edward VII. zurückgeführt.
+S Rahmengenähte Schuhe kann man neu besohlen. :: Ein Lederstreifen verbindet Schaft und Sohle. Gut gepflegt halten sie Jahrzehnte.
+S Ein Zentimeter Manschette darf herausschauen. :: Sie endet am Handgelenk, der Ärmel des Sakkos etwas davor.
+S Maß ist nicht gleich Maßkonfektion. :: Bei Maßkonfektion ändert man ein fertiges Schnittmuster. Beim Maßanzug entsteht der Schnitt nur für dich, mit mehreren Anproben.
+W Bespoke|bi-SPOHK|en-GB|Echter Maßanzug mit eigenem Schnitt
+W Oxford|OX-ford|en-GB|Schuh mit geschlossener Schnürung, der formellste
+W Derby|DAR-bi|en-GB|Schuh mit offener Schnürung, etwas lässiger
+W Revers|rö-WÄR|fr-FR|Der umgeschlagene Kragenaufschlag
+W Savile Row|SÄ-wil roh|en-GB|Londoner Straße der Maßschneider
+W Black Tie|bläk TEI|en-GB|Smoking mit schwarzer Fliege
+W Einstecktuch|EIN-steck-tuch|de-DE|Greift eine Farbe der Krawatte auf, ist aber nie aus demselben Stoff
+F Welche Farbe zuerst? :: Dunkelblau. Danach Mittelgrau. Schwarz ist eher für Trauer und Abend.
+F Braune Schuhe zum blauen Anzug? :: Ja, sehr gut sogar. Der Gürtel passt sich dem Schuh an.
+F Was heißt Super 120? :: Wie fein die Wolle ist. Höher heißt feiner, aber auch empfindlicher.
+F Smoking oder Frack? :: Smoking ist der normale festliche Abendanzug. Frack trägt man nur, wenn „White Tie“ auf der Einladung steht.
+P Das Markenschild am Ärmel dranlassen :: Vor dem ersten Tragen abtrennen. Auch die Heftfäden an den Schlitzen.
+P Sitzend alle Knöpfe zulassen :: Beim Hinsetzen öffnen, beim Aufstehen schließen.
+P Kurzarmhemd unter dem Sakko :: Dann fehlt die Manschette.
+# parfum|Parfüm|Stil|kunst|Duft hat Aufbau, Familien und eigene Wörter.|Parfüm,Kölnisch Wasser
+S Man riecht erst die Kopfnote, bleiben tut die Basis. :: Zitrus verfliegt in Minuten, Holz und Harz halten Stunden. Deshalb nie nach dem ersten Sprühen kaufen.
+S Eau de Parfum ist stärker konzentriert als Eau de Toilette. :: Mehr Duftöl, meist länger haltbar. Besser ist es deshalb nicht automatisch.
+S Ich mag Nischendüfte, weil sie nicht jedem gefallen wollen. :: So nennt man Häuser, die abseits der großen Modemarken arbeiten.
+S Auf der Haut riecht jeder Duft anders. :: Wärme und Hautfett verändern ihn. Der Papierstreifen ist nur die Vorauswahl.
+S Chanel No. 5 war 1921 ein Schock. :: Es roch nicht nach einer Blume, sondern bewusst künstlich, wegen der Aldehyde.
+W Sillage|si-JAHSCH|fr-FR|Duftspur, die jemand hinterlässt
+W Oud|uhd|en-GB|Dunkles, kostbares Harzholz aus Asien
+W Vetiver|weti-WEHR|fr-FR|Erdige, grasige Wurzel
+W Bergamotte|berga-MOT-te|de-DE|Zitrusfrucht, auch in Earl Grey
+W Chypre|schiepr|fr-FR|Duftfamilie aus Zitrus, Eichenmoos und Labdanum
+W Flakon|fla-KONG|fr-FR|Das Fläschchen
+W Eau de Toilette|oh dö toa-LETT|fr-FR|Leichtere Konzentration
+F Was trägst du? :: Nenn die Richtung, nicht nur den Namen: „Etwas Holziges mit Vetiver.“
+F Wie viel sprüht man? :: Zwei bis drei Stöße. Man soll dich erst riechen, wenn man dir nah ist.
+F Wo aufsprühen? :: Hals und Brust. Dort ist es warm.
+F Nach wie viel Zeit entscheidet man? :: Nach einer halben Stunde. Dann riechst du die Herznote.
+P Handgelenke aneinander reiben :: Das bringt nichts und lässt die Kopfnote schneller verfliegen.
+P Den Flakon im Bad ins Licht stellen :: Wärme und Licht lassen Duft kippen. Dunkel und kühl ist besser.
+# diamanten|Diamanten und Schmuck|Stil|geld|Vier Buchstaben, und du redest wie ein Juwelier.|Diamant,Brillant,Cullinan (Diamant),Gold
+S Entscheidend sind die vier C: Carat, Colour, Clarity, Cut. :: Gewicht, Farbe, Reinheit, Schliff. Am meisten macht der Schliff aus, er bringt das Funkeln.
+S Ein Brillant ist ein Schliff, kein Stein. :: Brillant nennt man den runden Schliff mit mindestens 57 Facetten. Diamant ist das Material.
+S Karat beim Stein ist Gewicht, beim Gold Reinheit. :: Ein Karat sind 0,2 Gramm. 24 Karat Gold ist fast rein, 18 Karat enthält 75 Prozent.
+S Im Labor gezüchtete sind echte Diamanten. :: Gleicher Kohlenstoff, gleicher Aufbau. Sie sind viel günstiger und lassen sich nur mit Geräten unterscheiden.
+S „Ein Diamant ist unvergänglich“ war Werbung. :: Den Slogan ließ De Beers Ende der 1940er erfinden. Er hat den Verlobungsring mit Diamant weltweit verbreitet.
+W Facette|fa-SET-te|de-DE|Geschliffene kleine Fläche
+W Solitär|so-li-TÄR|de-DE|Ring mit einem einzelnen Stein
+W Pavé|pa-WEH|fr-FR|Viele kleine Steine dicht an dicht
+W GIA|dschi-ei-EI|en-US|Institut, dessen Zertifikate als Maßstab gelten
+W Cartier|kar-TJEH|fr-FR|Pariser Juwelier, seit 1847
+W Lupenrein|LU-pen-rein|de-DE|Bei zehnfacher Vergrößerung ohne Einschlüsse
+W Bulgari|BUL-ga-ri|it-IT|Römischer Juwelier
+F Woran erkennt man einen guten? :: Am Funkeln, also am Schliff. Und am Zertifikat.
+F Sind Diamanten eine Geldanlage? :: Für die meisten nicht. Beim Wiederverkauf bekommst du oft viel weniger.
+F Was sind Blutdiamanten? :: Steine, mit denen Bürgerkriege bezahlt wurden. Seit 2003 soll der Kimberley-Prozess das verhindern, Kritiker halten ihn für löchrig.
+F Weißgold oder Platin? :: Platin ist schwerer und bleibt von Natur aus weiß. Weißgold ist meist mit Rhodium überzogen.
+P Diamant und Brillant gleichsetzen :: Material und Schliff.
+P Glauben, Diamanten gingen nicht kaputt :: Sie sind sehr hart, aber spröde. Ein Hammerschlag spaltet sie.
+# leder|Hermès und feines Leder|Stil|kunst|Warum eine Tasche mehr kosten kann als ein Auto.|Hermès (Unternehmen),Louis Vuitton (Unternehmen)
+S Eine Birkin kauft man nicht einfach, man bekommt sie angeboten. :: Hermès hält sie knapp. Meist kauft man vorher anderes und baut eine Beziehung zur Boutique auf.
+S Der Name kommt von Jane Birkin. :: Die Sängerin saß in den 1980ern im Flugzeug neben dem Hermès-Chef und klagte über ihre Tasche. Er skizzierte ihr eine.
+S Hermès begann mit Pferdegeschirr. :: 1837 in Paris. Der Gründer stammte aus Krefeld. Der Sattelstich an den Taschen kommt daher.
+S Das Logo ist bei wirklich teuren Sachen oft klein. :: Das nennt man Quiet Luxury. Bekannt dafür sind Loro Piana und Brunello Cucinelli.
+S Vollnarbiges Leder bekommt Patina, korrigiertes nicht. :: Die natürliche Oberfläche bleibt erhalten und altert schön.
+W Hermès|er-MESS|fr-FR|Pariser Luxushaus, das H ist stumm, das s nicht
+W Louis Vuitton|lui wüi-TONG|fr-FR|Pariser Koffermacher, seit 1854
+W Patina|PA-ti-na|de-DE|Schöne Alterung der Oberfläche
+W Saffiano|saf-FJA-no|it-IT|Geprägtes, kratzfestes Leder
+W Loro Piana|LO-ro PJA-na|it-IT|Italienisches Haus für Kaschmir und feine Wolle
+W Kelly|KEL-li|en-US|Hermès-Tasche, benannt nach Grace Kelly
+F Lohnt sich so eine Tasche? :: Einzelne Modelle halten ihren Wert. Gekauft wird aber meist Handwerk und Status.
+F Wie erkennt man Fälschungen? :: An den Nähten. Der Sattelstich ist leicht schräg und nie maschinell gleichmäßig.
+F Was ist Quiet Luxury? :: Teuer, aber ohne Logo. Nur Kenner sehen es.
+P „Her-mes“ wie der Paketdienst sagen :: „Er-mess“.
+P Leder nass auf die Heizung legen :: Es wird hart und reißt. Langsam trocknen lassen, dann pflegen.
+# kunstmarkt|Kunst und Auktionen|Kultur|kunst|Du musst Kunst nicht verstehen. Du musst gute Fragen stellen.|Auktion,Gemälde,Abstrakte Kunst
+S Mich interessiert die Provenienz. :: Also wem das Bild gehörte. Eine lückenlose Geschichte macht es wertvoller und schützt vor Raubkunst.
+S Der Hammerpreis ist nicht der Endpreis. :: Dazu kommt das Aufgeld des Auktionshauses, oft ein Viertel oder mehr.
+S Ich schaue erst lange hin und lese dann das Schild. :: So sehen Kuratoren auch. Was fällt zuerst auf? Wohin führt der Blick?
+S Primärmarkt ist die Galerie, Sekundärmarkt die Auktion. :: In der Galerie wird ein Werk zum ersten Mal verkauft. Danach bestimmt die Nachfrage.
+S „Das kann mein Kind auch“ stimmt selten. :: Es geht darum, wer es wann zuerst gemacht hat und warum.
+W Provenienz|pro-we-ni-ENZ|de-DE|Herkunft und Besitzgeschichte
+W Vernissage|wer-ni-SAHSCH|fr-FR|Eröffnung einer Ausstellung
+W Œuvre|öwr|fr-FR|Gesamtwerk eines Künstlers
+W Christie's|KRIS-tis|en-GB|Londoner Auktionshaus, seit 1766
+W Sotheby's|SA-the-bis|en-GB|Auktionshaus, 1744 in London gegründet
+W Art Basel|art BA-sel|de-DE|Wichtigste Messe für moderne Kunst
+W Ready-made|REDDI-mehd|en-GB|Alltagsding, das zur Kunst erklärt wird, etwa Duchamps Urinal
+F Und, wie findest du es? :: „Mich irritiert die Stelle da.“ Ein Detail nennen ist besser als ein Urteil.
+F Warum kostet das so viel? :: Name, Seltenheit, Zustand, Provenienz und zwei Bieter, die es beide wollen.
+F Was ist das teuerste Bild? :: Das „Salvator Mundi“, Leonardo da Vinci zugeschrieben, brachte 2017 rund 450 Millionen Dollar. Ob es wirklich von ihm ist, ist umstritten.
+F Lohnt sich Kunst als Anlage? :: Selten. Kaufen sollte man, was man gern ansieht.
+P Bilder mit Blitz fotografieren :: Fast überall verboten.
+P Modern und zeitgenössisch verwechseln :: Moderne ist grob 1860 bis 1960. Zeitgenössisch ist heute.
+# oper|Oper und Konzert|Kultur|kunst|Wann klatscht man, was sagt man in der Pause? Hier steht es.|Oper,Die Zauberflöte,Giuseppe Verdi,Richard Wagner
+S Bei der Sinfonie klatscht man erst ganz am Ende. :: Zwischen den Sätzen bleibt es still. Warte, bis die Dirigentin die Arme senkt und sich umdreht.
+S In der Oper darf man nach einer Arie klatschen. :: Bei Mozart und Verdi üblich. Bei Wagner wartet man bis zum Aktschluss.
+S Verdi oder Wagner ist eine Typfrage. :: Verdi: Melodie und Gefühl. Wagner: lange Bögen, Leitmotive, vier Stunden und mehr.
+S Man kann die Handlung ruhig vorher lesen. :: Machen alle. Es geht nicht um die Überraschung, sondern darum, wie es klingt.
+S Die Inszenierung war mutig. :: Der rettende Satz, wenn du nichts verstanden hast. Dann nachfragen, wie die anderen sie fanden.
+W Arie|A-ri-e|de-DE|Solostück, in dem die Handlung stillsteht und das Gefühl singt
+W Libretto|li-BRET-to|it-IT|Textbuch der Oper
+W Ouvertüre|u-wer-TÜ-re|de-DE|Vorspiel des Orchesters
+W Sopran|so-PRAHN|de-DE|Höchste Frauenstimme
+W Leitmotiv|LEIT-mo-tief|de-DE|Kurze Melodie, die für eine Figur oder Idee steht
+W Così fan tutte|ko-SI fan TUT-te|it-IT|Oper von Mozart, „So machen es alle“
+W Premiere|prem-JÄ-re|de-DE|Erste Aufführung
+F Was zieht man an? :: Heute geht viel. Mit dunkler Hose, Hemd und Sakko liegst du nie falsch.
+F Welche Oper für den Anfang? :: Carmen, Die Zauberflöte oder La Bohème. Alle haben Melodien, die du schon kennst.
+F Warum sterben da alle? :: Die ernste Oper liebt das große Gefühl. In der komischen Oper wird geheiratet.
+F Bravo oder brava? :: Bravo für einen Mann, brava für eine Frau, bravi für mehrere. Bravo versteht aber jeder.
+P Zwischen den Sätzen klatschen :: Einfach warten, bis viele klatschen.
+P Zu spät kommen :: Man lässt dich oft erst zur Pause hinein.
+# golf|Golf und Polo|Auto und Reise|s03|Sport der Geschäftsleute, mit viel Etikette.|Golf (Sport),Polo
+S Par ist, was ein guter Spieler braucht. :: Eins darunter ist ein Birdie, zwei ein Eagle. Eins darüber ist ein Bogey.
+S Ein niedriges Handicap ist ein gutes. :: Es sagt, wie viele Schläge du ungefähr über Par liegst. Es gleicht Stärken aus.
+S Der Platz spielt mit. :: Wind, Bunker, Wasser. Deshalb redet man über Plätze wie über Weine.
+S St Andrews ist die Wiege. :: In Schottland spielte man dort schon im 15. Jahrhundert. 18 Loch wurden durch den Old Course zum Standard.
+S Beim Polo wechselt man ständig das Pferd. :: Ein Spielabschnitt dauert gut sieben Minuten. Danach braucht das Tier Pause.
+W Handicap|HÄN-di-käp|en-GB|Maß für die Spielstärke
+W Birdie|BÖR-di|en-GB|Ein Schlag unter Par
+W Green|grien|en-GB|Kurz gemähte Fläche um das Loch
+W Caddie|KÄD-di|en-GB|Trägt die Schläger und berät
+W Chukka|TSCHAK-ka|en-GB|Spielabschnitt beim Polo
+W Tee|tie|en-GB|Kleiner Stift für den Ball, auch der Abschlag
+W Fore|for|en-GB|Warnruf, wenn ein Ball auf Menschen zufliegt
+F Spielst du? :: „Noch nicht, aber ich würde es gern probieren.“ Fast jeder Golfer bietet dir dann eine Schnupperstunde an.
+F Was ist ein Hole-in-one? :: Mit einem Schlag ins Loch. Wer es schafft, gibt traditionell im Klubhaus eine Runde aus.
+F Warum redet da keiner? :: Beim Schlag ist Stille Pflicht. Danach wird viel geredet, deshalb mögen es Geschäftsleute.
+P In der Puttlinie herumlaufen :: Nie über die Linie zwischen Ball und Loch treten.
+P Jeans auf dem Platz :: In vielen Klubs nicht erlaubt.
+# formel1|Formel 1|Auto und Reise|technik|Reifen, Strategie, Teams. Mehr als Kreise fahren.|Formel 1,Michael Schumacher,Scuderia Ferrari
+S Rennen werden oft an der Box entschieden. :: Wer zur richtigen Zeit neue Reifen holt, gewinnt mehr als auf der Strecke. Ein Stopp dauert unter drei Sekunden.
+S Undercut heißt: früher stoppen und mit frischen Reifen vorbeiziehen. :: Der andere fährt noch auf alten Reifen und verliert Zeit.
+S Der erste Gegner ist der Teamkollege. :: Er hat dasselbe Auto. Nur an ihm misst man, wie gut ein Fahrer wirklich ist.
+S Abtrieb ist wichtiger als Höchstgeschwindigkeit. :: Die Luft presst das Auto auf die Straße. Theoretisch könnte es bei hohem Tempo kopfüber an der Decke fahren.
+S Monaco gewinnt man am Samstag. :: Überholen ist dort fast unmöglich. Deshalb zählt der Startplatz aus dem Qualifying.
+W Pole-Position|pohl po-SI-schen|en-GB|Erster Startplatz
+W Undercut|AN-der-kat|en-GB|Überholen durch früheren Boxenstopp
+W Safety Car|SEHF-ti kar|en-GB|Führt das Feld nach Unfällen langsam an
+W Qualifying|KWO-li-fei-ing|en-GB|Zeitfahren um die Startplätze
+W Tifosi|ti-FO-si|it-IT|Ferrari-Fans
+W Scuderia|sku-de-RI-a|it-IT|„Rennstall“, meist ist Ferrari gemeint
+W Grand Prix|grang PRIE|fr-FR|„Großer Preis“, ein Rennen der Serie
+F Für wen bist du? :: Nenn ein Team statt eines Fahrers. Ferrari geht immer, da darf man leiden.
+F Wer hat die meisten Titel? :: Michael Schumacher und Lewis Hamilton, je sieben.
+F Warum ist das spannend? :: Weil Taktik, Technik und Fahrer gleichzeitig zählen. Achte auf die Reifenfarben: Rot ist weich, Gelb mittel, Weiß hart.
+F Wer ist gerade Weltmeister? :: Kimi Antonelli, seit 2026, mit Mercedes. Im Jahr davor war es Lando Norris. Stand Dezember 2026.
+P „Die fahren doch nur im Kreis“ :: In einer Formel-1-Runde sagt man das nur einmal.
+P Den Namen nur englisch aussprechen :: „Grand Prix“ ist französisch: „grang prie“.
+# yachten|Yachten und Privatjets|Auto und Reise|technik|Die Welt, in der Preise ohne Zahl genannt werden.|Yacht,Bombardier Challenger 600,Geschäftsreiseflugzeug
+S Ab 24 Metern spricht man oft von einer Superyacht. :: Genauer: Fest geregelt ist das Wort nicht. Ab 24 Metern gelten aber strengere Vorschriften für Schiff und Besatzung.
+S Der Unterhalt kostet grob ein Zehntel des Kaufpreises im Jahr. :: Eine Faustregel. Crew, Liegeplatz, Treibstoff, Versicherung.
+S Deutschland baut die größten. :: Lürssen in Bremen gehört zur Weltspitze. Viele der längsten Yachten kommen von dort.
+S Die meisten chartern. :: Man mietet Schiff und Crew wochenweise. Dazu kommt die APA, eine Vorauszahlung für Treibstoff, Essen und Hafen.
+S Beim Privatjet kauft man Zeit. :: Kleine Flughäfen, kein Warten, Abflug, wenn man da ist. Fürs Klima ist es pro Kopf die schlechteste Art zu fliegen.
+W Backbord|BACK-bord|de-DE|Links in Fahrtrichtung, rotes Licht
+W Steuerbord|STEU-er-bord|de-DE|Rechts in Fahrtrichtung, grünes Licht
+W Tender|TEN-der|en-GB|Beiboot
+W Charter|TSCHAR-ter|en-GB|Mieten statt kaufen
+W Gulfstream|GALF-striem|en-US|Bekannter Hersteller großer Privatjets
+W Empty Leg|EMP-ti leg|en-GB|Leerflug zurück, deutlich günstiger zu buchen
+W Riva|RI-wa|it-IT|Italienische Motorboote, berühmt für Mahagoni
+F Segel oder Motor? :: „Segeln für den Weg, Motor fürs Ankommen.“
+F Warum zieht man an Bord die Schuhe aus? :: Teakdecks sind empfindlich. Absätze und dunkle Sohlen hinterlassen Spuren.
+F Monaco oder Sardinien? :: Monaco zum Gesehenwerden, die Costa Smeralda zum Baden.
+P Mit Straßenschuhen an Bord gehen :: Am Steg steht meist ein Korb dafür.
+P Backbord und Steuerbord verwechseln :: Merkhilfe: Backbord und links, Steuerbord und rechts. Im Wort „Steuerbord“ steckt ein r mehr.
+# espresso|Espresso und Kaffee|Genuss|koerper|Günstigster Einstieg ins Kennertum.|Espresso,Kaffee,Illy (Espresso)
+S Arabica ist fein, Robusta kräftig. :: Arabica hat mehr Säure und Aroma, Robusta mehr Koffein und gibt mehr Crema. Gute Mischungen haben oft beides.
+S Der Mahlgrad entscheidet. :: Zu fein: bitter. Zu grob: sauer und dünn. Ziel sind etwa 25 bis 30 Sekunden Durchlauf.
+S Frisch geröstet ist wichtiger als teuer. :: Achte auf das Röstdatum. Zwei bis sechs Wochen danach schmeckt er am besten.
+S Helle Röstung schmeckt fruchtig, dunkle nach Schokolade. :: Filterkaffee röstet man oft hell, italienischen Espresso dunkel.
+S In Italien heißt er einfach caffè. :: Du trinkst ihn im Stehen an der Bar, in zwei Schlucken.
+W Crema|KREH-ma|it-IT|Goldbrauner Schaum auf dem Espresso
+W Ristretto|ris-TRET-to|it-IT|Halbe Wassermenge, noch konzentrierter
+W Barista|ba-RIS-ta|it-IT|Wer Kaffee beruflich zubereitet
+W Macchiato|mak-KJA-to|it-IT|„Gefleckt“, Espresso mit etwas Milchschaum
+W Cortado|kor-TA-do|es-ES|Espresso mit gleich viel warmer Milch
+W Third Wave|thörd WEHW|en-GB|Bewegung, die Kaffee wie Wein behandelt
+W Tamper|TÄM-per|en-GB|Stempel zum Andrücken des Kaffeemehls
+F Zucker rein? :: In Italien völlig normal. Bei heller Röstung eher nicht.
+F Hat Espresso mehr Koffein? :: Pro Milliliter ja, pro Tasse meist weniger als ein großer Filterkaffee.
+F Siebträger oder Vollautomat? :: Siebträger für das Ritual, Vollautomat für den Montagmorgen.
+P „Expresso“ sagen :: Espresso. Ohne x.
+P Zwei Espressi als „Espressos“ belächeln :: Beides steht im Duden. Wer verbessert, macht sich eher unbeliebt.
+# sternekueche|Sterneküche|Genuss|koerper|Viele Gänge, viel Besteck, keine Panik.|Michelin,Kochkunst,Paul Bocuse
+S Ein Stern gilt dem Restaurant, nicht dem Koch. :: Einer heißt: ein Halt lohnt sich. Zwei: ein Umweg. Drei: eine eigene Reise.
+S Der Führer kommt von der Reifenfirma. :: Michelin druckte ab 1900 Hefte für Autofahrer, damit sie mehr fahren und mehr Reifen brauchen.
+S Besteck nimmt man von außen nach innen. :: Jeder Gang nimmt sich das nächste Paar.
+S Ich nehme das Menü mit Weinbegleitung. :: Dann musst du nichts auswählen. Alkoholfreie Begleitung gibt es fast überall, oft ist sie spannender.
+S Umami ist die fünfte Geschmacksrichtung. :: Herzhaft, rund. Steckt in Parmesan, Tomaten, Pilzen und Sojasoße.
+W Amuse-Bouche|a-müs BUHSCH|fr-FR|Kleiner Gruß aus der Küche
+W Sommelier|so-mel-JEH|fr-FR|Weinkellner
+W Sous-vide|suh WIED|fr-FR|Im Vakuumbeutel langsam gegart
+W Mise en Place|mies ang PLASS|fr-FR|Alles vorbereitet und an seinem Platz
+W Degustationsmenü|de-gus-ta-TSJONS-me-nü|de-DE|Viele kleine Gänge
+W Hors d'œuvre|or-DÖWR|fr-FR|Vorspeise
+W Wagyu|WA-gju|ja-JP|Japanisches Rind mit stark marmoriertem Fleisch
+F Darf ich nachfragen, was das ist? :: Ja. Das Personal erklärt gern. Fragen wirkt sicherer als Nicken.
+F Wohin mit der Serviette? :: Auf den Schoß. Stehst du kurz auf, legst du sie auf den Stuhl.
+F Wie viel Trinkgeld? :: In Deutschland fünf bis zehn Prozent, wenn es gut war.
+F Und wenn mir etwas nicht schmeckt? :: Ruhig sagen, freundlich und früh. Unverträglichkeiten schon beim Reservieren.
+P Brot mit dem Messer schneiden :: Kleine Stücke brechen, einzeln bestreichen.
+P „Mahlzeit“ oder laut anstoßen :: Glas kurz heben, Blick, trinken. Klirren muss es nicht.
+# geldanlage|Aktien und Geldanlage|Geld|geld|Begriffe, mit denen du jedes Börsengespräch verstehst. Kein Anlagerat.|Aktie,Börse,Exchange-traded fund,Inflation
+S Ich setze auf Streuung statt auf einzelne Aktien. :: Ein ETF auf einen Weltindex enthält über tausend Firmen. Geht eine pleite, merkst du es kaum.
+S Zeit im Markt schlägt den richtigen Zeitpunkt. :: Den besten Moment trifft kaum jemand zuverlässig. Verluste gibt es trotzdem, auch über Jahre.
+S Mich interessiert die Rendite nach Kosten und Inflation. :: Zwei Prozent Gebühren im Jahr fressen über Jahrzehnte einen großen Teil.
+S Dividenden sind kein geschenktes Geld. :: Am Tag der Ausschüttung fällt der Kurs meist um etwa diesen Betrag.
+S Liquidität ist auch eine Position. :: Heißt: Man hält bewusst Bargeld, um handeln zu können.
+W ETF|e-te-EFF|de-DE|Börsengehandelter Fonds, bildet meist einen Index nach
+W Bullenmarkt|BUL-len-markt|de-DE|Kurse steigen über längere Zeit
+W Bärenmarkt|BÄ-ren-markt|de-DE|Kurse fallen deutlich, oft ab minus 20 Prozent
+W Hebel|HE-bel|de-DE|Geliehenes Geld, vergrößert Gewinn und Verlust
+W Volatilität|wo-la-ti-li-TÄT|de-DE|Wie stark der Kurs schwankt
+W Diversifikation|di-wer-si-fi-ka-TSJON|de-DE|Streuung auf viele Anlagen
+W Portfolio|port-FO-lio|de-DE|Alle Anlagen zusammen
+F Was hältst du von Krypto? :: „Spannende Technik, starke Schwankung. Nur mit Geld, dessen Verlust man verkraftet.“
+F Hast du einen Tipp? :: „Tipps gebe ich nicht, aber ich erzähle dir, wie ich denke.“ Das wirkt immer besser.
+F Aktien oder Immobilien? :: Immobilien kann man mit Kredit kaufen, sie machen aber Arbeit und binden viel Geld an einem Ort. Aktien sind beweglich, schwanken dafür sichtbar.
+F Was ist ein Blue Chip? :: Großes, etabliertes Unternehmen. Das Wort kommt vom Poker, dort war der blaue Chip der wertvollste.
+P „Der kann nur noch steigen“ :: Kann er immer auch nicht.
+P Mit Gewinnen prahlen :: Wer nur von Gewinnen erzählt, verschweigt die Verluste.
+# architektur|Villen, Möbel und Design|Stil|kunst|Du erkennst Bauhaus und den berühmtesten Sessel der Welt.|Bauhaus,Ludwig Mies van der Rohe,Le Corbusier,Villa
+S Form folgt der Funktion. :: Der Satz stammt vom Amerikaner Louis Sullivan. Das Bauhaus hat ihn weltberühmt gemacht.
+S Weniger ist mehr, hat Mies gesagt. :: Ludwig Mies van der Rohe, letzter Direktor des Bauhauses. Von ihm ist auch der Barcelona-Sessel.
+S Altbau heißt hohe Decken, Stuck und Dielen. :: Gemeint sind meist Häuser vor 1918, oft aus der Gründerzeit.
+S Beim Haus zählt die Lage, erst dann die Größe. :: Das Haus kann man umbauen, die Nachbarschaft nicht.
+S Ein Original erkennt man an Hersteller und Lizenz. :: Den Lounge Chair von Eames baut in Europa Vitra. Nachbauten sind oft an Maßen und Material zu erkennen.
+W Eames|iems|en-US|Charles und Ray, Designerpaar aus den USA
+W Le Corbusier|lö kor-bü-SJEH|fr-FR|Architekt der Moderne, Künstlername
+W Mies van der Rohe|MIES fan der RO-e|de-DE|Architekt, Glas und Stahl
+W Chaiselongue|schäs-LONG|fr-FR|Lange Liege, wörtlich „langer Stuhl“
+W Enfilade|ang-fi-LAHD|fr-FR|Flucht von Zimmern mit Türen in einer Linie
+W Penthouse|PENT-haus|en-US|Freistehende Wohnung auf dem Dach
+W Brutalismus|bru-ta-LIS-mus|de-DE|Stil mit rohem Beton, von béton brut
+F Was ist Bauhaus eigentlich? :: Eine Schule, 1919 in Weimar gegründet, 1933 unter Druck der Nazis geschlossen. Als Stilname für jedes weiße Würfelhaus ist es ungenau.
+F Was macht eine Villa aus? :: Frei stehend, repräsentativ, mit Garten. Geschützt ist das Wort nicht.
+F Altbau oder Neubau? :: Altbau hat Charme, Neubau die bessere Dämmung. Aus der Hausverwaltung kannst du da mehr erzählen als die meisten.
+P Jeden weißen Kasten „Bauhaus“ nennen :: „Im Stil der klassischen Moderne“ passt fast immer.
+P Brutalismus mit brutal erklären :: Kommt von „brut“, roh.

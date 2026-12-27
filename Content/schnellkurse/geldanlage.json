@@ -1,0 +1,106 @@
+{
+ "id": "geldanlage",
+ "titel": "Aktien und Geldanlage",
+ "gruppe": "Geld",
+ "slimely": "geld",
+ "worum": "Begriffe, mit denen du jedes Börsengespräch verstehst. Kein Anlagerat.",
+ "saetze": [
+  {
+   "satz": "Ich setze auf Streuung statt auf einzelne Aktien.",
+   "dahinter": "Ein ETF auf einen Weltindex enthält über tausend Firmen. Geht eine pleite, merkst du es kaum."
+  },
+  {
+   "satz": "Zeit im Markt schlägt den richtigen Zeitpunkt.",
+   "dahinter": "Den besten Moment trifft kaum jemand zuverlässig. Verluste gibt es trotzdem, auch über Jahre."
+  },
+  {
+   "satz": "Mich interessiert die Rendite nach Kosten und Inflation.",
+   "dahinter": "Zwei Prozent Gebühren im Jahr fressen über Jahrzehnte einen großen Teil."
+  },
+  {
+   "satz": "Dividenden sind kein geschenktes Geld.",
+   "dahinter": "Am Tag der Ausschüttung fällt der Kurs meist um etwa diesen Betrag."
+  },
+  {
+   "satz": "Liquidität ist auch eine Position.",
+   "dahinter": "Heißt: Man hält bewusst Bargeld, um handeln zu können."
+  }
+ ],
+ "woerter": [
+  {
+   "wort": "ETF",
+   "laut": "e-te-EFF",
+   "sprache": "de-DE",
+   "heisst": "Börsengehandelter Fonds, bildet meist einen Index nach"
+  },
+  {
+   "wort": "Bullenmarkt",
+   "laut": "BUL-len-markt",
+   "sprache": "de-DE",
+   "heisst": "Kurse steigen über längere Zeit"
+  },
+  {
+   "wort": "Bärenmarkt",
+   "laut": "BÄ-ren-markt",
+   "sprache": "de-DE",
+   "heisst": "Kurse fallen deutlich, oft ab minus 20 Prozent"
+  },
+  {
+   "wort": "Hebel",
+   "laut": "HE-bel",
+   "sprache": "de-DE",
+   "heisst": "Geliehenes Geld, vergrößert Gewinn und Verlust"
+  },
+  {
+   "wort": "Volatilität",
+   "laut": "wo-la-ti-li-TÄT",
+   "sprache": "de-DE",
+   "heisst": "Wie stark der Kurs schwankt"
+  },
+  {
+   "wort": "Diversifikation",
+   "laut": "di-wer-si-fi-ka-TSJON",
+   "sprache": "de-DE",
+   "heisst": "Streuung auf viele Anlagen"
+  },
+  {
+   "wort": "Portfolio",
+   "laut": "port-FO-lio",
+   "sprache": "de-DE",
+   "heisst": "Alle Anlagen zusammen"
+  }
+ ],
+ "fragen": [
+  {
+   "frage": "Was hältst du von Krypto?",
+   "antwort": "„Spannende Technik, starke Schwankung. Nur mit Geld, dessen Verlust man verkraftet.“"
+  },
+  {
+   "frage": "Hast du einen Tipp?",
+   "antwort": "„Tipps gebe ich nicht, aber ich erzähle dir, wie ich denke.“ Das wirkt immer besser."
+  },
+  {
+   "frage": "Aktien oder Immobilien?",
+   "antwort": "Immobilien kann man mit Kredit kaufen, sie machen aber Arbeit und binden viel Geld an einem Ort. Aktien sind beweglich, schwanken dafür sichtbar."
+  },
+  {
+   "frage": "Was ist ein Blue Chip?",
+   "antwort": "Großes, etabliertes Unternehmen. Das Wort kommt vom Poker, dort war der blaue Chip der wertvollste."
+  }
+ ],
+ "patzer": [
+  {
+   "frage": "„Der kann nur noch steigen“",
+   "antwort": "Kann er immer auch nicht."
+  },
+  {
+   "frage": "Mit Gewinnen prahlen",
+   "antwort": "Wer nur von Gewinnen erzählt, verschweigt die Verluste."
+  }
+ ],
+ "mehr": [
+  "Aktie",
+  "Börse",
+  "Inflation"
+ ]
+}

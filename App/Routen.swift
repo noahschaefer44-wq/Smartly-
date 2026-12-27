@@ -16,7 +16,7 @@ struct RoutenListe: View {
             }
             .padding(.horizontal, 24)
         }
-        .background(.white)
+        .background(Farbe.grund)
         .navigationTitle("Routen").navigationBarTitleDisplayMode(.inline)
     }
 }
@@ -55,7 +55,7 @@ struct RoutenAnsicht: View {
                 Button(stelle + 1 < r.orte.count ? "Weiter" : "Von vorn") { withAnimation { stelle = stelle + 1 < r.orte.count ? stelle + 1 : 0 } }
                     .buttonStyle(HauptKnopf()).padding(.horizontal, 24).padding(.bottom, 12)
             }
-            .background(.white)
+            .background(Farbe.grund)
             .navigationTitle(r.titel).navigationBarTitleDisplayMode(.inline)
             .onChange(of: stelle) { alt, neu in
                 guard neu > alt, !ruhig else { weg = 1; return }
@@ -141,7 +141,7 @@ private struct RoutenKarte: View, Animatable {
             ctx.fill(Path(roundedRect: kasten.insetBy(dx: -7, dy: -3), cornerRadius: 8), with: .color(.white.opacity(0.92)))
             ctx.draw(t, in: kasten)
         }
-        .background(Color(red: 0.965, green: 0.975, blue: 0.99))
+        .background(Color(hell: 0xF6F9FC, dunkel: 0x14171C))
         .accessibilityElement().accessibilityLabel("Karte mit der Route").accessibilityValue(route.orte[stelle].name)
     }
 }
@@ -196,7 +196,7 @@ struct DeutschlandAnsicht: View {
             }
             Text("© EuroGeographics für die Verwaltungsgrenzen").font(.saira(.caption2)).foregroundStyle(Farbe.leise)
         }
-        .padding(.vertical, 12).background(.white)
+        .padding(.vertical, 12).background(Farbe.grund)
         .navigationTitle("Deutschland").navigationBarTitleDisplayMode(.inline)
         .onChange(of: bezirke) { wahl = nil }
     }

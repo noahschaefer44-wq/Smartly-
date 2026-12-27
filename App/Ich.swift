@@ -8,19 +8,20 @@ struct IchAnsicht: View {
     @Environment(AppModell.self) private var modell
     @AppStorage(Mitteilungen.an) private var mitteilungen = false
     @AppStorage(Mitteilungen.stunde) private var stunde = 19
+    @AppStorage("aussehen") private var aussehen = Aussehen.hell
+    @AppStorage("introFertig") private var introFertig = true
     @State private var abgelehnt = false
 
     var body: some View {
         let stand = modell.stand
-        NavigationStack {
             ScrollView {
                 VStack(alignment: .leading, spacing: 36) {
                     HStack(spacing: 20) {
-                        Slimely(name: "s00").scaleEffect(stand.slimelyGroesse / 1.6).frame(width: 120, height: 120)
+                        SlimeStill(mood: .calm, look: stand.schleim).scaleEffect(stand.slimelyGroesse / 1.6).frame(width: 120, height: 120)
                         VStack(alignment: .leading, spacing: 4) {
                             Text("\(stand.geschafft(inhalte.themen)) von \(inhalte.themen.count) Themen").font(.saira(.title3, fett: true))
                             Text("\(stand.spruenge) Denksprünge, \(stand.debattiert.count) Debatten").foregroundStyle(Farbe.leise)
-                            Text("Serie: \(stand.serie() == 1 ? "1 Tag" : "\(stand.serie()) Tage")").foregroundStyle(Farbe.leise)
+                            Text("Level \(stand.level), Serie: \(stand.serie() == 1 ? "1 Tag" : "\(stand.serie()) Tage")").foregroundStyle(Farbe.leise)
                         }
                     }
                     if !stand.gemerkt.isEmpty {
@@ -31,6 +32,13 @@ struct IchAnsicht: View {
                     }
                     if !stand.faeden.isEmpty { faeden }
                     Block(titel: "Abzeichen") { AbzeichenListe(alle: Abzeichen.alle(stand, inhalte)) }
+                    Block(titel: "Aussehen") {
+                        Picker("Aussehen", selection: $aussehen) { ForEach(Aussehen.allCases, id: \.self) { Text($0.name).tag($0) } }.pickerStyle(.segmented)
+                    }
+                    Block(titel: "Was dich interessiert") {
+                        Text("Daraus kommt dein Thema des Tages.").foregroundStyle(Farbe.leise)
+                        InteressenWahl()
+                    }
                     Block(titel: "Tiefe der Texte") { StufenWahl() }
                     Block(titel: "Verzeichnis") {
                         if let archiv { Text("\(Zahlen.schreibe(Double(archiv.koepfe.count))) Seiten auf dem iPhone, Wikipedia-Stand \(archiv.stand). Bilder werden mit Internet schärfer nachgeladen.") }
@@ -48,6 +56,7 @@ struct IchAnsicht: View {
                             if let url = URL(string: UIApplication.openSettingsURLString) { Link("Einstellungen öffnen", destination: url).frame(minHeight: 44) }
                         }
                     }
+                    Button("Einführung noch mal ansehen") { introFertig = false }.font(.saira(.body, fett: true)).padding(.horizontal, 18).frame(minHeight: 48).background(Farbe.flaeche, in: .capsule)
                     Block(titel: "3D-Modelle von") {
                         ForEach(inhalte.modelle.values.sorted { $0.titel < $1.titel }, id: \.self) { m in
                             if let url = URL(string: m.quelle) {
@@ -61,12 +70,10 @@ struct IchAnsicht: View {
                 }
                 .padding(24)
             }
-            .background(.white)
+            .background(Farbe.grund)
             .navigationTitle("Ich")
-            .mitZielen()
             .onChange(of: mitteilungen) { _, an in Task { await schalten(an) } }
-            .onChange(of: stunde) { Task { await Mitteilungen.planen(inhalte) } }
-        }
+            .onChange(of: stunde) { Task { await Mitteilungen.planen(inhalte, interessen: modell.stand.interessen) } }
     }
 
     private var gemerkteSeiten: [Seitenkopf] {
@@ -81,7 +88,7 @@ struct IchAnsicht: View {
             return
         }
         if an { abgelehnt = false }
-        await Mitteilungen.planen(inhalte)
+        await Mitteilungen.planen(inhalte, interessen: modell.stand.interessen)
     }
 
     private var faeden: some View {
@@ -126,7 +133,7 @@ enum Mitteilungen {
         (try? await UNUserNotificationCenter.current().requestAuthorization(options: [.alert, .sound])) ?? false
     }
 
-    @MainActor static func planen(_ inhalte: Inhalte) async {
+    @MainActor static func planen(_ inhalte: Inhalte, interessen: [String]) async {
         let zentrale = UNUserNotificationCenter.current()
         zentrale.removeAllPendingNotificationRequests()
         guard UserDefaults.standard.bool(forKey: an) else { return }
@@ -135,7 +142,7 @@ enum Mitteilungen {
             guard let d = Calendar.current.date(byAdding: .day, value: tag, to: .now),
                   let zeit = Calendar.current.date(bySettingHour: uhr, minute: 0, second: 0, of: d), zeit > .now else { continue }
             let n = UNMutableNotificationContent()
-            let thema = inhalte.themaDesTages(d)
+            let thema = inhalte.themaDesTages(d, interessen: interessen)
             n.title = thema.titel
             n.body = thema.unbekannt ?? thema.kurz
             n.sound = .default

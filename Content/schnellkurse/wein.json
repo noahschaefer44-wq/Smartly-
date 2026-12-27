@@ -1,0 +1,124 @@
+{
+ "id": "wein",
+ "titel": "Wein",
+ "gruppe": "Genuss",
+ "slimely": "koerper",
+ "worum": "Du musst keine Trauben kennen. Du musst wissen, worauf man achtet.",
+ "saetze": [
+  {
+   "satz": "Ich achte erst auf die Säure, dann auf die Frucht.",
+   "dahinter": "Säure macht Wein frisch und haltbar. Du spürst sie seitlich an der Zunge, dir läuft das Wasser im Mund zusammen."
+  },
+  {
+   "satz": "Der braucht noch Luft.",
+   "dahinter": "Junge, kräftige Rotweine wirken nach dem Öffnen oft verschlossen. Im großen Glas oder in der Karaffe öffnen sie sich."
+  },
+  {
+   "satz": "Bei Riesling ist Deutschland Weltspitze.",
+   "dahinter": "Mosel, Rheingau, Nahe und Pfalz gehören zu den besten Lagen der Welt dafür. Riesling gibt es von knochentrocken bis edelsüß."
+  },
+  {
+   "satz": "Bordeaux ist meistens ein Verschnitt, Burgunder fast immer eine Rebsorte.",
+   "dahinter": "In Bordeaux mischt man vor allem Cabernet Sauvignon und Merlot. Roter Burgunder ist Pinot Noir, weißer Chardonnay."
+  },
+  {
+   "satz": "Rot nicht zu warm.",
+   "dahinter": "„Zimmertemperatur“ stammt aus der Zeit vor der Zentralheizung. 16 bis 18 Grad reichen kräftigem Rotwein, leichter darf kühler sein."
+  },
+  {
+   "satz": "Mich interessiert, was der Boden macht.",
+   "dahinter": "Damit bist du beim Terroir. Schiefer, Kalk, Hang und Klima prägen einen Wein. Wie stark man das schmeckt, ist umstritten, und genau darüber reden Weinleute gern."
+  }
+ ],
+ "woerter": [
+  {
+   "wort": "Terroir",
+   "laut": "terr-WAHR",
+   "sprache": "fr-FR",
+   "heisst": "Boden, Klima, Lage und Handwerk, die einen Wein prägen"
+  },
+  {
+   "wort": "Tannin",
+   "laut": "ta-NIEN",
+   "sprache": "de-DE",
+   "heisst": "Gerbstoff aus Schale und Kern, macht den Mund trocken"
+  },
+  {
+   "wort": "Cuvée",
+   "laut": "kü-WEH",
+   "sprache": "fr-FR",
+   "heisst": "Verschnitt aus mehreren Rebsorten, Lagen oder Fässern"
+  },
+  {
+   "wort": "Abgang",
+   "laut": "AB-gang",
+   "sprache": "de-DE",
+   "heisst": "Wie lange der Geschmack nach dem Schlucken bleibt"
+  },
+  {
+   "wort": "Dekantieren",
+   "laut": "de-kan-TIE-ren",
+   "sprache": "de-DE",
+   "heisst": "Umfüllen, um Wein vom Bodensatz zu trennen"
+  },
+  {
+   "wort": "Pinot Noir",
+   "laut": "pi-no NOAR",
+   "sprache": "fr-FR",
+   "heisst": "Spätburgunder, helle und feine rote Rebsorte"
+  },
+  {
+   "wort": "Barrique",
+   "laut": "ba-RIK",
+   "sprache": "fr-FR",
+   "heisst": "Kleines Eichenfass, gibt Vanille und Röstnoten"
+  },
+  {
+   "wort": "Grand Cru",
+   "laut": "grang KRÜ",
+   "sprache": "fr-FR",
+   "heisst": "Spitzenlage, je nach Region anders geregelt"
+  }
+ ],
+ "fragen": [
+  {
+   "frage": "Wie schmeckt er dir?",
+   "antwort": "„Schöne Säure, eher dunkle Frucht, und er bleibt lange.“ Drei Beobachtungen: Säure, Frucht, Länge. Mehr braucht es nicht."
+  },
+  {
+   "frage": "Der Kellner schenkt dir einen Schluck ein. Was tust du?",
+   "antwort": "Kurz schwenken, riechen, nicken. Es geht nur darum, ob der Wein einen Fehler hat, etwa Kork. Ob er dir schmeckt, ist nicht gefragt."
+  },
+  {
+   "frage": "Woran erkennst du Korkgeschmack?",
+   "antwort": "Er riecht nach feuchtem Karton oder modrigem Keller. Dann darfst du ihn zurückgeben."
+  },
+  {
+   "frage": "Weißwein zu Fisch, Rotwein zu Fleisch?",
+   "antwort": "Grobe Regel. Wichtiger ist die Soße: Leicht zu leicht, kräftig zu kräftig."
+  },
+  {
+   "frage": "Ist alter Wein immer besser?",
+   "antwort": "Nein. Die meisten Weine sind für die ersten Jahre gemacht. Nur wenige gewinnen durchs Lagern."
+  }
+ ],
+ "patzer": [
+  {
+   "frage": "Das Glas am Kelch halten",
+   "antwort": "Am Stiel. Die Hand wärmt den Wein, und am Kelch bleiben Fingerabdrücke."
+  },
+  {
+   "frage": "„Trocken heißt sauer“",
+   "antwort": "Trocken heißt wenig Restzucker. Mit Säure hat das nichts zu tun."
+  },
+  {
+   "frage": "Lange Tropfen am Glas als Zeichen für Qualität deuten",
+   "antwort": "Die „Kirchenfenster“ kommen vor allem vom Alkohol. Über die Qualität sagen sie nichts."
+  }
+ ],
+ "mehr": [
+  "Wein",
+  "Riesling",
+  "Weinbau"
+ ]
+}

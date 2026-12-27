@@ -35,9 +35,9 @@ jobs:
           xcrun simctl boot "$id"; xcrun simctl bootstatus "$id" -b
           xcrun simctl install "$id" build/Build/Products/Debug-iphonesimulator/Smartly.app
           mkdir fotos
-          foto() { name=$1; shift; if [ -n "$NUR" ] && ! echo "$name" | grep -qE "^($NUR|00)"; then return 0; fi; echo "$name $(date +%T)"; timeout 40 xcrun simctl terminate "$id" app.smartly.lernen || true; timeout 120 xcrun simctl launch "$id" app.smartly.lernen "$@" || true; sleep ${WARTEN:-8}; timeout 60 xcrun simctl io "$id" screenshot "fotos/$name.png" || { ps -Ao pcpu,comm | sort -rn | head -5 > "fotos/$name-last.txt"; sample Smartly 2 -file "fotos/$name-probe.txt" || true; }; }
+          foto() { name=$1; shift; case "$*" in *introFertig*) intro="";; *) intro="-introFertig YES";; esac; if [ -n "$NUR" ] && ! echo "$name" | grep -qE "^($NUR|00)"; then return 0; fi; echo "$name $(date +%T)"; timeout 40 xcrun simctl terminate "$id" app.smartly.lernen || true; timeout 120 xcrun simctl launch "$id" app.smartly.lernen $intro "$@" || true; sleep ${WARTEN:-8}; timeout 60 xcrun simctl io "$id" screenshot "fotos/$name.png" || { ps -Ao pcpu,comm | sort -rn | head -5 > "fotos/$name-last.txt"; sample Smartly 2 -file "fotos/$name-probe.txt" || true; }; }
           foto 00-aufwaermen
-          foto 01-heute; foto 02-entdecken -tab 1; foto 03-spielen -tab 3; foto 05-ich -tab 4
+          foto 01-heute; foto 02-entdecken -tab 1; foto 03-spielen -tab 3; foto 05-ich -zeige ich
           foto 06-autos -zeige bereich:autos; foto 07-koerper -zeige bereich:koerper
           foto 10-artikel -tab 1 -artikel "HK MP5"; foto 11-golf -tab 1 -artikel "VW Golf"; foto 12-tschernobyl -tab 1 -artikel "Nuklearkatastrophe von Tschernobyl"
           foto 13-rubrik -tab 1 -rubrik Porsche; foto 14-vergleich -tab 1 -vergleich "Mercedes-Benz Baureihe 177|VW Golf I"; foto 33-e46 -tab 1 -artikel "BMW E46" -stufe profi
@@ -46,9 +46,17 @@ jobs:
           foto 20-mythen -zeige mythen; foto 21-testosteron -zeige eintrag:doping:testosteron; foto 22-frau -zeige katalog:frau
           foto 23-ecke -zeige eintrag:doping:testosteron -ecke YES -eckmodus gegenseite -eckfrage "Ich finde das gut"; foto 24-dialekt -zeige katalog:bairisch
           foto 100-heute; foto 101-quiz -zeige quiz
+          foto 110-intro -introFertig NO; foto 111-intro2 -introFertig NO -introseite 1; foto 112-intro3 -introFertig NO -introseite 2
+          foto 113-heute-dunkel -aussehen dunkel; foto 114-heute-mitte -anker 0.42; foto 115-entdecken -tab 1; foto 116-entdecken-dunkel -tab 1 -aussehen dunkel
+          foto 117-slimely -tab 4; foto 118-slimely-schrank -tab 4 -anker 1; foto 119-reden -tab 4 -slimely reden -gespraechstext "Erzähl mir etwas über Rolex"
+          foto 120-mitreden -zeige mitreden; foto 121-wein -zeige schnellkurs:wein; foto 122-wein-karte -zeige schnellkurs:wein -kursstart YES
+          foto 123-bildquiz -zeige quiz -quizart bild; foto 124-schaetzen -zeige quiz -quizart schaetzen
+          foto 125-bereich -zeige bereich:genuss; foto 126-porsche -tab 1 -artikel "Porsche 911"; foto 127-porsche-dunkel -tab 1 -artikel "Porsche 911" -aussehen dunkel; foto 128-thema -zeige thema:a-klasse
+          foto 129-raster -tab 1 -rubrik Porsche -listenart raster; foto 130-gross -tab 1 -rubrik Porsche -listenart gross; foto 131-verlauf -zeige verlauf; foto 132-ich -zeige ich
+          foto 133-filme-zeilen -zeige katalog:filme -posterart zeilen; foto 134-spielen-dunkel -tab 3 -aussehen dunkel; foto 135-debatte-dunkel -zeige debatte:tempolimit -aussehen dunkel
           # Tastenformen in den Bedienungshilfen: Der Nutzer hat sie an.
           xcrun simctl spawn "$id" defaults write com.apple.Accessibility ButtonShapesEnabled -bool true || true
-          foto 102-heute-formen; foto 103-entdecken-formen -tab 1; foto 104-spielen-formen -tab 3; foto 105-pate-formen -tab 1 -artikel "Der Pate (Film)"; foto 106-debatte-formen -zeige debatte:tempolimit -debattenseite pro; foto 107-ich-formen -tab 4
+          foto 102-heute-formen; foto 103-entdecken-formen -tab 1; foto 104-spielen-formen -tab 3; foto 105-pate-formen -tab 1 -artikel "Der Pate (Film)"; foto 106-debatte-formen -zeige debatte:tempolimit -debattenseite pro; foto 107-ich-formen -zeige ich; foto 108-slimely-formen -tab 4; foto 109-bereich-formen -zeige bereich:genuss
           xcrun simctl spawn "$id" defaults write com.apple.Accessibility ButtonShapesEnabled -bool false || true
           foto 90-filme -zeige katalog:filme; foto 91-film -zeige eintrag:filme:inception; foto 92-serien -zeige katalog:serien
           foto 93-pate -tab 1 -artikel "Der Pate (Film)"; foto 94-filmliste -tab 1 -rubrik Filme; foto 941-filmliste -tab 1 -rubrik Filme; foto 942-serienliste -tab 1 -rubrik Serien; foto 95-mafia -tab 1 -rubrik "Mafia und Banden"; foto 96-bond -tab 1 -artikel "James Bond 007: Skyfall"

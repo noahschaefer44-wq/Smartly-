@@ -13,15 +13,16 @@ struct ArtikelAnsicht: View {
 
     var body: some View {
         if let archiv, archiv.koepfe.indices.contains(nr) {
-            let k = archiv.koepfe[nr]
+            let k = archiv.koepfe[nr], r = archiv.rubriken[k.rubrik], b = inhalte.bereiche.first { $0.id == r.bereich }
             ScrollView {
                 LazyVStack(alignment: .leading, spacing: 20) {
-                    kopfzeile(k, archiv)
+                    Farbkopf(titel: k.titel, oben: [b?.titel, r.titel].compactMap { $0 }.joined(separator: " › "), unten: k.unten, farbe: Farbe.bereich(r.bereich), rand: 20)
                     if let a = artikel {
                         if !Startwunsch.nurText, let m = inhalte.modell(seite: k.titel) { AutoAnsicht(namen: [m]) }
                         if !Startwunsch.nurText, let p = inhalte.poster(zu: a.wiki) { Poster(titel: k.titel, url: p).frame(maxWidth: 220).frame(maxWidth: .infinity) }
                         // Neben dem Poster ist ein einzelner Schriftzug überflüssig.
                         if !Startwunsch.nurText, !a.bilder.isEmpty, inhalte.poster(zu: a.wiki) == nil || a.bilder.count > 1 { Galerie(bilder: a.bilder, vollbild: $vollbild) }
+                        Eckdaten(zeilen: a.steckbrief)
                         StufenWahl()
                         if let t = inhalte.top[k.titel] {
                             TopText(seite: t, auto: archiv.bereich(von: nr) == "autos")
@@ -41,8 +42,10 @@ struct ArtikelAnsicht: View {
                 }
                 .padding(.horizontal, 20).padding(.bottom, 90)
             }
-            .background(.white)
+            .background(Farbe.grund)
             .navigationTitle(k.titel).navigationBarTitleDisplayMode(.inline)
+            .farbseite(Farbe.bereich(r.bereich), k.titel)
+            .onAppear { modell.stand.besucht("w:" + k.titel, k.titel) }
             .toolbar {
                 ToolbarItemGroup(placement: .topBarTrailing) {
                     HoerKnopf(titel: k.titel) { hoertext(k) }
@@ -55,17 +58,6 @@ struct ArtikelAnsicht: View {
             .task(id: nr) { artikel = await Task.detached { archiv.artikel(nr) }.value }
             .fullScreenCover(item: $vollbild) { n in if let a = artikel { Vollbild(bilder: a.bilder, start: n) } }
         }
-    }
-
-    private func kopfzeile(_ k: Seitenkopf, _ archiv: Archiv) -> some View {
-        VStack(alignment: .leading, spacing: 4) {
-            let r = archiv.rubriken[k.rubrik]
-            Text([inhalte.bereiche.first { $0.id == r.bereich }?.titel, r.titel].compactMap { $0 }.joined(separator: " › "))
-                .font(.saira(.footnote)).foregroundStyle(Farbe.leise)
-            Text(k.titel).font(.saira(.largeTitle, fett: true)).accessibilityAddTraits(.isHeader)
-            if !k.unten.isEmpty { Text(k.unten).foregroundStyle(Farbe.leise) }
-        }
-        .padding(.top, 8)
     }
 
     /// Verweis auf den selbst geschriebenen Text zum selben Thema
@@ -356,7 +348,7 @@ struct Vollbild: View {
                 }
                 .frame(maxWidth: .infinity, alignment: .leading).padding(.horizontal, 20)
             }
-            .background(.white)
+            .background(Farbe.grund)
             .navigationTitle(bilder.count > 1 ? "\(nr + 1) von \(bilder.count)" : "").navigationBarTitleDisplayMode(.inline)
             .toolbar { Button("Schließen", systemImage: "xmark") { zu() } }
         }

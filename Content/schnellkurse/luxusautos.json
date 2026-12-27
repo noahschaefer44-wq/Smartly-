@@ -1,0 +1,100 @@
+{
+ "id": "luxusautos",
+ "titel": "Luxuslimousinen",
+ "gruppe": "Auto und Reise",
+ "slimely": "technik",
+ "worum": "Hier zählt nicht Tempo, sondern Ruhe.",
+ "saetze": [
+  {
+   "satz": "Rolls-Royce fährt man hinten, Bentley fährt man selbst.",
+   "dahinter": "So heißt es seit Jahrzehnten. Beim Bentley sitzt der Besitzer eher am Steuer."
+  },
+  {
+   "satz": "Rolls-Royce gehört zu BMW, Bentley zu Volkswagen.",
+   "dahinter": "Beide gehörten lange zusammen. 1998 wurden sie aufgeteilt, eine der verrücktesten Übernahmen der Branche."
+  },
+  {
+   "satz": "Die Kühlerfigur heißt Spirit of Ecstasy.",
+   "dahinter": "Es gibt sie seit 1911. Bei neuen Modellen versinkt sie, wenn jemand nach ihr greift."
+  },
+  {
+   "satz": "Maybach ist heute die Krone der S-Klasse.",
+   "dahinter": "Wilhelm Maybach war der Weggefährte von Gottlieb Daimler. Früher war es eine eigene Marke."
+  },
+  {
+   "satz": "Der Sternenhimmel besteht aus Lichtfasern.",
+   "dahinter": "Bei Rolls-Royce setzt man sie von Hand in den Dachhimmel ein."
+  }
+ ],
+ "woerter": [
+  {
+   "wort": "Maybach",
+   "laut": "MAI-bach",
+   "sprache": "de-DE",
+   "heisst": "Luxuslinie von Mercedes-Benz"
+  },
+  {
+   "wort": "Bespoke",
+   "laut": "bi-SPOHK",
+   "sprache": "en-GB",
+   "heisst": "Nach Kundenwunsch gefertigt"
+  },
+  {
+   "wort": "Cullinan",
+   "laut": "KAL-li-nän",
+   "sprache": "en-GB",
+   "heisst": "SUV von Rolls-Royce, benannt nach dem größten je gefundenen Rohdiamanten"
+  },
+  {
+   "wort": "Coachline",
+   "laut": "KOHTSCH-lain",
+   "sprache": "en-GB",
+   "heisst": "Von Hand gezogener Zierstreifen"
+  },
+  {
+   "wort": "Chauffeur",
+   "laut": "schof-FÖR",
+   "sprache": "fr-FR",
+   "heisst": "Fahrer, wörtlich „Heizer“"
+  },
+  {
+   "wort": "Waftability",
+   "laut": "wafta-BI-li-ti",
+   "sprache": "en-GB",
+   "heisst": "Hauseigenes Wort von Rolls-Royce für schwebendes Fahren"
+  }
+ ],
+ "fragen": [
+  {
+   "frage": "Warum so teuer?",
+   "antwort": "Handarbeit, kleine Stückzahl und Sonderwünsche. Viele Kunden geben für Extras noch einmal enorme Summen aus."
+  },
+  {
+   "frage": "Phantom oder Ghost?",
+   "antwort": "Der Phantom ist das Flaggschiff, der Ghost kleiner und zurückhaltender."
+  },
+  {
+   "frage": "Wie viel PS hat er?",
+   "antwort": "Rolls-Royce schrieb früher gern nur „ausreichend“ ins Datenblatt. Eine schöne Antwort bis heute."
+  },
+  {
+   "frage": "Gibt es das auch elektrisch?",
+   "antwort": "Ja, der Spectre. Leise und kräftig war bei Rolls-Royce schon immer das Ziel."
+  }
+ ],
+ "patzer": [
+  {
+   "frage": "„Rolls-Roy-ke“ sagen",
+   "antwort": "„Rohls reuß“, kurz einfach „Rolls“."
+  },
+  {
+   "frage": "Rolls-Royce Motor Cars mit dem Triebwerksbauer verwechseln",
+   "antwort": "Das sind heute zwei verschiedene Firmen."
+  }
+ ],
+ "mehr": [
+  "Rolls-Royce Phantom VII",
+  "Rolls-Royce Cullinan",
+  "Bentley"
+ ]
+}

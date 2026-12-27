@@ -1,0 +1,105 @@
+{
+ "id": "sternekueche",
+ "titel": "Sterneküche",
+ "gruppe": "Genuss",
+ "slimely": "koerper",
+ "worum": "Viele Gänge, viel Besteck, keine Panik.",
+ "saetze": [
+  {
+   "satz": "Ein Stern gilt dem Restaurant, nicht dem Koch.",
+   "dahinter": "Einer heißt: ein Halt lohnt sich. Zwei: ein Umweg. Drei: eine eigene Reise."
+  },
+  {
+   "satz": "Der Führer kommt von der Reifenfirma.",
+   "dahinter": "Michelin druckte ab 1900 Hefte für Autofahrer, damit sie mehr fahren und mehr Reifen brauchen."
+  },
+  {
+   "satz": "Besteck nimmt man von außen nach innen.",
+   "dahinter": "Jeder Gang nimmt sich das nächste Paar."
+  },
+  {
+   "satz": "Ich nehme das Menü mit Weinbegleitung.",
+   "dahinter": "Dann musst du nichts auswählen. Alkoholfreie Begleitung gibt es fast überall, oft ist sie spannender."
+  },
+  {
+   "satz": "Umami ist die fünfte Geschmacksrichtung.",
+   "dahinter": "Herzhaft, rund. Steckt in Parmesan, Tomaten, Pilzen und Sojasoße."
+  }
+ ],
+ "woerter": [
+  {
+   "wort": "Amuse-Bouche",
+   "laut": "a-müs BUHSCH",
+   "sprache": "fr-FR",
+   "heisst": "Kleiner Gruß aus der Küche"
+  },
+  {
+   "wort": "Sommelier",
+   "laut": "so-mel-JEH",
+   "sprache": "fr-FR",
+   "heisst": "Weinkellner"
+  },
+  {
+   "wort": "Sous-vide",
+   "laut": "suh WIED",
+   "sprache": "fr-FR",
+   "heisst": "Im Vakuumbeutel langsam gegart"
+  },
+  {
+   "wort": "Mise en Place",
+   "laut": "mies ang PLASS",
+   "sprache": "fr-FR",
+   "heisst": "Alles vorbereitet und an seinem Platz"
+  },
+  {
+   "wort": "Degustationsmenü",
+   "laut": "de-gus-ta-TSJONS-me-nü",
+   "sprache": "de-DE",
+   "heisst": "Viele kleine Gänge"
+  },
+  {
+   "wort": "Hors d'œuvre",
+   "laut": "or-DÖWR",
+   "sprache": "fr-FR",
+   "heisst": "Vorspeise"
+  },
+  {
+   "wort": "Wagyu",
+   "laut": "WA-gju",
+   "sprache": "ja-JP",
+   "heisst": "Japanisches Rind mit stark marmoriertem Fleisch"
+  }
+ ],
+ "fragen": [
+  {
+   "frage": "Darf ich nachfragen, was das ist?",
+   "antwort": "Ja. Das Personal erklärt gern. Fragen wirkt sicherer als Nicken."
+  },
+  {
+   "frage": "Wohin mit der Serviette?",
+   "antwort": "Auf den Schoß. Stehst du kurz auf, legst du sie auf den Stuhl."
+  },
+  {
+   "frage": "Wie viel Trinkgeld?",
+   "antwort": "In Deutschland fünf bis zehn Prozent, wenn es gut war."
+  },
+  {
+   "frage": "Und wenn mir etwas nicht schmeckt?",
+   "antwort": "Ruhig sagen, freundlich und früh. Unverträglichkeiten schon beim Reservieren."
+  }
+ ],
+ "patzer": [
+  {
+   "frage": "Brot mit dem Messer schneiden",
+   "antwort": "Kleine Stücke brechen, einzeln bestreichen."
+  },
+  {
+   "frage": "„Mahlzeit“ oder laut anstoßen",
+   "antwort": "Glas kurz heben, Blick, trinken. Klirren muss es nicht."
+  }
+ ],
+ "mehr": [
+  "Michelin",
+  "Paul Bocuse"
+ ]
+}

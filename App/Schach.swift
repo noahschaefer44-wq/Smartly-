@@ -42,7 +42,7 @@ struct SchachAnsicht: View {
             }
             .padding(20)
         }
-        .background(.white)
+        .background(Farbe.grund)
         .navigationTitle("Schach gegen Slimely").navigationBarTitleDisplayMode(.inline)
         .confirmationDialog("Der Bauer wird zu", isPresented: .init(get: { !umwandlung.isEmpty }, set: { if !$0 { umwandlung = [] } }), titleVisibility: .visible) {
             ForEach(umwandlung, id: \.self) { z in Button(Schachfigur.namen[Int(z.wird)]) { mein(z) } }

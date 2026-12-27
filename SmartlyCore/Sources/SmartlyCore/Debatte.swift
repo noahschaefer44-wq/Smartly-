@@ -18,6 +18,10 @@ public struct Debatte: Codable, Hashable, Identifiable, Sendable {
     public let pro: [Argument]
     public let contra: [Argument]
     public let fakten: [String]
+    /// Was Slimely im Hinterkopf hat. In der App steht es nirgends.
+    public let wissen: [String]?
+    /// Seiten im Verzeichnis, aus denen er während der Debatte passende Stellen holt
+    public let wiki: [String]?
     public let quellen: [Quelle]
 
     public func argumente(_ s: Haltung) -> [Argument] { s == .pro ? pro : contra }
@@ -167,7 +171,7 @@ public struct Debattenrunde: Sendable {
         case .begruendung: return eins(["Das ist bisher nur eine Behauptung. Woran machst du das fest?", "Warum? Gib mir einen Grund oder ein Beispiel.", "Und wieso sollte mich das überzeugen? Mach es konkret."])
         case let .ausgewichen(a): return eins(["Moment, du bist mir ausgewichen. Was ist mit „\(a.punkt)“?", "Schöner Themenwechsel. Mein Einwand war aber: \(a.punkt). Was sagst du dazu?", "„\(a.punkt)“ steht noch im Raum. Entkräfte das erst."])
         case let .erklaeren(a):
-            let f = debatte.fakten.filter { Self.naehe($0, a) > 0 }.max { Self.naehe($0, a) < Self.naehe($1, a) }
+            let f = (debatte.fakten + (debatte.wissen ?? [])).filter { Self.naehe($0, a) > 0 }.max { Self.naehe($0, a) < Self.naehe($1, a) }
             return f.map { "Gute Frage. Belegt ist: \($0) Reicht dir das, oder siehst du es anders?" } ?? "Gute Frage. Ich meine das so: \(a.text) Siehst du es anders?"
         case .schlusswort: return "Ich habe alles gesagt. Du hast das letzte Wort: Warum soll man am Ende dir folgen?"
         }
@@ -221,6 +225,16 @@ public struct Debattenrunde: Sendable {
 
 /// Baut kompakte Anweisungen für Apples lokales Modell. iOS 26.0 bis 26.3 schafft 4.096 Token
 /// für Anweisung, Verlauf und Antwort zusammen, deshalb das feste Budget.
+extension Debattenrunde {
+    /// Belegte Stellen aus dem Verzeichnis, die zum letzten Satz und zum geplanten Argument passen
+    public func hintergrund(_ archiv: Archiv?) -> [String] {
+        guard let archiv, let frage = verlauf.last(where: { $0.wer == .ich })?.text else { return [] }
+        let texte = (debatte.wiki ?? []).compactMap { archiv.kopf(titel: $0) }.compactMap { archiv.artikel($0.nr) }
+            .flatMap { a in a.bausteine.compactMap { b -> String? in if case .absatz = b { b.text } else { nil } } }
+        return Seitenwissen(titel: "", absaetze: (debatte.wissen ?? []) + texte).treffer(frage, zeichen: 1_500, mindestens: 2)
+    }
+}
+
 public enum Debattentext {
     public static let maxZeichenVerlauf = 1_600
     public static let maxAntwortToken = 180
@@ -247,6 +261,14 @@ public enum Debattentext {
         Fakten:
         \(d.fakten.map { "- " + $0 }.joined(separator: "\n"))
         """
+    }
+
+    /// `hintergrund`: belegte Stellen, die zum letzten Satz passen. Der Nutzer sieht sie nicht, Slimely kennt sie.
+    public static func eingabe(_ runde: Debattenrunde, zug: Zug, hintergrund: [String]) -> String {
+        var rest = 1_100, h: [String] = []
+        for t in hintergrund { let k = Artikel.kuerze(t, auf: 420); if k.count > rest { break }; h.append("- " + k); rest -= k.count }
+        guard !h.isEmpty else { return eingabe(runde, zug: zug) }
+        return "Hintergrund, belegt. Nutz ihn nur, wenn er wirklich passt:\n" + h.joined(separator: "\n") + "\n\n" + eingabe(runde, zug: zug)
     }
 
     public static func eingabe(_ runde: Debattenrunde, zug: Zug) -> String {

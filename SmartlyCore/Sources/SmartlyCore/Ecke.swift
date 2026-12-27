@@ -29,8 +29,13 @@ public struct Seitenwissen: Sendable {
 
     /// Stellen der Seite, die zur Frage passen. Ohne Treffer der Anfang der Seite.
     public func passend(_ frage: String, zeichen: Int = 2_600) -> [String] {
+        let f = treffer(frage, zeichen: zeichen)
+        return f.isEmpty ? absaetze.prefix(2).map { Artikel.kuerze($0, auf: 500) } : f
+    }
+
+    /// Nur echte Treffer. `mindestens`: so viele verschiedene Wörter müssen übereinstimmen.
+    public func treffer(_ frage: String, zeichen: Int = 2_600, mindestens: Int = 1) -> [String] {
         let w = Set(Self.staemme(frage)).subtracting(Self.staemme(titel))
-        let anfang = absaetze.prefix(2).map { Artikel.kuerze($0, auf: 500) }
         var haeufig: [String: Int] = [:]
         let zerlegt = absaetze.map { Set(Self.staemme($0)) }
         for z in zerlegt { for x in z where w.contains(x) { haeufig[x, default: 0] += 1 } }
@@ -39,7 +44,7 @@ public struct Seitenwissen: Sendable {
         for (i, z) in zerlegt.enumerated() {
             var p = 0.0
             for x in z.intersection(w) { p += 0.3 + 1 / Double(haeufig[x] ?? 1) }
-            if p > 0 { bewertet.append((i, p)) }
+            if p > 0, z.intersection(w).count >= mindestens { bewertet.append((i, p)) }
         }
         bewertet.sort { $0.1 == $1.1 ? $0.0 < $1.0 : $0.1 > $1.1 }
         var rest = zeichen, funde: [String] = []
@@ -49,7 +54,6 @@ public struct Seitenwissen: Sendable {
             funde.append(t)
             rest -= t.count
         }
-        if funde.isEmpty { return Array(anfang) }
         return funde
     }
 }

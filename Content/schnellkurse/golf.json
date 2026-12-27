@@ -1,0 +1,100 @@
+{
+ "id": "golf",
+ "titel": "Golf und Polo",
+ "gruppe": "Auto und Reise",
+ "slimely": "s03",
+ "worum": "Sport der Geschäftsleute, mit viel Etikette.",
+ "saetze": [
+  {
+   "satz": "Par ist, was ein guter Spieler braucht.",
+   "dahinter": "Eins darunter ist ein Birdie, zwei ein Eagle. Eins darüber ist ein Bogey."
+  },
+  {
+   "satz": "Ein niedriges Handicap ist ein gutes.",
+   "dahinter": "Es sagt, wie viele Schläge du ungefähr über Par liegst. Es gleicht Stärken aus."
+  },
+  {
+   "satz": "Der Platz spielt mit.",
+   "dahinter": "Wind, Bunker, Wasser. Deshalb redet man über Plätze wie über Weine."
+  },
+  {
+   "satz": "St Andrews ist die Wiege.",
+   "dahinter": "In Schottland spielte man dort schon im 15. Jahrhundert. 18 Loch wurden durch den Old Course zum Standard."
+  },
+  {
+   "satz": "Beim Polo wechselt man ständig das Pferd.",
+   "dahinter": "Ein Spielabschnitt dauert gut sieben Minuten. Danach braucht das Tier Pause."
+  }
+ ],
+ "woerter": [
+  {
+   "wort": "Handicap",
+   "laut": "HÄN-di-käp",
+   "sprache": "en-GB",
+   "heisst": "Maß für die Spielstärke"
+  },
+  {
+   "wort": "Birdie",
+   "laut": "BÖR-di",
+   "sprache": "en-GB",
+   "heisst": "Ein Schlag unter Par"
+  },
+  {
+   "wort": "Green",
+   "laut": "grien",
+   "sprache": "en-GB",
+   "heisst": "Kurz gemähte Fläche um das Loch"
+  },
+  {
+   "wort": "Caddie",
+   "laut": "KÄD-di",
+   "sprache": "en-GB",
+   "heisst": "Trägt die Schläger und berät"
+  },
+  {
+   "wort": "Chukka",
+   "laut": "TSCHAK-ka",
+   "sprache": "en-GB",
+   "heisst": "Spielabschnitt beim Polo"
+  },
+  {
+   "wort": "Tee",
+   "laut": "tie",
+   "sprache": "en-GB",
+   "heisst": "Kleiner Stift für den Ball, auch der Abschlag"
+  },
+  {
+   "wort": "Fore",
+   "laut": "for",
+   "sprache": "en-GB",
+   "heisst": "Warnruf, wenn ein Ball auf Menschen zufliegt"
+  }
+ ],
+ "fragen": [
+  {
+   "frage": "Spielst du?",
+   "antwort": "„Noch nicht, aber ich würde es gern probieren.“ Fast jeder Golfer bietet dir dann eine Schnupperstunde an."
+  },
+  {
+   "frage": "Was ist ein Hole-in-one?",
+   "antwort": "Mit einem Schlag ins Loch. Wer es schafft, gibt traditionell im Klubhaus eine Runde aus."
+  },
+  {
+   "frage": "Warum redet da keiner?",
+   "antwort": "Beim Schlag ist Stille Pflicht. Danach wird viel geredet, deshalb mögen es Geschäftsleute."
+  }
+ ],
+ "patzer": [
+  {
+   "frage": "In der Puttlinie herumlaufen",
+   "antwort": "Nie über die Linie zwischen Ball und Loch treten."
+  },
+  {
+   "frage": "Jeans auf dem Platz",
+   "antwort": "In vielen Klubs nicht erlaubt."
+  }
+ ],
+ "mehr": [
+  "Golf (Sport)"
+ ]
+}

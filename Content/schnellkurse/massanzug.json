@@ -1,0 +1,110 @@
+{
+ "id": "massanzug",
+ "titel": "Anzug und Schuhe",
+ "gruppe": "Stil",
+ "slimely": "menschen",
+ "worum": "Sitz schlägt Marke. Wer das sagt, hat meistens recht.",
+ "saetze": [
+  {
+   "satz": "Die Schulter muss sitzen, alles andere kann ein Schneider ändern.",
+   "dahinter": "Die Naht endet dort, wo deine Schulter endet. An der Schulter zu ändern ist teuer und geht oft schief."
+  },
+  {
+   "satz": "Der unterste Knopf bleibt offen.",
+   "dahinter": "Beim Einreiher und bei der Weste. Meist wird das auf König Edward VII. zurückgeführt."
+  },
+  {
+   "satz": "Rahmengenähte Schuhe kann man neu besohlen.",
+   "dahinter": "Ein Lederstreifen verbindet Schaft und Sohle. Gut gepflegt halten sie Jahrzehnte."
+  },
+  {
+   "satz": "Ein Zentimeter Manschette darf herausschauen.",
+   "dahinter": "Sie endet am Handgelenk, der Ärmel des Sakkos etwas davor."
+  },
+  {
+   "satz": "Maß ist nicht gleich Maßkonfektion.",
+   "dahinter": "Bei Maßkonfektion ändert man ein fertiges Schnittmuster. Beim Maßanzug entsteht der Schnitt nur für dich, mit mehreren Anproben."
+  }
+ ],
+ "woerter": [
+  {
+   "wort": "Bespoke",
+   "laut": "bi-SPOHK",
+   "sprache": "en-GB",
+   "heisst": "Echter Maßanzug mit eigenem Schnitt"
+  },
+  {
+   "wort": "Oxford",
+   "laut": "OX-ford",
+   "sprache": "en-GB",
+   "heisst": "Schuh mit geschlossener Schnürung, der formellste"
+  },
+  {
+   "wort": "Derby",
+   "laut": "DAR-bi",
+   "sprache": "en-GB",
+   "heisst": "Schuh mit offener Schnürung, etwas lässiger"
+  },
+  {
+   "wort": "Revers",
+   "laut": "rö-WÄR",
+   "sprache": "fr-FR",
+   "heisst": "Der umgeschlagene Kragenaufschlag"
+  },
+  {
+   "wort": "Savile Row",
+   "laut": "SÄ-wil roh",
+   "sprache": "en-GB",
+   "heisst": "Londoner Straße der Maßschneider"
+  },
+  {
+   "wort": "Black Tie",
+   "laut": "bläk TEI",
+   "sprache": "en-GB",
+   "heisst": "Smoking mit schwarzer Fliege"
+  },
+  {
+   "wort": "Einstecktuch",
+   "laut": "EIN-steck-tuch",
+   "sprache": "de-DE",
+   "heisst": "Greift eine Farbe der Krawatte auf, ist aber nie aus demselben Stoff"
+  }
+ ],
+ "fragen": [
+  {
+   "frage": "Welche Farbe zuerst?",
+   "antwort": "Dunkelblau. Danach Mittelgrau. Schwarz ist eher für Trauer und Abend."
+  },
+  {
+   "frage": "Braune Schuhe zum blauen Anzug?",
+   "antwort": "Ja, sehr gut sogar. Der Gürtel passt sich dem Schuh an."
+  },
+  {
+   "frage": "Was heißt Super 120?",
+   "antwort": "Wie fein die Wolle ist. Höher heißt feiner, aber auch empfindlicher."
+  },
+  {
+   "frage": "Smoking oder Frack?",
+   "antwort": "Smoking ist der normale festliche Abendanzug. Frack trägt man nur, wenn „White Tie“ auf der Einladung steht."
+  }
+ ],
+ "patzer": [
+  {
+   "frage": "Das Markenschild am Ärmel dranlassen",
+   "antwort": "Vor dem ersten Tragen abtrennen. Auch die Heftfäden an den Schlitzen."
+  },
+  {
+   "frage": "Sitzend alle Knöpfe zulassen",
+   "antwort": "Beim Hinsetzen öffnen, beim Aufstehen schließen."
+  },
+  {
+   "frage": "Kurzarmhemd unter dem Sakko",
+   "antwort": "Dann fehlt die Manschette."
+  }
+ ],
+ "mehr": [
+  "Anzug",
+  "Smoking",
+  "Schuh"
+ ]
+}

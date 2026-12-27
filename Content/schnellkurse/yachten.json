@@ -1,0 +1,101 @@
+{
+ "id": "yachten",
+ "titel": "Yachten und Privatjets",
+ "gruppe": "Auto und Reise",
+ "slimely": "technik",
+ "worum": "Die Welt, in der Preise ohne Zahl genannt werden.",
+ "saetze": [
+  {
+   "satz": "Ab 24 Metern spricht man oft von einer Superyacht.",
+   "dahinter": "Genauer: Fest geregelt ist das Wort nicht. Ab 24 Metern gelten aber strengere Vorschriften für Schiff und Besatzung."
+  },
+  {
+   "satz": "Der Unterhalt kostet grob ein Zehntel des Kaufpreises im Jahr.",
+   "dahinter": "Eine Faustregel. Crew, Liegeplatz, Treibstoff, Versicherung."
+  },
+  {
+   "satz": "Deutschland baut die größten.",
+   "dahinter": "Lürssen in Bremen gehört zur Weltspitze. Viele der längsten Yachten kommen von dort."
+  },
+  {
+   "satz": "Die meisten chartern.",
+   "dahinter": "Man mietet Schiff und Crew wochenweise. Dazu kommt die APA, eine Vorauszahlung für Treibstoff, Essen und Hafen."
+  },
+  {
+   "satz": "Beim Privatjet kauft man Zeit.",
+   "dahinter": "Kleine Flughäfen, kein Warten, Abflug, wenn man da ist. Fürs Klima ist es pro Kopf die schlechteste Art zu fliegen."
+  }
+ ],
+ "woerter": [
+  {
+   "wort": "Backbord",
+   "laut": "BACK-bord",
+   "sprache": "de-DE",
+   "heisst": "Links in Fahrtrichtung, rotes Licht"
+  },
+  {
+   "wort": "Steuerbord",
+   "laut": "STEU-er-bord",
+   "sprache": "de-DE",
+   "heisst": "Rechts in Fahrtrichtung, grünes Licht"
+  },
+  {
+   "wort": "Tender",
+   "laut": "TEN-der",
+   "sprache": "en-GB",
+   "heisst": "Beiboot"
+  },
+  {
+   "wort": "Charter",
+   "laut": "TSCHAR-ter",
+   "sprache": "en-GB",
+   "heisst": "Mieten statt kaufen"
+  },
+  {
+   "wort": "Gulfstream",
+   "laut": "GALF-striem",
+   "sprache": "en-US",
+   "heisst": "Bekannter Hersteller großer Privatjets"
+  },
+  {
+   "wort": "Empty Leg",
+   "laut": "EMP-ti leg",
+   "sprache": "en-GB",
+   "heisst": "Leerflug zurück, deutlich günstiger zu buchen"
+  },
+  {
+   "wort": "Riva",
+   "laut": "RI-wa",
+   "sprache": "it-IT",
+   "heisst": "Italienische Motorboote, berühmt für Mahagoni"
+  }
+ ],
+ "fragen": [
+  {
+   "frage": "Segel oder Motor?",
+   "antwort": "„Segeln für den Weg, Motor fürs Ankommen.“"
+  },
+  {
+   "frage": "Warum zieht man an Bord die Schuhe aus?",
+   "antwort": "Teakdecks sind empfindlich. Absätze und dunkle Sohlen hinterlassen Spuren."
+  },
+  {
+   "frage": "Monaco oder Sardinien?",
+   "antwort": "Monaco zum Gesehenwerden, die Costa Smeralda zum Baden."
+  }
+ ],
+ "patzer": [
+  {
+   "frage": "Mit Straßenschuhen an Bord gehen",
+   "antwort": "Am Steg steht meist ein Korb dafür."
+  },
+  {
+   "frage": "Backbord und Steuerbord verwechseln",
+   "antwort": "Merkhilfe: Backbord und links, Steuerbord und rechts. Im Wort „Steuerbord“ steckt ein r mehr."
+  }
+ ],
+ "mehr": [
+  "Yacht",
+  "Bombardier Challenger 600"
+ ]
+}

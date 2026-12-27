@@ -69,10 +69,10 @@ struct LiederBlock: View {
                         if let n = l.apple {
                             Button { Task { await probe.umschalten(n) } } label: {
                                 Group {
-                                    if probe.laedt == n { ProgressView().tint(.white) }
+                                    if probe.laedt == n { ProgressView().tint(Farbe.grund) }
                                     else { Image(systemName: probe.laeuft == n ? "stop.fill" : "play.fill") }
                                 }
-                                .frame(width: 48, height: 48).foregroundStyle(.white).background(Farbe.text, in: .circle)
+                                .frame(width: 48, height: 48).foregroundStyle(Farbe.grund).background(Farbe.text, in: .circle)
                             }
                             .accessibilityLabel(probe.laeuft == n ? "\(l.titel) anhalten" : "\(l.titel) anhören")
                         }

@@ -13,7 +13,9 @@
     "unfall",
     "sicher",
     "tote",
-    "bremsweg","verletz","leben"
+    "bremsweg",
+    "verletz",
+    "leben"
    ],
    "konter": "c2"
   },
@@ -90,5 +92,15 @@
    "titel": "ADAC-Standpunkt, April 2026",
    "url": "https://assets.adac.de/image/upload/v1776860121/ADAC-eV/Verkehrspolitik/PDFs/tempolimit-autobahn-adac-sp_efqlnn.pdf"
   }
+ ],
+ "wiki": [
+  "Autobahn",
+  "Bremsweg",
+  "Treibhausgas",
+  "Klimawandel",
+  "Unfall",
+  "Geschwindigkeit",
+  "Geschwindigkeitsregelanlage",
+  "Verkehr"
  ]
 }

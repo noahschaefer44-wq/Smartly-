@@ -36,7 +36,7 @@ struct LektionAnsicht: View {
                 .disabled(schritt.istAufgabe && !geloest)
                 .padding(.horizontal, 24).padding(.bottom, 8)
         }
-        .background(.white)
+        .background(Farbe.grund)
         .font(.saira(.body)).foregroundStyle(Farbe.text)
         .sensoryFeedback(.success, trigger: geloest) { _, neu in neu }
     }

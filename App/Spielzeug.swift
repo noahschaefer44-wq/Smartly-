@@ -183,7 +183,7 @@ struct PartienListe: View {
             }
             .padding(24)
         }
-        .background(.white)
+        .background(Farbe.grund)
         .navigationTitle("Schach nachspielen").navigationBarTitleDisplayMode(.inline)
     }
 }
@@ -209,7 +209,7 @@ struct PartieAnsicht: View {
                 Button { nr -= 1 } label: { Image(systemName: "chevron.left").frame(width: 48, height: 48).background(Farbe.flaeche, in: .circle) }
                     .disabled(nr == 0).accessibilityLabel("Zug zurück")
                 Text(nr == 0 ? "Grundstellung" : zugname).font(.saira(.body, fett: true)).frame(maxWidth: .infinity)
-                Button { nr += 1 } label: { Image(systemName: "chevron.right").frame(width: 48, height: 48).foregroundStyle(.white).background(Farbe.text, in: .circle) }
+                Button { nr += 1 } label: { Image(systemName: "chevron.right").frame(width: 48, height: 48).foregroundStyle(Farbe.grund).background(Farbe.text, in: .circle) }
                     .disabled(nr == partie.zuege.count).accessibilityLabel("Nächster Zug")
             }
             if nr > 0, let h = partie.zuege[nr - 1].hinweis { Text(h) }

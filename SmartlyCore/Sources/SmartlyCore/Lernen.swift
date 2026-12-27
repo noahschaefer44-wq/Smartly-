@@ -41,11 +41,19 @@ public struct Lernstand: Codable, Sendable {
     public private(set) var debattiert: Set<String> = []
     public private(set) var spieleGewonnen = 0
     public private(set) var letztes: String?
+    /// Alles Geöffnete, neueste zuerst
+    public private(set) var verlauf: [Besuch] = []
+    public private(set) var punkte = 0
+    /// Bereiche, die beim ersten Start gewählt wurden
+    public var interessen: [String] = []
+    public private(set) var kurse: Set<String> = []
+    public var schleimfarbe = SlimeTint.blue
+    public var schleimsache = SlimeGear.none
 
     public init() {}
 
     private enum K: String, CodingKey {
-        case fertig, karten, tage, gemerkt, faden, faeden, spruenge, debattiert, spieleGewonnen, letztes
+        case fertig, karten, tage, gemerkt, faden, faeden, spruenge, debattiert, spieleGewonnen, letztes, verlauf, punkte, interessen, kurse, schleimfarbe, schleimsache
     }
 
     /// Fehlende Felder sind erlaubt, damit ein Update nie den Lernstand löscht.
@@ -57,6 +65,13 @@ public struct Lernstand: Codable, Sendable {
         gemerkt = try c.decodeIfPresent([String].self, forKey: .gemerkt) ?? []
         faden = try c.decodeIfPresent([String].self, forKey: .faden) ?? []
         faeden = try c.decodeIfPresent([[String]].self, forKey: .faeden) ?? []
+        verlauf = try c.decodeIfPresent([Besuch].self, forKey: .verlauf) ?? []
+        interessen = try c.decodeIfPresent([String].self, forKey: .interessen) ?? []
+        kurse = try c.decodeIfPresent(Set<String>.self, forKey: .kurse) ?? []
+        schleimfarbe = (try? c.decodeIfPresent(SlimeTint.self, forKey: .schleimfarbe)) ?? .blue
+        schleimsache = (try? c.decodeIfPresent(SlimeGear.self, forKey: .schleimsache)) ?? .none
+        // Wer schon gelernt hat, fängt nicht bei null an.
+        punkte = try c.decodeIfPresent(Int.self, forKey: .punkte) ?? fertig.count * 5
         spruenge = try c.decodeIfPresent(Int.self, forKey: .spruenge) ?? 0
         debattiert = try c.decodeIfPresent(Set<String>.self, forKey: .debattiert) ?? []
         spieleGewonnen = try c.decodeIfPresent(Int.self, forKey: .spieleGewonnen) ?? 0
@@ -68,6 +83,7 @@ public struct Lernstand: Codable, Sendable {
     /// Eine Frage zum Thema zu beantworten schließt das Thema ab, egal ob richtig. Falsches kommt morgen wieder.
     public mutating func thema(_ id: String, schritt: Int = 0, richtig: Bool, am datum: Date = .now, kalender: Calendar = .current) {
         aufgabe(lektion: id, schritt: schritt, richtig: richtig, am: datum, kalender: kalender)
+        if richtig { punkte += 10 }
         fertig.insert(id)
     }
 
@@ -86,12 +102,64 @@ public struct Lernstand: Codable, Sendable {
         tage.insert(Self.schluessel(datum, kalender))
     }
 
+    // MARK: Verlauf, Punkte, Level
+
+    public struct Besuch: Codable, Hashable, Identifiable, Sendable {
+        /// „t:“ Thema, „w:“ Seite im Verzeichnis, „k:“ Eintrag, „m:“ Schnellkurs
+        public let ziel: String
+        public let titel: String
+        public let am: Date
+        public var id: String { ziel + "\(am.timeIntervalSinceReferenceDate)" }
+    }
+
+    /// Am selben Tag rückt eine Seite nur nach oben, statt doppelt dazustehen.
+    public mutating func besucht(_ ziel: String, _ titel: String, am d: Date = .now, kalender: Calendar = .current) {
+        let neu = !verlauf.contains { $0.ziel == ziel }
+        verlauf.removeAll { $0.ziel == ziel && kalender.isDate($0.am, inSameDayAs: d) }
+        verlauf.insert(.init(ziel: ziel, titel: titel, am: d), at: 0)
+        if verlauf.count > 3000 { verlauf.removeLast(verlauf.count - 3000) }
+        tage.insert(Self.schluessel(d, kalender))
+        if neu { punkte += 3 }
+    }
+
+    public func verlauf(suche: String = "", kalender: Calendar = .current) -> [(tag: Date, besuche: [Besuch])] {
+        let s = Inhalte.falte(suche.trimmingCharacters(in: .whitespaces))
+        var aus: [(tag: Date, besuche: [Besuch])] = []
+        for b in verlauf where s.isEmpty || Inhalte.falte(b.titel).contains(s) {
+            let t = kalender.startOfDay(for: b.am)
+            if aus.last?.tag == t { aus[aus.count - 1].besuche.append(b) } else { aus.append((t, [b])) }
+        }
+        return aus
+    }
+    public mutating func verlaufLoeschen(_ b: Besuch? = nil) { if let b { verlauf.removeAll { $0 == b } } else { verlauf = [] } }
+
+    public mutating func verdient(_ n: Int) { punkte += max(0, n) }
+
+    /// Die ersten Level gehen schnell, danach braucht jedes etwas mehr.
+    public static func punkte(bis level: Int) -> Int { level <= 1 ? 0 : (level - 1) * (level + 2) * 20 }
+    public var level: Int {
+        var l = 1
+        while l < 99, punkte >= Self.punkte(bis: l + 1) { l += 1 }
+        return l
+    }
+    /// Anteil bis zum nächsten Level, 0 bis 1
+    public var levelAnteil: Double {
+        let a = Self.punkte(bis: level), b = Self.punkte(bis: level + 1)
+        return Double(punkte - a) / Double(max(1, b - a))
+    }
+
+    public mutating func kursFertig(_ id: String, am d: Date = .now, kalender: Calendar = .current) {
+        if kurse.insert(id).inserted { punkte += 40 }
+        tage.insert(Self.schluessel(d, kalender))
+    }
+
     public mutating func debatteFertig(_ id: String, am datum: Date = .now, kalender: Calendar = .current) {
         debattiert.insert(id)
+        punkte += 30
         tage.insert(Self.schluessel(datum, kalender))
     }
 
-    public mutating func spielGewonnen() { spieleGewonnen += 1 }
+    public mutating func spielGewonnen() { spieleGewonnen += 1; punkte += 15 }
 
     public func faellig(am datum: Date = .now) -> [Wiederholung] {
         karten.filter { $0.faellig <= datum }.sorted { $0.faellig < $1.faellig }

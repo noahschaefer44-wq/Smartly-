@@ -23,6 +23,21 @@ struct Archivbild: View {
     }
 }
 
+/// Vorschaubild, das seine Fläche füllt
+struct Vorschaubild: View {
+    let kopf: Seitenkopf
+    @Environment(\.archiv) private var archiv
+    @State private var bild: UIImage?
+    var body: some View {
+        ZStack {
+            if let bild { Image(uiImage: bild).resizable().interpolation(.high).scaledToFill() }
+            else { Text(String(kopf.titel.prefix(1))).font(.saira(.largeTitle, fett: true)).foregroundStyle(Farbe.leise).opacity(kopf.bild == nil ? 1 : 0) }
+        }
+        .accessibilityHidden(true)
+        .task(id: kopf.nr) { if let o = kopf.bild { bild = await Bildlager.gemeinsam.lies(o, archiv) } }
+    }
+}
+
 /// Quadratische Vorschau in Listen
 struct Vorschau: View {
     let kopf: Seitenkopf
@@ -156,7 +171,7 @@ private struct RubrikZeile: View {
         HStack(spacing: 12) {
             HStack(spacing: -14) {
                 ForEach(archiv?.seiten(in: rubrik.id).prefix(12).filter { $0.bild != nil }.prefix(3) ?? []) { k in
-                    Vorschau(kopf: k, seite: 44).overlay { RoundedRectangle(cornerRadius: 10).stroke(.white, lineWidth: 2) }
+                    Vorschau(kopf: k, seite: 44).overlay { RoundedRectangle(cornerRadius: 10).stroke(Farbe.grund, lineWidth: 2) }
                 }
             }
             .frame(width: 104, alignment: .leading)
@@ -195,7 +210,7 @@ struct MarkenAnsicht: View {
             LazyVGrid(columns: [.init(.adaptive(minimum: 100), spacing: 8)], spacing: 8) { ForEach(marken) { MarkenKachel(rubrik: $0) } }
                 .padding(20)
         }
-        .background(.white)
+        .background(Farbe.grund)
         .navigationTitle("Automarken").navigationBarTitleDisplayMode(.inline)
         .searchable(text: $suche, prompt: "Marke suchen")
     }
@@ -206,6 +221,7 @@ struct RubrikAnsicht: View {
 
     let id: Int
     @Environment(\.archiv) private var archiv
+    @AppStorage("listenart") private var listenart = Listenart.zeilen
     @State private var ordnung = Ordnung.bekannt
     @State private var suche = ""
 
@@ -215,17 +231,18 @@ struct RubrikAnsicht: View {
             let alle = archiv.seiten(in: id)
             let hatJahr = alle.filter { $0.jahr != nil }.count > alle.count / 2
             ScrollView {
-                LazyVStack(spacing: 0) {
+                VStack(spacing: 0) {
                     Picker("Ordnung", selection: $ordnung) {
                         ForEach(Ordnung.allCases.filter { $0 != .jahr || hatJahr }, id: \.self) { Text($0.rawValue).tag($0) }
                     }
                     .pickerStyle(.segmented).padding(.bottom, 8)
-                    ForEach(geordnet(alle)) { SeitenZeile(kopf: $0, wert: ordnung == .jahr ? $0.jahr.map(Jahreszahl.text) : nil) }
+                    Seitenliste(koepfe: geordnet(alle)) { ordnung == .jahr ? $0.jahr.map(Jahreszahl.text) : nil }
                 }
                 .padding(.horizontal, 20)
             }
-            .background(.white)
+            .background(Farbe.grund)
             .navigationTitle(r.titel).navigationBarTitleDisplayMode(.inline)
+            .toolbar { ListenartKnopf(art: $listenart) }
             .searchable(text: $suche, prompt: "In \(r.titel) suchen")
         }
     }
@@ -280,7 +297,7 @@ struct RanglisteAnsicht: View {
                 }
                 .padding(.horizontal, 20)
             }
-            .background(.white)
+            .background(Farbe.grund)
             .navigationTitle(l.titel).navigationBarTitleDisplayMode(.inline)
         }
     }

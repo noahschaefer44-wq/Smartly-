@@ -38,7 +38,7 @@ struct ZeitmaschineAnsicht: View {
             .padding(20)
             .animation(.snappy(duration: 0.2), value: jahr)
         }
-        .background(.white)
+        .background(Farbe.grund)
         .navigationTitle("Zeitmaschine").navigationBarTitleDisplayMode(.inline)
         .alert("Welches Jahr?", isPresented: $fragt) {
             TextField("Zum Beispiel 1969", text: $getippt).keyboardType(.numbersAndPunctuation)

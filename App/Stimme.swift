@@ -351,7 +351,7 @@ struct HoerLeiste: View {
             }
             .foregroundStyle(Farbe.text)
             .padding(.leading, 12).padding(.trailing, 6).frame(height: 58)
-            .background(.white, in: .rect(cornerRadius: 18))
+            .background(Farbe.grund, in: .rect(cornerRadius: 18))
             .overlay { RoundedRectangle(cornerRadius: 18).stroke(Farbe.linie, lineWidth: 1) }
             .shadow(color: .black.opacity(0.08), radius: 12, y: 4)
             .padding(.horizontal, 12)

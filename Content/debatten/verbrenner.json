@@ -111,5 +111,14 @@
   }
  ],
  "id": "verbrenner",
- "thema": "verbrenner"
+ "thema": "verbrenner",
+ "wiki": [
+  "Elektroauto",
+  "Verbrennungsmotor",
+  "Ottomotor",
+  "Dieselmotor",
+  "Lithium-Ionen-Akkumulator",
+  "E-Fuel",
+  "Klimawandel"
+ ]
 }

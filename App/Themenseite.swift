@@ -13,10 +13,11 @@ struct Themenseite: View {
 
     var body: some View {
         if let t = inhalte.thema(id) {
-            let s = inhalte.seiten[id]
+            let s = inhalte.seiten[id], b = inhalte.bereich(von: id)
             ScrollView {
                 VStack(alignment: .leading, spacing: 36) {
-                    kopf(t)
+                    Farbkopf(titel: t.titel, oben: [b?.titel, inhalte.kurs(von: id)?.titel].compactMap { $0 }.joined(separator: " › "), farbe: Farbe.bereich(b?.id), slimely: b?.slimely)
+                    Eckdaten(zeilen: s?.steckbrief?.map { [$0.titel, $0.text] } ?? artikel?.steckbrief ?? [])
                     if let a = artikel, !a.bilder.isEmpty, s?.modelle == nil, t.werkzeug != .motor { Galerie(bilder: a.bilder, vollbild: $vollbild) } else { Medienkopf(thema: t) }
                     StufenWahl()
                     Text(t.kurz).font(.saira(.title3))
@@ -42,13 +43,14 @@ struct Themenseite: View {
                         .font(.saira(.body)).tint(Farbe.leise)
                     schluss(t, s)
                 }
-                .padding(24).padding(.bottom, 64)
+                .padding(.horizontal, 24).padding(.bottom, 88)
             }
             .overlay(alignment: .bottomTrailing) { SlimelyEcke(wissen: wissen(t, s)) }
             .task(id: archiv == nil) { if let n = nummer { artikel = archiv?.artikel(n) } }
             .fullScreenCover(item: $vollbild) { n in if let a = artikel { Vollbild(bilder: a.bilder, start: n) } }
-            .background(.white)
+            .background(Farbe.grund)
             .navigationTitle(t.titel).navigationBarTitleDisplayMode(.inline)
+            .farbseite(Farbe.bereich(b?.id), t.titel)
             .toolbar {
                 ToolbarItemGroup(placement: .topBarTrailing) {
                     HoerKnopf(titel: t.titel) { hoertext(t, s) }
@@ -56,7 +58,7 @@ struct Themenseite: View {
                     Button(gemerkt ? "Nicht mehr merken" : "Merken", systemImage: gemerkt ? "bookmark.fill" : "bookmark") { modell.stand.merke(id) }
                 }
             }
-            .onAppear { modell.stand.geoeffnet(id) }
+            .onAppear { modell.stand.geoeffnet(id); modell.stand.besucht("t:" + id, t.titel) }
             .fullScreenCover(item: $lektion) { l in
                 if let v = inhalte.vertiefungen[id] { LektionAnsicht(vertiefung: v, lektion: l) }
             }
@@ -88,14 +90,6 @@ struct Themenseite: View {
             }
         }
         if a.steckbrief.count > 3, let n = nummer { NavigationLink(value: Ziel.vergleich(n, nil)) { Zeile(titel: "Vergleichen", unten: "Zwei Seiten nebeneinander, mit echten Maßen") } }
-    }
-
-    private func kopf(_ t: Thema) -> some View {
-        VStack(alignment: .leading, spacing: 4) {
-            Text([inhalte.bereich(von: id)?.titel, inhalte.kurs(von: id)?.titel].compactMap { $0 }.joined(separator: " › "))
-                .font(.saira(.footnote)).foregroundStyle(Farbe.leise)
-            Text(t.titel).font(.saira(.largeTitle, fett: true)).accessibilityAddTraits(.isHeader)
-        }
     }
 
     @ViewBuilder private func abschnitte(_ t: Thema, _ s: Seite) -> some View {

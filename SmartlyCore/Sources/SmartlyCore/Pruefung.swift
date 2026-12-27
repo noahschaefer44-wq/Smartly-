@@ -98,10 +98,18 @@ public enum Pruefung {
                 f.append("Debatte \(d.id): \(a.id) kontert mit unbekanntem „\(a.konter)“")
             }
             for s in Haltung.allCases {
-                let t = Debattentext.tokenSchaetzung(Debattentext.anweisung(d, seite: s)) + Debattentext.maxZeichenVerlauf * 2 / 5 + 400 + Debattentext.maxAntwortToken
+                let t = Debattentext.tokenSchaetzung(Debattentext.anweisung(d, seite: s)) + Debattentext.maxZeichenVerlauf * 2 / 5 + 850 + Debattentext.maxAntwortToken
                 if t > 4_096 { f.append("Debatte \(d.id): zu lang für die lokale KI (\(t) Token)") }
             }
         }
+
+        doppelt(i.schnellkurse.map(\.id), "Schnellkurse")
+        for k in i.schnellkurse {
+            if k.saetze.count < 3 || k.woerter.count < 4 || k.fragen.isEmpty || k.patzer.isEmpty { f.append("Schnellkurs \(k.id): zu wenig Karten") }
+            if Set(k.woerter.map(\.heisst)).count != k.woerter.count { f.append("Schnellkurs \(k.id): zwei Wörter mit derselben Bedeutung") }
+            for w in k.woerter where w.sprache.count != 5 || w.laut.isEmpty { f.append("Schnellkurs \(k.id): „\(w.wort)“ ohne Aussprache") }
+        }
+        for (tag, l) in i.jahrestage where tag.count != 5 || l.isEmpty || l.contains(where: { $0.jahr > 2026 || $0.satz.isEmpty }) { f.append("Jahrestag \(tag) prüfen") }
 
         doppelt(i.routen.map(\.id), "Routen")
         for r in i.routen where r.orte.count < 2 || r.orte.contains(where: { abs($0.breite) > 90 || abs($0.laenge) > 180 }) { f.append("Route \(r.id): Orte prüfen") }

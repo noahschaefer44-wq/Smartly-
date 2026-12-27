@@ -3,6 +3,10 @@
 - Antworten auf Deutsch, kurz. Nutzer arbeitet meist vom iPhone aus, gebaut wird über GitHub Actions.
 - Vor Oberflächen die Skills anti-ai-slop und ios-design-guidelines laden, danach unslop, am Ende antialgorithm.
 - Aussehen wie Timely: Farben und Schrift nur aus `App/Stil.swift`.
+- Jeder Bereich hat seine Farbe (`Farbe.bereich`), Seiten beginnen mit `Farbkopf`. Alles muss auch dunkel und mit „Tastenformen“ stimmen, nie `.white` als Hintergrund.
+- Listen laufen über `Seitenliste`/`Eintragsliste` und sind umschaltbar. Jede neue Seitenart meldet sich mit `besucht` beim Verlauf.
+- Schnellkurse („Mitreden“): Quelle in `tools/inhalt/schnellkurse/*.txt`, dann `baue.py`. In der App nie „larpen“ schreiben.
+- Slimely spricht lieb und ruhig. Was er beim Debattieren im Hinterkopf hat, steht in `wiki`/`wissen` der Debatte und erscheint nirgends in der App.
 - Logik gehört in `SmartlyCore` und bekommt einen Test. `App` zeigt nur an.
 - Neue Inhalte nach `INHALTE.md`, immer mit `pruefe` kontrollieren.
 - Zielgerät iPhone 17 Pro mit iOS 26.1. Das lokale Modell hat dort 4.096 Token für alles zusammen, Budget in `Debattentext`.

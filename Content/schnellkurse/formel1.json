@@ -1,0 +1,106 @@
+{
+ "id": "formel1",
+ "titel": "Formel 1",
+ "gruppe": "Auto und Reise",
+ "slimely": "technik",
+ "worum": "Reifen, Strategie, Teams. Mehr als Kreise fahren.",
+ "saetze": [
+  {
+   "satz": "Rennen werden oft an der Box entschieden.",
+   "dahinter": "Wer zur richtigen Zeit neue Reifen holt, gewinnt mehr als auf der Strecke. Ein Stopp dauert unter drei Sekunden."
+  },
+  {
+   "satz": "Undercut heißt: früher stoppen und mit frischen Reifen vorbeiziehen.",
+   "dahinter": "Der andere fährt noch auf alten Reifen und verliert Zeit."
+  },
+  {
+   "satz": "Der erste Gegner ist der Teamkollege.",
+   "dahinter": "Er hat dasselbe Auto. Nur an ihm misst man, wie gut ein Fahrer wirklich ist."
+  },
+  {
+   "satz": "Abtrieb ist wichtiger als Höchstgeschwindigkeit.",
+   "dahinter": "Die Luft presst das Auto auf die Straße. Theoretisch könnte es bei hohem Tempo kopfüber an der Decke fahren."
+  },
+  {
+   "satz": "Monaco gewinnt man am Samstag.",
+   "dahinter": "Überholen ist dort fast unmöglich. Deshalb zählt der Startplatz aus dem Qualifying."
+  }
+ ],
+ "woerter": [
+  {
+   "wort": "Pole-Position",
+   "laut": "pohl po-SI-schen",
+   "sprache": "en-GB",
+   "heisst": "Erster Startplatz"
+  },
+  {
+   "wort": "Undercut",
+   "laut": "AN-der-kat",
+   "sprache": "en-GB",
+   "heisst": "Überholen durch früheren Boxenstopp"
+  },
+  {
+   "wort": "Safety Car",
+   "laut": "SEHF-ti kar",
+   "sprache": "en-GB",
+   "heisst": "Führt das Feld nach Unfällen langsam an"
+  },
+  {
+   "wort": "Qualifying",
+   "laut": "KWO-li-fei-ing",
+   "sprache": "en-GB",
+   "heisst": "Zeitfahren um die Startplätze"
+  },
+  {
+   "wort": "Tifosi",
+   "laut": "ti-FO-si",
+   "sprache": "it-IT",
+   "heisst": "Ferrari-Fans"
+  },
+  {
+   "wort": "Scuderia",
+   "laut": "sku-de-RI-a",
+   "sprache": "it-IT",
+   "heisst": "„Rennstall“, meist ist Ferrari gemeint"
+  },
+  {
+   "wort": "Grand Prix",
+   "laut": "grang PRIE",
+   "sprache": "fr-FR",
+   "heisst": "„Großer Preis“, ein Rennen der Serie"
+  }
+ ],
+ "fragen": [
+  {
+   "frage": "Für wen bist du?",
+   "antwort": "Nenn ein Team statt eines Fahrers. Ferrari geht immer, da darf man leiden."
+  },
+  {
+   "frage": "Wer hat die meisten Titel?",
+   "antwort": "Michael Schumacher und Lewis Hamilton, je sieben."
+  },
+  {
+   "frage": "Warum ist das spannend?",
+   "antwort": "Weil Taktik, Technik und Fahrer gleichzeitig zählen. Achte auf die Reifenfarben: Rot ist weich, Gelb mittel, Weiß hart."
+  },
+  {
+   "frage": "Wer ist gerade Weltmeister?",
+   "antwort": "Kimi Antonelli, seit 2026, mit Mercedes. Im Jahr davor war es Lando Norris. Stand Dezember 2026."
+  }
+ ],
+ "patzer": [
+  {
+   "frage": "„Die fahren doch nur im Kreis“",
+   "antwort": "In einer Formel-1-Runde sagt man das nur einmal."
+  },
+  {
+   "frage": "Den Namen nur englisch aussprechen",
+   "antwort": "„Grand Prix“ ist französisch: „grang prie“."
+  }
+ ],
+ "mehr": [
+  "Formel 1",
+  "Michael Schumacher",
+  "Scuderia Ferrari"
+ ]
+}

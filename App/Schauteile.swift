@@ -77,7 +77,7 @@ struct MotorAnsicht: View {
             HStack(spacing: 14) {
                 Button { laeuft.toggle() } label: {
                     Image(systemName: laeuft ? "pause.fill" : "play.fill").frame(width: 48, height: 48)
-                        .foregroundStyle(.white).background(Farbe.text, in: .circle)
+                        .foregroundStyle(Farbe.grund).background(Farbe.text, in: .circle)
                 }
                 .accessibilityLabel(laeuft ? "Anhalten" : "Abspielen")
                 Slider(value: $winkel, in: 0...719) { _ in laeuft = false }.tint(Farbe.text).accessibilityLabel("Kurbelwinkel")

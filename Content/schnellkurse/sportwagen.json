@@ -1,0 +1,115 @@
+{
+ "id": "sportwagen",
+ "titel": "Sportwagen",
+ "gruppe": "Auto und Reise",
+ "slimely": "technik",
+ "worum": "Hersteller, Motorlage, Klang. Damit kommst du weit.",
+ "saetze": [
+  {
+   "satz": "Beim 911 sitzt der Motor hinter der Hinterachse.",
+   "dahinter": "Eigentlich ungünstig, Porsche hat es über Jahrzehnte perfektioniert. Beim Rausbeschleunigen drückt das Gewicht auf die Antriebsräder."
+  },
+  {
+   "satz": "Mittelmotor ist für die Balance ideal.",
+   "dahinter": "Das Gewicht liegt nah an der Fahrzeugmitte. So bauen Ferrari und McLaren ihre meisten Supersportler."
+  },
+  {
+   "satz": "Leistungsgewicht sagt mehr als PS.",
+   "dahinter": "Entscheidend ist, wie viel Kilo jedes PS bewegen muss. Ein leichter Lotus kann mehr Spaß machen als ein schwerer Kombi mit 600 PS."
+  },
+  {
+   "satz": "Lamborghini baute zuerst Traktoren.",
+   "dahinter": "Der Legende nach ärgerte sich Ferruccio Lamborghini über seinen Ferrari und Enzo Ferrari über ihn."
+  },
+  {
+   "satz": "Ein Saugmotor hängt anders am Gas als ein Turbo.",
+   "dahinter": "Er bekommt die Luft ohne Lader. Das Ansprechen ist direkter, der Klang oft schöner, die Leistung kommt erst bei hoher Drehzahl."
+  },
+  {
+   "satz": "Beim GT3 geht es um die Rennstrecke, beim Turbo um den Alltag.",
+   "dahinter": "Im 911 GT3 arbeitet ein hochdrehender Saugmotor, der Turbo ist schneller aus dem Stand und bequemer."
+  }
+ ],
+ "woerter": [
+  {
+   "wort": "Porsche",
+   "laut": "POR-sche",
+   "sprache": "de-DE",
+   "heisst": "Stuttgarter Sportwagenmarke, das e wird gesprochen"
+  },
+  {
+   "wort": "Lamborghini",
+   "laut": "lam-bor-GIE-ni",
+   "sprache": "it-IT",
+   "heisst": "Italienische Marke mit dem Stier, hartes g"
+  },
+  {
+   "wort": "Bugatti Chiron",
+   "laut": "schi-RONG",
+   "sprache": "fr-FR",
+   "heisst": "Supersportler, benannt nach dem Rennfahrer Louis Chiron"
+  },
+  {
+   "wort": "Koenigsegg",
+   "laut": "KÖ-nig-segg",
+   "sprache": "sv-SE",
+   "heisst": "Schwedischer Kleinserienhersteller"
+  },
+  {
+   "wort": "Quattroporte",
+   "laut": "kwattro-POR-te",
+   "sprache": "it-IT",
+   "heisst": "„Viertürer“, Limousine von Maserati"
+  },
+  {
+   "wort": "Downforce",
+   "laut": "DAUN-forß",
+   "sprache": "en-GB",
+   "heisst": "Abtrieb, presst das Auto auf die Straße"
+  },
+  {
+   "wort": "Pagani",
+   "laut": "pa-GA-ni",
+   "sprache": "it-IT",
+   "heisst": "Italienische Manufaktur mit Motoren von AMG"
+  }
+ ],
+ "fragen": [
+  {
+   "frage": "Ferrari oder Porsche?",
+   "antwort": "„Ferrari fürs Herz, Porsche für jeden Tag.“ Beide Seiten nicken."
+  },
+  {
+   "frage": "Was ist ein Hypercar?",
+   "antwort": "Grob ab 1000 PS, winzige Stückzahl, Preis in Millionen. Fest geregelt ist das Wort nur im Rennsport."
+  },
+  {
+   "frage": "Warum rot bei Ferrari?",
+   "antwort": "Rot war früher die Rennfarbe Italiens. Deutschland fuhr silbern, England grün, Frankreich blau."
+  },
+  {
+   "frage": "Und elektrisch?",
+   "antwort": "Aus dem Stand kaum zu schlagen. Streit gibt es über Gewicht und Klang."
+  }
+ ],
+ "patzer": [
+  {
+   "frage": "„Porsch“ sagen",
+   "antwort": "„Por-sche“."
+  },
+  {
+   "frage": "Fremde Autos anfassen",
+   "antwort": "Fragen kostet nichts, ein Fingerabdruck auf Mattlack schon."
+  },
+  {
+   "frage": "Alle Lamborghinis für Italiener durch und durch halten",
+   "antwort": "Die Marke gehört zu Audi und damit zum VW-Konzern."
+  }
+ ],
+ "mehr": [
+  "Porsche 911",
+  "Ferrari",
+  "Lamborghini",
+  "Bugatti Chiron"
+ ]
+}

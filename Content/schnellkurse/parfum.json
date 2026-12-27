@@ -1,0 +1,105 @@
+{
+ "id": "parfum",
+ "titel": "Parfüm",
+ "gruppe": "Stil",
+ "slimely": "kunst",
+ "worum": "Duft hat Aufbau, Familien und eigene Wörter.",
+ "saetze": [
+  {
+   "satz": "Man riecht erst die Kopfnote, bleiben tut die Basis.",
+   "dahinter": "Zitrus verfliegt in Minuten, Holz und Harz halten Stunden. Deshalb nie nach dem ersten Sprühen kaufen."
+  },
+  {
+   "satz": "Eau de Parfum ist stärker konzentriert als Eau de Toilette.",
+   "dahinter": "Mehr Duftöl, meist länger haltbar. Besser ist es deshalb nicht automatisch."
+  },
+  {
+   "satz": "Ich mag Nischendüfte, weil sie nicht jedem gefallen wollen.",
+   "dahinter": "So nennt man Häuser, die abseits der großen Modemarken arbeiten."
+  },
+  {
+   "satz": "Auf der Haut riecht jeder Duft anders.",
+   "dahinter": "Wärme und Hautfett verändern ihn. Der Papierstreifen ist nur die Vorauswahl."
+  },
+  {
+   "satz": "Chanel No. 5 war 1921 ein Schock.",
+   "dahinter": "Es roch nicht nach einer Blume, sondern bewusst künstlich, wegen der Aldehyde."
+  }
+ ],
+ "woerter": [
+  {
+   "wort": "Sillage",
+   "laut": "si-JAHSCH",
+   "sprache": "fr-FR",
+   "heisst": "Duftspur, die jemand hinterlässt"
+  },
+  {
+   "wort": "Oud",
+   "laut": "uhd",
+   "sprache": "en-GB",
+   "heisst": "Dunkles, kostbares Harzholz aus Asien"
+  },
+  {
+   "wort": "Vetiver",
+   "laut": "weti-WEHR",
+   "sprache": "fr-FR",
+   "heisst": "Erdige, grasige Wurzel"
+  },
+  {
+   "wort": "Bergamotte",
+   "laut": "berga-MOT-te",
+   "sprache": "de-DE",
+   "heisst": "Zitrusfrucht, auch in Earl Grey"
+  },
+  {
+   "wort": "Chypre",
+   "laut": "schiepr",
+   "sprache": "fr-FR",
+   "heisst": "Duftfamilie aus Zitrus, Eichenmoos und Labdanum"
+  },
+  {
+   "wort": "Flakon",
+   "laut": "fla-KONG",
+   "sprache": "fr-FR",
+   "heisst": "Das Fläschchen"
+  },
+  {
+   "wort": "Eau de Toilette",
+   "laut": "oh dö toa-LETT",
+   "sprache": "fr-FR",
+   "heisst": "Leichtere Konzentration"
+  }
+ ],
+ "fragen": [
+  {
+   "frage": "Was trägst du?",
+   "antwort": "Nenn die Richtung, nicht nur den Namen: „Etwas Holziges mit Vetiver.“"
+  },
+  {
+   "frage": "Wie viel sprüht man?",
+   "antwort": "Zwei bis drei Stöße. Man soll dich erst riechen, wenn man dir nah ist."
+  },
+  {
+   "frage": "Wo aufsprühen?",
+   "antwort": "Hals und Brust. Dort ist es warm."
+  },
+  {
+   "frage": "Nach wie viel Zeit entscheidet man?",
+   "antwort": "Nach einer halben Stunde. Dann riechst du die Herznote."
+  }
+ ],
+ "patzer": [
+  {
+   "frage": "Handgelenke aneinander reiben",
+   "antwort": "Das bringt nichts und lässt die Kopfnote schneller verfliegen."
+  },
+  {
+   "frage": "Den Flakon im Bad ins Licht stellen",
+   "antwort": "Wärme und Licht lassen Duft kippen. Dunkel und kühl ist besser."
+  }
+ ],
+ "mehr": [
+  "Parfüm",
+  "Kölnisch Wasser"
+ ]
+}

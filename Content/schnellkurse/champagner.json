@@ -1,0 +1,110 @@
+{
+ "id": "champagner",
+ "titel": "Champagner",
+ "gruppe": "Genuss",
+ "slimely": "koerper",
+ "worum": "Schaumwein ist nicht gleich Champagner. Der Unterschied ist ein guter Gesprächsstoff.",
+ "saetze": [
+  {
+   "satz": "Champagner kommt nur aus der Champagne.",
+   "dahinter": "Der Name ist geschützt. Alles andere heißt anders: Crémant, Cava, Sekt oder Prosecco."
+  },
+  {
+   "satz": "Entscheidend ist die zweite Gärung in der Flasche.",
+   "dahinter": "Dabei entsteht die Kohlensäure. Prosecco gärt meist im Tank, deshalb ist er günstiger und fruchtiger."
+  },
+  {
+   "satz": "Ich trinke ihn lieber aus dem Weißweinglas.",
+   "dahinter": "In der schmalen Flöte perlt er schön, aber du riechst wenig. Viele Kenner nehmen ein tulpenförmiges Glas."
+  },
+  {
+   "satz": "Die meisten sind ohne Jahrgang, und das ist Absicht.",
+   "dahinter": "Das Haus mischt mehrere Jahre, damit er immer gleich schmeckt. Einen Jahrgang gibt es nur aus guten Jahren."
+  },
+  {
+   "satz": "Crémant ist oft der bessere Kauf.",
+   "dahinter": "Gleiches Verfahren, andere Region, deutlich günstiger."
+  }
+ ],
+ "woerter": [
+  {
+   "wort": "Brut",
+   "laut": "brütt",
+   "sprache": "fr-FR",
+   "heisst": "Trocken, höchstens 12 Gramm Zucker je Liter"
+  },
+  {
+   "wort": "Extra Dry",
+   "laut": "extra drei",
+   "sprache": "en-GB",
+   "heisst": "Klingt trocken, ist aber etwas süßer als Brut"
+  },
+  {
+   "wort": "Crémant",
+   "laut": "kre-MANG",
+   "sprache": "fr-FR",
+   "heisst": "Französischer Schaumwein mit Flaschengärung, nicht aus der Champagne"
+  },
+  {
+   "wort": "Blanc de Blancs",
+   "laut": "blang dö BLANG",
+   "sprache": "fr-FR",
+   "heisst": "Nur aus weißen Trauben, meist Chardonnay"
+  },
+  {
+   "wort": "Blanc de Noirs",
+   "laut": "blang dö NOAR",
+   "sprache": "fr-FR",
+   "heisst": "Weißer Wein aus dunklen Trauben"
+  },
+  {
+   "wort": "Millésime",
+   "laut": "mi-le-SIEM",
+   "sprache": "fr-FR",
+   "heisst": "Jahrgangschampagner"
+  },
+  {
+   "wort": "Moët",
+   "laut": "mo-ETT",
+   "sprache": "fr-FR",
+   "heisst": "Champagnerhaus, dessen t man mitspricht"
+  }
+ ],
+ "fragen": [
+  {
+   "frage": "Champagner oder Prosecco, was ist der Unterschied?",
+   "antwort": "Herkunft und Verfahren. Champagner gärt in der Flasche und schmeckt oft nach Brioche, Prosecco gärt im Tank und schmeckt nach Birne und Apfel."
+  },
+  {
+   "frage": "Warum schmeckt der nach Brot?",
+   "antwort": "Er lag lange auf der Hefe. Das gibt Noten von Brioche und Nüssen."
+  },
+  {
+   "frage": "Wie öffnet man ihn richtig?",
+   "antwort": "Korken festhalten, Flasche drehen, langsam kommen lassen. Es soll seufzen, nicht knallen."
+  },
+  {
+   "frage": "Trinkt man ihn nur zum Anstoßen?",
+   "antwort": "Nein, er passt gut zum Essen. Klassisch zu Austern, überraschend gut zu Pommes."
+  }
+ ],
+ "patzer": [
+  {
+   "frage": "Den Korken knallen lassen",
+   "antwort": "Macht Spaß, kostet aber Kohlensäure und kann ins Auge gehen."
+  },
+  {
+   "frage": "„Mo-eh“ sagen",
+   "antwort": "Bei Moët & Chandon spricht man das t: „mo-ett“."
+  },
+  {
+   "frage": "Eiswürfel hineinwerfen",
+   "antwort": "Verwässert ihn. Nur bei Sorten, die ausdrücklich dafür gemacht sind."
+  }
+ ],
+ "mehr": [
+  "Champagner",
+  "Sekt",
+  "Champagnersäbel"
+ ]
+}
