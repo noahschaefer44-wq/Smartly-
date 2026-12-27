@@ -242,6 +242,24 @@ public struct Artikel: Decodable, Hashable, Sendable {
     }
 }
 
+/// Bildpakete, erst beim ersten Zugriff geöffnet. Ein später geladenes Paket ist sofort nutzbar.
+final class Pakete: @unchecked Sendable {
+    private let schloss = NSLock()
+    private var offen: [Int: Data] = [:]
+    private let anzahl: Int, orte: [URL]
+    init(anzahl: Int, orte: [URL]) { self.anzahl = anzahl; self.orte = orte }
+    func paket(_ n: Int) -> Data? {
+        guard n >= 0, n < anzahl else { return nil }
+        return schloss.withLock {
+            if let d = offen[n] { return d }
+            for o in orte {
+                if let d = try? Data(contentsOf: o.appendingPathComponent("bilder-\(n).bin"), options: .mappedIfSafe) { offen[n] = d; return d }
+            }
+            return nil
+        }
+    }
+}
+
 public final class Archiv: Sendable {
     public typealias Entpacker = @Sendable (Data) -> Data?
 
@@ -257,7 +275,7 @@ public final class Archiv: Sendable {
     private let jeJahr: [Int: [Int]]
     private let jeLand: [String: [Int]]
     private let texte: Data
-    private let bilder: [Data]
+    private let bilder: Pakete
     private let entpacken: Entpacker
     private let suchtext: [UInt8]
     private let suchanfang: [Int32]
@@ -270,7 +288,8 @@ public final class Archiv: Sendable {
         let pakete: Int
     }
 
-    public init(ordner: URL, entpacken: @escaping Entpacker) throws {
+    /// `nachgeladen`: Dort sucht das Archiv Bildpakete, die nicht in der App stecken.
+    public init(ordner: URL, nachgeladen: URL? = nil, entpacken: @escaping Entpacker) throws {
         self.entpacken = entpacken
         let bei = try JSONDecoder().decode(Beiwerk.self, from: Data(contentsOf: ordner.appendingPathComponent("beiwerk.json")))
         stand = bei.stand
@@ -279,7 +298,7 @@ public final class Archiv: Sendable {
         eigene = bei.eigene
         eigenerText = Dictionary(bei.eigene.map { ($1, $0) }) { a, b in min(a, b) }
         texte = try Data(contentsOf: ordner.appendingPathComponent("texte.bin"), options: .mappedIfSafe)
-        bilder = try (0..<bei.pakete).map { try Data(contentsOf: ordner.appendingPathComponent("bilder-\($0).bin"), options: .mappedIfSafe) }
+        bilder = Pakete(anzahl: bei.pakete, orte: [ordner] + (nachgeladen.map { [$0] } ?? []))
         koepfe = try Self.register(Data(contentsOf: ordner.appendingPathComponent("register.tsv")))
         nachTitel = Dictionary(koepfe.map { ($0.titel, $0.nr) }) { a, _ in a }
 
@@ -354,8 +373,7 @@ public final class Archiv: Sendable {
     }
 
     public func bild(_ o: Bildort) -> Data? {
-        guard bilder.indices.contains(o.paket), o.ab + o.gross <= bilder[o.paket].count else { return nil }
-        let p = bilder[o.paket]
+        guard let p = bilder.paket(o.paket), o.ab + o.gross <= p.count else { return nil }
         return p.subdata(in: p.startIndex + o.ab ..< p.startIndex + o.ab + o.gross)
     }
 

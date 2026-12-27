@@ -10,6 +10,7 @@
 - Liedtexte und Tondateien kommen nicht ins Projekt. Hörproben lädt die App über die Apple-Kennung in `lieder.json`, volle Texte zeigt Apple Music. Gemeinfreie Texte dürfen in `original` stehen.
 - Keine IPA bauen, bis der Nutzer es ausdrücklich sagt. Vorher nur `swift test`, `pruefe` und bei Bedarf Bildschirmfotos.
 - App höchstens 2 bis 5 GB, das meiste liegt auf dem Gerät.
+- GitHub nimmt je Datei höchstens 2 GiB. Die Pakete aus `Content/bildpakete.json` fehlen deshalb in der IPA, die App lädt sie im WLAN nach. Ändert sich eines davon, dort Prüfsumme und Commit nachziehen.
 
 - Das Archiv (`Wissen`) und die Stimme liegen nicht in Git, `tools/pakete.sh` holt beide. Neu bauen: `tools/archiv/LIESMICH.md`.
 - Keine Dosierungen, Kuren oder Selbstbehandlung, keine Bauanleitungen für Waffen, keine Bezugsquellen für Drogen.

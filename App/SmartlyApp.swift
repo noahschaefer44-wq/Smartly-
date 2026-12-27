@@ -15,9 +15,9 @@ struct SmartlyApp: App {
     var body: some Scene {
         WindowGroup {
             if let inhalte = modell.inhalte {
-                Hauptansicht().environment(modell).environment(Hoerer.gemeinsam).environment(\.inhalte, inhalte).environment(\.archiv, modell.archiv)
+                Hauptansicht().environment(modell).environment(Hoerer.gemeinsam).environment(Bildpakete.gemeinsam).environment(\.inhalte, inhalte).environment(\.archiv, modell.archiv)
                     .preferredColorScheme(.light)
-                    .task { await modell.archivLaden() }
+                    .task { await modell.archivLaden(); await Bildpakete.gemeinsam.lade() }
             } else {
                 ContentUnavailableView("Inhalte fehlen", systemImage: "tray",
                                        description: Text(modell.ladefehler ?? "Der Ordner Content ist nicht in der App."))
@@ -47,7 +47,7 @@ final class AppModell {
         guard archiv == nil, archivFehler == nil else { return }
         guard let ordner = Bundle.main.url(forResource: "Wissen", withExtension: nil) else { archivFehler = "Der Ordner Wissen ist nicht in der App."; return }
         let ergebnis = await Task.detached(priority: .userInitiated) {
-            Result { try Archiv(ordner: ordner) { try? ($0 as NSData).decompressed(using: .zlib) as Data } }
+            Result { try Archiv(ordner: ordner, nachgeladen: Bildpakete.ordner) { try? ($0 as NSData).decompressed(using: .zlib) as Data } }
         }.value
         switch ergebnis {
         case let .success(a): archiv = a

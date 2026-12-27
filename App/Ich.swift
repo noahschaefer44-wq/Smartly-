@@ -36,6 +36,7 @@ struct IchAnsicht: View {
                     Block(titel: "Verzeichnis") {
                         if let archiv { Text("\(Zahlen.schreibe(Double(archiv.koepfe.count))) Seiten auf dem iPhone, Wikipedia-Stand \(archiv.stand). Bilder werden mit Internet schärfer nachgeladen.") }
                         else { Text(modell.archivFehler ?? "Lädt noch").foregroundStyle(Farbe.leise) }
+                        BildpaketStand()
                         Text("Vorlesestimme: Supertonic 3 von Supertone, Lizenz OpenRAIL-M. Kartenumrisse: Natural Earth.").font(.saira(.footnote)).foregroundStyle(Farbe.leise)
                     }
                     Block(titel: "Filmposter") {

@@ -41,6 +41,16 @@ final class ArchivTests: XCTestCase {
         XCTAssertNil(a.artikel(99))
     }
 
+    func testPaketKommtSpaeter() throws {
+        let t = FileManager.default.temporaryDirectory.appendingPathComponent("p-\(UUID().uuidString)"), app = t.appendingPathComponent("a"), nach = t.appendingPathComponent("b")
+        for o in [app, nach] { try FileManager.default.createDirectory(at: o, withIntermediateDirectories: true) }
+        let p = Pakete(anzahl: 2, orte: [app, nach])
+        XCTAssertNil(p.paket(1))
+        try Data("x".utf8).write(to: nach.appendingPathComponent("bilder-1.bin"))
+        XCTAssertEqual(p.paket(1), Data("x".utf8), "ohne Neustart nutzbar")
+        XCTAssertNil(p.paket(2))
+    }
+
     func testSuche() throws {
         let a = try Self.archiv()
         XCTAssertEqual(a.suche("golf").map(\.nr), [0])

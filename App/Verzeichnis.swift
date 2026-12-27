@@ -29,16 +29,17 @@ struct Vorschau: View {
     var seite: CGFloat = 60
     @Environment(\.archiv) private var archiv
     @State private var bild: UIImage?
+    @State private var fehlt = false
 
     var body: some View {
         ZStack {
             Farbe.flaeche
             if let bild { Image(uiImage: bild).resizable().scaledToFill() }
-            else if kopf.bild == nil { Text(String(kopf.titel.prefix(1))).font(.saira(.title2, fett: true)).foregroundStyle(Farbe.leise) }
+            else if kopf.bild == nil || fehlt { Text(String(kopf.titel.prefix(1))).font(.saira(.title2, fett: true)).foregroundStyle(Farbe.leise) }
         }
         .frame(width: seite, height: seite).clipShape(.rect(cornerRadius: 10))
         .accessibilityHidden(true)
-        .task(id: kopf.nr) { if let o = kopf.bild { bild = await Bildlager.gemeinsam.lies(o, archiv) } }
+        .task(id: kopf.nr) { if let o = kopf.bild { bild = await Bildlager.gemeinsam.lies(o, archiv); fehlt = bild == nil } }
     }
 }
 

@@ -1,0 +1,29 @@
+{
+ "quelle": "https://raw.githubusercontent.com/noahschaefer44-wq/Smartly-/410dfe2ab3b73a4edb2f7444b660fd60c3f6cdf8/teile/",
+ "pakete": [
+  {
+   "nr": 2,
+   "teile": 2,
+   "groesse": 159275460,
+   "summe": "a6e912146dd1c73c73ee5ae7db2514ab7ea6d847fb51010a23e0f60e00c92d1b"
+  },
+  {
+   "nr": 3,
+   "teile": 2,
+   "groesse": 153715834,
+   "summe": "120664bac04f3741f82669fc9ba53f6477b60daca72d6bd98afe8eef4fd64afb"
+  },
+  {
+   "nr": 6,
+   "teile": 2,
+   "groesse": 141669274,
+   "summe": "cd0d18402298cd0e0170420d4c17a6155e440efc5733552e77521e7a1bb817d4"
+  },
+  {
+   "nr": 7,
+   "teile": 2,
+   "groesse": 137743552,
+   "summe": "302b26b36921d4b8279979df36d0221f81f583f53b3b33617f33a1d2b24219f9"
+  }
+ ]
+}
