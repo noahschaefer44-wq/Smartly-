@@ -55,4 +55,4 @@ jobs:
       - name: Als Release ablegen
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release delete "build-${{ github.run_number }}" --yes 2>/dev/null; gh release create "build-${{ github.run_number }}" Smartly.ipa --title "Smartly ${{ github.run_number }}" --notes "Unsignierte IPA"
+        run: gh release delete "build-${{ github.run_number }}" --yes 2>/dev/null || true; gh release create "build-${{ github.run_number }}" Smartly.ipa --title "Smartly ${{ github.run_number }}" --notes "Unsignierte IPA"
