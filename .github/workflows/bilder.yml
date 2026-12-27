@@ -52,7 +52,7 @@ jobs:
           foto 100-heute; foto 101-quiz -zeige quiz
           foto 110-intro -introFertig NO; foto 111-intro2 -introFertig NO -introseite 1; foto 112-intro3 -introFertig NO -introseite 2
           foto 113-heute-dunkel -aussehen dunkel; foto 114-heute-mitte -anker 0.42; foto 115-entdecken -tab 1; foto 116-entdecken-dunkel -tab 1 -aussehen dunkel
-          foto 117-slimely -tab 4; foto 118-slimely-schrank -tab 4 -anker 1; foto 119-reden -tab 4 -slimely reden -gespraechstext "Erzähl mir etwas über Rolex"
+          foto 117-slimely -tab 4; if [ -f fotos/117-slimely.png ]; then sample Smartly 3 -file fotos/117-probe.txt || true; fi; foto 118-slimely-schrank -tab 4 -anker 1; foto 119-reden -tab 4 -slimely reden -gespraechstext "Erzähl mir etwas über Rolex"
           foto 120-mitreden -zeige mitreden; foto 121-wein -zeige schnellkurs:wein; foto 122-wein-karte -zeige schnellkurs:wein -kursstart YES
           foto 123-bildquiz -zeige quiz -quizart bild; foto 124-schaetzen -zeige quiz -quizart schaetzen
           foto 125-bereich -zeige bereich:genuss; foto 126-porsche -tab 1 -artikel "Porsche 911"; foto 127-porsche-dunkel -tab 1 -artikel "Porsche 911" -aussehen dunkel; foto 128-thema -zeige thema:a-klasse

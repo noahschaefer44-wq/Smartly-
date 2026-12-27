@@ -146,10 +146,11 @@ struct Zeile: View {
     var slimely: String?
     /// Statt eines festen Bildes die Szene des Bereichs
     var bereich: String?
+    var szene: String?
     var fertig = false
     var body: some View {
         HStack(spacing: 12) {
-            if let bereich { Bereichsslimely(bereich: bereich, titel: [titel]).frame(width: 68) }
+            if let bereich { Bereichsslimely(bereich: bereich, titel: [szene ?? titel]).frame(width: 68) }
             else if let slimely { Slimely(name: slimely).frame(width: 68) }
             VStack(alignment: .leading, spacing: 2) {
                 Text(titel).font(.saira(.body, fett: true)).foregroundStyle(Farbe.text)
@@ -207,16 +208,16 @@ struct Farbkopf: View {
     var szene: [String] = []
 
     var body: some View {
-        HStack(alignment: .bottom, spacing: 12) {
-            VStack(alignment: .leading, spacing: 4) {
-                if let oben { Text(oben).font(.saira(.footnote)).opacity(0.9) }
-                Text(titel).font(.saira(.largeTitle, fett: true)).minimumScaleFactor(0.7).accessibilityAddTraits(.isHeader)
-                if let unten, !unten.isEmpty { Text(unten).opacity(0.92) }
+        // Der Titel bekommt die volle Breite, Slimely sitzt unten rechts neben der zweiten Zeile.
+        VStack(alignment: .leading, spacing: 4) {
+            if let oben { Text(oben).font(.saira(.footnote)).opacity(0.9) }
+            Text(titel).font(.saira(.largeTitle, fett: true)).lineLimit(3).minimumScaleFactor(0.6).accessibilityAddTraits(.isHeader)
+            HStack(alignment: .bottom, spacing: 8) {
+                Text(unten ?? "").opacity(0.92).frame(maxWidth: .infinity, alignment: .leading).padding(.bottom, 20)
+                if bereich != nil { Bereichsslimely(bereich: bereich, titel: szene, leben: .wach).frame(width: 168).offset(x: 10, y: 8) }
             }
-            .padding(.vertical, 20)
-            Spacer(minLength: 0)
-            if let bereich { Bereichsslimely(bereich: bereich, titel: szene, leben: .wach).frame(width: 150).offset(x: 12, y: 8).padding(.leading, -16) }
         }
+        .padding(.top, 18)
         .foregroundStyle(.white).multilineTextAlignment(.leading)
         .frame(maxWidth: .infinity, alignment: .leading).padding(.horizontal, 20)
         .background(farbe, in: .rect(cornerRadius: 20))

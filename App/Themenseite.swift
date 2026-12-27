@@ -16,7 +16,7 @@ struct Themenseite: View {
             let s = inhalte.seiten[id], b = inhalte.bereich(von: id)
             ScrollView {
                 VStack(alignment: .leading, spacing: 36) {
-                    Farbkopf(titel: t.titel, oben: [b?.titel, inhalte.kurs(von: id)?.titel].compactMap { $0 }.joined(separator: " › "), farbe: Farbe.bereich(b?.id), bereich: b?.id, szene: [t.titel, inhalte.kurs(von: id)?.titel ?? ""])
+                    Farbkopf(titel: t.titel, oben: [b?.titel, inhalte.kurs(von: id)?.titel].compactMap { $0 }.joined(separator: " › "), farbe: Farbe.bereich(b?.id), bereich: b?.id, szene: [inhalte.kurs(von: id)?.titel ?? "", t.titel])
                     Eckdaten(zeilen: s?.steckbrief?.map { [$0.titel, $0.text] } ?? artikel?.steckbrief ?? [])
                     if let a = artikel, !a.bilder.isEmpty, s?.modelle == nil, t.werkzeug != .motor { Galerie(bilder: a.bilder, vollbild: $vollbild) } else { Medienkopf(thema: t) }
                     StufenWahl()
@@ -45,7 +45,7 @@ struct Themenseite: View {
                 }
                 .padding(.horizontal, 24).padding(.bottom, 88)
             }
-            .overlay(alignment: .bottomTrailing) { SlimelyEcke(wissen: wissen(t, s), bereich: b?.id, titel: [t.titel]) }
+            .overlay(alignment: .bottomTrailing) { SlimelyEcke(wissen: wissen(t, s), bereich: b?.id, titel: [inhalte.kurs(von: id)?.titel ?? "", t.titel]) }
             .task(id: archiv == nil) { if let n = nummer { artikel = archiv?.artikel(n) } }
             .fullScreenCover(item: $vollbild) { n in if let a = artikel { Vollbild(bilder: a.bilder, start: n) } }
             .background(Farbe.grund)

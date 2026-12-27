@@ -16,7 +16,7 @@ struct ArtikelAnsicht: View {
             let k = archiv.koepfe[nr], r = archiv.rubriken[k.rubrik], b = inhalte.bereiche.first { $0.id == r.bereich }
             ScrollView {
                 LazyVStack(alignment: .leading, spacing: 20) {
-                    Farbkopf(titel: k.titel, oben: [b?.titel, r.titel].compactMap { $0 }.joined(separator: " › "), unten: k.unten, farbe: Farbe.bereich(r.bereich), bereich: r.bereich, szene: [k.titel, r.titel])
+                    Farbkopf(titel: k.titel, oben: [b?.titel, r.titel].compactMap { $0 }.joined(separator: " › "), unten: k.unten, farbe: Farbe.bereich(r.bereich), bereich: r.bereich, szene: [r.titel, k.titel])
                     if let a = artikel {
                         if !Startwunsch.nurText, let m = inhalte.modell(seite: k.titel) { AutoAnsicht(namen: [m]) }
                         if !Startwunsch.nurText, let p = inhalte.poster(zu: a.wiki) { Poster(titel: k.titel, url: p).frame(maxWidth: 220).frame(maxWidth: .infinity) }
@@ -54,7 +54,7 @@ struct ArtikelAnsicht: View {
                     Button(gemerkt ? "Nicht mehr merken" : "Merken", systemImage: gemerkt ? "bookmark.fill" : "bookmark") { modell.stand.merke(m) }
                 }
             }
-            .overlay(alignment: .bottomTrailing) { if let a = artikel { SlimelyEcke(wissen: .init(kopf: k, artikel: a, inhalte: inhalte, archiv: archiv), bereich: r.bereich, titel: [k.titel, r.titel]) } }
+            .overlay(alignment: .bottomTrailing) { if let a = artikel { SlimelyEcke(wissen: .init(kopf: k, artikel: a, inhalte: inhalte, archiv: archiv), bereich: r.bereich, titel: [r.titel, k.titel]) } }
             .task(id: nr) { artikel = await Task.detached { archiv.artikel(nr) }.value }
             .fullScreenCover(item: $vollbild) { n in if let a = artikel { Vollbild(bilder: a.bilder, start: n) } }
         }

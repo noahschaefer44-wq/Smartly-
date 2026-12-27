@@ -15,7 +15,7 @@ struct MitredenListe: View {
                     Block(titel: g) {
                         VStack(spacing: 0) {
                             ForEach(gruppen[g]!.sorted { $0.titel < $1.titel }) { k in
-                                NavigationLink(value: Ziel.schnellkurs(k.id)) { Zeile(titel: k.titel, unten: k.worum, bereich: k.bereich, fertig: modell.stand.kurse.contains(k.id)) }
+                                NavigationLink(value: Ziel.schnellkurs(k.id)) { Zeile(titel: k.titel, unten: k.worum, bereich: k.bereich, szene: k.szene, fertig: modell.stand.kurse.contains(k.id)) }
                                 Divider()
                             }
                         }
@@ -65,7 +65,7 @@ struct SchnellkursAnsicht: View {
 
     private func start(_ k: Schnellkurs) -> some View {
         VStack(alignment: .leading, spacing: 20) {
-            Bereichsslimely(bereich: k.bereich, titel: [k.titel], leben: .wach).frame(maxWidth: .infinity).frame(height: 190)
+            Bereichsslimely(bereich: k.bereich, titel: [k.szene ?? k.titel], leben: .wach).frame(maxWidth: .infinity).frame(height: 190)
             Text(k.titel).font(.saira(.largeTitle, fett: true)).accessibilityAddTraits(.isHeader)
             Text(k.worum).font(.saira(.title3))
             VStack(alignment: .leading, spacing: 8) {
