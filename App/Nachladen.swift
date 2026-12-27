@@ -1,4 +1,6 @@
 import CryptoKit
+import Network
+import OSLog
 import SmartlyCore
 import SwiftUI
 
@@ -21,6 +23,9 @@ final class Nachladen {
     @ObservationIgnored private var quelle = ""
     @ObservationIgnored private var netz: URLSession!
     @ObservationIgnored private let bote = Bote()
+    /// Lädt iOS nicht im Hintergrund, übernimmt Smartly selbst, solange es offen ist.
+    @ObservationIgnored private var selbst = false
+    nonisolated fileprivate static let protokoll = Logger(subsystem: "app.smartly.lernen", category: "Nachladen")
     @ObservationIgnored private var versuche: [String: Int] = [:]
 
     var offenMB: Int { fehlend.map(\.groesse).reduce(0, +) / 1_000_000 }
@@ -42,12 +47,41 @@ final class Nachladen {
         raeumeAuf(weg)
         gesamt = weg.map(\.groesse).reduce(0, +)
         fehlend = weg.filter { !FileManager.default.fileExists(atPath: Self.ordner.appending(path: $0.name).path) }
-        let k = URLSessionConfiguration.background(withIdentifier: Self.kennung)
-        k.isDiscretionary = false
-        k.sessionSendsLaunchEvents = true
+        bote.fertig = { [weak self] name, gut in Task { @MainActor in self?.angekommen(name, gut) } }
+        oeffne()
+    }
+
+    private func oeffne() {
+        let k = selbst ? URLSessionConfiguration.default : .background(withIdentifier: Self.kennung)
+        if !selbst { k.isDiscretionary = false; k.sessionSendsLaunchEvents = true }
+        k.urlCache = nil
+        k.waitsForConnectivity = true
         k.httpMaximumConnectionsPerHost = 2
         netz = URLSession(configuration: k, delegate: bote, delegateQueue: nil)
-        bote.fertig = { [weak self] name, gut in Task { @MainActor in self?.angekommen(name, gut) } }
+    }
+
+    /// Kommt trotz WLAN nach einer halben Minute kein Byte an, geht es ohne den Hintergrunddienst weiter.
+    private func pruefeObLaedt() async {
+        try? await Task.sleep(for: .seconds(30))
+        guard !selbst, !fehlend.isEmpty, bote.bytes == 0, await Self.imWLAN() else { return }
+        await wechsle()
+    }
+
+    private func wechsle() async {
+        guard !selbst else { return }
+        Self.protokoll.notice("Hintergrunddienst lädt nicht, Smartly lädt selbst")
+        selbst = true
+        netz.invalidateAndCancel()
+        versuche = [:]
+        oeffne()
+        await lade()
+    }
+
+    private nonisolated static func imWLAN() async -> Bool {
+        let m = NWPathMonitor()
+        defer { m.cancel() }
+        for await p in m { return p.status == .satisfied && !p.isExpensive }
+        return false
     }
 
     private func raeumeAuf(_ l: [Datei]) {
@@ -69,6 +103,8 @@ final class Nachladen {
         if mobil { alt.forEach { $0.cancel() } }
         let schon = mobil ? [] : Set(alt.filter { $0.state == .running || $0.state == .suspended }.compactMap(\.taskDescription))
         for (n, d) in fehlend.enumerated() where !schon.contains(d.name) { starte(d, mobil, 1 - Float(n) / Float(fehlend.count)) }
+        Self.protokoll.notice("\(self.fehlend.count) Dateien fehlen, \(schon.count) laufen schon")
+        if !selbst, !mobil { Task { await pruefeObLaedt() } }
     }
 
     /// Ein Modell, das gerade jemand ansehen will, kommt zuerst dran.
@@ -95,13 +131,13 @@ final class Nachladen {
             fehlend.removeAll { $0.name == name }
         } else if let d = fehlend.first(where: { $0.name == name }), versuche[name, default: 0] < 3 {
             versuche[name, default: 0] += 1
+            if !selbst, bote.bytes == 0 { Task { await wechsle() }; return }
             starte(d, false, 0.5)
             return
         }
         if fehlend.isEmpty || fehlend.allSatisfy({ versuche[$0.name, default: 0] >= 3 }) { laeuft = false }
     }
 
-    func summen() -> [String: String] { Dictionary(fehlend.map { ($0.name, $0.summe) }) { a, _ in a } }
 }
 
 /// Nimmt fertige Dateien entgegen. iOS löscht sie, sobald die Methode endet, deshalb läuft hier alles sofort.
@@ -109,6 +145,10 @@ private final class Bote: NSObject, URLSessionDownloadDelegate, @unchecked Senda
     var fertig: @Sendable (String, Bool) -> Void = { _, _ in }
     private let schloss = NSLock()
     private var summen: [String: String] = [:]
+    private var geladen: Int64 = 0
+    var bytes: Int64 { schloss.withLock { geladen } }
+
+    func urlSession(_ s: URLSession, downloadTask t: URLSessionDownloadTask, didWriteData n: Int64, totalBytesWritten: Int64, totalBytesExpectedToWrite: Int64) { schloss.withLock { geladen += n } }
     func merke(_ d: Nachladen.Datei) { schloss.withLock { summen[d.name] = d.summe } }
 
     /// Nach einem Neustart im Hintergrund ist `summen` noch leer, dann gilt die Liste aus der App.
@@ -121,6 +161,7 @@ private final class Bote: NSObject, URLSessionDownloadDelegate, @unchecked Senda
 
     func urlSession(_ s: URLSession, downloadTask t: URLSessionDownloadTask, didFinishDownloadingTo ort: URL) {
         guard let name = t.taskDescription else { return }
+        Nachladen.protokoll.notice("\(name) angekommen, Status \((t.response as? HTTPURLResponse)?.statusCode ?? 0)")
         guard (t.response as? HTTPURLResponse)?.statusCode == 200, let soll = summe(name), Self.pruefe(ort) == soll else { fertig(name, false); return }
         let ziel = Nachladen.ordner.appending(path: name), fm = FileManager.default
         do {
@@ -136,6 +177,7 @@ private final class Bote: NSObject, URLSessionDownloadDelegate, @unchecked Senda
 
     func urlSession(_ s: URLSession, task t: URLSessionTask, didCompleteWithError f: (any Error)?) {
         guard let f, (f as? URLError)?.code != .cancelled, let name = t.taskDescription else { return }
+        Nachladen.protokoll.error("\(name): \(f.localizedDescription)")
         fertig(name, false)
     }
 
