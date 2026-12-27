@@ -36,7 +36,7 @@ for i in range(0,len(w),50):
     for t in w[i:i+50]:
         p=s.get(f(t),{})
         o=p.get('original')
-        if o: bild[t]=dict(url=(o if o['width']<=600 and not o['source'].endswith('.svg') else p['thumbnail'])['source'],b=o['width'],h=o['height'],en='/wikipedia/en/' in o['source'])
+        if o: bild[t]=dict(url=(o if o['width']<=600 and not o['source'].endswith('.svg') else p['thumbnail'])['source'],b=o['width'],h=o['height'],frei='/commons/' in o['source'])
 for t in namen: aus[t]=dict(T[t],en=en.get(t),**(bild.get(en.get(t)) or {}))
 json.dump(aus,open(sys.argv[2],'w'),ensure_ascii=False,indent=0)
 print(len(namen),'Titel,',len(en),'englisch,',sum('url' in v for v in aus.values()),'Bilder')
