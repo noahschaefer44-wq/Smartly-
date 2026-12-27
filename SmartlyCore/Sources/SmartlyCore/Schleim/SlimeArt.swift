@@ -30,7 +30,7 @@ public enum SlimeArt {
 
     /// `plain`: gerader Mund, so schaut er vom App-Symbol.
     /// `inside`: Zeichnung aus dem Katalog, die er gerade verschluckt hat. `blink` schließt die Augen, `look` verschiebt den Blick, `talk` öffnet den Mund (0…1).
-    public static func shapes(_ mood: SlimeMood, color c: UInt32 = 0x5B8DEF, inside: String? = nil, gear: SlimeGear = .none, blink: Bool = false, look: Double = 0, talk: Double = 0, shadow: Bool = true, plain: Bool = false, schmelze: Double = 0, lacht: Bool = false, traurig: Bool = false) -> [InkShape] {
+    public static func shapes(_ mood: SlimeMood, color c: UInt32 = 0x5B8DEF, inside: String? = nil, gear: SlimeGear = .none, blink: Bool = false, look: Double = 0, talk: Double = 0, shadow: Bool = true, plain: Bool = false, schmelze: Double = 0, lacht: Bool = false, traurig: Bool = false, gel: Bool = false) -> [InkShape] {
         let ink = mix(c, 0x0A1230, 0.72), low = mix(c, 0x0A1230, 0.16), cheek = mix(c, 0xFF7FA0, 0.62)
         var body: [InkPoint], top: Double, eye: Double, gap: Double
         switch mood {
@@ -54,9 +54,11 @@ public enum SlimeArt {
         func dot(_ x: Double, _ y: Double, _ rx: Double, _ ry: Double, _ color: UInt32) -> InkShape { InkEngine.dot(x, y, rx, ry, color) }
         let ring = InkEngine.smooth(body + [body[0]])
         var out: [InkShape] = []
-        if shadow { out.append(mood == .happy ? fill([(60, 178), (100, 174), (140, 178), (100, 184)], 0, 0.10) : fill([(20, 176), (100, 170), (180, 176), (100, 184)], 0, 0.09)) }
-        out.append(InkShape(ring, c))
-        if mood == .happy { out.append(fill([(48, 110), (70, 124), (100, 128), (132, 122), (154, 106), (158, 132), (140, 140), (112, 143), (84, 144), (56, 140), (44, 130)], low)) }
+        if shadow, !gel { out.append(mood == .happy ? fill([(60, 178), (100, 174), (140, 178), (100, 184)], 0, 0.10) : fill([(20, 176), (100, 170), (180, 176), (100, 184)], 0, 0.09)) }
+        var leib = InkShape(ring, c)
+        leib.gel = gel
+        out.append(leib)
+        if gel {} else if mood == .happy { out.append(fill([(48, 110), (70, 124), (100, 128), (132, 122), (154, 106), (158, 132), (140, 140), (112, 143), (84, 144), (56, 140), (44, 130)], low)) }
         else if schmelze < 0.25 { out.append(fill([(22, 146), (58, 156), (100, 160), (144, 156), (180, 146), (180, 164), (160, 168), (124, 170), (100, 166), (78, 171), (38, 169), (20, 162)], low)) }
         if let inside {
             let side = mood == .sulky || mood == .asleep ? 32.0 : 56.0, x0 = 100 - side / 2, y0 = top + 6
@@ -64,9 +66,12 @@ public enum SlimeArt {
             out.append(InkShape(ring, c, alpha: 0.28))
         }
         let hx = mood == .happy ? 64.0 : mood == .calm ? 62 : 58, hy = top + (mood == .calm || mood == .happy ? 24 : 16)
+        if gel, schmelze > 0.62 { return out }
         if schmelze > 0.62 { out.append(InkShape(InkEngine.stroke(body + [body[0]], width: 5, seed: 3), ink)); out.append(fill([(46, 160), (74, 156), (96, 157), (70, 161)], 0xFFFFFF, 0.8)); return out }
+        if !gel {
         out.append(fill([(hx - 8, hy + 12), (hx - 3, hy - 3), (hx + 14, hy - 13), (hx + 16, hy - 7), (hx + 5, hy + 2), (hx, hy + 14)], 0xFFFFFF)); out.append(dot(hx - 8, hy + 23, 3.6, 4.4, 0xFFFFFF))
         out.append(InkShape(InkEngine.stroke(body + [body[0]], width: 5, seed: 3), ink))
+        }
         for (i, x) in [100 - gap, 100 + gap].enumerated() {
             if mood == .asleep { out.append(line([(x - 9, eye), (x, eye + 5), (x + 9, eye)], 4.4, 30 + i, ink)) }
             else if mood == .happy || lacht { out.append(line([(x - 10, eye + 4), (x, eye - 7), (x + 10, eye + 4)], 5, 30 + i, ink)) }

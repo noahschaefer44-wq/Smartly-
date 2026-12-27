@@ -140,20 +140,19 @@ public struct SlimeSzene: Sendable {
         lege(.h)
         let blinzelt = m.zeit.map { $0.truncatingRemainder(dividingBy: 4.3) < 0.15 } ?? false
         let f = Lager.koerper(m.stimmung, farbe, blinzelt: blinzelt, lacht: huelle > 0.15 && m.stimmung == .calm, traurig: m.traurig, sache: m.sache, schmelze: abs(schmelze) < 0.02 ? 0 : schmelze)
-        if let s, !s.innen.isEmpty, m.stimmung == .calm, m.seit > 1.5, f.count > 4 {
-            aus.append(.init(formen: Array(f[0..<3]), lage: koerper, deckung: 1))
+        aus.append(.init(formen: [f[0]], lage: koerper, deckung: 1))
+        if let s, !s.innen.isEmpty, m.stimmung == .calm, m.seit > 1.5 {
             let sicht = min(1, (m.seit - 1.5) / 0.6), z = m.zeit ?? 1.3
-            let plaetze: [(x: Double, y: Double, k: Double)] = [(100, 71, 0.27), (47, 141, 0.2), (151, 143, 0.23)]
+            let plaetze: [(x: Double, y: Double, k: Double)] = [(100, 73, 0.25), (47, 141, 0.2), (151, 143, 0.23)]
             for (i, p) in plaetze.enumerated() {
                 let d = Double(i) * 2.1
                 let grad: Double = 14 * sin(z * 0.6 + d) + huelle * 70
                 let x: Double = p.x - 50 + 4 * sin(z * 0.5 + d), y: Double = p.y - 50 + 3 * cos(z * 0.7 + d)
                 let l = Lage.um(InkPoint(50, 50), grad: grad, sx: p.k, sy: p.k).dann(.weg(x, y))
-                aus.append(.init(formen: Lager.fein(s.innen, m.farbe), lage: l.dann(koerper), deckung: sicht))
+                aus.append(.init(formen: Lager.fein(s.innen, m.farbe), lage: l.dann(koerper), deckung: 0.68 * sicht))
             }
-            // Eine dünne Schicht Schleim darüber, so liegt alles sichtbar in ihm und nicht auf ihm.
-            aus.append(.init(formen: [InkShape(f[1].points, farbe, alpha: 0.36)] + f[3...], lage: koerper, deckung: 1))
-        } else { aus.append(.init(formen: f, lage: koerper, deckung: 1)) }
+        }
+        if f.count > 1 { aus.append(.init(formen: Array(f[1...]), lage: koerper, deckung: 1)) }
         lege(.k)
         lege(.v)
         return aus
@@ -227,7 +226,7 @@ private enum Lager {
     nonisolated(unsafe) private static var fertig: [String: [InkShape]] = [:]
     static func fein(_ code: String, _ f: UInt32) -> [InkShape] { hole("\(f)" + code) { InkEngine.fein(code, eigen: f) } }
     static func koerper(_ m: SlimeMood, _ f: UInt32, blinzelt: Bool, lacht: Bool, traurig: Bool, sache: SlimeGear, schmelze: Double) -> [InkShape] {
-        let baue = { SlimeArt.shapes(m, color: f, gear: schmelze == 0 ? sache : .none, blink: blinzelt, schmelze: schmelze, lacht: lacht, traurig: traurig) }
+        let baue = { SlimeArt.shapes(m, color: f, gear: schmelze == 0 ? sache : .none, blink: blinzelt, schmelze: schmelze, lacht: lacht, traurig: traurig, gel: true) }
         return schmelze == 0 ? hole("\(m.rawValue)\(f)\(blinzelt)\(lacht)\(traurig)\(sache.rawValue)", baue) : baue()
     }
     private static func hole(_ k: String, _ baue: () -> [InkShape]) -> [InkShape] {

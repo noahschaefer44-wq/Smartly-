@@ -101,7 +101,7 @@ private struct Schrank: View {
                     let offen = l >= t[keyPath: level]
                     Button { waehle(t) } label: {
                         VStack(spacing: 4) {
-                            SlimeStill(mood: .calm, look: look(t)).frame(width: 64, height: 64).opacity(offen ? 1 : 0.3)
+                            SlimeStill(look: look(t)).frame(width: 84, height: 74).opacity(offen ? 1 : 0.3)
                             Text(offen ? t[keyPath: name] : "Level \(t[keyPath: level])").font(.saira(.footnote, fett: t == gewaehlt)).foregroundStyle(offen ? Farbe.text : Farbe.leise)
                         }
                         .padding(10).background(t == gewaehlt ? Farbe.flaeche : .clear, in: .rect(cornerRadius: 14))

@@ -9,11 +9,21 @@ public struct InkShape: Sendable {
     public var offen = false
     /// Bekommt unten rechts eine dunklere und oben links eine hellere Kante
     public var schattiert = false
-    /// Breite der hellen und dunklen Kante, passend zur Größe der Fläche
-    public var kante: Double {
+    /// Durchsichtiger Schleim mit Licht darin. Wie er gemalt wird, entscheidet die App.
+    public var gel = false
+    public var rahmen: (x: Double, y: Double, b: Double, h: Double) {
         var (a, b, c, d) = (Double.infinity, -Double.infinity, Double.infinity, -Double.infinity)
         for p in points { a = min(a, p.x); b = max(b, p.x); c = min(c, p.y); d = max(d, p.y) }
-        return min(6, max(0.8, min(b - a, d - c) * 0.1))
+        return (a, c, b - a, d - c)
+    }
+    /// Farben im Gel: Licht unten rechts, satt in der Mitte, tief am Rand
+    public var gelfarben: (hell: UInt32, satt: UInt32, tief: UInt32, rand: UInt32) {
+        (SlimeArt.mix(color, 0xFFFFFF, 0.62), color, SlimeArt.mix(color, 0x0A1230, 0.27), SlimeArt.mix(color, 0x0A1230, 0.5))
+    }
+    /// Breite der hellen und dunklen Kante, passend zur Größe der Fläche
+    public var kante: Double {
+        let r = rahmen
+        return min(6, max(0.8, min(r.b, r.h) * 0.1))
     }
     public init(_ points: [InkPoint], _ color: UInt32, alpha: Double = 1) { self.points = points; self.color = color; self.alpha = alpha }
 }
@@ -132,9 +142,9 @@ public enum InkEngine {
                         return InkPoint(o.x + x * ca - y * sa, o.y + x * sa + y * ca)
                     }
                 }
-                flaeche(ring(lege([(-12, -9), (-2, -14), (9, -12), (14, -2), (13, 9), (4, 15), (-7, 14), (-14, 5)])))
-                flaeche(ring(lege([(-14, -3), (-20, -13), (-16, -21), (-8, -18), (-3, -8), (-7, -1)])))
-                linie(smooth(lege([(-11, -5), (-7, -2), (-4, -7)])), c, w + 1.6)
+                func hand(_ v: [InkPoint]) { var a = InkShape(v, c); a.gel = roh == SlimeSzene.eigen; a.schattiert = !a.gel; out.append(a); if !a.gel { var l = InkShape(v, rand); l.strich = w; out.append(l) } }
+                hand(ring(lege([(-14, -3), (-20, -13), (-16, -21), (-8, -18), (-3, -8), (-7, -1)])))
+                hand(ring(lege([(-12, -9), (-2, -14), (9, -12), (14, -2), (13, 9), (4, 15), (-7, 14), (-14, 5)])))
                 linie(smooth(lege([(5, -7), (8, 0), (6, 7)])), rand, max(1.4, w * 0.6))
             default: continue
             }

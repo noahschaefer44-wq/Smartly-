@@ -17,7 +17,7 @@ struct IchAnsicht: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: 36) {
                     HStack(spacing: 20) {
-                        SlimeStill(mood: .calm, look: stand.schleim).scaleEffect(stand.slimelyGroesse / 1.6).frame(width: 120, height: 120)
+                        SlimeStill(look: stand.schleim).frame(width: 140)
                         VStack(alignment: .leading, spacing: 4) {
                             Text("\(stand.geschafft(inhalte.themen)) von \(inhalte.themen.count) Themen").font(.saira(.title3, fett: true))
                             Text("\(stand.spruenge) Denksprünge, \(stand.debattiert.count) Debatten").foregroundStyle(Farbe.leise)
