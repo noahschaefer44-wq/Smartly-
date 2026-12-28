@@ -22,8 +22,8 @@ struct SlimelyEcke: View {
 
     var body: some View {
         Button { offen = true } label: {
-            Bereichsslimely(bereich: bereich, titel: titel, leben: .wach).padding(5).frame(width: 60, height: 60)
-                .background(Farbe.grund, in: .circle)
+            Bereichsslimely(bereich: bereich, titel: titel, leben: .wach).allowsHitTesting(false).padding(5).frame(width: 60, height: 60)
+                .background(Farbe.grund, in: .circle).contentShape(.circle)
                 .overlay { Circle().stroke(Farbe.linie, lineWidth: 1) }
                 .shadow(color: .black.opacity(0.1), radius: 10, y: 3)
         }

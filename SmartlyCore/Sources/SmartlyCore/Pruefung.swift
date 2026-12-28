@@ -21,6 +21,7 @@ public enum Pruefung {
         doppelt(i.bereiche.flatMap { $0.kurse.map(\.id) }, "Kurse")
         for t in i.themen {
             antworten(t.antworten, t.id)
+            if halb(t), !gelesen.contains(t.id) { f.append("\(t.id): „\(t.frage)“ versteht man ohne die Seite nicht. Umformulieren, oder in `gelesen` eintragen.") }
             if t.kurz.count > 320 { f.append("\(t.id): Kurztext zu lang (\(t.kurz.count) Zeichen)") }
             if i.netz.nachbarn(t.id).count < 2 { f.append("\(t.id): weniger als 2 Denksprünge") }
             if t.wikiURL == nil { f.append("\(t.id): Wikipedia-Titel ergibt keine Adresse") }
@@ -118,6 +119,21 @@ public enum Pruefung {
         let bereiche = Set(i.bereiche.map(\.id))
         for b in i.mythen.map(\.bereich) + i.routen.map(\.bereich) where !bereiche.contains(b) { f.append("Bereich „\(b)“ fehlt") }
         return f.sorted()
+    }
+
+    /// Kurze Fragen, die schon jemand gelesen hat und die auch allein im Quiz verständlich sind.
+    private static let gelesen: Set = ["911", "thompson", "panzer", "manhattan", "fehlschluesse", "tempolimit", "geheimdienste", "kunstdiebstahl", "dna", "mafia", "cybercrime", "denkfehler",
+        "uhrwerk", "ki", "teslavs", "vulkane", "urknall", "go", "griechische-goetter", "nordische-goetter", "rolex", "fluesse", "mietrecht", "wikinger", "franz-revolution"]
+
+    /// Im Quiz steht die Frage allein. „Wie lang war die erste Verleihung?“ sagt dort niemandem etwas:
+    /// kurz, mit „die“ oder „er“, und kein Wort aus dem Titel der Seite.
+    static func halb(_ t: Thema) -> Bool {
+        guard t.frage.count <= 46 else { return false }
+        let worte = t.frage.split { !$0.isLetter && !$0.isNumber }.map(String.init)
+        let titel = t.titel.split { !$0.isLetter && !$0.isNumber }.filter { $0.count > 3 || $0 == $0.uppercased() }.map { $0.lowercased().prefix(5) }
+        if worte.contains(where: { w in titel.contains { w.lowercased().contains($0) } }) { return false }
+        let zeigt: Set = ["der", "die", "das", "den", "dem", "im", "zur", "zum", "beim", "er", "ihn", "dieser"]
+        return worte.contains { zeigt.contains($0.lowercased()) } || !worte.dropFirst().contains { $0.first?.isUppercase == true }
     }
 
     /// Was an Bildern, Modellen und Karten noch fehlt, als Liste zum Abarbeiten.

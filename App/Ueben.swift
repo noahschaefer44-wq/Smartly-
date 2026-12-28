@@ -54,6 +54,7 @@ struct WiederholenAnsicht: View {
             if let w = aktuell, let s = inhalte.aufgabe(lektion: w.lektion, schritt: w.schritt) {
                 ScrollView {
                     VStack(alignment: .leading, spacing: 20) {
+                        if let t = inhalte.thema(w.lektion) { Fragenbereich(thema: t) }
                         SchrittAnsicht(schritt: s) { r in
                             beantwortet = true
                             modell.stand.aufgabe(lektion: w.lektion, schritt: w.schritt, richtig: r)
@@ -95,6 +96,7 @@ struct Wochenquiz: View {
                 if nr < fragen.count {
                     ProgressView(value: Double(nr), total: Double(fragen.count)).tint(Farbe.slimely)
                         .accessibilityLabel("Frage \(nr + 1) von \(fragen.count)")
+                    Fragenbereich(thema: fragen[nr])
                     SchrittAnsicht(schritt: fragen[nr].aufgabe) { r in
                         richtig.append(r)
                         modell.stand.thema(fragen[nr].id, richtig: r)
@@ -117,6 +119,21 @@ struct Wochenquiz: View {
         .background(Farbe.grund)
         .navigationTitle("Wochenquiz").navigationBarTitleDisplayMode(.inline)
         .onAppear { if fragen.isEmpty { fragen = inhalte.wochenquiz(.now, fertig: modell.stand.fertig) } }
+    }
+}
+
+/// Zu welchem Bereich eine Frage gehört. Der Titel der Seite bliebe zu nah an der Lösung.
+struct Fragenbereich: View {
+    let thema: Thema
+    @Environment(\.inhalte) private var inhalte
+    var body: some View {
+        if let b = inhalte.bereich(von: thema.id) {
+            HStack(spacing: 8) {
+                Bereichsslimely(bereich: b.id, titel: [inhalte.kurs(von: thema.id)?.titel ?? ""]).frame(width: 56)
+                Text(b.titel).font(.saira(.subheadline, fett: true)).foregroundStyle(Farbe.leise)
+            }
+            .accessibilityElement(children: .combine)
+        }
     }
 }
 
@@ -151,6 +168,7 @@ struct Allesquiz: View {
                         Text("\(punkte) Punkte").contentTransition(.numericText())
                     }
                     .font(.saira(.subheadline)).monospacedDigit().foregroundStyle(Farbe.leise)
+                    if let b = r.thema.flatMap({ inhalte.bereich(von: $0) }) { Text(b.titel).font(.saira(.subheadline, fett: true)).foregroundStyle(Farbe.leise) }
                     Group {
                         switch r.art {
                         case let .auswahl(s): SchrittAnsicht(schritt: s) { fertig($0, $0 ? 10 : 0) }

@@ -69,7 +69,7 @@
       "typ": "auto",
       "wiki": "Mercedes-Benz E-Klasse",
       "kurz": "Die E-Klasse ist die obere Mittelklasse von Mercedes, seit Jahrzehnten auch als Taxi bekannt. Den Namen E-Klasse trägt sie offiziell seit 1993.",
-      "frage": "Wofür stand das E ursprünglich?",
+      "frage": "Wofür stand das E in E-Klasse ursprünglich?",
       "antworten": [
        "Einspritzung",
        "Exklusiv",
@@ -587,7 +587,7 @@
       "typ": "waffe",
       "wiki": "Katana",
       "kurz": "Das Katana ist das gebogene Langschwert der Samurai mit nur einer Schneide. Die Krümmung entsteht beim Härten, weil Rücken und Schneide unterschiedlich schnell abkühlen.",
-      "frage": "Wodurch entsteht die Krümmung?",
+      "frage": "Wodurch entsteht die Krümmung beim Katana?",
       "antworten": [
        "Beim Härten",
        "Durch Biegen über das Knie",
@@ -642,7 +642,7 @@
       "typ": "waffe",
       "wiki": "Rüstung",
       "kurz": "Eine Plattenrüstung wog meist 20 bis 25 Kilo, gut verteilt am Körper. Damit konnte man laufen, aufstehen und aufs Pferd steigen.",
-      "frage": "Welche Stadt war berühmt für Rüstungen?",
+      "frage": "Welche Stadt war im Mittelalter berühmt für ihre Rüstungen?",
       "antworten": [
        "Augsburg",
        "Hamburg",
@@ -750,7 +750,7 @@
       "typ": "waffe",
       "wiki": "Muskete",
       "kurz": "Musketen waren Vorderlader mit glattem Lauf und trafen auf weite Strecken schlecht. Deshalb schossen Soldaten in dichten Reihen gleichzeitig.",
-      "frage": "Warum schoss man in Reihen?",
+      "frage": "Warum schossen Soldaten mit Musketen in Reihen?",
       "antworten": [
        "Einzelne Schüsse trafen schlecht",
        "Zum Marschieren",
@@ -1071,7 +1071,7 @@
       "typ": "ereignis",
       "wiki": "Atombombenabwürfe auf Hiroshima und Nagasaki",
       "kurz": "Am 6. und 9. August 1945 warfen die USA Atombomben auf zwei japanische Städte. Bis Ende 1945 starben schätzungsweise über 200.000 Menschen, viele an der Strahlung.",
-      "frage": "In welchem Jahr fielen die Bomben?",
+      "frage": "In welchem Jahr fielen die Atombomben auf Hiroshima und Nagasaki?",
       "antworten": [
        "1945",
        "1939",
@@ -1085,7 +1085,7 @@
       "typ": "konzept",
       "wiki": "Gleichgewicht des Schreckens",
       "kurz": "Im Kalten Krieg hatten beide Seiten genug Atomwaffen, um einander sicher zu vernichten. Genau das sollte den Angriff verhindern: das Gleichgewicht des Schreckens.",
-      "frage": "Was tat Stanislaw Petrow?",
+      "frage": "Was tat der sowjetische Offizier Stanislaw Petrow 1983?",
       "antworten": [
        "Er erkannte einen Fehlalarm",
        "Er drückte den Knopf",
@@ -1119,7 +1119,7 @@
       "typ": "recht",
       "wiki": "Waffengesetz (Deutschland)",
       "kurz": "In Deutschland braucht man für scharfe Schusswaffen eine Erlaubnis, etwa als Jäger oder Sportschütze. Geprüft werden Alter, Zuverlässigkeit, Sachkunde und ein Bedürfnis.",
-      "frage": "Was muss man unter anderem nachweisen?",
+      "frage": "Was muss man für eine deutsche Waffenbesitzkarte unter anderem nachweisen?",
       "antworten": [
        "Ein Bedürfnis",
        "Einen Führerschein",
@@ -1133,7 +1133,7 @@
       "typ": "recht",
       "wiki": "Genfer Konventionen",
       "kurz": "Die Genfer Konventionen schützen Verwundete, Gefangene und Zivilisten im Krieg. Der Anstoß kam von Henry Dunant, der 1859 das Schlachtfeld von Solferino sah.",
-      "frage": "Wen schützen die Konventionen?",
+      "frage": "Wen schützen die Genfer Konventionen?",
       "antworten": [
        "Verwundete, Gefangene, Zivilisten",
        "Nur Generäle",
@@ -1161,7 +1161,7 @@
       "typ": "konzept",
       "wiki": "Ballistik",
       "kurz": "Jeder Lauf hinterlässt feine Spuren auf dem Geschoss. Ermittler vergleichen sie unter dem Mikroskop und ordnen so Kugeln einer Waffe zu.",
-      "frage": "Wo sucht man die Spuren?",
+      "frage": "Wo sucht die Ballistik nach Spuren, um eine Waffe zuzuordnen?",
       "antworten": [
        "Auf dem Geschoss",
        "Auf der Zielscheibe",
@@ -1214,7 +1214,7 @@
       "typ": "konzept",
       "wiki": "Politisches Spektrum",
       "kurz": "Die Begriffe stammen aus der französischen Nationalversammlung von 1789, wo die Lager links und rechts saßen. Links steht grob für mehr Gleichheit, rechts für mehr Ordnung und Tradition.",
-      "frage": "Woher kommen links und rechts?",
+      "frage": "Woher kommen links und rechts als Begriffe in der Politik?",
       "antworten": [
        "Von der Sitzordnung 1789",
        "Von Parteifarben",
@@ -1282,7 +1282,7 @@
       "typ": "konzept",
       "wiki": "Strohmann-Argument",
       "kurz": "Beim Strohmann verdreht man die Aussage des anderen und greift dann die verdrehte Fassung an. Beim Ad hominem greift man die Person statt des Arguments an.",
-      "frage": "Was macht man beim Strohmann?",
+      "frage": "Was macht man beim Strohmann-Argument?",
       "antworten": [
        "Die Aussage verdrehen",
        "Eine Quelle nennen",
@@ -1301,7 +1301,7 @@
       "typ": "debatte",
       "wiki": "Migration (Soziologie)",
       "kurz": "Menschen ziehen aus vielen Gründen um: Arbeit, Familie, Krieg oder Verfolgung. Seit dem 12. Juni 2026 gelten in der EU neue gemeinsame Asylregeln.",
-      "frage": "Seit wann gelten die neuen EU-Asylregeln?",
+      "frage": "Seit wann gelten die neuen gemeinsamen Asylregeln der EU?",
       "antworten": [
        "Juni 2026",
        "2015",
@@ -1328,7 +1328,7 @@
       "typ": "debatte",
       "wiki": "Gesetzliche Rentenversicherung (Deutschland)",
       "kurz": "Bei der gesetzlichen Rente zahlen die Arbeitenden für die heutigen Rentner. Eine Kommission schlug im Juni 2026 vor, das Rentenalter an die Lebenserwartung zu koppeln.",
-      "frage": "Woran soll das Rentenalter laut Kommission gekoppelt werden?",
+      "frage": "Woran soll das Rentenalter laut Rentenkommission gekoppelt werden?",
       "antworten": [
        "Lebenserwartung",
        "Inflation",
@@ -1341,7 +1341,7 @@
       "typ": "debatte",
       "wiki": "Wehrpflicht in Deutschland",
       "kurz": "Die Pflicht zum Wehrdienst ist seit 2011 ausgesetzt. Seit Januar 2026 gilt ein neues Gesetz: Der Dienst bleibt freiwillig, 18-jährige Männer müssen aber einen Fragebogen beantworten.",
-      "frage": "Was gilt seit 2026?",
+      "frage": "Was gilt in Deutschland seit 2026 beim Wehrdienst?",
       "antworten": [
        "Freiwilliger Dienst mit Fragebogen",
        "Volle Wehrpflicht",
@@ -1354,7 +1354,7 @@
       "typ": "debatte",
       "wiki": "Verbrennungsmotor",
       "kurz": "In der EU sollen Neuwagen ab 2035 kein CO2 mehr ausstoßen. Über eine Lockerung verhandeln Parlament und Mitgliedstaaten, Stand Dezember 2026.",
-      "frage": "Wen betrifft die Regel für 2035?",
+      "frage": "Wen betrifft das Verbrenner-Aus der EU ab 2035?",
       "antworten": [
        "Nur Neuwagen",
        "Alle Autos",
@@ -1373,7 +1373,7 @@
       "typ": "krieg",
       "wiki": "Kalter Krieg",
       "kurz": "Von etwa 1947 bis 1991 standen sich die USA und die Sowjetunion mit ihren Bündnissen gegenüber. Direkt gegeneinander kämpften sie nicht, dafür gab es Stellvertreterkriege.",
-      "frage": "Wer stand sich gegenüber?",
+      "frage": "Wer stand sich im Kalten Krieg gegenüber?",
       "antworten": [
        "USA und Sowjetunion",
        "China und Japan",
@@ -1386,7 +1386,7 @@
       "typ": "ereignis",
       "wiki": "Kubakrise",
       "kurz": "Im Oktober 1962 stationierte die Sowjetunion Atomraketen auf Kuba. 13 Tage stand die Welt am Rand eines Atomkriegs, dann zog Moskau die Raketen ab.",
-      "frage": "Was gaben die USA heimlich nach?",
+      "frage": "Was gaben die USA in der Kubakrise heimlich nach?",
       "antworten": [
        "Raketen in der Türkei",
        "Den Panamakanal",
@@ -1400,7 +1400,7 @@
       "typ": "krieg",
       "wiki": "Vietnamkrieg",
       "kurz": "Die USA kämpften auf der Seite Südvietnams gegen den kommunistischen Norden. 1973 zogen sie ab, 1975 fiel Saigon und das Land wurde vereinigt.",
-      "frage": "Wann fiel Saigon?",
+      "frage": "Wann fiel Saigon und endete damit der Vietnamkrieg?",
       "antworten": [
        "1975",
        "1965",
@@ -1413,7 +1413,7 @@
       "typ": "krieg",
       "wiki": "Koreakrieg",
       "kurz": "1950 griff Nordkorea den Süden an, die USA und China griffen ein. Seit 1953 gilt ein Waffenstillstand, einen Friedensvertrag gibt es bis heute nicht.",
-      "frage": "Was fehlt bis heute?",
+      "frage": "Was fehlt im Koreakrieg bis heute?",
       "antworten": [
        "Ein Friedensvertrag",
        "Ein Waffenstillstand",
@@ -1426,7 +1426,7 @@
       "typ": "krieg",
       "wiki": "Krieg in Afghanistan 2001–2021",
       "kurz": "Nach dem 11. September 2001 stürzten die USA mit Verbündeten die Taliban. 2021 zogen die westlichen Truppen ab und die Taliban übernahmen wieder die Macht.",
-      "frage": "Wann übernahmen die Taliban wieder die Macht?",
+      "frage": "Wann übernahmen die Taliban in Afghanistan wieder die Macht?",
       "antworten": [
        "2021",
        "2011",
@@ -1439,7 +1439,7 @@
       "typ": "krieg",
       "wiki": "Irakkrieg",
       "kurz": "2003 marschierten die USA mit Verbündeten im Irak ein und stürzten Saddam Hussein. Die als Grund genannten Massenvernichtungswaffen wurden nie gefunden.",
-      "frage": "Was wurde im Irak nie gefunden?",
+      "frage": "Welcher Kriegsgrund wurde nach dem Irakkrieg 2003 nie gefunden?",
       "antworten": [
        "Massenvernichtungswaffen",
        "Erdöl",
@@ -1465,7 +1465,7 @@
       "typ": "krieg",
       "wiki": "Russischer Überfall auf die Ukraine seit 2022",
       "kurz": "2014 besetzte Russland die Krim, seit dem 24. Februar 2022 führt es einen großen Angriffskrieg gegen die Ukraine. Russland begründet das mit seiner Sicherheit, die UN-Vollversammlung verurteilte den Angriff.",
-      "frage": "Wann begann der große Angriff?",
+      "frage": "Wann begann Russlands großer Angriff auf die Ukraine?",
       "antworten": [
        "Februar 2022",
        "März 2014",
@@ -1512,7 +1512,7 @@
       "typ": "person",
       "wiki": "Hannibal",
       "kurz": "Hannibal zog 218 vor Christus mit Elefanten über die Alpen gegen Rom. Bei Cannae schlug er ein größeres römisches Heer durch Umzingelung.",
-      "frage": "Womit überquerte er die Alpen?",
+      "frage": "Womit überquerte Hannibal die Alpen?",
       "antworten": [
        "Mit Elefanten",
        "Mit Schiffen",
@@ -1539,7 +1539,7 @@
       "typ": "ereignis",
       "wiki": "Cambridge Five",
       "kurz": "Fünf Briten aus gutem Haus spionierten jahrzehntelang für die Sowjetunion. Der bekannteste, Kim Philby, floh 1963 nach Moskau.",
-      "frage": "Für wen spionierten die Cambridge Five?",
+      "frage": "Für wen spionierten die Cambridge Five, fünf britische Agenten?",
       "antworten": [
        "Die Sowjetunion",
        "Deutschland",
@@ -1592,7 +1592,7 @@
       "typ": "krimi",
       "wiki": "Big Maple Leaf",
       "kurz": "2017 verschwand aus dem Bode-Museum die 100 Kilo schwere Goldmünze Big Maple Leaf. Die Täter fuhren sie mit einer Schubkarre über die Bahngleise.",
-      "frage": "Womit transportierten die Täter die Münze?",
+      "frage": "Womit transportierten die Täter 2017 die 100-Kilo-Goldmünze aus dem Berliner Bode-Museum?",
       "antworten": [
        "Mit einer Schubkarre",
        "Mit einem Hubschrauber",
@@ -1606,7 +1606,7 @@
       "typ": "krimi",
       "wiki": "Postzugraub",
       "kurz": "1963 stoppte eine Bande in England einen Postzug mit einem manipulierten Signal. Sie erbeutete rund 2,6 Millionen Pfund.",
-      "frage": "Was verriet die Bande?",
+      "frage": "Was verriet die Bande nach dem großen Postzugraub von 1963?",
       "antworten": [
        "Fingerabdrücke",
        "Ein Tagebuch",
@@ -1620,7 +1620,7 @@
       "typ": "krimi",
       "wiki": "D. B. Cooper",
       "kurz": "1971 entführte ein Mann in den USA ein Flugzeug, bekam 200.000 Dollar und sprang mit dem Fallschirm ab. Er wurde nie identifiziert.",
-      "frage": "Wie verschwand D. B. Cooper?",
+      "frage": "Wie verschwand der Flugzeugentführer D. B. Cooper 1971?",
       "antworten": [
        "Mit dem Fallschirm",
        "Mit einem Boot",
@@ -1640,7 +1640,7 @@
       "typ": "krimi",
       "wiki": "Wirecard",
       "kurz": "Der DAX-Konzern Wirecard meldete 2020 Insolvenz an, weil 1,9 Milliarden Euro auf Konten nicht existierten. Vorstand Jan Marsalek floh.",
-      "frage": "Wie viel Geld fehlte?",
+      "frage": "Wie viel Geld fehlte beim Skandal um Wirecard?",
       "antworten": [
        "1,9 Milliarden Euro",
        "19 Millionen Euro",
@@ -1654,7 +1654,7 @@
       "typ": "krimi",
       "wiki": "Bernard L. Madoff",
       "kurz": "Bernie Madoff betrieb jahrzehntelang ein Schneeballsystem mit rund 65 Milliarden Dollar auf dem Papier. 2009 bekam er 150 Jahre Haft.",
-      "frage": "Wie hoch war Madoffs Strafe?",
+      "frage": "Zu welcher Strafe wurde der Anlagebetrüger Bernie Madoff verurteilt?",
       "antworten": [
        "150 Jahre",
        "15 Jahre",
@@ -1668,7 +1668,7 @@
       "typ": "krimi",
       "wiki": "Hitler-Tagebücher",
       "kurz": "1983 veröffentlichte der Stern angebliche Tagebücher Hitlers. Geschrieben hatte sie der Fälscher Konrad Kujau, der Stern zahlte 9,3 Millionen Mark.",
-      "frage": "Was stand falsch auf dem Einband?",
+      "frage": "Was stand falsch auf dem Einband der gefälschten Hitler-Tagebücher?",
       "antworten": [
        "FH statt AH",
        "Das Jahr",
@@ -1682,7 +1682,7 @@
       "typ": "krimi",
       "wiki": "Wolfgang Beltracchi",
       "kurz": "Wolfgang Beltracchi malte Bilder, die berühmte Künstler hätten malen können, und verkaufte sie als echt. 2011 wurde er zu sechs Jahren Haft verurteilt.",
-      "frage": "Was verriet Beltracchi?",
+      "frage": "Was verriet den Kunstfälscher Wolfgang Beltracchi?",
       "antworten": [
        "Die Farbe Titanweiß",
        "Ein Rechtschreibfehler",
@@ -1696,7 +1696,7 @@
       "typ": "krimi",
       "wiki": "Hauptmann von Köpenick",
       "kurz": "1906 zog sich der Schuster Wilhelm Voigt eine Uniform an, befahl Soldaten mitzukommen und nahm die Stadtkasse von Köpenick mit. Halb Deutschland lachte.",
-      "frage": "Welchen Beruf hatte Wilhelm Voigt?",
+      "frage": "Welchen Beruf hatte Wilhelm Voigt, der Hauptmann von Köpenick?",
       "antworten": [
        "Schuster",
        "Hauptmann",
@@ -1716,7 +1716,7 @@
       "typ": "krimi",
       "wiki": "Arno Funke",
       "kurz": "Arno Funke erpresste von 1992 bis 1994 Karstadt und narrte die Polizei mit selbst gebauten Geräten. Gefasst wurde er in einer Berliner Telefonzelle.",
-      "frage": "Wen erpresste Dagobert?",
+      "frage": "Wen erpresste „Dagobert“, der Kaufhauserpresser Arno Funke?",
       "antworten": [
        "Karstadt",
        "Die Deutsche Bank",
@@ -1730,7 +1730,7 @@
       "typ": "krimi",
       "wiki": "Geiselnahme von Gladbeck",
       "kurz": "Im August 1988 zogen zwei Bankräuber mit Geiseln 54 Stunden durch Deutschland. Journalisten interviewten die Täter live, das gilt bis heute als Versagen der Medien.",
-      "frage": "Wofür wurden die Medien kritisiert?",
+      "frage": "Wofür wurden die Medien nach der Geiselnahme von Gladbeck 1988 kritisiert?",
       "antworten": [
        "Interviews mit den Tätern",
        "Zu wenig Berichte",
@@ -1744,7 +1744,7 @@
       "typ": "krimi",
       "wiki": "Rote Armee Fraktion",
       "kurz": "Die RAF war eine linksextreme Terrorgruppe, die über 30 Menschen ermordete. Höhepunkt war der Deutsche Herbst 1977, 1998 löste sie sich auf.",
-      "frage": "Wie nennt man die Zeit von 1977?",
+      "frage": "Wie nennt man die Zeit des RAF-Terrors im Herbst 1977?",
       "antworten": [
        "Deutscher Herbst",
        "Prager Frühling",
@@ -1763,7 +1763,7 @@
       "typ": "krimi",
       "wiki": "Hinterkaifeck",
       "kurz": "1922 wurden auf einem Einödhof in Oberbayern sechs Menschen erschlagen. Der Täter wurde nie gefunden.",
-      "frage": "Was geschah nach der Tat auf dem Hof?",
+      "frage": "Was geschah nach den Morden auf dem Hof Hinterkaifeck?",
       "antworten": [
        "Das Vieh wurde versorgt",
        "Es brannte",
@@ -1777,7 +1777,7 @@
       "typ": "krimi",
       "wiki": "Zodiac-Killer",
       "kurz": "In Nordkalifornien tötete ein Unbekannter 1968 und 1969 mindestens fünf Menschen und schickte Briefe mit Geheimschrift an Zeitungen. Er wurde nie überführt.",
-      "frage": "Wann wurde die berühmte Geheimschrift gelöst?",
+      "frage": "Wann wurde die berühmte Geheimschrift des Zodiac-Killers gelöst?",
       "antworten": [
        "2020",
        "1970",
@@ -1791,7 +1791,7 @@
       "typ": "krimi",
       "wiki": "Jack the Ripper",
       "kurz": "1888 ermordete ein Unbekannter im Londoner Stadtteil Whitechapel mindestens fünf Frauen. Es gibt Dutzende Verdächtige, aber keinen Beweis.",
-      "frage": "In welchem Stadtteil geschahen die Morde?",
+      "frage": "In welchem Londoner Stadtteil mordete Jack the Ripper?",
       "antworten": [
        "Whitechapel",
        "Chelsea",
@@ -1804,7 +1804,7 @@
       "typ": "krimi",
       "wiki": "Tamam-Shud-Fall",
       "kurz": "1948 lag ein unbekannter Toter am Strand von Adelaide, in der Tasche ein Zettel mit Tamám Shud, beendet. 2022 nannte ein Forscher ihn per DNA Carl Webb.",
-      "frage": "Was half bei der möglichen Identifizierung?",
+      "frage": "Was half dabei, den unbekannten Toten von Somerton Beach möglicherweise zu identifizieren?",
       "antworten": [
        "DNA",
        "Ein Pass",
@@ -1823,7 +1823,7 @@
       "typ": "konzept",
       "wiki": "Genetischer Fingerabdruck",
       "kurz": "Alec Jeffreys entdeckte 1984 den genetischen Fingerabdruck. Schon im ersten großen Fall entlastete er zuerst einen Unschuldigen.",
-      "frage": "Was war das Phantom von Heilbronn?",
+      "frage": "Was steckte hinter dem Phantom von Heilbronn?",
       "antworten": [
        "Verunreinigte Wattestäbchen",
        "Ein Geist",
@@ -1837,7 +1837,7 @@
       "typ": "konzept",
       "wiki": "Fallanalyse (Kriminalistik)",
       "kurz": "Fallanalytiker schließen aus Spuren und Verhalten auf den Täter. Es ist Teamarbeit mit Wahrscheinlichkeiten, kein Gedankenlesen wie im Film.",
-      "frage": "Womit arbeitet Profiling?",
+      "frage": "Womit arbeitet das Profiling bei der Polizei?",
       "antworten": [
        "Wahrscheinlichkeiten",
        "Hellsehen",
@@ -1863,7 +1863,7 @@
       "typ": "krimi",
       "wiki": "WannaCry",
       "kurz": "2017 verschlüsselte die Schadsoftware WannaCry weltweit Rechner und verlangte Lösegeld. Betroffen waren Krankenhäuser in Großbritannien und Anzeigen der Deutschen Bahn.",
-      "frage": "Was verlangte WannaCry?",
+      "frage": "Was verlangte die Schadsoftware WannaCry?",
       "antworten": [
        "Lösegeld",
        "Passwörter",
@@ -1977,7 +1977,7 @@
       "typ": "konzept",
       "wiki": "Peoples Temple",
       "kurz": "Gruppen wie der Peoples Temple zogen Menschen mit Gemeinschaft an und isolierten sie dann. In Jonestown starben 1978 über 900 Mitglieder.",
-      "frage": "Was ist ein typisches Warnzeichen?",
+      "frage": "Was ist ein typisches Warnzeichen für eine Sekte?",
       "antworten": [
        "Isolation von Freunden",
        "Offene Kritik",
@@ -2003,7 +2003,7 @@
       "typ": "technik",
       "wiki": "Flugzeug",
       "kurz": "Der Flügel lenkt Luft nach unten ab und wird dafür nach oben gedrückt. Über dem Flügel strömt die Luft schneller und der Druck ist dort kleiner.",
-      "frage": "Was passiert mit der Luft am Flügel?",
+      "frage": "Was passiert mit der Luft am Flügel, damit ein Flugzeug fliegt?",
       "antworten": [
        "Sie wird nach unten abgelenkt",
        "Sie wird gestoppt",
@@ -2031,7 +2031,7 @@
       "typ": "technik",
       "wiki": "Uhrwerk",
       "kurz": "In einer mechanischen Uhr gibt eine Feder Kraft ab, die Hemmung teilt sie in gleiche Schritte. Daher kommt das Ticken.",
-      "frage": "Woher kommt das Ticken?",
+      "frage": "Woher kommt das Ticken einer mechanischen Uhr?",
       "antworten": [
        "Von der Hemmung",
        "Vom Glas",
@@ -2045,9 +2045,9 @@
       "typ": "technik",
       "wiki": "Dampfmaschine",
       "kurz": "James Watt erfand die Dampfmaschine nicht, machte sie aber ab 1769 viel sparsamer. Sie trieb die Industrialisierung an.",
-      "frage": "Was tat James Watt?",
+      "frage": "Was tat James Watt für die Dampfmaschine?",
       "antworten": [
-       "Er verbesserte die Dampfmaschine",
+       "Er machte sie viel sparsamer",
        "Er erfand das Rad",
        "Er baute das erste Auto"
       ],
@@ -2092,7 +2092,7 @@
       "typ": "erfindung",
       "wiki": "Zuse Z3",
       "kurz": "Konrad Zuse stellte 1941 in Berlin die Z3 vor. Sie gilt als erster funktionsfähiger, programmgesteuerter Digitalrechner der Welt.",
-      "frage": "Wer baute die Z3?",
+      "frage": "Wer baute die Z3, den ersten funktionierenden Computer?",
       "antworten": [
        "Konrad Zuse",
        "Alan Turing",
@@ -2132,7 +2132,7 @@
       "typ": "person",
       "wiki": "Alan Turing",
       "kurz": "Alan Turing beschrieb 1936 das Modell eines allgemeinen Rechners. Im Krieg half er in Bletchley Park, die deutsche Enigma zu knacken.",
-      "frage": "Welche Maschine half Turing zu knacken?",
+      "frage": "Welche Verschlüsselungsmaschine half Alan Turing zu knacken?",
       "antworten": [
        "Enigma",
        "Z3",
@@ -2221,7 +2221,7 @@
       "typ": "technik",
       "wiki": "Kernspaltung",
       "kurz": "Otto Hahn und Fritz Straßmann entdeckten 1938 in Berlin die Kernspaltung. Lise Meitner und Otto Frisch erklärten sie kurz darauf physikalisch.",
-      "frage": "Wer lieferte die physikalische Erklärung?",
+      "frage": "Wer lieferte die physikalische Erklärung für die Kernspaltung?",
       "antworten": [
        "Lise Meitner und Otto Frisch",
        "Marie Curie",
@@ -2235,7 +2235,7 @@
       "typ": "ereignis",
       "wiki": "Apollo 11",
       "kurz": "Am 20. Juli 1969 landeten Neil Armstrong und Buzz Aldrin mit Apollo 11 auf dem Mond. Michael Collins blieb in der Umlaufbahn.",
-      "frage": "Wer blieb in der Umlaufbahn?",
+      "frage": "Wer blieb bei der ersten Mondlandung in der Umlaufbahn?",
       "antworten": [
        "Michael Collins",
        "Buzz Aldrin",
@@ -2263,7 +2263,7 @@
       "typ": "person",
       "wiki": "Marie Curie",
       "kurz": "Marie Curie erforschte die Radioaktivität und entdeckte Polonium und Radium. Sie bekam 1903 und 1911 Nobelpreise in zwei verschiedenen Fächern.",
-      "frage": "Nach welchem Land ist Polonium benannt?",
+      "frage": "Nach welchem Land benannte Marie Curie das Element Polonium?",
       "antworten": [
        "Polen",
        "Portugal",
@@ -2297,7 +2297,7 @@
       "typ": "erfindung",
       "wiki": "Röntgenstrahlung",
       "kurz": "Wilhelm Conrad Röntgen entdeckte 1895 in Würzburg Strahlen, die durch Haut dringen. 1901 bekam er den ersten Nobelpreis für Physik.",
-      "frage": "Wo entdeckte Röntgen die Strahlen?",
+      "frage": "In welcher Stadt entdeckte Röntgen seine Strahlen?",
       "antworten": [
        "Würzburg",
        "Berlin",
@@ -2454,7 +2454,7 @@
       "typ": "konzept",
       "wiki": "Zinseszins",
       "kurz": "Beim Zinseszins bringen auch die Zinsen wieder Zinsen. Bei 7 Prozent im Jahr verdoppelt sich Geld in ungefähr zehn Jahren.",
-      "frage": "Wie lange dauert die Verdopplung bei 7 Prozent ungefähr?",
+      "frage": "Wie lange braucht Geld ungefähr, um sich bei 7 Prozent Zinseszins zu verdoppeln?",
       "antworten": [
        "10 Jahre",
        "3 Jahre",
@@ -2469,7 +2469,7 @@
       "typ": "konzept",
       "wiki": "Inflation",
       "kurz": "Inflation heißt, dass Preise im Schnitt steigen und Geld weniger wert wird. Die Europäische Zentralbank strebt mittelfristig 2 Prozent an.",
-      "frage": "Welche Rate strebt die EZB an?",
+      "frage": "Welche Inflationsrate strebt die EZB an?",
       "antworten": [
        "2 Prozent",
        "0 Prozent",
@@ -2482,7 +2482,7 @@
       "typ": "ereignis",
       "wiki": "Deutsche Inflation 1914 bis 1923",
       "kurz": "1923 verlor die Mark in Deutschland praktisch ihren ganzen Wert. Beendet wurde das mit der Rentenmark im November 1923.",
-      "frage": "Was beendete die Hyperinflation?",
+      "frage": "Was beendete die deutsche Hyperinflation von 1923?",
       "antworten": [
        "Die Rentenmark",
        "Die D-Mark",
@@ -2571,7 +2571,7 @@
       "typ": "ereignis",
       "wiki": "Schwarzer Donnerstag",
       "kurz": "Im Oktober 1929 brachen an der New Yorker Börse die Kurse ein. Darauf folgte die Weltwirtschaftskrise.",
-      "frage": "Welcher Wochentag war es in New York?",
+      "frage": "Mit welchem Wochentag verbindet man in New York den Börsencrash von 1929?",
       "antworten": [
        "Donnerstag",
        "Freitag",
@@ -2618,7 +2618,7 @@
       "typ": "buch",
       "wiki": "en:The Psychology of Money",
       "kurz": "Morgan Housel zeigt in kurzen Geschichten, dass Verhalten beim Geld wichtiger ist als Fachwissen. Sein Rat: genug haben, Zeit wirken lassen, Fehler einplanen.",
-      "frage": "Was ist laut Housel am wichtigsten?",
+      "frage": "Was ist laut Morgan Housels „Psychologie des Geldes“ am wichtigsten?",
       "antworten": [
        "Das eigene Verhalten",
        "Ein Studium",
@@ -2631,7 +2631,7 @@
       "typ": "buch",
       "wiki": "Napoleon Hill",
       "kurz": "Napoleon Hill veröffentlichte das Buch 1937. Kern ist, dass klare Ziele und fester Glaube zum Reichtum führen.",
-      "frage": "Was ist an Hills Geschichte fraglich?",
+      "frage": "Was ist an der Geschichte hinter Napoleon Hills „Denke nach und werde reich“ fraglich?",
       "antworten": [
        "Das Treffen mit Carnegie",
        "Dass er Amerikaner war",
@@ -2645,7 +2645,7 @@
       "typ": "buch",
       "wiki": "en:The Richest Man in Babylon",
       "kurz": "George Clason packte Sparregeln in Geschichten aus dem alten Babylon. Bekannteste Regel: Behalte mindestens ein Zehntel von allem, was du verdienst.",
-      "frage": "Welchen Teil soll man behalten?",
+      "frage": "Welchen Teil des Einkommens soll man laut „Der reichste Mann von Babylon“ behalten?",
       "antworten": [
        "Ein Zehntel",
        "Die Hälfte",
@@ -2659,7 +2659,7 @@
       "typ": "buch",
       "wiki": "Robert Kiyosaki",
       "kurz": "Robert Kiyosaki vergleicht zwei Vaterfiguren und wirbt dafür, Vermögenswerte statt Verpflichtungen zu kaufen. Kritiker bemängeln fehlende konkrete und teils fragwürdige Ratschläge.",
-      "frage": "Was soll man laut Kiyosaki kaufen?",
+      "frage": "Was soll man laut Robert Kiyosakis „Rich Dad Poor Dad“ kaufen?",
       "antworten": [
        "Vermögenswerte",
        "Ein großes Auto",
@@ -2686,7 +2686,7 @@
       "typ": "buch",
       "wiki": "Dale Carnegie",
       "kurz": "Dale Carnegie veröffentlichte den Klassiker 1936. Seine Tipps: ehrlich interessiert sein, zuhören, den Namen des anderen benutzen, nicht kritisieren.",
-      "frage": "Was rät Carnegie zum Beispiel?",
+      "frage": "Was rät Dale Carnegie in „Wie man Freunde gewinnt“ zum Beispiel?",
       "antworten": [
        "Gut zuhören",
        "Oft widersprechen",
@@ -2700,7 +2700,7 @@
       "typ": "buch",
       "wiki": "Stephen R. Covey",
       "kurz": "Stephen Covey setzt 1989 auf Charakter statt Tricks. Zu den Wegen gehören: selbst aktiv werden, vom Ende her denken und das Wichtigste zuerst tun.",
-      "frage": "Was kommt laut Covey zuerst?",
+      "frage": "Was kommt laut Stephen Coveys „Die 7 Wege zur Effektivität“ zuerst?",
       "antworten": [
        "Das Wichtigste",
        "Das Dringendste",
@@ -2713,7 +2713,7 @@
       "typ": "buch",
       "wiki": "Schnelles Denken, langsames Denken",
       "kurz": "Daniel Kahneman unterscheidet ein schnelles, automatisches und ein langsames, anstrengendes Denken. Viele Fehler entstehen, weil das schnelle zu früh antwortet.",
-      "frage": "Welches Denken ist anstrengend?",
+      "frage": "Welche Art zu denken ist laut Daniel Kahneman anstrengend?",
       "antworten": [
        "System 2",
        "System 1",
@@ -2733,7 +2733,7 @@
       "typ": "person",
       "wiki": "Jakob Fugger",
       "kurz": "Jakob Fugger aus Augsburg war um 1500 einer der reichsten Männer Europas. Er finanzierte 1519 die Wahl von Karl V. zum König.",
-      "frage": "Wessen Wahl finanzierte Fugger?",
+      "frage": "Wessen Wahl zum König finanzierte Jakob Fugger?",
       "antworten": [
        "Die von Karl V.",
        "Die von Napoleon",
@@ -2747,7 +2747,7 @@
       "typ": "person",
       "wiki": "John D. Rockefeller",
       "kurz": "John D. Rockefeller machte mit Standard Oil ein Vermögen. 1911 wurde der Konzern vom obersten Gericht der USA zerschlagen.",
-      "frage": "Womit wurde Rockefeller reich?",
+      "frage": "Womit wurde John D. Rockefeller reich?",
       "antworten": [
        "Erdöl",
        "Stahl",
@@ -2761,7 +2761,7 @@
       "typ": "person",
       "wiki": "Warren Buffett",
       "kurz": "Warren Buffett machte aus der Textilfirma Berkshire Hathaway eine riesige Beteiligungsgesellschaft. Er kaufte Firmen, die er verstand, und hielt sie lange. Er starb am 1. Dezember 2026 mit 96 Jahren.",
-      "frage": "In welcher Stadt lebte Buffett?",
+      "frage": "In welcher Stadt lebte Warren Buffett?",
       "antworten": [
        "Omaha",
        "New York",
@@ -2775,7 +2775,7 @@
       "typ": "person",
       "wiki": "Aldi",
       "kurz": "Karl und Theo Albrecht machten aus dem Laden ihrer Mutter in Essen den Discounter Aldi. Um 1961 teilten sie die Firma in Nord und Süd.",
-      "frage": "Worüber sollen die Brüder gestritten haben?",
+      "frage": "Worüber sollen die Aldi-Brüder Albrecht gestritten haben?",
       "antworten": [
        "Zigaretten im Sortiment",
        "Den Firmennamen",
@@ -2789,7 +2789,7 @@
       "typ": "konzept",
       "wiki": "Harvard-Konzept",
       "kurz": "Das Harvard-Konzept trennt Menschen und Probleme und fragt nach Interessen statt Positionen. Wichtig ist, vorher die beste Alternative zu kennen, falls man sich nicht einigt.",
-      "frage": "Worauf achtet das Harvard-Konzept?",
+      "frage": "Worauf achtet das Harvard-Konzept beim Verhandeln?",
       "antworten": [
        "Interessen",
        "Lautstärke",
@@ -2803,7 +2803,7 @@
       "typ": "konzept",
       "wiki": "Rhetorik",
       "kurz": "Aristoteles nannte drei Mittel zum Überzeugen: Ethos, Pathos und Logos. Also Glaubwürdigkeit, Gefühl und Argument.",
-      "frage": "Was bedeutet Pathos?",
+      "frage": "Was bedeutet Pathos in der Rhetorik?",
       "antworten": [
        "Gefühl",
        "Beweis",
@@ -2837,7 +2837,7 @@
       "typ": "krimi",
       "wiki": "OneCoin",
       "kurz": "OneCoin warb ab 2014 mit einer Kryptowährung, die es technisch nie richtig gab. Der Schaden wird auf rund vier Milliarden Dollar geschätzt.",
-      "frage": "Was war an OneCoin falsch?",
+      "frage": "Was war an der angeblichen Kryptowährung OneCoin falsch?",
       "antworten": [
        "Es gab keine echte Blockchain",
        "Es war zu billig",
@@ -2878,7 +2878,7 @@
       "typ": "spiel",
       "wiki": "Schacheröffnung",
       "kurz": "In der Eröffnung geht es um drei Dinge: Zentrum besetzen, Figuren entwickeln, König sichern. Klassiker sind Italienisch, Spanisch, Sizilianisch und Damengambit.",
-      "frage": "Was gehört nicht zu den Zielen der Eröffnung?",
+      "frage": "Was gehört beim Schach nicht zu den Zielen der Eröffnung?",
       "antworten": [
        "Sofort alle Bauern tauschen",
        "Das Zentrum besetzen",
@@ -2892,7 +2892,7 @@
       "typ": "spiel",
       "wiki": "Opernpartie",
       "kurz": "Paul Morphy gewann 1858 in der Pariser Oper gegen zwei Adlige, die sich berieten. Am Ende opferte er sogar die Dame und setzte im 17. Zug matt.",
-      "frage": "Was opferte Morphy am Schluss?",
+      "frage": "Was opferte Paul Morphy am Schluss der berühmten Opernpartie?",
       "antworten": [
        "Die Dame",
        "Den König",
@@ -2907,7 +2907,7 @@
       "typ": "ereignis",
       "wiki": "Deep Blue",
       "kurz": "1997 verlor Weltmeister Garri Kasparow einen Wettkampf gegen den IBM-Computer Deep Blue. Es war das erste Mal, dass ein amtierender Weltmeister so gegen eine Maschine verlor.",
-      "frage": "Wer baute Deep Blue?",
+      "frage": "Wer baute den Schachcomputer Deep Blue?",
       "antworten": [
        "IBM",
        "Apple",
@@ -2920,7 +2920,7 @@
       "typ": "person",
       "wiki": "Bobby Fischer",
       "kurz": "Bobby Fischer gewann 1972 in Reykjavík gegen Boris Spasski den Weltmeistertitel. Mitten im Kalten Krieg wurde das Match zur Weltsensation.",
-      "frage": "Wo fand das Match 1972 statt?",
+      "frage": "Wo fand das Schachduell Fischer gegen Spasski 1972 statt?",
       "antworten": [
        "Reykjavík",
        "Moskau",
@@ -2940,7 +2940,7 @@
       "typ": "spiel",
       "wiki": "Texas Hold’em",
       "kurz": "Beim Texas Hold’em bekommt jeder zwei verdeckte Karten, fünf liegen offen in der Mitte. Es zählt die beste Hand aus fünf Karten oder wer als Letzter nicht aussteigt.",
-      "frage": "Wie viele verdeckte Karten hat man beim Hold’em?",
+      "frage": "Wie viele verdeckte Karten hat man beim Poker Texas Hold’em?",
       "antworten": [
        "Zwei",
        "Fünf",
@@ -2967,7 +2967,7 @@
       "typ": "spiel",
       "wiki": "Schafkopf",
       "kurz": "Schafkopf ist das bayerische Kartenspiel für vier Leute. Beim Sauspiel sucht man sich über ein Ass einen Partner, der sich erst im Spiel zeigt.",
-      "frage": "Was ruft man beim Sauspiel?",
+      "frage": "Was ruft man beim Schafkopf im Sauspiel?",
       "antworten": [
        "Ein Ass",
        "Einen König",
@@ -2980,7 +2980,7 @@
       "typ": "spiel",
       "wiki": "Black Jack",
       "kurz": "Beim Blackjack will man näher an 21 Punkte als der Croupier, ohne darüber zu kommen. Mit guter Grundstrategie ist der Vorteil der Bank klein, aber er bleibt.",
-      "frage": "Welche Punktzahl ist das Ziel?",
+      "frage": "Welche Punktzahl ist das Ziel beim Blackjack?",
       "antworten": [
        "21",
        "17",
@@ -3007,7 +3007,7 @@
       "typ": "spiel",
       "wiki": "Backgammon",
       "kurz": "Backgammon verbindet Würfelglück mit Taktik. Wer alle 15 Steine zuerst aus dem Brett trägt, gewinnt.",
-      "frage": "Wie viele Steine hat jeder?",
+      "frage": "Wie viele Steine hat jeder beim Backgammon?",
       "antworten": [
        "15",
        "12",
@@ -3026,7 +3026,7 @@
       "typ": "spiel",
       "wiki": "Roulette",
       "kurz": "Beim europäischen Roulette gibt es die Zahlen 0 bis 36. Wegen der Null verliert man auf Dauer im Schnitt 2,7 Prozent des Einsatzes.",
-      "frage": "Warum gewinnt die Bank auf Dauer?",
+      "frage": "Warum gewinnt beim Roulette auf Dauer die Bank?",
       "antworten": [
        "Wegen der Null",
        "Wegen Tricks",
@@ -3041,7 +3041,7 @@
       "typ": "konzept",
       "wiki": "Spielerfehlschluss",
       "kurz": "Nach zehnmal Rot ist Schwarz nicht fällig, denn die Kugel hat kein Gedächtnis. Diesen Denkfehler nennt man Spielerfehlschluss.",
-      "frage": "Wie hoch ist die Chance auf Rot nach zehnmal Rot?",
+      "frage": "Roulette: Wie hoch ist die Chance auf Rot, wenn zehnmal hintereinander Rot kam?",
       "antworten": [
        "Genauso hoch wie immer",
        "Viel kleiner",
@@ -3056,7 +3056,7 @@
       "typ": "konzept",
       "wiki": "Ziegenproblem",
       "kurz": "Hinter einem von drei Toren steht ein Auto. Öffnet der Moderator nach deiner Wahl ein Ziegentor, solltest du wechseln: Das gewinnt in zwei von drei Fällen.",
-      "frage": "Wie oft gewinnt Wechseln?",
+      "frage": "Ziegenproblem mit drei Türen: Wie oft gewinnt man, wenn man wechselt?",
       "antworten": [
        "In 2 von 3 Fällen",
        "In der Hälfte",
@@ -3077,7 +3077,7 @@
       "typ": "sport",
       "wiki": "Formel 1",
       "kurz": "Die Formel-1-Weltmeisterschaft gibt es seit 1950, das erste Rennen lief in Silverstone. Formel bezeichnet das Regelwerk, an das sich alle halten müssen.",
-      "frage": "Was bedeutet Formel?",
+      "frage": "Was bedeutet das Wort Formel in Formel 1?",
       "antworten": [
        "Das Regelwerk",
        "Die Rechenart der Punkte",
@@ -3131,7 +3131,7 @@
       "typ": "sport",
       "wiki": "Olympische Spiele",
       "kurz": "Die antiken Spiele fanden in Olympia statt, der Überlieferung nach seit 776 vor Christus. Die ersten Spiele der Neuzeit gab es 1896 in Athen.",
-      "frage": "Wofür gab es früher auch Medaillen?",
+      "frage": "Wofür gab es bei Olympia früher auch Medaillen?",
       "antworten": [
        "Kunst",
        "Kochen",
@@ -3145,7 +3145,7 @@
       "typ": "sport",
       "wiki": "Tennis",
       "kurz": "Beim Tennis zählt man 15, 30, 40, Spiel. Die vier größten Turniere sind Melbourne, Paris, Wimbledon und New York.",
-      "frage": "Was kommt beim Zählen nach 30?",
+      "frage": "Was kommt beim Zählen im Tennis nach 30?",
       "antworten": [
        "40",
        "45",
@@ -3192,7 +3192,7 @@
       "typ": "buch",
       "wiki": "Faust. Eine Tragödie.",
       "kurz": "Der Gelehrte Faust schließt einen Pakt mit dem Teufel Mephisto. Dabei zerstört er das Leben der jungen Margarete, genannt Gretchen.",
-      "frage": "Worum geht es bei der Gretchenfrage?",
+      "frage": "Worum geht es bei der Gretchenfrage in Goethes Faust?",
       "antworten": [
        "Religion",
        "Geld",
@@ -3234,7 +3234,7 @@
       "typ": "person",
       "wiki": "Thomas Mann",
       "kurz": "Thomas Mann beschrieb in den Buddenbrooks den Niedergang einer Lübecker Kaufmannsfamilie. Dafür bekam er 1929 den Nobelpreis.",
-      "frage": "Für welches Buch bekam er den Nobelpreis?",
+      "frage": "Für welches Buch bekam Thomas Mann den Nobelpreis?",
       "antworten": [
        "Buddenbrooks",
        "Der Zauberberg",
@@ -3247,7 +3247,7 @@
       "typ": "person",
       "wiki": "William Shakespeare",
       "kurz": "Shakespeare schrieb um 1600 Stücke wie Hamlet, Macbeth und Romeo und Julia. Viele englische Redewendungen gehen auf ihn zurück.",
-      "frage": "Was vererbte er seiner Frau ausdrücklich?",
+      "frage": "Was vererbte Shakespeare seiner Frau ausdrücklich?",
       "antworten": [
        "Das zweitbeste Bett",
        "Sein Theater",
@@ -3275,7 +3275,7 @@
       "typ": "buch",
       "wiki": "Schuld und Sühne",
       "kurz": "Dostojewski erzählt 1866 vom Studenten Raskolnikow, der eine Pfandleiherin ermordet und an seinem Gewissen zerbricht. Neuere Übersetzungen heißen Verbrechen und Strafe.",
-      "frage": "Wen ermordet Raskolnikow?",
+      "frage": "Wen ermordet Raskolnikow in „Schuld und Sühne“?",
       "antworten": [
        "Eine Pfandleiherin",
        "Seinen Vater",
@@ -3289,7 +3289,7 @@
       "typ": "buch",
       "wiki": "1984 (Roman)",
       "kurz": "George Orwell beschreibt einen Staat, der alles überwacht und sogar die Sprache umbaut. Der Große Bruder sieht dich.",
-      "frage": "Wie heißt der Führer in 1984?",
+      "frage": "Wie heißt der Führer in George Orwells Roman „1984“?",
       "antworten": [
        "Der Große Bruder",
        "Der Kanzler",
@@ -3351,7 +3351,7 @@
       "typ": "person",
       "wiki": "Friedrich Nietzsche",
       "kurz": "Nietzsche schrieb „Gott ist tot“ und meinte damit, dass der Glaube seine Kraft als Fundament verliert. Bekannt ist auch Also sprach Zarathustra.",
-      "frage": "Wer verfälschte seinen Nachlass?",
+      "frage": "Wer verfälschte den Nachlass von Friedrich Nietzsche?",
       "antworten": [
        "Seine Schwester",
        "Richard Wagner",
@@ -3454,7 +3454,7 @@
       "typ": "musik",
       "wiki": "Ludwig van Beethoven",
       "kurz": "Beethoven wurde 1770 in Bonn getauft und lebte später in Wien. Er verlor nach und nach sein Gehör und schrieb die neunte Sinfonie fast taub.",
-      "frage": "Wem war die dritte Sinfonie zuerst gewidmet?",
+      "frage": "Wem war Beethovens dritte Sinfonie zuerst gewidmet?",
       "antworten": [
        "Napoleon",
        "Goethe",
@@ -3496,7 +3496,7 @@
       "typ": "musik",
       "wiki": "An die Freude",
       "kurz": "Schiller schrieb das Gedicht 1785, Beethoven vertonte es im Schluss der neunten Sinfonie. Die Melodie ist heute die Europahymne.",
-      "frage": "Was ist die Melodie heute?",
+      "frage": "Was ist die Melodie der „Ode an die Freude“ heute?",
       "antworten": [
        "Die Europahymne",
        "Die deutsche Hymne",
@@ -3557,7 +3557,7 @@
       "typ": "musik",
       "wiki": "Queen (Band)",
       "kurz": "Queen gründete sich 1970 in London. Bohemian Rhapsody von 1975 mischt Ballade, Oper und Hardrock und hat keinen Refrain.",
-      "frage": "Was hat Bohemian Rhapsody nicht?",
+      "frage": "Was hat Queens „Bohemian Rhapsody“ nicht?",
       "antworten": [
        "Einen Refrain",
        "Ein Gitarrensolo",
@@ -3571,7 +3571,7 @@
       "typ": "musik",
       "wiki": "Michael Jackson",
       "kurz": "Thriller von 1982 gilt als meistverkauftes Album der Welt. Den Moonwalk zeigte Jackson 1983 im Fernsehen.",
-      "frage": "Welches Album gilt als meistverkauft?",
+      "frage": "Welches Album von Michael Jackson gilt als das meistverkaufte der Welt?",
       "antworten": [
        "Thriller",
        "Bad",
@@ -3584,7 +3584,7 @@
       "typ": "musik",
       "wiki": "Hip-Hop (Subkultur)",
       "kurz": "Hip-Hop entstand in den 1970ern in der New Yorker Bronx. Als Geburtsstunde gilt eine Party von DJ Kool Herc am 11. August 1973.",
-      "frage": "In welchem Stadtteil entstand Hip-Hop?",
+      "frage": "In welchem Stadtteil von New York entstand Hip-Hop?",
       "antworten": [
        "Bronx",
        "Harlem",
@@ -3597,7 +3597,7 @@
       "typ": "musik",
       "wiki": "Deutscher Hip-Hop",
       "kurz": "Die Fantastischen Vier machten Rap auf Deutsch ab 1992 mit Die da!? bekannt. Advanced Chemistry aus Heidelberg rappte im selben Jahr über Rassismus.",
-      "frage": "Welche Stadt gilt als Wiege mit Advanced Chemistry?",
+      "frage": "Welche Stadt gilt mit der Gruppe Advanced Chemistry als Wiege des Deutschraps?",
       "antworten": [
        "Heidelberg",
        "Berlin",
@@ -3658,7 +3658,7 @@
       "typ": "person",
       "wiki": "Vincent van Gogh",
       "kurz": "Van Gogh malte erst in seinen letzten rund zehn Jahren und schuf dabei Hunderte Gemälde. Zu Lebzeiten verkaufte er kaum etwas.",
-      "frage": "Wer machte van Gogh bekannt?",
+      "frage": "Wer machte Vincent van Gogh nach seinem Tod bekannt?",
       "antworten": [
        "Seine Schwägerin",
        "Paul Gauguin",
@@ -3672,7 +3672,7 @@
       "typ": "kunstwerk",
       "wiki": "Guernica (Bild)",
       "kurz": "Picasso malte Guernica 1937 nach der Bombardierung der baskischen Stadt durch deutsche und italienische Flugzeuge. Das Bild ist fast acht Meter breit.",
-      "frage": "Was zeigt Guernica?",
+      "frage": "Was zeigt Picassos Bild „Guernica“?",
       "antworten": [
        "Die Folgen eines Bombenangriffs",
        "Einen Stierkampf",
@@ -3712,7 +3712,7 @@
       "typ": "bauwerk",
       "wiki": "Kölner Dom",
       "kurz": "Der Bau begann 1248, fertig wurde der Dom erst 1880. Dazwischen ruhte die Baustelle rund 300 Jahre.",
-      "frage": "Wann wurde der Dom fertig?",
+      "frage": "Wann wurde der Kölner Dom fertig?",
       "antworten": [
        "1880",
        "1248",
@@ -3760,7 +3760,7 @@
       "typ": "film",
       "wiki": "Der Pate (Film)",
       "kurz": "Francis Ford Coppola erzählt 1972 vom Aufstieg der Mafiafamilie Corleone. Der Film gewann drei Oscars, auch als bester Film.",
-      "frage": "Wer spielte Vito Corleone?",
+      "frage": "Wer spielte Vito Corleone im Film „Der Pate“?",
       "antworten": [
        "Marlon Brando",
        "Al Pacino",
@@ -3774,7 +3774,7 @@
       "typ": "film",
       "wiki": "Psycho (1960)",
       "kurz": "Alfred Hitchcock ließ 1960 die Hauptfigur schon früh sterben. Die kurze Duschszene brauchte eine ganze Woche Dreh.",
-      "frage": "Woraus war das Blut in der Duschszene?",
+      "frage": "Woraus war das Blut in der Duschszene von Hitchcocks „Psycho“?",
       "antworten": [
        "Schokoladensirup",
        "Tomatensaft",
@@ -3788,7 +3788,7 @@
       "typ": "film",
       "wiki": "Metropolis (Film)",
       "kurz": "Fritz Lang drehte 1925 und 1926 in Babelsberg eine Stadt der Zukunft. Der Film war sehr teuer und an der Kasse zuerst ein Flop.",
-      "frage": "Wo tauchten verlorene Szenen auf?",
+      "frage": "Wo tauchten verlorene Szenen des Stummfilms „Metropolis“ auf?",
       "antworten": [
        "Buenos Aires",
        "Moskau",
@@ -3802,7 +3802,7 @@
       "typ": "film",
       "wiki": "Titanic (1997)",
       "kurz": "James Cameron drehte 1997 die Liebesgeschichte auf dem sinkenden Schiff. Der Film gewann elf Oscars.",
-      "frage": "Wie viele Oscars bekam Titanic?",
+      "frage": "Wie viele Oscars bekam der Film „Titanic“?",
       "antworten": [
        "Elf",
        "Sieben",
@@ -3816,7 +3816,7 @@
       "typ": "konzept",
       "wiki": "Oscar",
       "kurz": "Der Oscar wird seit 1929 verliehen. Die Preisfigur heißt offiziell Academy Award of Merit.",
-      "frage": "Wie lang war die erste Verleihung?",
+      "frage": "Wie lang dauerte die erste Oscar-Verleihung 1929?",
       "antworten": [
        "Etwa 15 Minuten",
        "3 Stunden",
@@ -3856,7 +3856,7 @@
       "typ": "religion",
       "wiki": "Islam",
       "kurz": "Muslime glauben an einen Gott und an Mohammed als seinen letzten Propheten. Die fünf Säulen sind Bekenntnis, Gebet, Almosen, Fasten und Pilgerfahrt.",
-      "frage": "Was gehört zu den fünf Säulen?",
+      "frage": "Was gehört zu den fünf Säulen des Islam?",
       "antworten": [
        "Fasten",
        "Taufe",
@@ -3870,7 +3870,7 @@
       "typ": "religion",
       "wiki": "Judentum",
       "kurz": "Das Judentum ist die älteste der drei abrahamitischen Religionen. Wichtigster Text ist die Tora, der Ruhetag ist der Schabbat.",
-      "frage": "Wann beginnt der Schabbat?",
+      "frage": "Wann beginnt im Judentum der Schabbat?",
       "antworten": [
        "Freitagabend",
        "Samstagmittag",
@@ -3917,7 +3917,7 @@
       "typ": "brauch",
       "wiki": "Weihnachten",
       "kurz": "Weihnachten feiert die Geburt Jesu. Der geschmückte Baum verbreitete sich vom deutschsprachigen Raum aus in die Welt.",
-      "frage": "Was steht nicht in der Bibel?",
+      "frage": "Was aus der Weihnachtsgeschichte steht gar nicht in der Bibel?",
       "antworten": [
        "Das Geburtsdatum",
        "Der Ort Bethlehem",
@@ -3931,7 +3931,7 @@
       "typ": "brauch",
       "wiki": "Oktoberfest",
       "kurz": "Das Oktoberfest geht auf die Hochzeit von Kronprinz Ludwig und Therese im Oktober 1810 zurück. Höhepunkt war damals ein Pferderennen.",
-      "frage": "Was war 1810 der Höhepunkt?",
+      "frage": "Was war beim ersten Oktoberfest 1810 der Höhepunkt?",
       "antworten": [
        "Ein Pferderennen",
        "Ein Bieranstich",
@@ -3965,7 +3965,7 @@
       "typ": "benehmen",
       "wiki": "Tischsitte",
       "kurz": "Besteck benutzt man von außen nach innen. Liegen Messer und Gabel nebeneinander auf dem Teller, heißt das: fertig.",
-      "frage": "In welcher Reihenfolge nimmt man das Besteck?",
+      "frage": "In welcher Reihenfolge nimmt man bei mehreren Gängen das Besteck?",
       "antworten": [
        "Von außen nach innen",
        "Von innen nach außen",
@@ -4005,7 +4005,7 @@
       "typ": "benehmen",
       "wiki": "Jeans",
       "kurz": "Levi Strauss aus dem fränkischen Buttenheim und der Schneider Jacob Davis ließen sich 1873 Hosen mit Nieten patentieren. Daraus wurde die Jeans.",
-      "frage": "Aus welcher Region stammte Levi Strauss?",
+      "frage": "Aus welcher Region stammte der Jeans-Erfinder Levi Strauss?",
       "antworten": [
        "Franken",
        "Texas",
@@ -4182,7 +4182,7 @@
       "typ": "genuss",
       "wiki": "Reinheitsgebot",
       "kurz": "1516 legte Bayern fest, dass Bier nur aus Wasser, Gerste und Hopfen bestehen darf. Hefe fehlte im Text. Alkohol macht abhängig und schadet der Gesundheit.",
-      "frage": "Welche Zutat fehlte 1516 im Text?",
+      "frage": "Welche Bierzutat fehlte 1516 im Text des Reinheitsgebots?",
       "antworten": [
        "Hefe",
        "Hopfen",
@@ -4264,7 +4264,7 @@
       "typ": "genuss",
       "wiki": "Adidas",
       "kurz": "Adidas und Puma entstanden aus dem Streit der Brüder Adolf und Rudolf Dassler in Herzogenaurach. Aus einer Schuhfabrik wurden zwei Weltmarken.",
-      "frage": "Woher kommen Adidas und Puma?",
+      "frage": "Aus welcher Stadt kommen Adidas und Puma?",
       "antworten": [
        "Herzogenaurach",
        "Nürnberg",
@@ -4297,7 +4297,7 @@
       "typ": "theorie",
       "wiki": "Verschwörungstheorien zur Mondlandung",
       "kurz": "Behauptet wird, die Landung sei im Studio gedreht. Dagegen sprechen 382 Kilo Mondgestein, Spiegel auf dem Mond und Fotos der Landeplätze aus der Umlaufbahn.",
-      "frage": "Was spricht für die echte Landung?",
+      "frage": "Was spricht dafür, dass die Mondlandung echt war?",
       "antworten": [
        "Spiegel auf dem Mond",
        "Die wehende Fahne",
@@ -4311,7 +4311,7 @@
       "typ": "ereignis",
       "wiki": "Attentat auf John F. Kennedy",
       "kurz": "Präsident Kennedy wurde am 22. November 1963 in Dallas erschossen. Eine Kommission nannte Lee Harvey Oswald als Einzeltäter, viele Amerikaner zweifeln daran.",
-      "frage": "In welcher Stadt geschah das Attentat?",
+      "frage": "In welcher Stadt wurde John F. Kennedy erschossen?",
       "antworten": [
        "Dallas",
        "Washington",
@@ -4325,7 +4325,7 @@
       "typ": "theorie",
       "wiki": "Area 51",
       "kurz": "Area 51 ist ein Testgelände der US-Luftwaffe in Nevada. Hier flog das geheime Spionageflugzeug U-2, das viele für ein UFO hielten.",
-      "frage": "Was wurde in Area 51 getestet?",
+      "frage": "Was wurde auf dem Militärgelände Area 51 getestet?",
       "antworten": [
        "Spionageflugzeuge",
        "Raumschiffe",
@@ -4339,7 +4339,7 @@
       "typ": "theorie",
       "wiki": "Terroranschläge am 11. September 2001",
       "kurz": "Al-Qaida entführte 2001 vier Flugzeuge, fast 3.000 Menschen starben. Theorien behaupten eine Sprengung der Türme, Untersuchungen erklären den Einsturz mit Aufprall und Feuer.",
-      "frage": "Warum stürzten die Türme laut Untersuchung ein?",
+      "frage": "Warum stürzten die Türme des World Trade Center laut Untersuchung ein?",
       "antworten": [
        "Aufprall und Feuer",
        "Sprengstoff",
@@ -4367,7 +4367,7 @@
       "typ": "theorie",
       "wiki": "Erfundenes Mittelalter",
       "kurz": "Heribert Illig behauptete, fast 300 Jahre des Mittelalters seien erfunden und Karl der Große habe nie gelebt. Baumringe und überlieferte Sonnenfinsternisse widerlegen das.",
-      "frage": "Was widerlegt die Phantomzeit?",
+      "frage": "Was widerlegt die Theorie, dass 300 Jahre Mittelalter erfunden sind?",
       "antworten": [
        "Baumringe",
        "Alte Münzen fehlen",
@@ -4413,7 +4413,7 @@
       "typ": "ereignis",
       "wiki": "Watergate-Affäre",
       "kurz": "1972 wurden Einbrecher in der Zentrale der Demokraten im Watergate-Gebäude ertappt. Die Spur führte ins Weiße Haus, Präsident Nixon trat 1974 zurück.",
-      "frage": "Welcher Präsident trat zurück?",
+      "frage": "Welcher US-Präsident trat wegen Watergate zurück?",
       "antworten": [
        "Richard Nixon",
        "John F. Kennedy",
@@ -4427,7 +4427,7 @@
       "typ": "ereignis",
       "wiki": "MKULTRA",
       "kurz": "Die CIA testete ab 1953 Drogen wie LSD zur Bewusstseinskontrolle, teils an ahnungslosen Menschen. 1975 kam das Programm an die Öffentlichkeit.",
-      "frage": "Welche Droge testete die CIA?",
+      "frage": "Welche Droge testete die CIA im Programm MKUltra?",
       "antworten": [
        "LSD",
        "Koffein",
@@ -4454,7 +4454,7 @@
       "typ": "ereignis",
       "wiki": "Tabakindustrie",
       "kurz": "Tabakkonzerne wussten intern früh, dass Rauchen Krebs verursacht, und säten öffentlich Zweifel. 1998 verpflichteten sie sich in den USA zu Zahlungen von über 200 Milliarden Dollar.",
-      "frage": "Was taten die Konzerne öffentlich?",
+      "frage": "Was taten die Tabakkonzerne öffentlich, obwohl sie die Gefahr kannten?",
       "antworten": [
        "Zweifel säen",
        "Warnen",
@@ -4474,7 +4474,7 @@
       "typ": "raetsel",
       "wiki": "Voynich-Manuskript",
       "kurz": "Das Buch aus dem 15. Jahrhundert ist in einer unbekannten Schrift geschrieben. Bis heute konnte es niemand überzeugend entziffern.",
-      "frage": "Was macht das Manuskript besonders?",
+      "frage": "Was macht das Voynich-Manuskript so besonders?",
       "antworten": [
        "Eine unbekannte Schrift",
        "Es ist aus Gold",
@@ -4501,7 +4501,7 @@
       "typ": "raetsel",
       "wiki": "Bermudadreieck",
       "kurz": "Zwischen Florida, Bermuda und Puerto Rico sollen besonders viele Schiffe verschwinden. Statistisch ist das Gebiet nicht gefährlicher als andere viel befahrene Meere.",
-      "frage": "Ist das Gebiet gefährlicher als andere?",
+      "frage": "Ist das Bermudadreieck gefährlicher als andere Meeresgebiete?",
       "antworten": [
        "Nein",
        "Ja, zehnmal",
@@ -4515,7 +4515,7 @@
       "typ": "raetsel",
       "wiki": "Unglück am Djatlow-Pass",
       "kurz": "1959 starben neun Skiwanderer im Ural, nachdem sie ihr Zelt von innen aufgeschnitten hatten. Forscher zeigten 2021, dass eine kleine Lawine viele Spuren erklären kann.",
-      "frage": "Von wo wurde das Zelt aufgeschnitten?",
+      "frage": "Unglück am Djatlow-Pass: Von wo wurde das Zelt aufgeschnitten?",
       "antworten": [
        "Von innen",
        "Von außen",
@@ -4561,7 +4561,7 @@
       "typ": "epoche",
       "wiki": "Deutsches Kaiserreich",
       "kurz": "1871 wurde im Spiegelsaal von Versailles das Deutsche Reich ausgerufen. Es endete 1918 mit der Abdankung Wilhelms II.",
-      "frage": "Wo wurde das Reich 1871 ausgerufen?",
+      "frage": "Wo wurde 1871 das Deutsche Kaiserreich ausgerufen?",
       "antworten": [
        "Versailles",
        "Berlin",
@@ -4629,7 +4629,7 @@
       "typ": "epoche",
       "wiki": "Deutsche Demokratische Republik",
       "kurz": "Die DDR bestand von 1949 bis 1990 als sozialistischer Staat unter Führung der SED. Die Staatssicherheit überwachte die eigene Bevölkerung.",
-      "frage": "Wer führte die DDR?",
+      "frage": "Welche Partei führte die DDR?",
       "antworten": [
        "Die SED",
        "Die CDU",
@@ -4643,7 +4643,7 @@
       "typ": "ereignis",
       "wiki": "Berliner Mauer",
       "kurz": "Die Mauer stand von 1961 bis 1989 und trennte West-Berlin vom Umland. Am 9. November 1989 fiel sie nach einer missglückten Pressekonferenz.",
-      "frage": "Was löste die Öffnung am 9. November aus?",
+      "frage": "Was löste am 9. November 1989 die Öffnung der Berliner Mauer aus?",
       "antworten": [
        "Eine Pressekonferenz",
        "Ein Befehl aus Moskau",
@@ -4657,7 +4657,7 @@
       "typ": "ereignis",
       "wiki": "Deutsche Wiedervereinigung",
       "kurz": "Am 3. Oktober 1990 trat die DDR der Bundesrepublik bei. Vorher stimmten die vier Siegermächte im Zwei-plus-Vier-Vertrag zu.",
-      "frage": "Wie heißt der Vertrag mit den Siegermächten?",
+      "frage": "Wie heißt der Vertrag mit den Siegermächten, der die Wiedervereinigung möglich machte?",
       "antworten": [
        "Zwei-plus-Vier-Vertrag",
        "Versailler Vertrag",
@@ -4676,7 +4676,7 @@
       "typ": "recht",
       "wiki": "Grundgesetz für die Bundesrepublik Deutschland",
       "kurz": "Das Grundgesetz gilt seit dem 23. Mai 1949. Artikel 1 schützt die Menschenwürde und darf nie abgeschafft werden.",
-      "frage": "Was steht in Artikel 1?",
+      "frage": "Was steht in Artikel 1 des Grundgesetzes?",
       "antworten": [
        "Die Menschenwürde",
        "Das Wahlrecht",
@@ -4716,7 +4716,7 @@
       "typ": "staat",
       "wiki": "Bundestagswahlrecht",
       "kurz": "Bei der Bundestagswahl hat man zwei Stimmen: eine für eine Person im Wahlkreis, eine für eine Partei. Die Zweitstimme entscheidet, wie viele Sitze eine Partei bekommt.",
-      "frage": "Welche Stimme bestimmt die Sitzverteilung?",
+      "frage": "Welche Stimme bestimmt bei der Bundestagswahl die Sitzverteilung?",
       "antworten": [
        "Die Zweitstimme",
        "Die Erststimme",
@@ -4736,7 +4736,7 @@
       "typ": "ort",
       "wiki": "Land (Deutschland)",
       "kurz": "Deutschland hat 16 Länder, davon drei Stadtstaaten: Berlin, Hamburg und Bremen. Bayern ist das größte nach Fläche, Nordrhein-Westfalen nach Einwohnern.",
-      "frage": "Welches Land hat die meisten Einwohner?",
+      "frage": "Welches Bundesland hat die meisten Einwohner?",
       "antworten": [
        "Nordrhein-Westfalen",
        "Bayern",
@@ -4778,7 +4778,7 @@
       "typ": "bauwerk",
       "wiki": "Fuggerei",
       "kurz": "Die Fuggerei in Augsburg wurde 1521 gestiftet und gilt als älteste bestehende Sozialsiedlung der Welt. Die Jahreskaltmiete beträgt bis heute 88 Cent.",
-      "frage": "Wie hoch ist die Kaltmiete im Jahr?",
+      "frage": "Wie hoch ist die Kaltmiete in der Augsburger Fuggerei im ganzen Jahr?",
       "antworten": [
        "88 Cent",
        "88 Euro",
@@ -4825,7 +4825,7 @@
       "typ": "recht",
       "wiki": "Mietrecht (Deutschland)",
       "kurz": "Mietrecht steht im Bürgerlichen Gesetzbuch ab Paragraf 535. Die Kaution darf bei Wohnraum höchstens drei Nettokaltmieten betragen.",
-      "frage": "Wie hoch darf die Kaution höchstens sein?",
+      "frage": "Wie hoch darf die Mietkaution höchstens sein?",
       "antworten": [
        "Drei Nettokaltmieten",
        "Eine Warmmiete",
@@ -4839,7 +4839,7 @@
       "typ": "recht",
       "wiki": "Vertrag",
       "kurz": "Ein Vertrag entsteht durch zwei übereinstimmende Erklärungen: Angebot und Annahme. Meist reicht mündlich, beim Grundstückskauf braucht es aber einen Notar.",
-      "frage": "Wofür braucht man einen Notar?",
+      "frage": "Für welchen Vertrag braucht man in Deutschland einen Notar?",
       "antworten": [
        "Für den Grundstückskauf",
        "Für den Mietvertrag",
@@ -4866,7 +4866,7 @@
       "typ": "recht",
       "wiki": "Besitz (Deutschland)",
       "kurz": "Eigentümer ist, wem die Sache rechtlich gehört. Besitzer ist, wer sie gerade tatsächlich hat, zum Beispiel der Mieter.",
-      "frage": "Was ist ein Mieter?",
+      "frage": "Was ist ein Mieter rechtlich, Eigentümer oder Besitzer?",
       "antworten": [
        "Besitzer",
        "Eigentümer",
@@ -4892,7 +4892,7 @@
       "typ": "staat",
       "wiki": "Europäische Union",
       "kurz": "Die EU ist ein Verbund aus 27 Staaten mit gemeinsamem Markt. Die Kommission schlägt Gesetze vor, Parlament und Rat beschließen sie.",
-      "frage": "Wer schlägt EU-Gesetze vor?",
+      "frage": "Wer darf in der EU Gesetze vorschlagen?",
       "antworten": [
        "Die Kommission",
        "Der Gerichtshof",
@@ -4906,7 +4906,7 @@
       "typ": "konzept",
       "wiki": "Europäischer Binnenmarkt",
       "kurz": "Im Binnenmarkt dürfen Waren, Menschen, Dienstleistungen und Kapital frei über Grenzen. Er startete 1993.",
-      "frage": "Seit wann gibt es den Binnenmarkt?",
+      "frage": "Seit wann gibt es den Binnenmarkt der EU?",
       "antworten": [
        "1993",
        "1957",
@@ -4947,7 +4947,7 @@
       "typ": "konzept",
       "wiki": "NATO",
       "kurz": "Die NATO ist ein Verteidigungsbündnis von 1949, die UNO die Weltorganisation von 1945. G7 und BRICS sind Gesprächsrunden großer Staaten.",
-      "frage": "Wann wurde der NATO-Bündnisfall ausgerufen?",
+      "frage": "Wann wurde der NATO-Bündnisfall bisher das einzige Mal ausgerufen?",
       "antworten": [
        "Nach dem 11. September 2001",
        "Beim Mauerbau",
@@ -4994,7 +4994,7 @@
       "typ": "land",
       "wiki": "Vereinigtes Königreich",
       "kurz": "Zum Vereinigten Königreich gehören England, Schottland, Wales und Nordirland. 2020 trat es aus der EU aus.",
-      "frage": "Welches Land gehört nicht dazu?",
+      "frage": "Welches Land gehört nicht zum Vereinigten Königreich?",
       "antworten": [
        "Irland",
        "Wales",
@@ -5049,7 +5049,7 @@
       "typ": "land",
       "wiki": "Polen",
       "kurz": "Polen verschwand 1795 für 123 Jahre von der Landkarte, aufgeteilt zwischen Preußen, Russland und Österreich. Seit 2004 ist es in der EU.",
-      "frage": "Wer teilte Polen auf?",
+      "frage": "Wer teilte Polen im 18. Jahrhundert unter sich auf?",
       "antworten": [
        "Preußen, Russland, Österreich",
        "Frankreich und England",
@@ -5075,7 +5075,7 @@
       "typ": "land",
       "wiki": "Arabische Welt",
       "kurz": "22 Staaten gehören zur Arabischen Liga, von Marokko bis Oman. Arabisch wird von rechts nach links geschrieben.",
-      "frage": "Welches Wort kommt aus dem Arabischen?",
+      "frage": "Welches deutsche Wort kommt aus dem Arabischen?",
       "antworten": [
        "Algebra",
        "Fenster",
@@ -5178,7 +5178,7 @@
       "typ": "krieg",
       "wiki": "Erster Weltkrieg",
       "kurz": "Nach dem Attentat von Sarajevo 1914 zogen die Bündnisse einander in den Krieg. Er endete 1918 mit rund 17 Millionen Toten.",
-      "frage": "Womit begann die Krise 1914?",
+      "frage": "Womit begann die Krise, die 1914 zum Ersten Weltkrieg führte?",
       "antworten": [
        "Attentat von Sarajevo",
        "Sturm auf die Bastille",
@@ -5192,7 +5192,7 @@
       "typ": "krieg",
       "wiki": "Zweiter Weltkrieg",
       "kurz": "Am 1. September 1939 überfiel Deutschland Polen. Der Krieg endete in Europa am 8. Mai 1945, in Asien am 2. September. Über 60 Millionen Menschen starben.",
-      "frage": "Womit begann der Krieg in Europa?",
+      "frage": "Womit begann der Zweite Weltkrieg in Europa?",
       "antworten": [
        "Überfall auf Polen",
        "Angriff auf Pearl Harbor",
