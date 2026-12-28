@@ -1,0 +1,92 @@
+@muehle-regeln | muehle | So geht Mühle | Setzen, ziehen, springen
+brett muehle
+= Jeder hat neun Steine. Zuerst setzt ihr sie abwechselnd auf freie Punkte.
+setz d6 orange
+setz b4 blau
+= Drei eigene in einer Linie sind eine Mühle.
+setz b6 orange
+setz d2 blau
+tippe f6 | Schließ die Mühle. | Die drei Punkte liegen in einer Reihe.
+= Mühle. Dafür nimmst du dem Gegner einen Stein weg. Steine aus einer geschlossenen Mühle sind geschützt.
+setz f6 orange
+mark b6 d6 f6 gruen
+= Weg damit.
+weg b4
+= Sind alle gesetzt, schiebst du deine Steine entlang der Linien, immer einen Punkt weiter.
+zug d6 d7
+pfeil d6 d7
+= Im nächsten Zug darf er zurück. Damit schließt du dieselbe Mühle noch einmal und nimmst wieder einen Stein.
+zug d7 d6
+mark b6 d6 f6 gruen
+= Hat jemand nur noch drei Steine, darf er springen, wohin er will. Mit zweien hat er verloren, ebenso wenn er nicht mehr ziehen kann.
+wahl Wann darf man springen? | Mit genau drei Steinen | Nach jeder Mühle | In den ersten neun Zügen
+= Genau. Und jetzt weißt du alles, was du zum Spielen brauchst.
+
+@muehle-anfang | muehle | Gut setzen | Kreuzungen statt schneller Mühlen
+brett muehle
+= Vier Punkte sind besser als alle anderen: Von ihnen gehen vier Linien ab.
+mark d6 b4 f4 d2 gruen
+= An den Ecken sind es nur zwei. Dort bist du schnell eingesperrt.
+mark a7 g7 a1 g1 rot
+= Deshalb geht mein erster Stein auf eine Kreuzung.
+setz d6 orange
+setz f4 blau
+= Der zweite auch.
+setz b4 orange
+setz d2 blau
+= Jetzt gibt es einen Punkt, der zwei Mühlen auf einmal vorbereitet.
+tippe b6 | Welcher Punkt liegt auf einer Linie mit beiden orangen Steinen? | Such den Punkt, an dem sich die Linie von d6 und die von b4 treffen.
+= Zwei Drohungen, und der Gegner kann nur eine zumachen.
+setz b6 orange
+pfeil b6 f6 gruen
+pfeil b6 b2 gruen
+= Er sperrt oben, du schließt links.
+setz f6 blau
+setz b2 orange
+mark b6 b4 b2 gruen
+= Gute Spieler schließen am Anfang trotzdem nicht jede Mühle. Bewegliche Steine sind mehr wert als ein früher Schlag.
+
+@zwickmuehle | muehle | Zwickmühle | Jeder Zug schließt eine Mühle
+brett muehle
+stand orange a7 g7 b6 f6 d7 blau a4 c4 d2 e3 g1
+= Schau dir den Stein oben in der Mitte an. Er gehört zu einer Mühle ganz oben.
+mark a7 d7 g7 gruen
+= Direkt darunter fehlt genau er für eine zweite.
+mark b6 f6
+mark d6 blau
+tippe d6 | Zieh ihn nach unten. | Ein Punkt weiter auf der Linie.
+= Mühle Nummer zwei. Ein Stein weg.
+zug d7 d6
+weg e3
+mark b6 d6 f6 gruen
+= Der Gegner ist dran und kann nichts tun. Du gehst zurück und schließt wieder die obere.
+zug c4 c3
+zug d6 d7
+weg c3
+mark a7 d7 g7 gruen
+= Hin, her, jedes Mal ein Stein. Das ist die Zwickmühle, sie gewinnt fast immer.
+pfeil d7 d6
+= Dagegen hilft nur, sie gar nicht erst entstehen zu lassen.
+wahl Wie verhinderst du sie am besten? | Einen Stein auf den Punkt setzen, auf dem gependelt würde | Selbst schnell eine Mühle schließen | Alle Steine an den Rand stellen
+= Setz dich früh auf die Kreuzung zwischen zwei Mühlen. Ein einziger Stein dort macht den ganzen Plan kaputt.
+stand orange a7 g7 b6 f6 d7 blau d6
+mark d6 blau
+
+@muehle-einsperren | muehle | Einsperren | Gewinnen ohne Mühle
+brett muehle
+stand blau a7 d7 g7 orange a4 d6 g4
+= Es gibt einen zweiten Weg zu gewinnen: Du nimmst dem anderen alle Züge.
+= Diese drei blauen Steine stehen in einer fertigen Mühle. Trotzdem sind sie tot, denn jeder Ausgang ist versperrt.
+mark a4 d6 g4 gruen
+= Solange er andere Steine hat, muss er die bewegen, ob er will oder nicht.
+setz a1 blau
+pfeil a1 d1 rot
+= Jetzt sperrst du auch den ein.
+setz d2 orange
+tippe d1 | Wo muss dein Stein von d2 hin, damit der blaue in der Ecke keinen Zug mehr hat? | Der Stein auf a1 kann nur nach a4 oder nach d1.
+= Alles dicht. Er ist dran, kann nicht ziehen und hat verloren.
+zug d2 d1
+mark a1 a7 d7 g7 rot
+= Achte ab der Mitte des Spiels darauf, wie viele freie Punkte neben deinen eigenen Steinen liegen. Beweglichkeit ist wie Geld auf dem Konto.
+wahl Wo wird man am leichtesten eingesperrt? | In den Ecken | Auf den Kreuzungen | In der Mitte einer Linie
+= Genau, weil von dort nur zwei Wege wegführen.

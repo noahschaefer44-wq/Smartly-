@@ -17,7 +17,15 @@ do {
         }
         exit(0)
     }
-    let fehler = Pruefung.fehler(inhalte)
+    var fehler = Pruefung.fehler(inhalte)
+    let lektionen = URL(fileURLWithPath: pfade.first ?? "Content").appending(path: "lektionen")
+    var stunden: [Lehrstunde] = []
+    for f in try FileManager.default.contentsOfDirectory(at: lektionen, includingPropertiesForKeys: nil) where f.pathExtension == "txt" {
+        do { stunden += try Lehrstunde.lies(String(contentsOf: f, encoding: .utf8)) } catch { fehler.append("\(f.lastPathComponent): \(error)") }
+    }
+    for k in Spielkasten.alle where !stunden.contains(where: { $0.kasten == k.id }) { fehler.append("Schachtel \(k.id) ist leer") }
+    for e in inhalte.kataloge.first(where: { $0.id == "strategien" })?.eintraege ?? [] where !stunden.contains(where: { $0.id == Lehrstunde.ersatz(fuer: e.id) }) { fehler.append("Strategie \(e.id) hat keine Lektion") }
+    print("\(stunden.count) Lektionen mit \(stunden.map(\.schritte.count).reduce(0, +)) Schritten")
     print("\(inhalte.bereiche.count) Bereiche, \(inhalte.bereiche.flatMap(\.kurse).count) Kurse, \(inhalte.themen.count) Themen, \(inhalte.spruenge.count) Denksprünge, \(inhalte.debatten.count) Debatten")
     print("\(inhalte.kataloge.count) Kataloge mit \(inhalte.kataloge.flatMap(\.eintraege).count) Einträgen, \(inhalte.begriffe.values.joined().count) Fachbegriffe, \(inhalte.profi.count) Profi-Texte")
     print("\(inhalte.seiten.count) ausgeschriebene Seiten, \(offen.count) Themen noch ohne Bild")

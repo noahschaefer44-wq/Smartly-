@@ -1,0 +1,78 @@
+@vier-regeln | vier | So geht Vier gewinnt | Vier in einer Reihe
+brett vier
+= Steine fallen immer ganz nach unten. Wer zuerst vier in einer Reihe hat, gewinnt: waagerecht, senkrecht oder schräg.
+setz d1 orange
+setz d2 blau
+= Hier hat Blau drei übereinander.
+stand blau c1 c2 c3 orange d1 e1
+tippe c1 | Verhindere die vier. In welche Spalte wirfst du? | Der Stein muss oben auf die drei.
+= Zu. Übereinander ist am leichtesten zu sehen und am leichtesten zu stoppen.
+setz c4 orange
+= Schräg übersieht man am häufigsten. Schau dir diese Treppe an.
+stand orange a1 b2 c3 blau b1 c1 c2 d1 d2 orange d3
+mark a1 b2 c3 gruen
+tippe d1 | Vollende die Treppe. | Der vierte Stein muss eine Stufe höher liegen als der dritte.
+= Gewonnen. Prüfe vor jedem Zug beide Schrägen, deine und seine.
+setz d4 orange
+mark a1 b2 c3 d4 gruen
+= Alles klar, dann geht es um Taktik.
+
+@vier-mitte | vier | Warum die Mitte | Dreizehn Reihen gehen hindurch
+brett vier
+= Auf dem Brett gibt es 69 Möglichkeiten für vier in einer Reihe. Nicht jedes Feld ist an gleich vielen beteiligt.
+= Ein Eckfeld gehört nur zu drei davon.
+mark a1 rot
+= Ein Feld in der Mitte zu dreizehn.
+mark d3 d4 gruen
+= Deshalb gehört dein erster Stein in die mittlere Spalte.
+tippe d1 | Mach den ersten Zug. | Die Spalte genau in der Mitte.
+= Wer hier beginnt und danach keinen Fehler macht, gewinnt immer. Das haben 1988 zwei Leute unabhängig voneinander mit dem Computer bewiesen.
+setz d1 orange
+= Auch ohne Rechner hilft die Regel: Im Zweifel näher an die Mitte.
+setz d2 blau
+setz d3 orange
+mark c1 e1 d4
+wahl Du beginnst. Welche Spalte ist am schwächsten? | Ganz außen | Neben der Mitte | Die mittlere
+= Mit einem ersten Stein ganz außen schenkst du dem Gegner den Sieg, wenn er alles richtig macht.
+
+@vier-zwickmuehle | vier | Doppelte Drohung | Zwei Löcher, ein Stopfen
+brett vier
+stand orange c1 d1 blau c2 d2
+= Du hast zwei nebeneinander, links und rechts ist Platz. Das ist stärker, als es aussieht.
+mark a1 b1 e1 f1
+= Leg einen dritten daneben.
+tippe b1 e1 | Welche Spalte? | Direkt neben deine beiden Steine.
+= Drei in einer Reihe und an beiden Enden offen. Er kann nur ein Loch stopfen.
+setz e1 orange
+mark b1 f1 gruen
+= Er nimmt das eine, du das andere.
+setz b1 blau
+setz f1 orange
+mark c1 d1 e1 f1 gruen
+= Das Ziel ist also nie eine einzelne Drohung. Die sieht jeder. Du baust Stellungen, in denen ein Stein zwei Drohungen macht.
+= Umgekehrt heißt das für dich:
+stand blau c1 d1 orange d2
+tippe b1 e1 | Blau hat zwei nebeneinander und du bist dran. Wo wirfst du hin? | Sofort daneben, bevor es drei werden.
+= Gerettet. Zwei nebeneinander auf der untersten Reihe mit Platz auf beiden Seiten musst du immer sofort stören.
+setz e1 orange
+
+@vier-zugzwang | vier | Zugzwang | Warum die dritte Reihe so wichtig ist
+brett vier
+stand orange a1 b3 c3 d3 c1 d2 blau b1 b2 c2 d1 e1
+= Orange fehlt hier nur e3. Noch kann niemand dorthin, denn e2 darunter ist leer.
+mark e3 gruen
+mark e2 rot
+= Wer jetzt auf e2 wirft, macht dem anderen e3 frei.
+pfeil e2 e3
+= Also meiden beide die Spalte. Aber irgendwann sind alle anderen voll, und einer muss.
+wahl Blau muss auf e2 werfen. Was passiert? | Orange wirft auf e3 und gewinnt | Blau gewinnt | Das Spiel endet unentschieden
+= Genau so.
+setz e2 blau
+setz e3 orange
+mark b3 c3 d3 e3 gruen
+= Wer beginnt, landet beim Auffüllen am Ende auf den ungeraden Reihen, der andere auf den geraden.
+stand orange a1 b1 c1 d1 e1 f1 g1 a3 b3 c3 d3 e3 f3 g3 a5 b5 c5 d5 e5 f5 g5
+= Beginnst du, dann such Drohungen in Reihe drei oder fünf. Spielst du als Zweiter, dann in Reihe zwei, vier oder sechs.
+= Das ist der Unterschied zwischen Anfängern und Leuten, die fast nie verlieren.
+alles weg
+setz d1 orange

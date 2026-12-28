@@ -28,7 +28,7 @@ struct SlimelyEcke: View {
                 .shadow(color: .black.opacity(0.1), radius: 10, y: 3)
         }
         .accessibilityLabel("Mit Slimely über \(wissen.titel) reden")
-        .padding(.trailing, 16).padding(.bottom, hoerer.titel == nil ? 14 : 78)
+        .padding(.trailing, 16).padding(.bottom, hoerer.titel == nil || !hoerer.zeigtLeiste ? 14 : 78)
         .sheet(isPresented: $offen) {
             EckAnsicht(wissen: wissen).presentationDetents([.medium, .large]).presentationDragIndicator(.visible)
         }

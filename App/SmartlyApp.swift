@@ -92,7 +92,8 @@ enum Ziel: Hashable {
     case bereich(String), kurs(String), thema(String), debatte(String), wochenquiz, wiederholen, sprungspiel, partien, quiz
     case katalog(String), eintrag(String, String)
     case artikel(Int), rubrik(Int), marken, rangliste(String), vergleich(Int, Int?), zeitmaschine(Int), mythen, debatten
-    case top(String), modelle, schach
+    case top(String), modelle
+    case regal, kasten(String), lektion(String), spiel(Spielkasten.Spiel)
     case route(String), routen(String?), deutschland
     case verlauf, ich, mitreden, schnellkurs(String), gespraech
 }
@@ -110,8 +111,8 @@ extension View {
             case .wiederholen: WiederholenAnsicht()
             case .sprungspiel: SprungspielAnsicht()
             case .partien: PartienListe()
-            case let .katalog(id): KatalogAnsicht(id: id)
-            case let .eintrag(k, e): EintragAnsicht(katalog: k, id: e)
+            case let .katalog(id): if id == "strategien" { Spieleregal() } else { KatalogAnsicht(id: id) }
+            case let .eintrag(k, e): if k == "strategien", Lehrbuch.lektion(Lehrstunde.ersatz(fuer: e)) != nil { LehrAnsicht(id: Lehrstunde.ersatz(fuer: e)) } else { EintragAnsicht(katalog: k, id: e) }
             case let .artikel(nr): ArtikelAnsicht(nr: nr)
             case let .rubrik(id): RubrikAnsicht(id: id)
             case .marken: MarkenAnsicht()
@@ -124,7 +125,10 @@ extension View {
             case let .routen(b): RoutenListe(bereich: b)
             case let .top(b): TopListe(bereich: b)
             case .modelle: ModellListe()
-            case .schach: SchachAnsicht()
+            case .regal: Spieleregal()
+            case let .kasten(id): KastenAnsicht(id: id)
+            case let .lektion(id): LehrAnsicht(id: id)
+            case let .spiel(s): SpielAnsicht(spiel: s)
             case .deutschland: DeutschlandAnsicht()
             case .verlauf: VerlaufAnsicht()
             case .ich: IchAnsicht()
@@ -160,7 +164,11 @@ enum Startwunsch {
         case "marken": [.marken]
         case "deutschland": [.deutschland]
         case "modelle": [.modelle]
-        case "schach": [.schach]
+        case "schach": [.spiel(.schach)]
+        case "regal": [.regal]
+        case "kasten" where t.count == 2: [.kasten(t[1])]
+        case "lektion" where t.count == 2: [.lektion(t[1])]
+        case "spiel" where t.count == 2: Spielkasten.Spiel(rawValue: t[1]).map { [.spiel($0)] } ?? []
         case "verlauf": [.verlauf]
         case "ich": [.ich]
         case "mitreden": [.mitreden]

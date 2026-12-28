@@ -1,0 +1,237 @@
+@vom-ersten-her-denken | denken | Vom Ersten her denken | Zerlegen und neu bauen
+brett tafel
+= Alle sagen: Das kostet nun mal 100, weil es immer 100 gekostet hat.
+kasten g 50,40 40,30 blau | Fertig: 100
+= Halt an und zerleg es. Woraus besteht das Ding wirklich?
+weg g
+kasten a 20,30 20,12 grau | Holz 10
+kasten b 50,30 20,12 grau | Metall 8
+kasten c 80,30 20,12 grau | Arbeit 22
+= Das sind Tatsachen, die du nachprüfen kannst. Alles andere ist Gewohnheit.
+kasten d 50,56 60,12 hell | Gewohnheit 60
+mark d rot
+tippe d | Welchen Teil stellst du in Frage? | Den, für den niemand einen Grund nennen kann.
+= Jetzt baust du aus den Teilen, die feststehen, etwas Neues.
+weg d
+geh a 38,50
+geh b 58,50
+geh c 48,38
+wort t 50,66 6 gruen | 40 statt 100
+= Das kostet viel Zeit. Für Frühstück und Schuhe reicht es, es wie alle zu machen.
+wahl Wann lohnt sich der Aufwand? | Wenn alle nur Bestehendes kopieren | Bei jeder Kleinigkeit | Wenn es schnell gehen muss
+= Frag so lange „Warum eigentlich?“, bis eine Antwort kommt, die man messen kann.
+
+@umkehren | denken | Umkehren | Vom Scheitern her denken
+brett tafel
+= Du willst eine Prüfung schaffen. Die normale Frage lautet: Wie gelingt es?
+slime d 14,40 12 orange
+kasten z 83,40 28,12 gruen | Geschafft
+pfeil d z
+= Dreh sie um: Was müsste ich tun, um sicher durchzufallen?
+farbe z rot
+text z | Durchgefallen
+= Das ist viel leichter zu beantworten.
+kasten a 48,16 34,11 grau | Am Vorabend anfangen
+kasten b 48,40 34,11 grau | Nie alte Fragen üben
+kasten c 48,64 34,11 grau | Handy daneben
+= Und jetzt meidest du genau das.
+weg a b c
+farbe z gruen
+text z | Geschafft
+geh d 58,40
+= Verwandt ist das Pre-Mortem: Stell dir vor, dein Plan ist in einem Jahr gescheitert, und erzähl, woran es lag.
+wahl Eure Reise ist fertig geplant. Was fragst du im Pre-Mortem? | Sie ging schief, was war der Grund? | Was wird am schönsten? | Wer ist schuld?
+= In so einer Runde darf jeder Zweifel aussprechen, ohne als Miesmacher dazustehen. Das ist der eigentliche Trick.
+
+@ockhams-rasiermesser | denken | Ockhams Rasiermesser | Erst die einfache Erklärung
+brett tafel
+= Dein Rad steht nicht mehr da, wo du es abgestellt hast.
+kreis r 50,14 20,14 blau | Rad weg
+= Erklärung eins braucht nur eine Annahme.
+kasten a 24,40 30,11 gruen | Ich stand woanders
+= Erklärung zwei braucht viele, und alle müssen gleichzeitig stimmen.
+kasten b1 74,34 34,9 rot | Jemand hat es bemerkt
+kasten b2 74,45 34,9 rot | hat das Schloss geknackt
+kasten b3 74,56 34,9 rot | und den Helm drangelassen
+tippe a | Welche prüfst du zuerst? | Zähl, wie viel jeweils stimmen muss.
+= Das Rasiermesser schneidet weg, was du nicht brauchst. Du schaust erst eine Straße weiter.
+mark a gruen
+= Es ist aber nur eine Reihenfolge beim Suchen, kein Beweis. Räder werden ja wirklich gestohlen.
+farbe b1 orange
+farbe b2 orange
+farbe b3 orange
+wahl Die einfache Erklärung passt nicht zu dem, was du findest. Was nun? | Die nächste prüfen | Trotzdem dabei bleiben | Aufhören zu suchen
+= Einfach heißt also: mit wenig Zusatzannahmen. Es heißt nicht: bequem.
+
+@zweite-ordnung | denken | Zweite Ordnung | Und was passiert danach?
+brett tafel
+= Eine alte Geschichte, oft aus Indien erzählt: Es gibt zu viele Schlangen. Also zahlt man Geld für jede tote.
+kasten a 16,40 24,12 blau | Prämie
+= Die erste Folge ist gut: Leute fangen Schlangen.
+kasten b 50,40 24,12 gruen | Weniger Schlangen
+pfeil a b
+= Fast alle hören hier auf zu denken. Frag noch einmal: Und dann?
+wahl Womit rechnet niemand? | Leute züchten Schlangen für die Prämie | Die Schlangen ziehen um | Das Geld geht sofort aus
+= Dann wird die Prämie gestrichen, und die Züchter lassen alle frei.
+kasten c 84,40 26,12 orange | Schlangenzucht
+pfeil b c
+= Am Ende sind es mehr als vorher. Ob es genau so war, ist nicht belegt, aber der Kobra-Effekt trägt seitdem diesen Namen.
+farbe b rot
+text b | Mehr Schlangen
+geh b 84,62
+pfeil c b rot
+= Belegt ist Ähnliches aus Hanoi um 1902: Dort gab es Geld für Rattenschwänze, und bald liefen Ratten ohne Schwanz herum.
+= Stell bei jeder Entscheidung zweimal die Frage „Und dann?“. Besonders, wenn du jemanden mit Geld belohnst.
+
+@bayes | denken | Bayes | Warum ein guter Test täuschen kann
+brett tafel
+= Von 1000 Leuten haben 10 etwas Seltenes. Ein Test erkennt es fast immer und irrt sich bei Gesunden in 9 von 100 Fällen.
+kasten alle 50,20 88,14 hell | 1000 Leute
+= Deiner ist positiv. Wie wahrscheinlich hast du es?
+wahl Schätz mal. | Ungefähr 9 von 100 | Ungefähr 91 von 100 | Ungefähr 50 von 100
+= Klingt falsch? Zähl nach. Von den 10 findet er 9.
+kasten k 10,46 8,12 rot | 9
+wort kt 14,58 4 | wirklich
+= Von den 990 anderen schlägt er bei rund 89 fälschlich an.
+kasten f 58,46 74,12 grau | 89
+wort ft 58,58 4 | Fehlalarm
+= Zusammen sind das 98 positive Tests, und nur 9 davon stimmen.
+mark k rot
+wort t 50,72 5 | 9 von 98
+= Entscheidend ist, wie selten etwas vorher schon war. Das nennt man Grundrate, und fast alle vergessen sie.
+wahl Ein zweiter, unabhängiger Test ist auch positiv. Was machst du mit deiner Überzeugung? | Deutlich nach oben anpassen | So lassen | Sofort auf ganz sicher stellen
+= Genau das ist Bayes: mit einer Schätzung anfangen und sie mit jedem Hinweis ein Stück verschieben.
+
+@pareto | denken | Pareto | Wenig Arbeit, viel Wirkung
+brett tafel
+= Zehn Aufgaben, alle gleich viel Arbeit.
+kasten a1 9,60 7,10 grau
+kasten a2 18,60 7,10 grau
+kasten a3 27,60 7,10 grau
+kasten a4 36,60 7,10 grau
+kasten a5 45,60 7,10 grau
+kasten a6 54,60 7,10 grau
+kasten a7 63,60 7,10 grau
+kasten a8 72,60 7,10 grau
+kasten a9 81,60 7,10 grau
+kasten a10 90,60 7,10 grau
+= Schau jetzt, was jede bringt.
+gross a1 7,46
+geh a1 9,42
+gross a2 7,36
+geh a2 18,47
+farbe a1 orange
+farbe a2 orange
+gross a3 7,8
+geh a3 27,61
+gross a4 7,7
+gross a5 7,5
+gross a6 7,4
+gross a7 7,4
+gross a8 7,3
+gross a9 7,3
+gross a10 7,2
+= Zwei von zehn bringen hier fast alles. Der Ökonom Pareto sah so etwas beim Landbesitz in Italien.
+tippe a1 a2 | Womit fängst du an? | Schau auf die Höhe.
+= Such zuerst diese zwei. Beim Lernen sind es oft die paar Themen, die in jeder Prüfung vorkommen.
+mark a1 a2 gruen
+= Es ist eine Beobachtung und kein Naturgesetz. Mal sind es 70 zu 30, mal 90 zu 10, und die Zahlen müssen nicht 100 ergeben.
+wahl Wo gilt die Regel eher nicht? | Wenn jeder einzelne Schritt stimmen muss, etwa beim Medikament | Beim Aufräumen | Beim Vokabellernen
+= Bei Bremsen und Medikamenten reichen 80 Prozent nicht. Sonst sehr oft.
+
+@eisenhower | denken | Eisenhower | Dringend ist nicht gleich wichtig
+brett tafel
+kasten q1 30,24 40,30 rot | Sofort machen
+kasten q2 72,24 40,30 gruen | Termin geben
+kasten q3 30,58 40,30 orange | Abgeben
+kasten q4 72,58 40,30 grau | Lassen
+wort o1 30,5 4 | dringend
+wort o2 72,5 4 | nicht dringend
+= Zwei Fragen sortieren jede Aufgabe: Ist sie wichtig? Ist sie dringend? Oben steht das Wichtige, unten der Rest.
+= Der Rohrbruch ist beides, der geht sofort.
+kreis a 30,34 24,8 weiss | Rohrbruch
+= Eine Nachricht, die nur blinkt, ist dringend, aber nicht wichtig.
+kreis b 30,68 24,8 weiss | Blinkt
+tippe q2 | Wohin gehört Lernen für die Prüfung in drei Monaten? | Sehr wichtig, aber heute schreit niemand danach.
+= Dieses Feld entscheidet über dein Jahr, und genau hier schiebt man auf. Gib allem darin einen festen Termin.
+kreis c 72,34 24,8 weiss | Lernen
+mark q2 gruen
+= Die Falle liegt unten links: Es fühlt sich fleißig an, den ganzen Tag auf Dringendes zu antworten.
+mark q3 rot
+wahl Der Tag ist voll, und trotzdem kam nichts voran. Woran lag es wohl? | Zu viel Dringendes, das nicht wichtig war | Zu viele Pausen | Zu viel Wichtiges
+= Mach morgens zuerst eine Sache von oben rechts, bevor du Nachrichten liest.
+
+@feynman-methode | denken | Feynman-Methode | Erklären zeigt die Lücken
+brett tafel
+slime d 20,40 14 orange | Du
+slime k 80,44 9 gruen | Kind
+= Nimm etwas, das du gerade gelernt hast, und erklär es jemandem, der noch nichts davon weiß.
+kasten a 50,24 34,11 blau | Inflation ist …
+= Nach zwei Sätzen kommt die Frage: Und warum ist das so?
+kasten f 68,62 24,11 gruen | Warum?
+= Du stockst. Glückwunsch, genau hier ist deine Lücke.
+kreis l 50,40 14,12 rot | ?
+mark l rot
+wahl Was machst du jetzt? | Genau diese Stelle noch einmal nachlesen | Schwierigere Wörter benutzen | Alles von vorn lesen
+= Nur diese Stelle, dann noch einmal erklären.
+farbe l gruen
+text l | klar
+= Benutz einfache Wörter und ein Beispiel. Fachwörter verstecken oft, dass man selbst nicht ganz sicher ist.
+text a | Brot kostet mehr als letztes Jahr
+= Noch stärker wirkt es, wenn du es aus dem Kopf machst, ohne in die Notizen zu schauen. Abrufen schlägt Wiederlesen.
+= Wenn gerade niemand da ist: Erklär es mir. Ich höre zu.
+weg f
+slime s 50,64 13 blau | Slimely
+
+@gedaechtnispalast | denken | Gedächtnispalast | Dinge an Orte legen
+brett tafel
+kasten r1 20,24 34,34 hell | Flur
+kasten r2 58,24 36,34 hell | Küche
+kasten r3 34,62 62,28 hell | Wohnzimmer
+= Du willst dir merken: Milch, Glühbirne, Brief. Denk an deine Wohnung und geh im Kopf immer denselben Weg.
+slime d 8,40 9 orange
+pfeil 12,32 48,32
+pfeil 58,40 46,58
+= Im Flur läuft Milch die Treppe herunter. Je verrückter, desto besser bleibt es hängen.
+geh d 20,32
+kreis a 26,34 14,8 blau | Milch
+= In der Küche backt jemand eine Glühbirne im Ofen.
+geh d 52,32
+kreis b 64,34 16,8 gelb | Birne
+= Und im Wohnzimmer sitzt ein riesiger Brief auf dem Sofa und liest.
+geh d 22,71
+kreis c 40,71 14,8 rot | Brief
+= Jetzt räume ich die Bilder weg. Geh den Weg noch einmal.
+weg a b c
+geh d 8,40
+wahl Was lag in der Küche? | Die Glühbirne | Die Milch | Der Brief
+= Siehst du. Gedächtnissportler merken sich so ganze Kartenspiele.
+geh d 52,32
+= Für den Anfang reichen fünf feste Plätze in deinem Zimmer.
+
+@gefangenendilemma | denken | Gefangenendilemma | Vernünftig und trotzdem dumm
+brett tafel
+slime a 26,14 11 orange | Du
+slime b 74,14 11 blau | Der andere
+= Zwei werden getrennt verhört. Schweigen beide, bekommt jeder ein Jahr.
+kasten x1 26,42 34,12 gruen | 1 Jahr
+kasten x2 74,42 34,12 gruen | 1 Jahr
+= Redet nur einer, geht er frei, und der andere sitzt zehn Jahre.
+text x1 | frei
+text x2 | 10 Jahre
+farbe x2 rot
+= Reden beide, bekommt jeder fünf.
+text x1 | 5 Jahre
+text x2 | 5 Jahre
+farbe x1 orange
+farbe x2 orange
+wahl Du weißt nicht, was der andere tut. Was ist für dich allein betrachtet besser? | Reden, egal was er tut | Schweigen, egal was er tut | Kommt darauf an, was er tut
+= Schweigt er, gehst du frei statt ein Jahr. Redet er, bekommst du fünf statt zehn. Also reden beide und stehen schlechter da als nötig.
+= Begegnet ihr euch immer wieder, dreht sich alles. Dann lohnt es sich, nett zu sein.
+text x1 | Vertrauen
+text x2 | Vertrauen
+farbe x1 gruen
+farbe x2 gruen
+= Stark ist dann eine ganz einfache Regel, sie heißt „Wie du mir, so ich dir“.
+wahl Wie fängt sie an? | Freundlich | Misstrauisch | Zufällig
+= Freundlich anfangen, auf Betrug sofort reagieren, danach schnell verzeihen.

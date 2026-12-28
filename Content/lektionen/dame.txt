@@ -1,0 +1,100 @@
+@dame-regeln | dame | So geht Dame | Ziehen, schlagen, zur Dame werden
+brett dame
+stand orange a1 c1 e1 g1 b2 d2 f2 h2 a3 c3 e3 g3 blau b8 d8 f8 h8 a7 c7 e7 g7 b6 d6 f6 h6
+= Jeder hat zwölf Steine, gespielt wird nur auf den dunklen Feldern. Deine sind orange.
+= Ein Stein geht ein Feld schräg nach vorn. Zurück darf er nicht.
+zug c3 d4
+pfeil c3 d4
+= Steht ein Gegner direkt schräg vor dir und dahinter ist frei, springst du über ihn.
+stand orange d4 g1 blau e5 b8
+pfeil d4 f6
+= Er ist geschlagen. Schlagen ist Pflicht, auch wenn es dir nicht passt.
+weg e5
+zug d4 f6
+= Steht danach der nächste Gegner bereit, springst du im selben Zug weiter.
+stand orange b2 blau c3 e5 g7
+tippe d4 f6 h8 | Wo landet dein Stein nach allen Sprüngen? | Zähl mit: über c3, dann über e5, dann über g7.
+= Drei auf einmal. Und weil er die letzte Reihe erreicht hat, wird er zur Dame.
+weg c3 e5 g7
+zug b2 h8 dame
+= Die Dame fliegt: Sie zieht schräg so weit sie will, vorwärts und rückwärts.
+mark a1 b2 c3 d4 e5 f6 g7
+= Gewonnen hast du, wenn der Gegner keine Steine mehr hat oder nicht mehr ziehen kann.
+wahl Dein Stein könnte schlagen, du willst lieber anders ziehen. Geht das? | Nein, Schlagen ist Pflicht | Ja, wenn man es ansagt | Ja, aber nur einmal im Spiel
+= Genau. Aus dieser Pflicht entstehen die schönsten Fallen, dazu gibt es eine eigene Lektion.
+
+@dame-mitte | dame | Mitte halten | Warum Steine am Rand weniger können
+brett dame
+stand orange h4 d4
+= Zwei Steine, einer am Rand, einer in der Mitte. Schau, wie viele Züge sie haben.
+= Der am Rand hat genau einen Zug.
+pfeil h4 g5 rot
+= Der in der Mitte hat zwei und bedroht mehr Felder.
+pfeil d4 c5 gruen
+pfeil d4 e5 gruen
+= Dafür kann der Randstein nie geschlagen werden, denn niemand kann über ihn springen.
+mark h4 gruen
+= In der Mitte brauchst du deshalb Rückendeckung. Steht hinter dir ein eigener Stein, ist die Landung versperrt.
+setz c3 orange
+setz e3 orange
+setz e5 blau
+mark c3 e3 gruen
+= Ohne den Stein dahinter wärst du weg.
+wahl Was schützt einen Stein in der Mitte am besten? | Ein eigener Stein direkt schräg dahinter | Ein freies Feld dahinter | Möglichst viel Abstand zu den eigenen Steinen
+= Rück also in Ketten vor und nicht mit Einzelgängern.
+setz b2 orange
+mark b2 c3 d4 gruen
+
+@dame-grundreihe | dame | Grundreihe bewachen | Zwei Steine halten die Tür zu
+brett dame
+stand orange a1 c1 e1 g1 blau b8 d8 f8 h8
+= Hinten stehen vier Steine. Irgendwann willst du sie auch einsetzen. Aber alle?
+= Gehen alle nach vorn, steht die Tür offen.
+weg a1 c1 e1 g1
+setz b4 orange
+setz d4 orange
+setz f4 orange
+setz h4 orange
+setz d2 blau
+pfeil d2 e1 rot
+= Und schon hat er eine Dame, die über das ganze Brett fliegt.
+zug d2 e1 dame
+mark e1 rot
+= Zwei Steine genügen, wenn sie richtig stehen: auf c1 und g1.
+stand orange c1 g1 blau d4
+mark c1 g1 gruen
+= Kommt ein einzelner Stein, muss er immer an einem von beiden vorbei.
+zug d4 e3
+= Er geht nach d2.
+zug e3 d2
+tippe e3 | Wo landet dein Stein von c1, wenn er schlägt? | Er springt schräg über d2.
+= Weg ist er. Lass diese zwei möglichst lange stehen, erst im Endspiel müssen auch sie los.
+weg d2
+zug c1 e3
+mark g1 gruen
+
+@dame-opfer | dame | Das Opfer | Einen geben, zwei nehmen
+brett dame
+stand orange d4 e3 f2 b4 blau b6 d6
+= Schlagen ist Pflicht. Du kannst also bestimmen, was der andere tut.
+= Ich schiebe meinen Stein mitten in seine Reichweite. Sieht dumm aus.
+zug d4 c5
+mark c5 rot
+= Der blaue Stein auf d6 kann nicht schlagen, sein Landefeld b4 ist besetzt. Der auf b6 muss.
+pfeil b6 d4 rot
+mark b4
+= Er schlägt und steht jetzt genau vor meinem Stein auf e3.
+weg c5
+zug b6 d4
+tippe c5 e7 | Wo landet dein Stein von e3? | Er springt über d4. Und dann schau, ob es weitergeht.
+= Der erste ist weg, und schräg davor steht schon der zweite.
+weg d4
+zug e3 c5
+pfeil c5 e7
+= Einen gegeben, zwei bekommen. Und die Dame ist nur noch einen Schritt entfernt.
+weg d6
+zug c5 e7
+pfeil e7 d8 gruen
+= So findest du Opfer: Schau nicht, was du schlagen kannst, sondern wohin du den anderen mit seiner Pflicht schicken kannst.
+wahl Wann lohnt ein Opfer? | Wenn du nach dem erzwungenen Zug mehr zurückholst | Wenn du mehr Steine hast | Wenn du schnell fertig werden willst
+= Rechne es immer bis zum Ende durch. Ein halbes Opfer ist nur ein verlorener Stein.

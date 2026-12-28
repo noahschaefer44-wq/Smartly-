@@ -1,0 +1,198 @@
+@siedler-regeln | catan | So geht das Spiel | Würfeln, ernten, bauen
+brett siedler
+insel 4
+= Das ist meine Insel Neuland. Gespielt wird nach den Regeln, die du von Catan kennst. Jedes Sechseck liefert einen Rohstoff.
+= Siedlungen stehen immer auf Kreuzungen und berühren bis zu drei Felder.
+setz e33 orange
+mark h10 h11 h15
+= Wird eine Zahl gewürfelt, liefern alle Felder mit dieser Zahl. Fällt die Sechs, bekommst du hier ein Holz.
+mark h10 gruen
+= Straßen verbinden deine Orte. Zwischen zwei Siedlungen müssen immer mindestens zwei Straßen liegen.
+setz k47 orange
+setz k46 orange
+= Straße: Holz und Lehm. Siedlung: Holz, Lehm, Wolle und Korn.
+tippe e36 | Wo ist hier Platz für die nächste Siedlung? | Am Ende deiner zweiten Straße.
+= Eine Siedlung zählt einen Punkt. Baust du sie mit zwei Korn und drei Erz zur Stadt aus, zählt sie zwei und erntet doppelt.
+setz e36 orange
+weg e33
+setz e33 orange stadt
+= Wer zuerst genug Punkte hat, gewinnt. Im Original sind es zehn.
+wahl Wofür bekommst du die meisten Punkte auf einmal? | Den Titel für die längste Straße | Eine Siedlung | Eine einzelne Straße
+= Zwei Punkte, genau wie für die größte Rittermacht. Beide kann dir aber jeder wieder wegnehmen.
+
+@zahlen | catan | Was die Zahlen wert sind | Sechs und Acht sind Gold
+brett siedler
+insel 4
+= Zwei Würfel fallen am häufigsten auf die Sieben. Direkt daneben liegen Sechs und Acht.
+mark h4 h10 h12 h17 gruen
+= Sechs und Acht kommen je fünfmal in 36 Würfen. Zwei und Zwölf nur einmal.
+mark h0 h5 rot
+= Deshalb stehen auf den Zahlenplättchen kleine Punkte. Mehr Punkte heißt öfter Ernte.
+= Zähl die Punkte einer Kreuzung einfach zusammen. Hier: Sechs hat fünf, Fünf hat vier, Zehn hat drei. Zwölf Punkte.
+mark h10 h11 h15
+setz e33 orange
+= Alles ab zehn ist gut, zwölf ist hervorragend.
+tippe e31 e34 | Welche Kreuzung daneben kommt auch auf elf oder mehr? | Sie muss an der Sechs liegen.
+= Stimmt. Bauen dürftest du dort jetzt aber nicht mehr, sie ist zu nah an der ersten Siedlung.
+wahl Welche Zahlen sind gleich gut? | 5 und 9 | 5 und 10 | 3 und 12
+= Fünf und Neun kommen beide viermal in 36 Würfen. Auf beiden Seiten der Sieben ist alles gespiegelt.
+
+@startplatz | catan | Der Startplatz | Hier entscheidet sich viel
+brett siedler
+insel 4
+= Zwei Siedlungen setzt du vor dem ersten Wurf. Drei Dinge zählen: Punkte, Vielfalt und Platz.
+= Diese Kreuzung hat ordentliche Zahlen, liefert aber gleich zweimal Wolle.
+mark h8 h9 h4
+setz e19 blau
+= Diese liefert drei verschiedene Sorten: Holz, Erz und Lehm. Viel besser.
+mark h10 h11 h15 gruen
+setz e33 orange
+= Jetzt fehlen noch Korn und Wolle.
+tippe e32 e41 e29 e14 | Such einen zweiten Platz, der dir Korn und Wolle bringt. | Korn ist gelb, Wolle hellgrün. Zwei Felder Abstand zu allen anderen Siedlungen.
+= Damit bekommst du alle fünf Sorten und musst fast nie betteln.
+setz e41 orange
+mark h13 h14 h17 gruen
+= Verteil auch die Zahlen. Liegt alles auf der Acht und sie kommt nicht, stehst du still.
+wahl Beide Plätze haben gleich viele Punkte. Welchen nimmst du? | Den mit drei verschiedenen Rohstoffen | Den mit dreimal Holz | Den direkt neben einem Gegner
+= Und noch etwas: Schau, wohin deine Straßen später führen können. Wer eingebaut ist, bleibt bei drei Punkten hängen.
+setz k57 orange
+pfeil e41 e44 gruen
+
+@holz-lehm | catan | Zwei Wege zum Sieg | Straßen oder Städte
+brett siedler
+insel 4
+= Es gibt zwei klassische Pläne. Der erste braucht viel Holz und Lehm.
+mark h10 h15 h3 h1
+setz e34 orange
+= Damit baust du früh Straßen, sicherst dir Plätze und sperrst andere aus.
+setz k44 orange
+setz k40 orange
+setz k53 orange
+mark k44 k40 k53 gruen
+= Die längste Straße kommt meistens gleich mit, zwei Punkte extra.
+= Der zweite Plan lebt von Korn und Erz.
+alles weg
+mark h2 h4 h14 h11 h17
+setz e41 orange
+= Du bleibst klein, machst schnell Städte und kaufst Entwicklungskarten. Eine Stadt erntet doppelt.
+zeig e41 stadt
+mark e41 gruen
+wahl Dir fehlt Lehm, aber du hast viel Erz und Korn. Was tust du? | Auf Städte und Karten setzen | Trotzdem auf die längste Straße spielen | Abwarten, bis Lehm kommt
+= Spiel, was dein Platz hergibt, und nicht den Plan vom letzten Mal.
+= Mischen geht auch: früh Straßen, ab der Mitte Städte. Wichtig ist, dass du weißt, in welcher Phase du gerade bist.
+
+@hafen | catan | Der Hafen | Unabhängig vom Handeln
+brett siedler
+insel 4
+= Tauschen mit der Bank ist teuer: vier gleiche Karten für eine andere.
+= Am allgemeinen Hafen sind es nur noch drei.
+setz e47 orange
+mark k59
+= An einem Rohstoffhafen reichen zwei, aber nur von dieser einen Sorte.
+setz e10 orange
+mark k15
+= Dieser hier tauscht Erz. Er lohnt sich, wenn du viel Erz erntest. Sonst steht da nur eine Siedlung am Wasser.
+setz e18 orange
+mark h5 h4 gruen
+wahl Du erntest fast jede Runde Wolle und kaum etwas anderes. Was hilft dir? | Der Hafen für Wolle | Der allgemeine Hafen | Noch ein Wollfeld
+= Zwei Wolle für alles, was du brauchst. Jetzt ist dein Überfluss ein Vorteil.
+setz e23 orange
+mark k27 gruen
+= Bau den Hafen als dritte oder vierte Siedlung und nicht als erste. Am Meer berührst du nur ein oder zwei Felder.
+= Und wenn alle wissen, dass du einen Hafen hast, werden ihre Angebote an dich plötzlich besser.
+
+@raeuber | catan | Räuber und Ritter | Wem du wehtust und warum
+brett siedler
+insel 4
+setz e33 blau stadt
+setz e21 blau
+setz e41 gruen
+setz h7 grau nebel
+= Fällt die Sieben, kommt der Räuber. Bei mir ist er ein Nebel. Wer mehr als sieben Karten hat, wirft die Hälfte weg.
+= Wer gewürfelt hat, versetzt ihn. Das Feld darunter liefert nichts, bis er weiterzieht.
+tippe h10 | Blau führt. Welches Feld schmerzt ihn am meisten? | Er steht zweimal daran, und die Zahl kommt oft.
+= Stadt und Siedlung hängen an dieser Sechs. Dazu darfst du ihm eine Karte wegnehmen.
+geh h7 h10
+mark h10 rot
+= Nimm den Führenden. Nicht den, der dich zuletzt geärgert hat.
+= Mit einer Ritterkarte versetzt du den Räuber, ohne eine Sieben zu würfeln. Du kannst sie schon vor dem Würfeln spielen.
+pfeil h10 h12
+wahl Der Räuber sitzt auf deinem besten Feld und du hast einen Ritter. Wann spielst du ihn? | Vor dem Würfeln | Nach dem Würfeln | Erst am Ende des Spiels
+= Dann erntest du bei diesem Wurf schon wieder mit. Drei ausgespielte Ritter bringen außerdem zwei Punkte.
+geh h10 h12
+
+@catan-handeln | catan | Gut handeln | Fragen, geben, bremsen
+brett tafel
+slime du 18,46 14 orange | Du
+slime a 82,24 13 blau | Slimely
+slime b 82,58 13 gruen | Glibbi
+= Wer handelt, kommt schneller voran als alle, die nur würfeln. Das Tauschen hilft aber immer beiden.
+= Sag zuerst, was du suchst, und nicht, was du dafür gibst.
+kasten f 42,16 40,10 hell | Hat jemand Lehm?
+= Haben zwei Leute Lehm, unterbieten sie sich gegenseitig.
+kasten p 58,34 26,9 blau | für 2 Holz
+kasten q 58,62 26,9 gruen | für 1 Holz
+mark q gruen
+= Du nimmst das bessere Angebot, und alle sehen, dass du fair bist.
+weg f p
+wahl Slimely hat acht von zehn Punkten und fragt nach Erz. Was tust du? | Nichts geben, egal was er bietet | Erz gegen zwei Karten tauschen | Ihm das Erz schenken
+= Kurz vor dem Ziel hilft jede Karte mehr dem Führenden als dir.
+farbe a grau
+text a | gesperrt
+weg q
+= Erinnere auch die anderen daran. Ein ruhiges „Er braucht nur noch eine Stadt“ wirkt oft besser als der Räuber.
+= In Neuland kannst du mir und den anderen jederzeit etwas anbieten.
+
+@catan-meer | catan | Erweiterungen auf dem Meer | Seefahrer, Entdecker und Piraten
+brett tafel
+meer 0,0 100,0 100,80 0,80
+wald 22,44 34,40
+= Zwei Erweiterungen holen dich von der Insel herunter. Die erste heißt Seefahrer.
+wort t 50,8 6 weiss | Seefahrer
+= Schiffe sind Straßen auf dem Wasser. Sie kosten Holz und Wolle, deshalb ist Wolle plötzlich begehrt.
+kasten s1 44,44 8,4 orange
+kasten s2 54,44 8,4 orange
+kasten s3 64,44 8,4 orange
+= Drüben warten neue Inseln, oft mit Sonderpunkten für die erste Siedlung. Goldfelder geben dir einen Rohstoff deiner Wahl.
+kreis i 82,44 24,24 gelb | Gold
+= Das letzte offene Schiff einer Reihe darfst du versetzen. Eine Straße kann das nicht.
+geh s3 58,56 50
+wahl Was macht Seefahrer für dich am Anfang wertvoller als im Grundspiel? | Wolle | Erz | Lehm
+= Die andere heißt Entdecker und Piraten. Dort ist das Brett am Anfang verdeckt, du deckst es beim Fahren auf.
+text t | Entdecker und Piraten
+farbe i grau
+text i | ?
+weg s1 s2 s3
+kasten s 60,44 12,7 orange | Schiff
+= Es gibt keine Städte. Du baust Hafensiedlungen, lädst Schiffe und erfüllst Aufträge. Das ist fast ein neues Spiel.
+farbe i gruen
+text i | entdeckt
+geh s 66,56
+
+@catan-staedte | catan | Erweiterungen an Land | Städte und Ritter, Händler und Barbaren
+brett tafel
+= Städte und Ritter macht das Spiel länger und deutlich taktischer.
+wort t 50,8 6 | Städte und Ritter
+kasten a 20,40 24,14 orange | Stadt
+= Städte liefern zusätzlich Handelswaren: Papier, Tuch und Münzen. Damit baust du drei Zweige aus.
+kasten p 50,24 24,10 gruen | Wissenschaft
+kasten q 50,40 24,10 gelb | Handel
+kasten r 50,56 24,10 blau | Politik
+pfeil a p
+pfeil a q
+pfeil a r
+= Dazu kommt ein Barbarenschiff, das bei manchen Würfen ein Feld näher rückt.
+truppe b 88,20 16,8 rot | Barbaren
+= Wenn es ankommt, zählen alle aktiven Ritter gemeinsam gegen alle Städte.
+geh b 34,68
+truppe k 20,62 12,6 orange | Ritter
+wahl Die Ritter reichen nicht. Wer verliert eine Stadt? | Wer am wenigsten beigetragen hat | Wer am meisten Punkte hat | Alle eine
+= Ritter sind deshalb keine Kür. Einer, der aktiv ist, genügt am Anfang oft.
+mark k gruen
+= Händler und Barbaren ist dagegen eine Kiste voller kleiner Varianten, zum Beispiel mit Fischfang, Flüssen oder Karawanen.
+alles weg
+wort t2 50,8 6 | Händler und Barbaren
+kasten f 26,40 26,14 blau | Fischer
+kasten g 50,58 26,14 tuerkis | Flüsse
+kasten h 74,40 26,14 gelb | Karawanen
+= Nimm immer nur eine davon dazu. Es gibt auch eine richtig gute Variante für zwei.

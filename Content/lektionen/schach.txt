@@ -1,0 +1,249 @@
+@schach-figuren | schach | So zieht jede Figur | Alle sechs Figuren auf einem Brett
+brett schach
+= Ich stelle dir die Figuren einzeln vor. Der Turm geht gerade, so weit er will.
+setz d4 R
+mark d1 d2 d3 d5 d6 d7 d8 a4 b4 c4 e4 f4 g4 h4
+= Der Läufer geht nur schräg. Er bleibt deshalb das ganze Spiel auf einer Farbe.
+weg d4
+setz d4 B
+mark a1 b2 c3 e5 f6 g7 h8 a7 b6 c5 e3 f2 g1
+= Die Dame kann beides, gerade und schräg. Darum ist sie die stärkste Figur.
+weg d4
+setz d4 Q
+mark d1 d2 d3 d5 d6 d7 d8 a4 b4 c4 e4 f4 g4 h4 a1 b2 c3 e5 f6 g7 h8 a7 b6 c5 e3 f2 g1
+= Der Springer geht zwei Felder geradeaus und eins zur Seite. Er ist der Einzige, der über andere springen darf.
+weg d4
+setz d4 N
+mark b3 b5 c2 c6 e2 e6 f3 f5
+= Der König geht in jede Richtung, aber immer nur ein Feld. Wird er angegriffen und kommt nicht mehr weg, ist das Spiel vorbei: Schachmatt.
+weg d4
+setz d4 K
+mark c3 c4 c5 d3 d5 e3 e4 e5
+= Der Bauer geht geradeaus, beim ersten Mal auch zwei Felder. Schlagen darf er nur schräg nach vorn.
+weg d4
+setz d2 P
+setz e3 p
+mark d3 d4
+mark e3 rot
+= Jetzt du. Hier steht ein Springer.
+weg d2 e3
+setz g1 N
+tippe e2 f3 h3 | Tippe auf ein Feld, auf das er springen kann. | Zwei geradeaus, eins zur Seite. Am Rand hat er weniger Auswahl.
+= Genau. Erreicht ein Bauer die letzte Reihe, wird er zu einer anderen Figur, fast immer zur Dame. Den Rest lernst du beim Spielen.
+weg g1
+setz b8 Q
+
+@schach-eroeffnung | schach | Gut anfangen | Mitte, Figuren, Rochade
+brett schach
+stand rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR
+= In den ersten Zügen geht es um drei Dinge: die Mitte, deine Figuren und einen sicheren König.
+mark d4 e4 d5 e5
+= Ein Bauer in der Mitte nimmt dem Gegner Platz weg und öffnet den Weg für Dame und Läufer.
+zug e2 e4
+pfeil e2 e4
+= Er macht es genauso.
+zug e7 e5
+= Jetzt die Figuren raus. Springer vor Läufer, und jede Figur möglichst nur einmal ziehen.
+tippe f3 | Der Springer rechts unten soll in Richtung Mitte und den Bauern angreifen. Wohin? | Vom Rand h3 aus sieht er nur halb so viel.
+= So steht er gut: Er greift e5 an und deckt die Mitte.
+zug g1 f3
+pfeil f3 e5
+= Er deckt seinen Bauern, dein Läufer kommt dazu.
+zug b8 c6
+zug f1 c4
+= Zum Schluss die Rochade: König zwei Felder zur Seite, der Turm springt über ihn. In einem Zug ist der König sicher und der Turm im Spiel.
+zug g8 f6
+zug e1 g1
+zug h1 f1
+mark g1 f1
+= Frage zum Schluss.
+wahl Was sollte man am Anfang eher lassen? | Die Dame früh herausholen | Springer entwickeln | Einen Bauern in die Mitte stellen
+= Die Dame wird draußen nur gejagt, und der Gegner entwickelt dabei seine Figuren mit Tempo.
+
+@gabel | schach | Gabel | Eine Figur greift zwei auf einmal an
+brett schach
+stand r3k3/8/8/3N4/8/8/8/4K3
+= Der Springer ist der König der Gabeln. Niemand sieht ihn kommen, weil er um die Ecke springt.
+mark d5
+= Von hier aus trifft er König und Turm zugleich. Der König muss weg, weil er im Schach steht.
+zug d5 c7
+pfeil c7 e8
+pfeil c7 a8
+= Er rettet den König.
+zug e8 d7
+= Und du nimmst dir den Turm.
+zug c7 a8
+mark a8 gruen
+= Gabeln kann jede Figur, sogar der Bauer. Hier läuft er zwischen Springer und Läufer.
+stand 4k3/8/2n1b3/8/3P4/8/8/4K3
+= Zwei Figuren in Gefahr, nur ein Zug zum Retten.
+zug d4 d5
+pfeil d5 c6
+pfeil d5 e6
+= Jetzt du. Die schwarze Dame und der König stehen günstig für dich.
+stand 6k1/8/8/3q4/6N1/8/8/4K3
+tippe f6 | Wohin springt der Springer, damit er beide trifft? | Such ein Feld, das einen Springersprung von g8 und von d5 entfernt ist.
+= Dame gewonnen. Suche immer zuerst die Felder, von denen aus dein Springer den König trifft, und schau dann, was er dort noch angreift.
+zug g4 f6
+pfeil f6 g8
+pfeil f6 d5
+
+@fesselung | schach | Fesselung | Hinter der Figur steht etwas Wertvolleres
+brett schach
+stand 4k3/8/8/4n3/8/8/3P4/R5K1
+= Der schwarze Springer sieht frei aus. Dahinter auf derselben Linie steht aber sein König.
+mark e5 e8
+= Der Turm stellt sich auf die Linie. Zöge der Springer weg, stünde der König im Schach. Das ist verboten, er klebt fest.
+zug a1 e1
+pfeil e1 e8
+= Eine gefesselte Figur greifst du am besten gleich noch einmal an.
+zug e8 e7
+tippe d4 | Welches Feld muss dein Bauer betreten, damit er den Springer angreift? | Bauern schlagen schräg nach vorn.
+= Er kann nicht weg und geht verloren.
+zug d2 d4
+pfeil d4 e5
+mark e5 rot
+= Es gibt auch die weiche Fesselung: Hinter dem Springer steht die Dame. Er darf ziehen, es wäre nur teuer.
+stand 3qk3/8/5n2/8/8/8/8/2B1K3
+= Der Läufer schaut durch den Springer hindurch auf die Dame.
+zug c1 g5
+pfeil g5 d8
+wahl Wann darf eine gefesselte Figur gar nicht ziehen? | Wenn hinter ihr der König steht | Wenn hinter ihr die Dame steht | Wenn sie ein Springer ist
+= Genau. Mit dem König dahinter ist die Fesselung absolut, mit jeder anderen Figur nur ein Preis, den man zahlen kann.
+
+@spiess | schach | Spieß | Die wertvolle Figur steht vorn
+brett schach
+stand 8/8/8/3k3q/8/8/8/R3K3
+= Der Spieß ist die umgedrehte Fesselung. Vorn steht das Wertvolle und muss weichen, dahinter bleibt etwas liegen.
+mark d5 h5
+= König und Dame stehen auf einer Reihe. Der Turm gibt Schach.
+zug a1 a5
+pfeil a5 h5
+= Der König muss zur Seite.
+zug d5 d4
+= Und die Dame dahinter gehört dir.
+zug a5 h5
+mark h5 gruen
+= Mit dem Läufer geht es auf den Schrägen genauso.
+stand 8/8/5q2/4k3/8/8/8/2B3K1
+tippe b2 | Auf welches Feld geht dein Läufer? | König und Dame stehen auf der langen Schräge von a1 nach h8.
+= Schach, und die Dame steht im Rücken des Königs.
+zug c1 b2
+pfeil b2 f6
+= Er weicht aus, du nimmst sie. Im Endspiel mit wenig Figuren auf dem Brett kommt das ständig vor.
+zug e5 e4
+zug b2 f6
+
+@abzugsangriff | schach | Abzugsangriff | Eine Figur geht, die andere schießt
+brett schach
+stand 4k3/8/1q6/4N3/8/8/8/4R2K
+= Der Springer steht seinem eigenen Turm im Weg. Das ist hier ein Geschenk.
+mark e5 e1
+= Zieht der Springer irgendwohin, gibt der Turm sofort Schach. Du hast also einen Zug, auf den niemand antworten darf.
+pfeil e1 e8
+= Nutz ihn aus.
+tippe c4 | Auf welchem Feld greift der Springer dabei die Dame an? | Vom gesuchten Feld aus trifft er b6 und steht sicher vor dem König.
+= Zwei Angriffe mit einem Zug: Der Turm droht dem König, der Springer der Dame.
+zug e5 c4
+pfeil e1 e8
+pfeil c4 b6
+= Der König muss zuerst weg.
+zug e8 f7
+= Und die Dame ist verloren.
+zug c4 b6
+mark b6 gruen
+wahl Warum ist das Abzugsschach so stark? | Die ziehende Figur darf fast alles schlagen | Der König darf nie mehr rochieren | Der Turm zählt dann doppelt
+= Geben beide Figuren gleichzeitig Schach, heißt es Doppelschach. Dann hilft nur noch, mit dem König wegzulaufen.
+
+@ablenkung | schach | Ablenkung und Hinlenkung | Du zwingst eine Figur an den falschen Ort
+brett schach
+stand 3q2k1/5ppp/8/8/8/8/Q7/4R2K
+= Die schwarze Dame hat genau eine Aufgabe: Sie bewacht die letzte Reihe.
+mark d8 e8
+= Also lockst du sie weg. Du bietest ihr deine eigene Dame an.
+zug a2 a5
+pfeil a5 d8
+= Nimmt sie an, ist der Wächter weg.
+zug d8 a5
+tippe e8 | Wohin geht jetzt dein Turm? | Die letzte Reihe steht leer.
+= Matt. Das war Ablenkung: weg vom wichtigen Feld.
+zug e1 e8
+pfeil e8 g8
+= Die Hinlenkung ist das Gegenstück: Du ziehst eine Figur auf ein schlechtes Feld.
+stand 3q2k1/6p1/8/4N3/8/8/8/K6R
+= Turmopfer. Der König muss nehmen, alle anderen Felder sind bewacht.
+zug h1 h8
+zug g8 h8
+mark h8 rot
+= Jetzt steht er genau richtig für dich.
+tippe f7 | Wohin springt der Springer? | Du suchst eine Gabel gegen König und Dame.
+= Turm gegeben, Dame bekommen. Vor jedem Opfer rechnest du drei Dinge durch: alle Schachs, alles, was man schlagen kann, und alle Drohungen.
+zug e5 f7
+pfeil f7 h8
+pfeil f7 d8
+
+@grundreihenmatt | schach | Grundreihenmatt | Eingesperrt von den eigenen Bauern
+brett schach
+stand 6k1/5ppp/8/8/8/8/5PPP/3R2K1
+= Der schwarze König steht hinter drei Bauern. Das sieht sicher aus und ist eine Falle.
+mark f7 g7 h7 rot
+tippe d8 | Setz mit dem Turm matt. | Die letzte Reihe ist frei.
+= Matt. Nach vorn versperren ihm die eigenen Bauern den Weg, zur Seite schießt der Turm.
+zug d1 d8
+pfeil d8 g8
+= Zurück auf Anfang. Was hätte geholfen?
+stand 6k1/5ppp/8/8/8/8/5PPP/3R2K1
+= Ein Luftloch. Ein Bauer geht rechtzeitig ein Feld vor.
+zug h7 h6
+mark h7 gruen
+= Jetzt ist das Schach nur noch ein Schach. Der König spaziert hinaus.
+zug d1 d8
+zug g8 h7
+wahl Wann solltest du an ein Luftloch denken? | Sobald Türme und Damen auf offene Linien kommen | Schon im allerersten Zug | Erst wenn du im Schach stehst
+= Genau. Zu früh schwächt es dich, zu spät ist es vorbei.
+
+@zwischenzug | schach | Zwischenzug | Erst drohen, dann zurückschlagen
+brett schach
+stand 2b3k1/5ppp/8/3N4/8/B7/5PPP/3q1RK1
+= Schwarz hat gerade deine Dame auf d1 geschlagen. Der Reflex sagt: sofort zurücknehmen.
+mark d1 rot
+= Halt kurz an. Gibt es vorher etwas, worauf er antworten muss?
+wahl Was zwingt den Gegner am stärksten zu einer Antwort? | Ein Schach | Ein Bauernzug | Ein Tausch von Bauern
+= Ein Schach muss er immer beantworten, auch wenn deine Dame gerade weg ist.
+tippe e7 | Wo gibt dein Springer Schach? | Von dort greift er auch den Läufer auf c8 an.
+= Schach, und der Läufer hängt gleich mit. Auf e7 deckt dich dein eigener Läufer.
+zug d5 e7
+pfeil e7 g8
+pfeil e7 c8
+= Der König geht in die Ecke, die schwarze Dame steht noch immer da.
+zug g8 h8
+= Jetzt holst du sie dir. Der Läufer bleibt trotzdem angegriffen.
+zug f1 d1
+mark c8 d1
+= Merk dir die kleine Pause vor jedem Zurückschlagen. Der Zwischenzug heißt sogar auf Englisch „Zwischenzug“.
+
+@opposition | schach | Opposition | Wer ziehen muss, verliert
+brett schach
+stand 8/4k3/8/4K3/4P3/8/8/8
+= Fast alles ist vom Brett. Die beiden Könige stehen sich gegenüber, ein Feld dazwischen.
+mark e6
+= Keiner darf das Feld betreten. Wer jetzt ziehen muss, muss Platz machen. Hier ist Schwarz dran.
+zug e7 d7
+pfeil e7 d7
+= Dein König geht auf der anderen Seite vorbei.
+zug e5 f6
+= Schritt für Schritt drängst du ihn ab.
+zug d7 e8
+zug f6 e6
+mark e7
+= Wieder die Opposition, wieder muss er weichen.
+zug e8 d8
+zug e6 f7
+= Von hier bewacht dein König den Weg. Der Bauer läuft durch und wird zur Dame.
+pfeil e4 e8 gruen
+= Jetzt bist du am Zug.
+stand 8/4k3/8/8/4K3/8/4P3/8
+tippe e5 | Wohin geht dein König, damit du die Opposition hast? | Zwischen den Königen soll genau ein Feld frei bleiben.
+= Richtig. Mit dieser einen Regel entscheidest du fast jedes Endspiel mit Bauern.
+zug e4 e5
+mark e6

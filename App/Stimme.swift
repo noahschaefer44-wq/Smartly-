@@ -141,6 +141,8 @@ final class Hoerer: NSObject, AVSpeechSynthesizerDelegate {
     static let gemeinsam = Hoerer()
 
     private(set) var titel: String?
+    /// Aus, wenn eine Seite selbst zeigt, dass gesprochen wird. Dann spricht auch Slimely und nicht die Lesestimme.
+    private(set) var zeigtLeiste = true
     private(set) var stuecke: [String] = []
     private(set) var stelle = 0
     private(set) var laeuft = false
@@ -174,8 +176,9 @@ final class Hoerer: NSObject, AVSpeechSynthesizerDelegate {
         z.previousTrackCommand.addTarget { _ in MainActor.assumeIsolated { Hoerer.gemeinsam.springe(-1) }; return .success }
     }
 
-    func spiele(_ titel: String, _ absaetze: [String], aussprache: [String: String]) {
+    func spiele(_ titel: String, _ absaetze: [String], aussprache: [String: String], leiste: Bool = true) {
         stopp()
+        zeigtLeiste = leiste
         let s = absaetze.flatMap { Artikelsaetze.teile($0) }.flatMap { Vorlesetext.stuecke($0, limit: 220, aussprache: aussprache) }
         guard !s.isEmpty else { return }
         self.titel = titel
@@ -337,7 +340,7 @@ struct HoerLeiste: View {
     @State private var offen = false
 
     var body: some View {
-        if let t = hoerer.titel {
+        if let t = hoerer.titel, hoerer.zeigtLeiste {
             HStack(spacing: 4) {
                 Button { offen = true } label: {
                     HStack(spacing: 10) {

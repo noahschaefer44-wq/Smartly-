@@ -47,13 +47,15 @@ public struct Lernstand: Codable, Sendable {
     /// Bereiche, die beim ersten Start gewählt wurden
     public var interessen: [String] = []
     public private(set) var kurse: Set<String> = []
+    /// Geschaffte Lektionen aus dem Spieleregal
+    public private(set) var lektionen: Set<String> = []
     public var schleimfarbe = SlimeTint.blue
     public var schleimsache = SlimeGear.none
 
     public init() {}
 
     private enum K: String, CodingKey {
-        case fertig, karten, tage, gemerkt, faden, faeden, spruenge, debattiert, spieleGewonnen, letztes, verlauf, punkte, interessen, kurse, schleimfarbe, schleimsache
+        case fertig, karten, tage, gemerkt, faden, faeden, spruenge, debattiert, spieleGewonnen, letztes, verlauf, punkte, interessen, kurse, lektionen, schleimfarbe, schleimsache
     }
 
     /// Fehlende Felder sind erlaubt, damit ein Update nie den Lernstand löscht.
@@ -68,6 +70,7 @@ public struct Lernstand: Codable, Sendable {
         verlauf = try c.decodeIfPresent([Besuch].self, forKey: .verlauf) ?? []
         interessen = try c.decodeIfPresent([String].self, forKey: .interessen) ?? []
         kurse = try c.decodeIfPresent(Set<String>.self, forKey: .kurse) ?? []
+        lektionen = try c.decodeIfPresent(Set<String>.self, forKey: .lektionen) ?? []
         schleimfarbe = (try? c.decodeIfPresent(SlimeTint.self, forKey: .schleimfarbe)) ?? .blue
         schleimsache = (try? c.decodeIfPresent(SlimeGear.self, forKey: .schleimsache)) ?? .none
         // Wer schon gelernt hat, fängt nicht bei null an.
@@ -105,7 +108,7 @@ public struct Lernstand: Codable, Sendable {
     // MARK: Verlauf, Punkte, Level
 
     public struct Besuch: Codable, Hashable, Identifiable, Sendable {
-        /// „t:“ Thema, „w:“ Seite im Verzeichnis, „k:“ Eintrag, „m:“ Schnellkurs
+        /// „t:“ Thema, „w:“ Seite im Verzeichnis, „k:“ Eintrag, „m:“ Schnellkurs, „l:“ Lektion
         public let ziel: String
         public let titel: String
         public let am: Date
@@ -150,6 +153,11 @@ public struct Lernstand: Codable, Sendable {
 
     public mutating func kursFertig(_ id: String, am d: Date = .now, kalender: Calendar = .current) {
         if kurse.insert(id).inserted { punkte += 40 }
+        tage.insert(Self.schluessel(d, kalender))
+    }
+
+    public mutating func lektionFertig(_ id: String, am d: Date = .now, kalender: Calendar = .current) {
+        if lektionen.insert(id).inserted { punkte += 20 }
         tage.insert(Self.schluessel(d, kalender))
     }
 

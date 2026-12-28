@@ -1,0 +1,71 @@
+@risiko | klassiker | Risiko | Kleine Kontinente, enge Türen
+brett tafel
+= Bei Risiko eroberst du Länder. Hältst du einen ganzen Kontinent, bekommst du jede Runde Armeen dazu.
+kasten nam 18,18 28,18 gelb | Nordamerika
+kasten sam 24,52 20,18 orange | Südamerika
+kasten eur 50,16 20,14 blau | Europa
+kasten afr 52,44 22,20 braun | Afrika
+kasten asi 80,20 32,26 gruen | Asien
+kasten aus 86,62 20,14 lila | Australien
+= Entscheidend ist, wie viele Eingänge du bewachen musst. Australien hat nur einen.
+pfeil asi aus rot
+mark aus gruen
+= Südamerika hat zwei. Asien hat so viele, dass es fast niemand lange hält.
+pfeil nam sam
+pfeil afr sam
+tippe aus sam | Wo fängst du an? | Klein und wenige Türen.
+= Hol dir einen kleinen Kontinent und stell alle Armeen an die Tür.
+mark aus sam gruen
+= Beim Würfeln hat der Angreifer mit drei gegen zwei Würfel einen kleinen Vorteil, obwohl der Verteidiger bei Gleichstand gewinnt.
+alles weg
+wuerfel a1 20,30 6 rot
+wuerfel a2 34,30 4 rot
+wuerfel a3 48,30 2 rot
+wuerfel b1 70,30 5 blau
+wuerfel b2 84,30 4 blau
+wort t 50,60 5 | Beide verlieren hier eine Armee
+wahl Du greifst mit vielen Armeen an. Was ist auf Dauer besser? | Weiter angreifen, solange du drei Würfel hast | Nach jedem Kampf aufhören | Immer mit nur einem Würfel angreifen
+= Greif an, wenn du deutlich mehr hast, und hör auf, bevor du dünn wirst. Der Nächste am Tisch wartet nur darauf.
+
+@carcassonne | klassiker | Carcassonne | Wiesen entscheiden am Ende
+brett tafel
+= Ihr legt abwechselnd Plättchen an eine Landschaft. Auf Städte, Wege, Klöster oder Wiesen stellst du deine Gefolgsleute.
+kasten w 50,40 60,44 gruen
+kasten s 38,30 18,16 braun | Stadt
+= Wird eine Stadt fertig, bekommst du Punkte und deinen Mann zurück.
+slime m 38,46 8 orange
+geh m 14,66
+wort p 80,12 6 gruen | + Punkte
+= Ein Mann auf der Wiese kommt dagegen nie zurück. Er zählt erst ganz am Schluss.
+weg p
+slime n 56,52 8 orange
+mark n
+= Dafür bekommt er drei Punkte für jede fertige Stadt, die an seine Wiese grenzt.
+kasten s2 64,28 16,14 braun | Stadt
+kasten s3 70,50 14,12 braun | Stadt
+wahl Drei fertige Städte liegen an deiner Wiese. Wie viele Punkte bringt sie? | 9 | 3 | 27
+= Eine große Wiese ist oft mehr wert als alles andere zusammen. Aber wer zu früh drei Leute hinlegt, dem fehlen sie den Rest des Spiels.
+= Zwei Regeln tragen dich weit: Halte immer einen Gefolgsmann zurück, und schau jede Runde, ob du bei jemandem in Stadt oder Wiese mit hineinkommst.
+slime e 48,56 8 blau
+pfeil e n rot
+
+@schere | klassiker | Schere, Stein, Papier | Menschen sind schlechte Zufallsmaschinen
+brett tafel
+kreis s 50,16 22,20 grau | Stein
+kreis p 78,58 22,20 hell | Papier
+kreis c 22,58 22,20 rot | Schere
+= Alle drei sind gleich stark. Perfekt spielt, wer wirklich zufällig wählt.
+pfeil s c
+pfeil c p
+pfeil p s
+= Das kann aber kaum jemand. Eine große Studie mit 360 Leuten hat 2014 ein Muster gefunden.
+= Wer gewinnt, bleibt häufig bei seinem Zeichen.
+mark s gruen
+= Wer verliert, wechselt eher, und zwar zu dem Zeichen, das ihn gerade geschlagen hat.
+mark c rot
+pfeil c s
+wahl Dein Gegner hat gerade mit Stein gewonnen. Was nimmst du? | Papier | Schere | Stein
+= Er bleibt wahrscheinlich bei Stein, und Papier gewinnt.
+mark p gruen
+wahl Du hast gerade gewonnen und willst nicht berechenbar sein. Was tust du? | Wechseln | Immer dasselbe nehmen | Das nehmen, was der andere hatte
+= Genau. Wer weiß, was Menschen gern tun, kann auch verhindern, es selbst zu tun.

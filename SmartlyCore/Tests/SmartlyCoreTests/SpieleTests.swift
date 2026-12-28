@@ -192,3 +192,49 @@ final class SpieleTests: XCTestCase {
         XCTAssertGreaterThan(siege[2], siege[0])
     }
 }
+
+final class LehrstundenTests: XCTestCase {
+    static func alle() throws -> [Lehrstunde] {
+        let o = URL(fileURLWithPath: #filePath).deletingLastPathComponent().appending(path: "../../../Content/lektionen").standardizedFileURL
+        return try FileManager.default.contentsOfDirectory(at: o, includingPropertiesForKeys: nil).filter { $0.pathExtension == "txt" }.flatMap { try Lehrstunde.lies(String(contentsOf: $0, encoding: .utf8)) }
+    }
+
+    func testAlleLektionen() throws {
+        let l = try Self.alle()
+        XCTAssertGreaterThan(l.count, 60)
+        XCTAssertEqual(Set(l.map(\.id)).count, l.count)
+        XCTAssertEqual(Set(l.map(\.kasten)), Set(Spielkasten.alle.map(\.id)))
+        for x in l { for s in x.schritte { XCTAssertEqual(Set(s.steine.map(\.id)).count, s.steine.count, x.id) } }
+    }
+
+    func testTippen() throws {
+        let l = try XCTUnwrap(Self.alle().first { $0.id == "gabel" })
+        let s = try XCTUnwrap(l.schritte.first { $0.aufgabe != nil })
+        guard case let .tippe(z, _, _) = s.aufgabe else { return XCTFail("keine Tippaufgabe") }
+        let f6 = try XCTUnwrap(Lehrstunde.punkt("f6", auf: .schach)), g6 = try XCTUnwrap(Lehrstunde.punkt("g6", auf: .schach))
+        XCTAssertTrue(l.trifft(f6.x, f6.y, z))
+        XCTAssertFalse(l.trifft(g6.x, g6.y, z))
+    }
+}
+
+final class AnredeTests: XCTestCase {
+    /// Spielt Partien und prüft, dass jeder Satz über „Du“ ein bekanntes Verb hat.
+    func testAlleSaetze() {
+        var alle = Set<String>()
+        for n in 0..<6 as Range<UInt64> {
+            var a = Immobilien(namen: ["Du", "Slimely", "Glibbi"], runden: 60, saat: n), b = Siedler(namen: ["Du", "Slimely", "Glibbi"], ziel: 10, saat: n), k = 0
+            while a.ende == nil, k < 4000 { a.tu(a.entscheidung(stufe: 1 + Int(n % 2), proben: 1)); alle.formUnion(a.meldungen.suffix(6)); k += 1 }
+            k = 0
+            while b.ende == nil, k < 4000 { b.tu(b.entscheidung(stufe: 2)); alle.formUnion(b.meldungen.suffix(6)); k += 1 }
+        }
+        for m in alle where m.contains("Du") {
+            let w = m.components(separatedBy: " ")
+            if w[0] == "Du" { XCTAssertNotNil(Anrede.tun[w[1]], m) }
+        }
+        let fertig = Set(alle.filter { $0.contains("Du") }.map { Anrede.du($0).filter { !$0.isNumber } }).sorted()
+        if ProcessInfo.processInfo.environment["SAETZE"] != nil { fertig.forEach { print("Runden", $0) } }
+        XCTAssertEqual(Anrede.du("Slimely nimmt Du eine Karte weg."), "Slimely nimmt dir eine Karte weg.")
+        XCTAssertEqual(Anrede.du("Du und Glibbi tauschen."), "Du und Glibbi tauscht.")
+        XCTAssertEqual(Anrede.du("Glibbi zahlt 40 Miete an Du."), "Glibbi zahlt 40 Miete an dich.")
+    }
+}

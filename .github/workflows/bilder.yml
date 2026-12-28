@@ -58,12 +58,20 @@ jobs:
           foto 125-bereich -zeige bereich:genuss; foto 126-porsche -tab 1 -artikel "Porsche 911"; foto 127-porsche-dunkel -tab 1 -artikel "Porsche 911" -aussehen dunkel; foto 128-thema -zeige thema:a-klasse
           foto 129-raster -tab 1 -rubrik Porsche -listenart raster; foto 130-gross -tab 1 -rubrik Porsche -listenart gross; foto 131-verlauf -zeige verlauf; foto 132-ich -zeige ich
           foto 133-filme-zeilen -zeige katalog:filme -posterart zeilen; foto 134-spielen-dunkel -tab 3 -aussehen dunkel; foto 136-panzer -tab 1 -artikel "Leopard 2"; foto 137-raumfahrt -tab 1 -artikel "Internationale Raumstation"; foto 138-waffen -zeige bereich:waffen
+          foto 200-regal -zeige regal; foto 201-kasten -zeige kasten:monopoly; foto 202-kasten-schach -zeige kasten:schach -anker 0.5
+          foto 203-immo-start -zeige spiel:schleimhausen; foto 204-immo -zeige spiel:schleimhausen -spielprobe YES; foto 205-immo-dunkel -zeige spiel:schleimhausen -spielprobe YES -aussehen dunkel
+          foto 206-besitz -zeige spiel:schleimhausen -spielprobe YES -blatt besitz; foto 207-handel -zeige spiel:schleimhausen -spielprobe YES -blatt handel
+          foto 208-neuland -zeige spiel:neuland -spielprobe YES; foto 209-neuland-dunkel -zeige spiel:neuland -spielprobe YES -aussehen dunkel; foto 210-neuland-tausch -zeige spiel:neuland -spielprobe YES -blatt tausch
+          foto 211-poker -zeige spiel:poker -spielprobe YES; foto 212-dame -zeige spiel:dame -spielprobe YES; foto 213-muehle -zeige spiel:muehle -spielprobe YES; foto 214-vier -zeige spiel:vier -spielprobe YES
+          foto 215-gabel -zeige lektion:gabel -lehrschritt 1; foto 216-orange -zeige lektion:orange-zuerst -lehrschritt 2; foto 217-startplatz -zeige lektion:startplatz -lehrschritt 3; foto 218-umfassung -zeige lektion:umfassung -lehrschritt 3
+          foto 219-eisenhower -zeige lektion:eisenhower -lehrschritt 2; foto 220-potodds -zeige lektion:poker-ablauf -lehrschritt 5; foto 221-austerlitz-dunkel -zeige lektion:austerlitz -lehrschritt 3 -aussehen dunkel
+          foto 222-stahlmann -zeige lektion:stahlmann -lehrschritt 4; foto 223-zwickmuehle -zeige lektion:zwickmuehle -lehrschritt 1; foto 224-dreihaeuser -zeige lektion:drei-haeuser -lehrschritt 4; foto 225-wochenquiz -zeige wochenquiz; foto 226-spielen -tab 3
           foto 139-autos -zeige bereich:autos
           for n in 1 2 3 4; do sleep 0.3; timeout 60 xcrun simctl io "$id" screenshot "fotos/139-autos-$n.png" || true; done
           foto 135-debatte-dunkel -zeige debatte:tempolimit -aussehen dunkel
           # Tastenformen in den Bedienungshilfen: Der Nutzer hat sie an.
           xcrun simctl spawn "$id" defaults write com.apple.Accessibility ButtonShapesEnabled -bool true || true
-          foto 102-heute-formen; foto 103-entdecken-formen -tab 1; foto 104-spielen-formen -tab 3; foto 105-pate-formen -tab 1 -artikel "Der Pate (Film)"; foto 106-debatte-formen -zeige debatte:tempolimit -debattenseite pro; foto 107-ich-formen -zeige ich; foto 108-slimely-formen -tab 4; foto 109-bereich-formen -zeige bereich:genuss
+          foto 102-heute-formen; foto 103-entdecken-formen -tab 1; foto 104-spielen-formen -tab 3; foto 105-pate-formen -tab 1 -artikel "Der Pate (Film)"; foto 106-debatte-formen -zeige debatte:tempolimit -debattenseite pro; foto 107-ich-formen -zeige ich; foto 108-slimely-formen -tab 4; foto 109-bereich-formen -zeige bereich:genuss; foto 230-neuland-formen -zeige spiel:neuland -spielprobe YES; foto 231-immo-formen -zeige spiel:schleimhausen -spielprobe YES; foto 232-lektion-formen -zeige lektion:eisenhower -lehrschritt 2; foto 233-regal-formen -zeige regal
           xcrun simctl spawn "$id" defaults write com.apple.Accessibility ButtonShapesEnabled -bool false || true
           foto 90-filme -zeige katalog:filme; foto 91-film -zeige eintrag:filme:inception; foto 92-serien -zeige katalog:serien
           foto 93-pate -tab 1 -artikel "Der Pate (Film)"; foto 94-filmliste -tab 1 -rubrik Filme; foto 941-filmliste -tab 1 -rubrik Filme; foto 942-serienliste -tab 1 -rubrik Serien; foto 95-mafia -tab 1 -rubrik "Mafia und Banden"; foto 96-bond -tab 1 -artikel "James Bond 007: Skyfall"

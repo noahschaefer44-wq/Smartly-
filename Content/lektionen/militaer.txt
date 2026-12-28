@@ -1,0 +1,261 @@
+@umfassung | militaer | Umfassung | Cannae, 216 vor Christus
+brett karte
+fluss 0,74 30,70 60,73 100,68
+= Süditalien, Sommer 216 vor Christus. Hannibal steht mit etwa 50.000 Mann vor einer viel größeren römischen Armee.
+truppe r1 50,16 34,14 rot | Rom
+truppe r2 20,18 10,8 rot | Reiter
+truppe r3 80,18 10,8 rot | Reiter
+truppe k1 50,42 26,6 blau | Mitte
+truppe k2 27,46 14,6 blau | Flügel
+truppe k3 73,46 14,6 blau | Flügel
+truppe k4 10,42 10,8 blau | Reiter
+truppe k5 90,42 10,8 blau | Reiter
+= Die Römer wollen einfach durchbrechen. Sie drücken mit aller Kraft gegen Hannibals Mitte.
+geh r1 50,30
+pfeil 50,30 50,50 rot
+= Die Mitte weicht langsam zurück. Das ist Absicht. Die Römer laufen immer tiefer hinein.
+geh k1 50,60
+geh r1 50,46
+geh k2 25,46 60
+geh k3 75,46 -60
+= Inzwischen hat Hannibals Reiterei die römische geschlagen und reitet herum.
+weg r2 r3
+geh k4 32,16
+geh k5 68,16
+tippe 50,28 | Wohin muss die Reiterei jetzt? | Eine Seite des Kessels ist noch offen.
+= Der Ring ist zu. Von allen Seiten eingeklemmt können die meisten Römer nicht einmal mehr kämpfen.
+geh k4 40,30
+geh k5 60,30
+geh k2 31,46 80
+geh k3 69,46 -80
+gross r1 24,12
+= Zehntausende sterben an einem Tag. Bis heute lernt man Cannae an Offiziersschulen.
+wahl Was war Hannibals größtes Risiko? | Dass seine dünne Mitte bricht | Dass seine Reiter zu langsam sind | Dass der Fluss steigt
+= Genau. Wer umfassen will, macht sich irgendwo schwach und muss dort lange genug durchhalten.
+
+@schiefe-schlachtordnung | militaer | Schiefe Schlachtordnung | Leuthen, 5. Dezember 1757
+brett karte
+hang 34,54 44,12
+stadt 72,20 10,8
+= Schlesien im Winter. Friedrich der Große trifft auf ein österreichisches Heer, das ungefähr doppelt so groß ist.
+truppe o1 72,20 8,16 rot | Nord
+truppe o2 72,40 8,16 rot | Mitte
+truppe o3 72,60 8,16 rot | Süd
+truppe p1 22,18 14,6 blau
+truppe p2 22,27 14,6 blau
+truppe p3 22,36 14,6 blau
+= Zuerst zeigt er sich im Norden. Die Österreicher glauben an einen Angriff dort und schicken Verstärkung hin.
+geh p1 44,18
+pfeil 44,18 64,20
+truppe o4 84,40 7,10 rot | Reserve
+= Die Reserve zieht nach Norden. Darauf hat er gewartet.
+geh o4 84,18
+geh p1 26,30
+= Hinter einer Hügelkette marschiert fast die ganze Armee nach Süden. Niemand sieht sie.
+geh p1 44,66
+geh p2 34,66
+geh p3 24,66
+mark 34,54 grau
+tippe 72,60 | Wo greift er an? | Dort, wo der Gegner am weitesten von seiner Reserve entfernt ist.
+= Fast alles trifft auf einen einzigen Flügel. Dort ist er in der Überzahl, obwohl er insgesamt viel weniger hat.
+geh p1 62,60 90
+geh p2 64,70
+geh p3 52,66
+farbe o3 grau
+pfeil 56,64 72,44 blau
+= Die Linie wird von der Seite aufgerollt, eine Einheit nach der anderen.
+geh p1 64,44 90
+farbe o2 grau
+wahl Worum geht es bei dieser Idee? | An einer Stelle stärker sein als der Gegner | Überall gleich stark sein | Den Gegner aushungern
+= Die Idee ist alt. Schon Epaminondas aus Theben hat 371 vor Christus bei Leuktra mit einem übertrieben starken Flügel gewonnen.
+
+@engpass | militaer | Engpass | Thermopylen, 480 vor Christus
+brett karte
+meer 0,0 100,0 100,24 62,30 40,28 0,22
+berg 50,66 100,32
+= Griechenland, 480 vor Christus. Ein riesiges persisches Heer zieht nach Süden. Der Weg führt zwischen Meer und Bergen hindurch.
+truppe p1 10,36 14,10 rot | Perser
+truppe p2 10,48 14,8 rot
+truppe g 60,40 5,12 blau
+= An der engsten Stelle warten etwa 7000 Griechen, darunter 300 Spartaner mit ihrem König Leonidas.
+mark g
+= In der Enge nützt die Überzahl nichts. Es passen immer nur wenige nebeneinander.
+geh p1 46,38
+gross p1 14,7
+pfeil 46,38 57,40 rot
+wahl Was macht eine Engstelle mit einer großen Armee? | Nur die vordersten können kämpfen | Sie wird schneller | Sie sieht mehr
+= Zwei Tage lang kommen die Perser nicht durch.
+geh p1 34,37
+= Dann verrät ihnen ein Einheimischer einen Pfad über die Berge.
+tippe 78,42 | Wohin führt der Pfad? | Eine Engstelle ist nur stark, solange niemand hinter dich kommt.
+= Die meisten Griechen ziehen ab. Leonidas bleibt mit einer kleinen Gruppe zurück und deckt den Rückzug. Sie sterben alle.
+geh p2 50,64
+geh p2 78,42
+pfeil 24,56 78,46 rot
+farbe g grau
+= Für dich heißt das: Such dir einen Ort, an dem Größe nichts bringt. Und pass auf den Hintereingang auf.
+
+@austerlitz | militaer | Die Falle | Austerlitz, 2. Dezember 1805
+brett karte
+hang 58,34 26,34
+fluss 34,0 36,24 34,50 38,80
+meer 48,70 72,68 74,78 48,80
+= Napoleon steht einer größeren russisch-österreichischen Armee gegenüber. Die Höhe in der Mitte ist der beste Platz weit und breit.
+wort h 58,12 3.6 braun | Höhe von Pratzen
+truppe f1 22,20 8,14 blau
+truppe f2 22,38 8,14 blau
+truppe f3 22,60 6,8 blau | dünn
+= Er räumt sie freiwillig. Seine rechte Seite macht er absichtlich schwach. Er will, dass man ihn dort angreift.
+truppe a1 58,28 8,12 rot
+truppe a2 58,42 8,12 rot
+truppe a3 72,36 8,12 rot
+mark f3
+= Die Verbündeten beißen an. Sie steigen von der Höhe herunter und laufen auf den schwachen Flügel zu.
+geh a2 42,60
+geh a3 52,58
+geh a1 74,20
+pfeil 58,42 44,58 rot
+tippe 58,34 | Was ist jetzt fast leer? | Der beste Platz auf dem Schlachtfeld.
+= Aus dem Morgennebel heraus stürmt seine Mitte die Höhe.
+geh f2 56,34
+pfeil 24,38 52,34 blau
+= Die Armee ist in zwei Teile geschnitten, und er fällt den Angreifern in den Rücken.
+geh f1 64,24
+pfeil 56,40 50,54 blau
+farbe a2 grau
+farbe a3 grau
+wahl Was war der Köder? | Seine schwache rechte Seite | Der Nebel | Der Fluss
+= Eine Schwäche, die man sieht, kann eine Einladung sein. Frag dich im Spiel und im Leben: Warum lässt er mir das offen?
+
+@verbrannte-erde | militaer | Verbrannte Erde | Russland, 1812
+brett karte
+stadt 88,30 12,9
+wald 50,20 24,14
+wald 60,62 26,14
+= Im Juni 1812 marschiert Napoleon mit mehreren Hunderttausend Mann nach Russland ein.
+truppe n 12,40 20,14 blau | Napoleon
+truppe r 34,40 12,8 rot | Russen
+wort m 88,20 4 braun | Moskau
+= Die Russen stellen sich lange nicht zur großen Schlacht. Sie gehen zurück.
+geh r 56,40
+geh n 32,40
+= Und sie lassen nichts da: Vorräte, Felder und Dörfer brennen. Eine Armee, die vom Land lebt, findet nichts zu essen.
+kreis b1 24,54 7,7 orange
+kreis b2 38,28 7,7 orange
+kreis b3 46,52 7,7 orange
+gross n 16,11
+= Mit jeder Woche wird die Armee kleiner, durch Hunger, Krankheit und Erschöpfung, schon vor dem Winter.
+geh r 74,46
+geh n 58,40
+gross n 11,8
+= Er erreicht Moskau. Die Stadt ist fast leer und brennt.
+geh n 86,36
+kreis b4 90,28 9,9 orange
+wahl Was fehlt ihm jetzt am meisten? | Nachschub | Mut | Karten
+= Auf dem Rückweg kommen Kälte und Angriffe dazu. Nur ein kleiner Teil kehrt heim.
+geh n 14,40
+gross n 5,4
+text n |
+= Diese Strategie braucht viel Raum. Und sie trifft immer auch die eigene Bevölkerung, der man alles nimmt. Heute ist vieles davon nach dem Völkerrecht verboten.
+
+@guerilla | militaer | Guerilla | Der kleine Krieg
+brett karte
+wald 24,20 40,26
+wald 78,58 38,30
+= Spanien, ab 1808. Napoleons Armee ist jeder spanischen auf offenem Feld überlegen. Also stellt sich ihr dort niemand mehr.
+truppe f 50,40 24,12 blau | Armee
+kreis g1 16,18 5,5 rot
+kreis g2 30,24 5,5 rot
+kreis g3 82,60 5,5 rot
+kreis g4 68,56 5,5 rot
+= Kleine Gruppen greifen einen Wagen an und sind weg, bevor Hilfe kommt.
+truppe w 40,56 8,5 braun
+geh g2 38,50
+= Schon sind sie wieder im Wald.
+weg w
+geh g2 22,18
+= Die Armee muss sich aufteilen, um alles zu bewachen: Straßen, Brücken, Lager.
+gross f 8,7
+text f |
+truppe f2 50,16 8,7 blau
+truppe f3 26,60 8,7 blau
+truppe f4 62,36 8,7 blau
+tippe f f2 f3 f4 | Wo ist sie jetzt angreifbar? Such dir ein Ziel. | Jede kleine Gruppe steht allein.
+= Überall. Wer alles schützen will, ist nirgends mehr stark.
+wahl Wann hat die schwächere Seite gewonnen? | Wenn der andere nicht mehr weitermachen will | Wenn sie die Hauptstadt erobert | Wenn sie mehr Soldaten hat
+= Sie muss nicht gewinnen, sie darf nur nicht verlieren. Das spanische Wort Guerilla heißt übrigens „kleiner Krieg“.
+= Für die Menschen dazwischen ist diese Art Krieg besonders schlimm, weil Kämpfer und Zivilisten schwer zu unterscheiden sind.
+
+@auftragstaktik | militaer | Auftragstaktik | Das Ziel vorgeben und nicht den Weg
+brett karte
+fluss 0,36 34,40 66,36 100,40
+= Zwei Kommandeure bekommen dieselbe Aufgabe: Am Abend soll die Brücke gesichert sein.
+kasten b 50,38 8,10 braun
+truppe l 24,66 12,7 blau | Links
+truppe r 76,66 12,7 gruen | Rechts
+= Links steht jeder Schritt im Befehl. Straße nehmen, am Hof abbiegen, um 14 Uhr an der Brücke sein.
+pfeil 24,62 24,50 blau
+pfeil 24,50 46,42 blau
+= Rechts steht nur: Die Brücke muss bis heute Abend sicher sein, damit die anderen darüberkönnen. Wie, entscheidest du.
+mark b gruen
+= Dann ist die Straße gesperrt. Links wird nachgefragt und gewartet.
+kasten x1 26,52 8,4 rot
+kasten x2 74,52 8,4 rot
+wort f 24,76 3.6 | wartet auf neuen Befehl
+= Rechts geht jemand einfach einen anderen Weg, weil er weiß, wozu es gut sein soll.
+geh r 88,52
+geh r 58,44
+mark r gruen
+wahl Was muss man unbedingt mitgeben, wenn man so führt? | Wozu das Ganze gut ist | Eine genaue Uhrzeit für jeden Schritt | Möglichst viele Regeln
+= Das klappt nur mit gut ausgebildeten Leuten, denen man vertraut. Die Bundeswehr führt bis heute so.
+= In einer Firma genauso: Sag, was am Ende stimmen muss und warum. Den Weg finden die Leute selbst.
+
+@nebel-des-krieges | militaer | Nebel des Krieges | Entscheiden, ohne alles zu wissen
+brett karte
+hang 50,24 40,20
+= Du stehst unten und willst über den Hügel. Dahinter hast du Gegner gemeldet bekommen. Wie viele, weiß niemand genau.
+truppe d 50,68 16,8 blau | Du
+kreis n1 30,16 34,22 grau | ?
+kreis n2 66,14 34,22 grau | ?
+= Clausewitz hat vor 200 Jahren beschrieben, warum im Krieg nichts läuft wie geplant. Er nannte zwei Gründe.
+= Der erste ist der Nebel: Du siehst nie alles, und vieles, was gemeldet wird, ist falsch oder veraltet.
+farbe n1 rot
+text n1 | 50?
+farbe n2 rot
+text n2 | 500?
+= Der zweite ist die Reibung: Einfache Dinge werden schwierig. Regen, Müdigkeit, ein Funkgerät, das ausfällt.
+geh d 40,56
+geh d 46,60
+wahl Du musst trotzdem entscheiden. Was machst du mit deinen Leuten? | Einen Teil als Reserve zurückhalten | Alle auf einmal losschicken | Warten, bis alles klar ist
+= Eine Reserve ist die Antwort auf alles, was du noch nicht weißt.
+gross d 8,8
+geh d 40,52
+truppe z 60,70 8,8 gruen
+wort t 60,77 3.6 | Reserve
+= Der Nebel hebt sich ein Stück, und du schickst sie dorthin, wo es zählt.
+weg n1 n2
+truppe e 62,14 10,6 rot
+geh z 60,40
+= Im Alltag heißt die Reserve Zeitpuffer, Notgroschen oder Plan B.
+
+@ooda | militaer | OODA | Schneller im Bilde sein
+brett tafel
+= Der Kampfpilot John Boyd fragte sich, warum manche fast jeden Luftkampf gewinnen. Seine Antwort war ein Kreis.
+= Beobachten: Was passiert gerade?
+kasten a 50,12 28,11 blau | Beobachten
+= Einordnen: Was bedeutet das? Das ist der schwierigste Teil.
+kasten b 80,40 28,11 orange | Einordnen
+pfeil a b
+= Entscheiden und handeln. Danach sieht die Lage anders aus, und es geht von vorn los.
+kasten c 50,68 28,11 gruen | Entscheiden
+kasten d 20,40 28,11 lila | Handeln
+pfeil b c
+pfeil c d
+pfeil d a
+= Wer den Kreis schneller schließt, ändert die Lage, während der andere noch einordnet. Der reagiert dann auf etwas, das schon vorbei ist.
+kreis p 50,40 12,12 rot | zu spät
+tippe b | An welcher Stelle störst du deinen Gegner am wirksamsten? | Es ist der schwierigste Teil des Kreises.
+= Wenn sein Bild nicht stimmt, helfen ihm auch schnelle Hände nicht. Darum täuscht man, überrascht und wechselt das Tempo.
+mark b rot
+wahl Du merkst, dass du nur noch reagierst. Was tust du? | Etwas Unerwartetes tun, damit der andere neu einordnen muss | Noch schneller dasselbe tun | Aufgeben
+= Das funktioniert beim Schach, beim Verhandeln und beim Sport.

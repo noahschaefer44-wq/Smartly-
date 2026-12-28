@@ -8,6 +8,7 @@ struct UebenAnsicht: View {
         let n = modell.stand.faellig().count
         NavigationStack {
             ScrollView {
+                Regalbrett().padding(.top, 8)
                 VStack(spacing: 0) {
                     NavigationLink(value: Ziel.quiz) { Zeile(titel: "Quiz über alles", unten: "Bilder raten, schätzen, vier Antworten", slimely: "schule") }
                     Divider()
@@ -15,13 +16,9 @@ struct UebenAnsicht: View {
                     Divider()
                     NavigationLink(value: Ziel.sprungspiel) { Zeile(titel: "Sprungspiel", unten: "Von einem Thema zum anderen, mit möglichst wenigen Denksprüngen", slimely: "europa") }
                     Divider()
-                    NavigationLink(value: Ziel.schach) { Zeile(titel: "Schach gegen Slimely", unten: "Drei Stufen, mit Zugvorschlag und Zurücknehmen", slimely: "schach") }
-                    Divider()
                     NavigationLink(value: Ziel.modelle) { Zeile(titel: "Zum Drehen", unten: "Autos, Flugzeuge, Panzer, Herz und mehr in 3D", slimely: "rennwagen") }
                     Divider()
                     NavigationLink(value: Ziel.partien) { Zeile(titel: "Schach nachspielen", unten: "Eröffnungen und die Opernpartie", slimely: "geschichte") }
-                    Divider()
-                    NavigationLink(value: Ziel.katalog("strategien")) { Zeile(titel: "Strategien", unten: "Catan, Monopoly, Schach, Debatte und mehr", slimely: "spiele") }
                     Divider()
                     NavigationLink(value: Ziel.wochenquiz) { Zeile(titel: "Wochenquiz", unten: "Zehn Fragen, jede Woche neu", slimely: "rekorde") }
                     if n > 0 {

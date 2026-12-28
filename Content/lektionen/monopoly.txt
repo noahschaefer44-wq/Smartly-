@@ -1,0 +1,228 @@
+@immo-regeln | monopoly | So geht das Spiel | Kaufen, kassieren, bauen
+brett immo
+= Alle laufen im Kreis. Ich erkläre es dir auf meinem eigenen Brett, Schleimhausen. Die Regeln sind die, die du von Monopoly kennst.
+slime ich 0 9,9 orange
+= Du würfelst und ziehst. Gehört das Feld noch niemandem, darfst du es kaufen.
+geh ich 7
+wuerfel a 42,50 4
+wuerfel b 58,50 3
+mark 7
+= Willst du nicht, wird es versteigert. Manchmal bekommt es dann jemand sehr billig.
+= Landet ein anderer bei dir, zahlt er Miete.
+geh ich 13
+slime er 0 9,9 blau
+geh er 7
+wort m 50,66 6 gruen | 8 Miete
+= Gehören dir alle Straßen einer Farbe, verdoppelt sich die Miete, und du darfst Häuser bauen. Jetzt wird es ernst.
+weg m
+mark 5 7 8 gruen
+setz 5 orange 1
+setz 7 orange 1
+setz 8 orange 1
+= Über Start gibt es jedes Mal 200.
+geh er 0
+mark 0 gruen
+= Wer nicht zahlen kann, reißt Häuser ab oder beleiht Straßen. Reicht das nicht, ist er pleite.
+wahl Was brauchst du, um Häuser zu bauen? | Alle Straßen einer Farbe | Irgendeine eigene Straße | Eine Runde ohne Miete
+= Genau. Deshalb dreht sich fast alles um vollständige Farben. Wie du an die kommst, zeige ich dir gleich.
+
+@wuerfel | monopoly | Was die Würfel wollen | Warum die Sieben regiert
+brett tafel
+= Zwei Würfel, elf mögliche Summen. Aber sie kommen nicht gleich oft.
+wuerfel a 40,30 1
+wuerfel b 60,30 1
+= Die Zwei gibt es nur auf eine Art: Eins und Eins.
+wort t 50,55 6 | 1 von 36 Würfen
+= Die Sieben gibt es auf sechs Arten: 1 und 6, 2 und 5, 3 und 4, und jeweils umgekehrt.
+zeig a 3
+zeig b 4
+text t | 6 von 36 Würfen
+= So sieht das für alle Summen aus.
+weg a b t
+kasten s2 9,67 6,5 grau
+kasten s3 17,64.5 6,10 grau
+kasten s4 25,62 6,15 grau
+kasten s5 33,59.5 6,20 grau
+kasten s6 41,57 6,25 blau
+kasten s7 50,54.5 6,30 orange
+kasten s8 59,57 6,25 blau
+kasten s9 67,59.5 6,20 grau
+kasten s10 75,62 6,15 grau
+kasten s11 83,64.5 6,10 grau
+kasten s12 91,67 6,5 grau
+wort w2 9,75 4 | 2
+wort w3 17,75 4 | 3
+wort w4 25,75 4 | 4
+wort w5 33,75 4 | 5
+wort w6 41,75 4 | 6
+wort w7 50,75 4 | 7
+wort w8 59,75 4 | 8
+wort w9 67,75 4 | 9
+wort w10 75,75 4 | 10
+wort w11 83,75 4 | 11
+wort w12 91,75 4 | 12
+= Von jedem Feld aus landest du also am ehesten sechs, sieben oder acht Felder weiter. Fast jeder zweite Wurf fällt dorthin.
+mark s6 s7 s8
+wahl Ein Gegner steht sieben Felder vor deinem Hotel. Wie oft trifft er es mit dem nächsten Wurf? | Etwa jedes sechste Mal | Etwa jedes zwölfte Mal | Jedes zweite Mal
+= Sechs von 36, das ist ein Sechstel. Schau also vor dem Bauen, wer gerade sechs bis acht Felder vor dir steht.
+
+@orange-zuerst | monopoly | Orange zuerst | Die Straßen hinter dem Gefängnis
+brett immo
+= Welches Feld wird am häufigsten besucht? Das Gefängnis. Bei mir ist es das Einweckglas.
+mark 10
+slime a 10 8 blau
+= Man kommt durch Karten hinein, durch drei Pasche, durch das Feld „Ab ins Glas“ und einfach beim Vorbeilaufen.
+pfeil 30 10 rot
+= Und alle müssen irgendwann wieder heraus. Zähl mit: sechs, acht und neun Felder weiter.
+mark 16 18 19
+pfeil 10 18
+= Dort liegt Orange, im echten Monopoly genauso. Sechs und acht sind die häufigsten Würfe nach der Sieben.
+geh a 18
+mark 18 gruen
+= Dazu kosten die Häuser dort nur mittelviel, bringen aber viel Miete.
+setz 16 orange 3
+setz 18 orange 3
+setz 19 orange 3
+tippe 21 22 24 | Welche Farbe ist aus demselben Grund die zweitbeste? Tippe auf eine ihrer Straßen. | Sie liegt direkt hinter Orange.
+= Rot. Auch dort kommen die Leute aus dem Glas mit ein oder zwei Würfen vorbei.
+mark 21 22 24 gruen
+= Die teuren blauen Straßen sehen am besten aus, aber es sind nur zwei, und man landet selten darauf.
+mark 37 39 rot
+wahl Du darfst tauschen. Was nimmst du? | Die letzte orange Straße | Die teuerste blaue Straße | Das Wasserwerk
+= So machen es Turnierspieler auch.
+
+@drei-haeuser | monopoly | Drei Häuser | Der beste Sprung
+brett tafel
+= Schauen wir uns die Miete einer guten Straße an. Ohne Haus bringt sie bei mir 16.
+kasten m0 12,69 9,2 grau
+wort w 50,10 5 | Honigplatz in Schleimhausen
+wort l0 12,74 4 | 16
+= Ein Haus: 80. Zwei Häuser: 240. Nett, aber davon geht niemand pleite.
+kasten m1 27,68 9,4 grau
+wort l1 27,74 4 | 80
+kasten m2 42,64 9,12 grau
+wort l2 42,74 4 | 240
+= Drei Häuser: 600. Das ist der große Sprung.
+kasten m3 57,55 9,30 orange
+wort l3 57,74 4 | 600
+= Danach wird es flacher. Vier Häuser 740, ein Hotel 880.
+kasten m4 72,51.5 9,37 grau
+wort l4 72,74 4 | 740
+kasten m5 87,48 9,44 grau
+wort l5 87,74 4 | 880
+= Jedes Haus kostet gleich viel. Das dritte bringt aber mehr als doppelt so viel zusätzlich wie das zweite.
+pfeil 42,56 57,38 gruen
+wahl Du hast Geld für sechs Häuser und zwei volle Dreierfarben. Was ist besser? | Eine Farbe auf zwei Häuser bringen und bald auf drei | Beide Farben auf ein Haus bringen | Nichts bauen und sparen
+= Erst eine Farbe richtig stark machen, dann die nächste. Bei drei Häusern machst du kurz Pause und füllst deine Kasse.
+
+@hausknappheit | monopoly | Die Häuser gehen aus | 32 Häuser für alle
+brett immo
+= Kaum jemand kennt diese Regel: Es gibt nur 32 Häuser und 12 Hotels. Sind sie weg, darf niemand mehr bauen.
+wort n 50,44 9 | 32 Häuser
+= Mit vier Häusern auf drei Straßen hast du schon zwölf davon.
+setz 16 orange 4
+setz 18 orange 4
+setz 19 orange 4
+text n | noch 20
+= Noch eine Farbe, wieder zwölf.
+setz 5 orange 4
+setz 7 orange 4
+setz 8 orange 4
+text n | noch 8
+= Baust du jetzt Hotels, gehen alle Häuser in den Vorrat zurück. Deine Gegner freuen sich.
+mark 16 18 19 rot
+wahl Dein Gegner hat gerade eine Farbe vollgemacht und will bauen. Was tust du? | Bei vier Häusern bleiben | Schnell Hotels bauen | Häuser verkaufen
+= Genau, du lässt sie stehen. Er steht mit vollen Taschen da und findet keine Häuser.
+setz 26 blau 0
+setz 28 blau 0
+setz 29 blau 0
+text n | nur 8 für ihn
+mark 26 28 29 rot
+= Das ist erlaubt und ziemlich gemein. In Schleimhausen gilt die Regel auch, probier es an mir aus.
+
+@gefaengnis | monopoly | Gefängnis | Früh raus, spät drin
+brett immo
+slime a 10 9 orange
+= Du sitzt im Glas. Rauskommen kostet 50, oder du wartest auf einen Pasch. Was ist klüger?
+= Am Anfang gehört fast alles noch der Bank. Jede Runde im Glas ist eine Runde, in der andere kaufen.
+geh a 16
+mark 11 12 14 16 18 19 gruen
+= Also zahlen, raus und kaufen.
+= Später sieht das Brett so aus.
+geh a 10
+setz 16 blau 3
+setz 18 blau 3
+setz 19 blau 3
+setz 21 blau 4
+setz 22 blau 4
+setz 24 blau 4
+mark 16 18 19 21 22 24 rot
+wahl Zahlst du jetzt die 50, um herauszukommen? | Nein, ich bleibe so lange wie möglich sitzen | Ja, so schnell es geht | Egal, es kostet beides gleich viel
+= Im Glas bist du sicher. Und deine eigenen Mieten kassierst du trotzdem.
+setz 5 orange 3
+pfeil 5 10 gruen
+= Drei Versuche hast du. Danach musst du zahlen und ziehen, egal was draußen steht.
+
+@bahnhoefe | monopoly | Bahnhöfe ja, Werke nein | Was sich neben Straßen lohnt
+brett immo
+= Vier Felder gehören zu keiner Farbe und bringen trotzdem ruhig Geld. Im Original sind es Bahnhöfe, bei mir Rutschen.
+mark 4 15 25 35
+= Eine allein bringt 25. Mit jeder weiteren verdoppelt es sich.
+setz 4 orange 0
+wort n 50,46 7 | 1 Rutsche: 25
+= Zwei bringen 50, drei 100.
+setz 15 orange 0
+setz 25 orange 0
+text n | 3 Rutschen: 100
+= Alle vier: 200. Und sie liegen über das ganze Brett verteilt, also kommt jeder regelmäßig vorbei.
+setz 35 orange 0
+text n | 4 Rutschen: 200
+mark 4 15 25 35 gruen
+= Die beiden Werke hängen vom Würfel ab. Mit beiden sind es im Schnitt rund 70, ausbauen kannst du sie nie.
+mark 13 27 rot
+wahl Die ersten Runden laufen. Was kaufst du? | Fast alles, worauf ich lande | Nur die teuersten Straßen | Erst einmal nichts
+= Am Anfang ist jede Karte Tauschware. Selbst was du nicht brauchst, braucht vielleicht ein anderer.
+
+@verhandeln | monopoly | Verhandeln | Hier wird das Spiel gewonnen
+brett tafel
+slime du 18,40 14 orange | Du
+slime er 82,40 14 blau | Slimely
+= Dass jemand eine ganze Farbe einfach so erwürfelt, ist selten. Fast alle vollen Farben entstehen durch Tausch.
+= Du hast zwei orange Straßen, mir fehlt eine rote. Jeder hat genau, was der andere braucht.
+kasten o1 18,14 20,8 orange | Orange
+kasten o2 18,24 20,8 orange | Orange
+kasten r1 82,14 20,8 rot | Rot
+kasten r2 82,24 20,8 rot | Rot
+kasten r3 18,66 20,8 rot | Rot
+kasten o3 82,66 20,8 orange | Orange
+= Ein Tausch macht beide stark. Alle anderen am Tisch verlieren dabei.
+geh r3 82,34
+geh o3 18,34
+geh du 18,56
+geh er 82,56
+mark o1 o2 o3 r1 r2 r3 gruen
+= Frag dich vor jedem Angebot: Was will der andere wirklich? Und wie viel Geld hat er danach noch zum Bauen?
+wahl Ich habe nach dem Tausch kein Geld mehr, du hast 600. Wer hat den besseren Tausch gemacht? | Du, weil du sofort bauen kannst | Ich, weil Rot teurer ist | Beide gleich
+= Eine volle Farbe ohne Geld ist nur Deko. Darum tauschen gute Spieler gern gegen jemanden, der gerade pleite ist.
+kasten h1 18,72 22,7 gruen | baut 6 Häuser
+kasten h2 82,72 22,7 grau | wartet
+= Mach das erste Angebot, das setzt den Rahmen. Bleib freundlich, denn du brauchst dieselben Leute in drei Runden wieder.
+= In Schleimhausen kannst du mit mir handeln. Ich sage nur Ja, wenn es sich für mich lohnt.
+
+@geld-halten | monopoly | Genug Geld behalten | Woran die meisten pleitegehen
+brett immo
+slime a 11 9 orange
+setz 16 blau 3
+setz 18 blau 3
+setz 19 blau 3
+= Du hast 300 und könntest drei Häuser bauen. Schau vorher, was in den nächsten zwölf Feldern liegt.
+mark 16 18 19 rot
+= Fünf, sieben und acht Felder vor dir warten Mieten um die 600.
+pfeil 11 18 rot
+= Landest du dort ohne Geld, musst du deine eigenen Häuser zum halben Preis abreißen. Das ist der teuerste Fehler im Spiel.
+wahl Wie groß ist die Gefahr, mit dem nächsten Wurf eine der drei zu treffen? | Etwa vier von zehn | Etwa eine von zehn | Fast sicher
+= Fünf, sieben und acht kommen zusammen auf 15 von 36 Würfen. Das ist zu viel, um ohne Geld loszuziehen.
+= Bist du an der gefährlichen Seite vorbei, dann bau. Von hier aus droht dir eine Weile nichts.
+geh a 20
+mark 21 22 24 25 26 28 29 gruen
+= Kurz gesagt: Gebaut wird nach der Gefahr und nicht davor.
