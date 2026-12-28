@@ -180,7 +180,7 @@ private struct Abschnitt: View {
         let welt = Spielwelt[kasten.id], offen = pfad.offen(stufe: stufe, fertig)
         GeometryReader { r in
             let b = r.size.width
-            let ort = stationen.indices.map { ort($0, b) }
+            let ort: [CGPoint] = stationen.indices.map { self.ort($0, b) }
             let anfang = CGPoint(x: b / 2, y: stufe == 0 ? kopf - 6 : 0), ende = CGPoint(x: b / 2, y: hoch)
             let punkte = [anfang] + (stufe == 0 ? [] : [CGPoint(x: b / 2, y: 150)]) + ort + (stufe == 2 ? [] : [ende])
             let spur = Spur(punkte: punkte)
