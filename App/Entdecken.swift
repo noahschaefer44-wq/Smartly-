@@ -79,7 +79,7 @@ private struct Tagesthema: View {
                 .overlay { if let bild { Archivbild(bild: bild).aspectRatio(contentMode: .fill) } }
                 .frame(height: 260).clipShape(.rect(cornerRadius: 20))
                 .overlay(alignment: .bottomTrailing) {
-                    Bereichsslimely(bereich: bereich?.id, titel: [thema.titel], leben: .wach).frame(width: 148).offset(x: -6, y: 18)
+                    Bereichsslimely(bereich: bereich?.id, titel: [thema.titel], leben: .wach).allowsHitTesting(false).frame(width: 148).offset(x: -6, y: 18)
                 }
             if let bereich { Text(bereich.titel).font(.saira(.subheadline, fett: true)).foregroundStyle(Farbe.leise).padding(.top, 20) }
             Text(thema.titel).font(.saira(.title, fett: true)).accessibilityAddTraits(.isHeader)

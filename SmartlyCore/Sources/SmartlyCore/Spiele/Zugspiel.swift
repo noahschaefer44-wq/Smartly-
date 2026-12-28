@@ -1,8 +1,8 @@
 import Foundation
 
 /// Spiel für zwei, bei dem beide alles sehen. +1 fängt an, −1 zieht nach.
-public protocol Zugspiel: Equatable, Sendable {
-    associatedtype Zug: Hashable, Sendable
+public protocol Zugspiel: Codable, Equatable, Sendable {
+    associatedtype Zug: Codable, Hashable, Sendable
     var dran: Int { get }
     func zuege() -> [Zug]
     mutating func ziehe(_ z: Zug)
@@ -134,7 +134,7 @@ public struct VierGewinnt: Zugspiel {
 // MARK: Mühle
 
 public struct Muehle: Zugspiel {
-    public struct Zug: Hashable, Sendable {
+    public struct Zug: Codable, Hashable, Sendable {
         public let von: Int?, nach: Int, nimmt: Int?
         public init(von: Int?, nach: Int, nimmt: Int?) { self.von = von; self.nach = nach; self.nimmt = nimmt }
     }
@@ -223,7 +223,7 @@ public struct Muehle: Zugspiel {
 
 /// Deutsche Regeln: Schlagzwang, Steine schlagen nur vorwärts, die Dame fliegt über freie Felder.
 public struct Dame: Zugspiel {
-    public struct Zug: Hashable, Sendable {
+    public struct Zug: Codable, Hashable, Sendable {
         /// Alle Felder des Wegs, bei Mehrfachschlag mehrere
         public let weg: [Int], schlaegt: [Int]
         public init(weg: [Int], schlaegt: [Int]) { self.weg = weg; self.schlaegt = schlaegt }

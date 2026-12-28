@@ -63,4 +63,132 @@ final class SpieleTests: XCTestCase {
         e.ziehe(e.zuege()[0])
         XCTAssertEqual(e.felder[1], 2)
     }
+
+    // MARK: Schleimhausen
+
+    func testImmobilienPartien() throws {
+        XCTAssertEqual(Immobilien.brett.count, 40)
+        for f in Immobilien.brett where f.gruppe != nil {
+            let m = f.mieten, s = (1..<6).map { m[$0] - m[$0 - 1] }
+            XCTAssertEqual(s.max(), s[2], "Größter Sprung beim dritten Haus")
+        }
+        var laengen: [Int] = [], haeuser = 0, handel = 0
+        for n in 0..<40 as Range<UInt64> {
+            var g = Immobilien(namen: ["A", "B", "C"], runden: n % 2 == 0 ? 20 : nil, saat: n), k = 0
+            while g.ende == nil, k < 20_000 {
+                let t = g.entscheidung(stufe: 1 + g.amZug, proben: 2)
+                if case .baue = t { haeuser += 1 }
+                if case .handel = t { handel += 1 }
+                XCTAssertTrue(g.tu(t), "\(t) in \(g.phase)")
+                for s in g.spieler { XCTAssertGreaterThanOrEqual(s.geld, 0) }
+                k += 1
+            }
+            if n % 2 == 0 { XCTAssertNotNil(g.ende) }
+            laengen.append(g.runde)
+            XCTAssertEqual(try JSONDecoder().decode(Immobilien.self, from: JSONEncoder().encode(g)), g)
+        }
+        print("Runden", laengen, "Häuser", haeuser, "Handel", handel)
+        XCTAssertGreaterThan(haeuser, 50)
+    }
+
+    func testStaerkeZaehlt() {
+        func siege(_ a: Int, _ b: Int, spiele: UInt64) -> [Int] {
+            var siege = [0, 0]
+            for n in 0..<spiele {
+                // Abwechselnd anfangen, sonst zählt der erste Zug mit.
+                let st = n % 2 == 0 ? [a, b] : [b, a]
+                var g = Immobilien(namen: ["Eins", "Zwei"], runden: nil, saat: n &* 977), k = 0
+                while g.ende == nil, k < 3_000 { g.tu(g.entscheidung(stufe: st[g.amZug])); k += 1 }
+                if let e = g.ende { siege[st[e] == a ? 0 : 1] += 1 }
+            }
+            return siege
+        }
+        let mittel = siege(1, 2, spiele: 60), schwer = siege(1, 3, spiele: 16)
+        print("Runden Stärke", mittel, schwer)
+        XCTAssertGreaterThan(mittel[1], mittel[0])
+        XCTAssertGreaterThan(schwer[1], schwer[0])
+    }
+
+    // MARK: Neuland
+
+    func testSiedlerBrett() {
+        XCTAssertEqual(Siedler.hexe.count, 19)
+        XCTAssertEqual(Siedler.ecken.count, 54)
+        XCTAssertEqual(Siedler.kanten.count, 72)
+        XCTAssertEqual(Siedler.hafenkanten.count, 9)
+        let s = Siedler(namen: ["A", "B"], ziel: 6, saat: 4)
+        XCTAssertEqual(s.land.count { $0.rohstoff == nil }, 1)
+        for (i, h) in s.land.enumerated() where [6, 8].contains(h.zahl) { for n in Siedler.nachbarhexe[i] { XCTAssertFalse([6, 8].contains(s.land[n].zahl)) } }
+    }
+
+    func testSiedlerPartien() throws {
+        var runden: [Int] = [], staedte = 0, handel = 0
+        for n in 0..<30 as Range<UInt64> {
+            var g = Siedler(namen: ["A", "B", "C"], ziel: [6, 8, 10][Int(n % 3)], saat: n), k = 0
+            while g.ende == nil, k < 9_000 {
+                let t = g.entscheidung(stufe: g.amZug == 0 ? 1 : 2)
+                if case .stadt = t { staedte += 1 }
+                if case .handel = t { handel += 1 }
+                XCTAssertTrue(g.tu(t), "\(t) in \(g.phase)")
+                for r in 0..<5 { XCTAssertEqual(g.bank[r] + g.spieler.reduce(0) { $0 + $1.karten[r] }, 19) }
+                k += 1
+            }
+            XCTAssertNotNil(g.ende, "Partie \(n) endet nicht: \(g.spieler.indices.map { g.punkte($0) })")
+            runden.append(g.runde)
+            XCTAssertEqual(try JSONDecoder().decode(Siedler.self, from: JSONEncoder().encode(g)), g)
+        }
+        print("Runden Siedler", runden, "Städte", staedte, "Handel", handel)
+    }
+
+    func testSiedlerStaerke() {
+        func siege(_ a: Int, _ b: Int, _ spiele: UInt64) -> [Int] {
+            var siege = [0, 0]
+            for n in 0..<spiele {
+                let st = n % 2 == 0 ? [a, b] : [b, a]
+                var g = Siedler(namen: ["Eins", "Zwei"], ziel: 8, saat: n &* 31), k = 0
+                while g.ende == nil, k < 9_000 { g.tu(g.entscheidung(stufe: st[g.amZug], proben: 30)); k += 1 }
+                if let e = g.ende { siege[st[e] == a ? 0 : 1] += 1 }
+            }
+            return siege
+        }
+        let mittel = siege(1, 2, 200), schwer = siege(2, 3, 40)
+        print("Runden Stärke Neuland", mittel, schwer)
+        XCTAssertGreaterThan(mittel[1], mittel[0])
+        XCTAssertGreaterThan(schwer[1], schwer[0])
+    }
+
+    // MARK: Poker
+
+    func testPokerblatt() {
+        func k(_ t: String) -> [Spielkarte] { t.split(separator: " ").map { Spielkarte(String($0))! } }
+        let l = ["Ah Kd 9c 7s 5h 3d 2c", "Ah Ad 9c 7s 5h 3d 2c", "Ah Ad 9c 9s 5h 3d 2c", "Ah Ad Ac 9s 5h 3d 2c", "Ah 2d 3c 4s 5h 9d Kc", "6h 2d 3c 4s 5h 9d Kc",
+                 "Ah 9h 7h 5h 2h Kd Qc", "Ah Ad Ac 9s 9h 3d 2c", "Ah Ad Ac As 9h 3d 2c", "5h 6h 7h 8h 9h Ad Ac", "Th Jh Qh Kh Ah 2d 3c"]
+        let w = l.map { Pokerblatt.wert(k($0)) }
+        XCTAssertEqual(w, w.sorted())
+        XCTAssertEqual(Set(w).count, w.count)
+        XCTAssertEqual(w.map { Pokerblatt.art($0) }, [0, 1, 2, 3, 4, 4, 5, 6, 7, 8, 8])
+        XCTAssertGreaterThan(Pokerblatt.wert(k("Ah Ad Ac Ks Kh Kd 2c")), Pokerblatt.wert(k("Ah Ad Ac Qs Qh 3d 2c")), "Zwei Drillinge sind ein Full House")
+        var z = Zufall(1)
+        XCTAssertEqual(Pokerblatt.chance(k("Ah Ad"), tisch: [], gegner: 1, proben: 20_000, zufall: &z), 0.852, accuracy: 0.012)
+        XCTAssertEqual(Pokerblatt.chance(k("7h 2d"), tisch: [], gegner: 1, proben: 20_000, zufall: &z), 0.346, accuracy: 0.012)
+    }
+
+    func testPokerPartien() throws {
+        var siege = [0, 0, 0], haende: [Int] = []
+        for n in 0..<60 as Range<UInt64> {
+            let st = [[1, 2, 3], [3, 1, 2], [2, 3, 1]][Int(n % 3)]
+            var g = Poker(namen: ["A", "B", "C"], haende: nil, saat: n), k = 0
+            while g.ende == nil, k < 20_000 {
+                XCTAssertEqual(g.spieler.reduce(0) { $0 + $1.chips } + (g.phase == .bieten ? g.topf : 0), 3000)
+                let t = g.entscheidung(stufe: st[g.dran])
+                XCTAssertTrue(g.tu(t), "\(t)")
+                k += 1
+            }
+            siege[st[g.ende!] - 1] += 1
+            haende.append(g.hand)
+            XCTAssertEqual(try JSONDecoder().decode(Poker.self, from: JSONEncoder().encode(g)), g)
+        }
+        print("Runden Poker", siege, "Hände", haende)
+        XCTAssertGreaterThan(siege[2], siege[0])
+    }
 }
