@@ -4,8 +4,9 @@ import SwiftUI
 /// Hängt über der Umgebung an einer Partie, die auf dem Weg liegt. Die Spiele fragen hier nach Anfang und Stärke und melden das Ende.
 @Observable final class Stationspartie {
     let spiel: Stationsspiel
+    let start: Stationsspiel.Start
     private(set) var gewonnen: Bool?
-    init(_ s: Stationsspiel) { spiel = s }
+    init(_ s: Stationsspiel) { spiel = s; start = s.start() }
     func ende(_ g: Bool) { if gewonnen == nil { gewonnen = g } }
 }
 

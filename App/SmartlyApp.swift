@@ -43,6 +43,7 @@ final class AppModell {
         stand = (try? Data(contentsOf: Self.datei)).flatMap { try? JSONDecoder().decode(Lernstand.self, from: $0) } ?? Lernstand()
         // Für Bildschirmfotos: ein Stück Weg in jedem Spiel
         if let n = UserDefaults.standard.string(forKey: "pfadprobe").flatMap(Int.init) {
+            stand = Lernstand()
             for k in Spielwelt.kaesten { for x in (Lernpfad.zu(k)?.stationen ?? []).filter({ $0.art != .tor }).prefix(k == "vier" ? 99 : n) { stand.lektionFertig(x.id) } }
             (stand.hut, stand.kleid) = ("strohhut", nil)
         }

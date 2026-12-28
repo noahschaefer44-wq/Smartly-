@@ -44,7 +44,7 @@ struct SchachAnsicht: View {
             .padding(20)
         }
         .background(Farbe.grund)
-        .onAppear { if case let .schach(f?)? = station?.spiel.start, namen.isEmpty, let s = Schachspiel(fen: f) { spiel = s } }
+        .onAppear { if case let .schach(f?)? = station?.start, namen.isEmpty, let s = Schachspiel(fen: f) { spiel = s } }
         .onChange(of: ende) { _, e in
             guard e, let station else { return }
             if case let .matt(weiss) = spiel.ende, !aufgegeben { station.ende(weiss == ichWeiss) } else { station.ende(false) }

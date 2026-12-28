@@ -8,9 +8,9 @@ struct Brettpartie: View {
     @Environment(Stationspartie.self) private var station: Stationspartie?
     var body: some View {
         switch regeln {
-        case .dame: Partie<Dame, Damebrett>(name: "dame", titel: "Dame", szene: "kultur", neu: { if case let .dame(s)? = station?.spiel.start { s } else { Dame() } }) { Damebrett(partie: $0, ich: $1, gewaehlt: $2, tipp: $3, darf: $4, zieh: $5) }
-        case .muehle: Partie<Muehle, Muehlebrett>(name: "muehle", titel: "Mühle", szene: "natur", neu: { if case let .muehle(s)? = station?.spiel.start { s } else { Muehle() } }) { Muehlebrett(partie: $0, ich: $1, gewaehlt: $2, tipp: $3, darf: $4, zieh: $5) }
-        case .vier: Partie<VierGewinnt, Vierbrett>(name: "vier", titel: "Vier gewinnt", szene: "videospiele", neu: { if case let .vier(s)? = station?.spiel.start { s } else { VierGewinnt() } }) { Vierbrett(partie: $0, ich: $1, gewaehlt: $2, tipp: $3, darf: $4, zieh: $5) }
+        case .dame: Partie<Dame, Damebrett>(name: "dame", titel: "Dame", szene: "kultur", neu: { if case let .dame(s)? = station?.start { s } else { Dame() } }) { Damebrett(partie: $0, ich: $1, gewaehlt: $2, tipp: $3, darf: $4, zieh: $5) }
+        case .muehle: Partie<Muehle, Muehlebrett>(name: "muehle", titel: "Mühle", szene: "natur", neu: { if case let .muehle(s)? = station?.start { s } else { Muehle() } }) { Muehlebrett(partie: $0, ich: $1, gewaehlt: $2, tipp: $3, darf: $4, zieh: $5) }
+        case .vier: Partie<VierGewinnt, Vierbrett>(name: "vier", titel: "Vier gewinnt", szene: "videospiele", neu: { if case let .vier(s)? = station?.start { s } else { VierGewinnt() } }) { Vierbrett(partie: $0, ich: $1, gewaehlt: $2, tipp: $3, darf: $4, zieh: $5) }
         }
     }
 }

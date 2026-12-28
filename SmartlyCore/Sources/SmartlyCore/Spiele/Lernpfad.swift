@@ -88,7 +88,9 @@ extension Lernstand {
 /// Eine Partie, die auf dem Weg liegt: eine kurze mitten im Spiel oder der Endgegner.
 public struct Stationsspiel: Identifiable, Sendable {
     public enum Start: Sendable { case schach(String?), dame(Dame), muehle(Muehle), vier(VierGewinnt), schleimhausen(Immobilien), neuland(Siedler), poker(Poker) }
-    public let id: String, titel: String, auftrag: String, staerke: Int, start: Start, boss: Bool, farbe: UInt32
+    public let id: String, titel: String, auftrag: String, staerke: Int, boss: Bool, farbe: UInt32
+    /// Baut die Anfangsstellung. Kostet bei Partien, die schon laufen, etwas Rechenzeit, deshalb erst beim Losspielen.
+    public let start: @Sendable () -> Start
 
     static let namen = ["Du", "Slimely", "Glibbi", "Wabbel", "Schlotz"]
 
@@ -104,17 +106,17 @@ public struct Stationsspiel: Identifiable, Sendable {
         self.boss = boss
         staerke = boss ? n + 1 : max(1, n)
         farbe = [0xE2574A, 0x9B7BD8, 0xF2A23F][n]
-        let leute = { (g: Int) in Array(Self.namen.prefix(g + 1)) }
+        @Sendable func leute(_ g: Int) -> [String] { Array(Self.namen.prefix(g + 1)) }
         if boss {
             titel = "Endgegner"
             switch k.spiel {
-            case .schach: start = .schach(nil); auftrag = "Setz mich matt."
-            case .dame: start = .dame(Dame()); auftrag = "Schlag alle meine Steine oder sperr sie ein."
-            case .muehle: start = .muehle(Muehle()); auftrag = "Lass mir nur zwei Steine übrig."
-            case .vier: start = .vier(VierGewinnt()); auftrag = "Bring vier in eine Reihe."
-            case .schleimhausen: start = .schleimhausen(Immobilien(namen: leute(n + 1), runden: [12, 18, 25][n], saat: saat)); auftrag = "Sei nach \([12, 18, 25][n]) Runden am reichsten."
-            case .neuland: start = .neuland(Siedler(namen: leute(n + 1), ziel: [6, 8, 10][n], saat: saat)); auftrag = "Hol dir \([6, 8, 10][n]) Punkte vor allen anderen."
-            case .poker: start = .poker(Poker(namen: leute([1, 2, 4][n]), haende: [8, 12, 18][n], saat: saat)); auftrag = "Hab nach \([8, 12, 18][n]) Händen die meisten Chips."
+            case .schach: start = { .schach(nil) }; auftrag = "Setz mich matt."
+            case .dame: start = { .dame(Dame()) }; auftrag = "Schlag alle meine Steine oder sperr sie ein."
+            case .muehle: start = { .muehle(Muehle()) }; auftrag = "Lass mir nur zwei Steine übrig."
+            case .vier: start = { .vier(VierGewinnt()) }; auftrag = "Bring vier in eine Reihe."
+            case .schleimhausen: start = { .schleimhausen(Immobilien(namen: leute(n + 1), runden: [12, 18, 25][n], saat: saat)) }; auftrag = "Sei nach \([12, 18, 25][n]) Runden am reichsten."
+            case .neuland: start = { .neuland(Siedler(namen: leute(n + 1), ziel: [6, 8, 10][n], saat: saat)) }; auftrag = "Hol dir \([6, 8, 10][n]) Punkte vor allen anderen."
+            case .poker: start = { .poker(Poker(namen: leute([1, 2, 4][n]), haende: [8, 12, 18][n], saat: saat)) }; auftrag = "Hab nach \([8, 12, 18][n]) Händen die meisten Chips."
             case nil: return nil
             }
             return
@@ -122,32 +124,32 @@ public struct Stationsspiel: Identifiable, Sendable {
         switch k.spiel {
         case .schach:
             (titel, auftrag) = [("Zwei Türme", "Setz den König mit deinen zwei Türmen matt."), ("Dame gegen König", "Setz den König mit Dame und König matt. Pass auf, dass er immer noch ziehen kann."), ("Der letzte Bauer", "Bring den Bauern durch und mach eine Dame daraus.")][n]
-            start = .schach(["8/8/3k4/8/8/8/R7/1R2K3 w - - 0 1", "8/8/3k4/8/8/8/4K3/3Q4 w - - 0 1", "4k3/8/4K3/4P3/8/8/8/8 w - - 0 1"][n])
+            start = { .schach(["8/8/3k4/8/8/8/R7/1R2K3 w - - 0 1", "8/8/3k4/8/8/8/4K3/3Q4 w - - 0 1", "4k3/8/4K3/4P3/8/8/8/8 w - - 0 1"][n]) }
         case .dame:
             (titel, auftrag) = [("Fünf gegen drei", "Du hast zwei Steine mehr. Mach daraus einen Sieg."), ("Deine erste Dame", "Dein Weg ist frei. Hol dir die Dame und räum auf."), ("Endspiel", "Nur noch wenige Steine. Komm durch, bevor ich es tue.")][n]
-            start = .dame(Dame([["........", "..s.....", ".......s", "....s...", ".....w..", "..w.w...", ".w......", "......w."],
+            start = { .dame(Dame([["........", "..s.....", ".......s", "....s...", ".....w..", "..w.w...", ".w......", "......w."],
                                 ["........", "s.....s.", ".w......", "......s.", "...w....", "......w.", ".....w..", "..w....."],
-                                ["........", "......s.", ".s......", "..w.....", ".....s..", "....w...", ".w...w..", "w......."]][n], dran: 1))
+                                ["........", "......s.", ".s......", "..w.....", ".....s..", "....w...", ".w...w..", "w......."]][n], dran: 1)) }
         case .muehle:
             (titel, auftrag) = [("Mehr Steine", "Du hast sieben, ich habe vier. Schließ Mühlen, bis mir nur zwei bleiben."), ("Die Mühle steht", "Du hast eine Zwickmühle. Pendle, bis ich nicht mehr kann."), ("Eng wird es", "Gleich viele Steine, aber meine stehen schlecht.")][n]
-            func brett(_ ich: [Int], _ er: [Int]) -> [Int8] { var f = [Int8](repeating: 0, count: 24); ich.forEach { f[$0] = 1 }; er.forEach { f[$0] = -1 }; return f }
-            start = .muehle([Muehle(felder: brett([0, 1, 3, 9, 13, 15, 21], [4, 10, 18, 23]), dran: 1),
+            @Sendable func brett(_ ich: [Int], _ er: [Int]) -> [Int8] { var f = [Int8](repeating: 0, count: 24); ich.forEach { f[$0] = 1 }; er.forEach { f[$0] = -1 }; return f }
+            start = { .muehle([Muehle(felder: brett([0, 1, 3, 9, 13, 15, 21], [4, 10, 18, 23]), dran: 1),
                              Muehle(felder: brett([0, 6, 7, 8, 14, 17], [2, 4, 11, 12, 19, 21]), dran: 1),
-                             Muehle(felder: brett([1, 9, 3, 13, 15, 7], [0, 2, 4, 6, 12, 20]), dran: 1)][n])
+                             Muehle(felder: brett([1, 9, 3, 13, 15, 7], [0, 2, 4, 6, 12, 20]), dran: 1)][n]) }
         case .vier:
             (titel, auftrag) = [("Fast geschafft", "Du bist im Vorteil. Finde die Reihe."), ("Mitten im Spiel", "Bau eine doppelte Drohung, bevor ich es tue."), ("Volles Brett", "Zähl die Felder. Wer muss am Ende wohin?")][n]
-            start = .vier([VierGewinnt([".......", ".......", ".......", "...x...", "..ox...", ".oxxo.."], dran: 1),
+            start = { .vier([VierGewinnt([".......", ".......", ".......", "...x...", "..ox...", ".oxxo.."], dran: 1),
                            VierGewinnt([".......", ".......", "...o...", "...x...", "..ox...", "..xxo.."], dran: 1),
-                           VierGewinnt([".......", "...o...", "...x...", "..oox..", "..xxo..", ".oxxo.."], dran: 1)][n])
+                           VierGewinnt([".......", "...o...", "...x...", "..oox..", "..xxo..", ".oxxo.."], dran: 1)][n]) }
         case .schleimhausen:
             (titel, auftrag) = [("Sechs Runden", "Die ersten Runden laufen schon. Sei nach sechs weiteren am reichsten."), ("Eine volle Farbe", "Dir gehört schon eine ganze Farbe. Mach etwas daraus."), ("Knapp bei Kasse", "Zu dritt, und überall stehen Häuser. Komm heil durch acht Runden.")][n]
-            start = .schleimhausen(Immobilien.mittendrin(n, namen: leute(n == 2 ? 2 : 1)))
+            start = { .schleimhausen(Immobilien.mittendrin(n, namen: leute(n == 2 ? 2 : 1))) }
         case .neuland:
             (titel, auftrag) = [("Kleine Insel", "Wer zuerst fünf Punkte hat, gewinnt. Die ersten Siedlungen stehen schon."), ("Zu dritt", "Zwei Nachbarn wollen denselben Platz. Sei zuerst bei sechs Punkten."), ("Der Räuber geht um", "Hol sechs Punkte, während die anderen dich bremsen.")][n]
-            start = .neuland(Siedler.mittendrin(namen: leute(n == 0 ? 1 : n + 1), ziel: n == 0 ? 5 : 6, saat: saat))
+            start = { .neuland(Siedler.mittendrin(namen: leute(n == 0 ? 1 : n + 1), ziel: n == 0 ? 5 : 6, saat: saat)) }
         case .poker:
             (titel, auftrag) = [("Nur wir zwei", "Fünf Hände gegen mich. Hab am Ende mehr Chips."), ("Kleiner Stapel", "Alle haben nur 300 Chips. Wähl deine Hände gut aus."), ("Voller Tisch", "Vier Gegner, sechs Hände. Bleib ruhig.")][n]
-            start = .poker(Poker(namen: leute([1, 2, 4][n]), chips: [1000, 300, 600][n], haende: [5, 6, 6][n], saat: saat))
+            start = { .poker(Poker(namen: leute([1, 2, 4][n]), chips: [1000, 300, 600][n], haende: [5, 6, 6][n], saat: saat)) }
         case nil: return nil
         }
     }

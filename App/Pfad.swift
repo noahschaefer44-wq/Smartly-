@@ -84,20 +84,23 @@ struct Schleimspur: View {
     var bis: Double
     let farbe: UInt32
     var breit = 26.0
+    /// Kommt sie von oben aus der Stufe davor, darf ihr Anfang keine runde Kappe haben.
+    var angesetzt = false
     var body: some View {
         let hell = Color(ink: SlimeArt.mix(farbe, 0xFFFFFF, 0.35)), tief = Color(ink: SlimeArt.mix(farbe, 0x0A1230, 0.35))
         ZStack {
-            spur.stroke(Farbe.text.opacity(0.09), style: .init(lineWidth: breit, lineCap: .round, lineJoin: .round))
+            spur.stroke(Farbe.text.opacity(0.09), style: .init(lineWidth: breit, lineCap: kappe, lineJoin: .round))
             Group {
-                spur.trim(from: 0, to: bis).stroke(tief, style: .init(lineWidth: breit + 4, lineCap: .round, lineJoin: .round))
-                spur.trim(from: 0, to: bis).stroke(Color(ink: farbe), style: .init(lineWidth: breit, lineCap: .round, lineJoin: .round))
-                spur.trim(from: 0, to: bis).stroke(hell.opacity(0.8), style: .init(lineWidth: breit * 0.42, lineCap: .round, lineJoin: .round)).offset(x: breit * 0.13, y: breit * 0.13)
+                spur.trim(from: 0, to: bis).stroke(tief, style: .init(lineWidth: breit + 4, lineCap: kappe, lineJoin: .round))
+                spur.trim(from: 0, to: bis).stroke(Color(ink: farbe), style: .init(lineWidth: breit, lineCap: kappe, lineJoin: .round))
+                spur.trim(from: 0, to: bis).stroke(hell.opacity(0.8), style: .init(lineWidth: breit * 0.42, lineCap: kappe, lineJoin: .round)).offset(x: breit * 0.13, y: breit * 0.13)
                 spur.trim(from: 0, to: bis).stroke(.white.opacity(0.75), style: .init(lineWidth: breit * 0.12, lineCap: .round, lineJoin: .round, dash: [breit * 1.5, breit * 0.9, breit * 0.3, breit * 1.7])).offset(x: -breit * 0.24, y: -breit * 0.2)
             }
             .opacity(bis > 0.001 ? 1 : 0)
         }
         .accessibilityHidden(true)
     }
+    private var kappe: CGLineCap { angesetzt ? .butt : .round }
 }
 
 struct PfadAnsicht: View {
@@ -106,25 +109,25 @@ struct PfadAnsicht: View {
     @AppStorage("letzterPfad") private var letzter = ""
     /// Bis zu welcher Station die Spur schon gezeigt wurde. Neues wächst erst, wenn man zurückkommt.
     @State private var gezeigt: Set<String>?
+    @State private var stelle = ScrollPosition()
 
     var body: some View {
         let f = modell.stand.lektionen, hier = pfad.hier(f)
-        ScrollViewReader { r in
-            ScrollView {
-                VStack(spacing: 0) {
-                    ForEach(0..<3, id: \.self) { n in Abschnitt(kasten: kasten, pfad: pfad, stufe: n, fertig: gezeigt ?? f, hier: hier) }
-                }
+        ScrollView {
+            VStack(spacing: 0) {
+                ForEach(0..<3, id: \.self) { n in Abschnitt(kasten: kasten, pfad: pfad, stufe: n, fertig: gezeigt ?? f, hier: hier) }
             }
-            .background { VStack(spacing: 0) { Weltboden.farbe(kasten.id, 0); Weltboden.farbe(kasten.id, 2) }.ignoresSafeArea() }
-            .onAppear {
-                letzter = kasten.id
-                if let hier { r.scrollTo(hier.id, anchor: UnitPoint(x: 0.5, y: Startwunsch.anker.y > 0 ? Startwunsch.anker.y : 0.42)) }
-                if gezeigt == nil { gezeigt = f } else if gezeigt != f {
-                    Task {
-                        try? await Task.sleep(for: .milliseconds(450))
-                        withAnimation(.smooth(duration: 1.1)) { gezeigt = f }
-                        if let hier { withAnimation(.smooth(duration: 1.1)) { r.scrollTo(hier.id, anchor: UnitPoint(x: 0.5, y: 0.42)) } }
-                    }
+        }
+        .scrollPosition($stelle)
+        .background { VStack(spacing: 0) { Weltboden.farbe(kasten.id, 0); Weltboden.farbe(kasten.id, 2) }.ignoresSafeArea() }
+        .onAppear {
+            letzter = kasten.id
+            // Slimely soll etwas über der Mitte sitzen.
+            let ziel = max(0, Abschnitt.hoehe(pfad, hier) - 290)
+            if gezeigt == nil { gezeigt = f; stelle.scrollTo(y: ziel) } else if gezeigt != f {
+                Task {
+                    try? await Task.sleep(for: .milliseconds(450))
+                    withAnimation(.smooth(duration: 1.1)) { gezeigt = f; stelle.scrollTo(y: ziel) }
                 }
             }
         }
@@ -165,9 +168,17 @@ private struct Abschnitt: View {
     @Environment(AppModell.self) private var modell
 
     private static let schritt = 132.0
-    private var kopf: Double { stufe == 0 ? 96 : 262 }
+    private static func kopf(_ n: Int) -> Double { n == 0 ? 96 : 262 }
+    private var kopf: Double { Self.kopf(stufe) }
+    private static func hoch(_ p: Lernpfad, _ n: Int) -> Double { kopf(n) + Double(p.stationen.count { $0.stufe == n && $0.art != .tor }) * schritt + (n == 2 ? 60 : 20) }
+    /// Abstand einer Station vom Anfang des ganzen Wegs. Ohne Station das Ende.
+    static func hoehe(_ p: Lernpfad, _ s: Lernpfad.Station?) -> Double {
+        guard let s else { return hoch(p, 0) + hoch(p, 1) + hoch(p, 2) }
+        let n = p.stationen.filter { $0.stufe == s.stufe && $0.art != .tor }.firstIndex(of: s) ?? 0
+        return (0..<s.stufe).reduce(0.0) { $0 + hoch(p, $1) } + kopf(s.stufe) + 40 + Double(n) * schritt
+    }
     private var stationen: [Lernpfad.Station] { pfad.stationen.filter { $0.stufe == stufe && $0.art != .tor } }
-    private var hoch: Double { kopf + Double(stationen.count) * Self.schritt + (stufe == 2 ? 60 : 20) }
+    private var hoch: Double { Self.hoch(pfad, stufe) }
 
     /// Wo Station n liegt, als Anteil der Breite
     private func quer(_ n: Int) -> Double {
@@ -194,7 +205,7 @@ private struct Abschnitt: View {
                             .opacity(offen ? 1 : 0.55)
                     }
                 }
-                Schleimspur(spur: spur, bis: bis(spur), farbe: modell.stand.schleim.color)
+                Schleimspur(spur: spur, bis: bis(spur), farbe: modell.stand.schleim.color, angesetzt: stufe > 0)
                 VStack(alignment: .leading, spacing: 0) {
                     Text(Lernpfad.stufen[stufe]).font(.saira(.title, fett: true)).accessibilityAddTraits(.isHeader)
                     Text(welt.stufen[stufe]).foregroundStyle(Farbe.leise)
@@ -204,7 +215,7 @@ private struct Abschnitt: View {
                 ForEach(Array(stationen.enumerated()), id: \.element.id) { i, s in
                     Stationsknopf(kasten: kasten, station: s, fertig: fertig.contains(s.id), offen: pfad.offen(s, fertig), hier: hier?.id == s.id, links: quer(i) > 0.5, breite: b)
                         .environment(\.stationsort, ort[i].x)
-                        .id(s.id).position(x: b / 2, y: ort[i].y)
+                        .position(x: b / 2, y: ort[i].y)
                 }
             }
         }

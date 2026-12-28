@@ -32,7 +32,7 @@ struct PokerAnsicht: View {
         .navigationTitle("Poker").navigationBarTitleDisplayMode(.inline)
         .toolbar { if spiel != nil, station == nil { Button("Neu", systemImage: "arrow.counterclockwise") { lauf += 1; denkt = false; gemerkt = spiel?.ende == nil ? spiel : nil; spiel = nil } } }
         .onAppear {
-            if case let .poker(g)? = station?.spiel.start { if spiel == nil { setze(g) } else { setze(spiel!) }; return }
+            if case let .poker(g)? = station?.start { if spiel == nil { setze(g) } else { setze(spiel!) }; return }
             gemerkt = Spielstand.lies(Poker.self, "poker")
             if UserDefaults.standard.bool(forKey: "spielprobe") { probe() } else if let g = spiel { setze(g) }
         }

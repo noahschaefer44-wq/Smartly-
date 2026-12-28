@@ -35,7 +35,7 @@ struct SchleimhausenAnsicht: View {
         .navigationTitle("Schleimhausen").navigationBarTitleDisplayMode(.inline)
         .toolbar { if spiel != nil, station == nil { Button("Neu", systemImage: "arrow.counterclockwise") { lauf += 1; laeuft = false; gemerkt = spiel?.ende == nil ? spiel : nil; spiel = nil } } }
         .onAppear {
-            if case let .schleimhausen(g)? = station?.spiel.start { if spiel == nil { setze(g) } else { setze(spiel!) }; return }
+            if case let .schleimhausen(g)? = station?.start { if spiel == nil { setze(g) } else { setze(spiel!) }; return }
             gemerkt = Spielstand.lies(Immobilien.self, "schleimhausen")
             if UserDefaults.standard.bool(forKey: "spielprobe") { probe() }
             else if let g = spiel { setze(g) }

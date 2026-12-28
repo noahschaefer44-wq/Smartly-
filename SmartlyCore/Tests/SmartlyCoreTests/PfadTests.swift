@@ -79,7 +79,7 @@ final class PfadTests: XCTestCase {
         for k in Spielwelt.kaesten { for n in 0..<3 { for boss in [false, true] {
             let s = try XCTUnwrap(Stationsspiel(k, n, boss: boss, saat: 7)), w = "\(k) \(n) \(boss)"
             XCTAssertFalse(s.auftrag.isEmpty)
-            switch s.start {
+            switch s.start() {
             case let .schach(f): if let f { let g = try XCTUnwrap(Schachspiel(fen: f), w); XCTAssertNil(g.ende, w); XCTAssertTrue(g.weissAmZug) }
             case let .dame(g): XCTAssertNil(g.ergebnis, w); if !boss { XCTAssertGreaterThan(Vordenker.bewertet(g, tiefe: 6)[0].wert, 90, w) }
             case let .muehle(g): XCTAssertNil(g.ergebnis, w); if !boss { XCTAssertGreaterThan(Vordenker.bewertet(g, tiefe: 4)[0].wert, 0, w) }
