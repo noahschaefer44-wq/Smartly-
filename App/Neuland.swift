@@ -42,7 +42,7 @@ struct NeulandAnsicht: View {
         VStack(spacing: 10) {
             insel(g)
             leute(g).padding(.horizontal, 16)
-            Spielsatz(satz: satz(g), wer: g.amZug).padding(.horizontal, 20)
+            Spielsatz(satz: satz(g), wer: sprecher(g)).padding(.horizontal, 20)
             Spacer(minLength: 0)
             vorrat(g).padding(.horizontal, 16)
             knoepfe(g).padding(.horizontal, 16).padding(.bottom, 8)
@@ -70,6 +70,9 @@ struct NeulandAnsicht: View {
         return g.meldungen.last.map(Anrede.du) ?? "Es geht los."
     }
 
+    /// Wer in der letzten Meldung vorkommt, sagt sie auch.
+    private func sprecher(_ g: Siedler) -> Int { g.amZug == 0 ? g.spieler.indices.first { g.meldungen.last?.hasPrefix(g.spieler[$0].name) ?? false && bau == .nichts && g.phase == .bauen } ?? 1 : g.amZug }
+
     // MARK: Insel
 
     private func insel(_ g: Siedler) -> some View {
@@ -88,7 +91,7 @@ struct NeulandAnsicht: View {
                     }
                 }
                 let n = Siedler.platz(Siedler.hexe[g.nebel])
-                Image(systemName: "cloud.fog.fill").font(.system(size: 9 * k)).foregroundStyle(Color(ink: 0x3E424B)).shadow(color: .white.opacity(0.8), radius: 1.5).position(x: n.x * k, y: (n.y - 1) * k)
+                Image(systemName: "cloud.fog.fill").font(.system(size: 7.4 * k)).foregroundStyle(Color(ink: 0x2E3138)).shadow(color: .white, radius: 1.5).position(x: n.x * k, y: (n.y - 5.4) * k)
                 ForEach(hell, id: \.nr) { h in
                     Circle().fill(.white).overlay { Circle().stroke(Farbe.orange, lineWidth: 0.9 * k) }.frame(width: 5.4 * k, height: 5.4 * k).position(x: h.x * k, y: h.y * k).transition(.scale)
                 }
@@ -148,15 +151,16 @@ struct NeulandAnsicht: View {
                 HStack(spacing: 6) {
                     Spielschleim(farbe: Spielfarbe.zahlen[p]).frame(width: 30)
                     VStack(alignment: .leading, spacing: -1) {
-                        Text("\(g.punkte(p, offen: p != 0 && g.ende == nil)) von \(g.ziel)").font(.saira(.subheadline, fett: true))
-                        HStack(spacing: 4) {
-                            Text("\(s.anzahl) Karten")
+                        Text("\(g.punkte(p, offen: p != 0 && g.ende == nil))/\(g.ziel)").font(.saira(.body, fett: true))
+                        HStack(spacing: 3) {
+                            Image(systemName: "rectangle.portrait.on.rectangle.portrait")
+                            Text("\(s.anzahl)")
                             if g.laengste == p { Image(systemName: "road.lanes").accessibilityLabel("längste Straße") }
                             if g.groessteWache == p { Image(systemName: "shield.fill").accessibilityLabel("größte Wache") }
                         }
                         .font(.saira(.footnote)).foregroundStyle(Farbe.leise)
                     }
-                    .monospacedDigit().lineLimit(1).minimumScaleFactor(0.65)
+                    .monospacedDigit().lineLimit(1).minimumScaleFactor(0.75)
                 }
                 .padding(.horizontal, 6).frame(maxWidth: .infinity, minHeight: 46).background(Farbe.flaeche, in: .rect(cornerRadius: 12))
                 .overlay { if g.dran == p, g.ende == nil { RoundedRectangle(cornerRadius: 12).strokeBorder(Spielfarbe.von(p), lineWidth: 2.5) } }
@@ -173,10 +177,11 @@ struct NeulandAnsicht: View {
         return HStack(spacing: 8) {
             ForEach(0..<5, id: \.self) { r in
                 let n = g.spieler[0].karten[r] - (wirft ? abwurf[r] : 0)
-                Button { if wirft, n > 0, abwurf.reduce(0, +) < g.spieler[0].anzahl / 2 { abwurf[r] += 1 } } label: {
-                    Rohstoffkarte(rohstoff: r, zahl: n)
-                }
-                .disabled(!wirft).accessibilityLabel("\(Siedler.Rohstoff.allCases[r].name): \(n)")
+                // Nur beim Abwerfen ein Knopf, sonst wären die Karten blass wie gesperrte Knöpfe.
+                if wirft {
+                    Button { if n > 0, abwurf.reduce(0, +) < g.spieler[0].anzahl / 2 { abwurf[r] += 1 } } label: { Rohstoffkarte(rohstoff: r, zahl: n) }
+                        .accessibilityLabel("\(Siedler.Rohstoff.allCases[r].name) abwerfen, noch \(n)")
+                } else { Rohstoffkarte(rohstoff: r, zahl: n).accessibilityElement(children: .ignore).accessibilityLabel("\(Siedler.Rohstoff.allCases[r].name): \(n)") }
             }
         }
     }
@@ -286,7 +291,7 @@ private struct Rohstoffkarte: View {
             Image(systemName: Spielfarbe.rohbilder[rohstoff]).font(.system(size: 17)).frame(height: 20)
             Text("\(zahl)").font(.saira(.body, fett: true)).monospacedDigit().contentTransition(.numericText())
         }
-        .foregroundStyle(Spielfarbe.schrift(auf: c)).frame(maxWidth: .infinity, minHeight: 50).background(Color(ink: c), in: .rect(cornerRadius: 10)).opacity(zahl == 0 ? 0.35 : 1)
+        .foregroundStyle(Spielfarbe.schrift(auf: c)).frame(maxWidth: .infinity, minHeight: 54).background(Color(ink: c), in: .rect(cornerRadius: 10)).opacity(zahl == 0 ? 0.5 : 1)
     }
 }
 

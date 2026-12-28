@@ -85,7 +85,7 @@ struct SchachAnsicht: View {
         let f = spiel.felder[i], letzter = spiel.letzter.map { $0.von == i || $0.nach == i } ?? false
         let hell = i == gewaehlt || tipp?.von == i || tipp?.nach == i
         return ZStack {
-            Rectangle().fill(hell ? Farbe.orange : letzter ? Farbe.slimely.opacity(0.55) : dunkel ? Color(white: 0.72) : Farbe.flaeche)
+            Rectangle().fill(hell ? Farbe.orange : letzter ? Farbe.slimely.opacity(0.55) : dunkel ? Color(hell: 0x9DB08A, dunkel: 0x6E8460) : Color(hell: 0xF1EBDD, dunkel: 0xCFC8B8))
             if f != 0 { Schachfigur(figur: f) }
             if ziele.contains(i) {
                 if f == 0 { Circle().fill(Farbe.text.opacity(0.35)).padding(15) } else { Rectangle().strokeBorder(Farbe.text.opacity(0.6), lineWidth: 3) }

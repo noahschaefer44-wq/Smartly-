@@ -11,7 +11,7 @@ wahl Was passiert jetzt wahrscheinlich? | Er ärgert sich und hört nicht mehr z
 mark s rot
 = Der Stahlmann ist das Gegenteil. Du sagst seine Meinung so gut, dass er nickt.
 farbe s gruen
-text s | Dir geht es um die Kinder am Schulweg, oder?
+text s | Dir geht es um Sicherheit, oder?
 = Erst wenn er „Genau“ sagt, kommt dein Punkt.
 kasten g 74,40 18,9 gruen | Genau.
 kasten p 34,42 40,11 orange | Auf der Hauptstraße hilft es kaum

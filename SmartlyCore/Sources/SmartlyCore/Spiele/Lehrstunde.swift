@@ -225,7 +225,12 @@ public struct Lehrstunde: Identifiable, Sendable, Hashable {
                     func ort(_ t: String) throws -> (x: Double, y: Double) { if let q = punkt(t, auf: l.brett) { return q }; let i = try stein(t); return (stand[i].x, stand[i].y) }
                     /// Bei Kästen beginnt und endet der Pfeil am Rand, sonst verdeckt er die Schrift.
                     func rand(_ t: String, _ von: (x: Double, y: Double), _ nach: (x: Double, y: Double)) -> (x: Double, y: Double) {
-                        guard punkt(t, auf: l.brett) == nil, let i = finde(t) else { return von }
+                        guard punkt(t, auf: l.brett) == nil, let i = finde(t) else {
+                            // Auf Brettern ein Stück vor der Feldmitte enden, damit die Figur sichtbar bleibt
+                            let weit = hypot(nach.x - von.x, nach.y - von.y)
+                            guard [.schach, .dame, .immo, .muehle].contains(l.brett), weit > 15 else { return von }
+                            return (von.x + (nach.x - von.x) / weit * 4.4, von.y + (nach.y - von.y) / weit * 4.4)
+                        }
                         let dx = nach.x - von.x, dy = nach.y - von.y
                         let k = min(abs(dx) < 0.01 ? 9 : (stand[i].b / 2 + 1.5) / abs(dx), abs(dy) < 0.01 ? 9 : (stand[i].h / 2 + 1.5) / abs(dy))
                         return k < 0.48 ? (von.x + dx * k, von.y + dy * k) : von

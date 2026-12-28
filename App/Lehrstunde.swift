@@ -111,10 +111,14 @@ struct LehrAnsicht: View {
             if letzter {
                 Button("Fertig") { modell.stand.lektionFertig(l.id); zurueck() }.buttonStyle(HauptKnopf())
             } else {
-                Button(s.aufgabe != nil && !geloest ? (falsch > 1 ? "Zeig es mir" : "Du bist dran") : "Weiter") {
-                    if s.aufgabe != nil, !geloest { withAnimation { geloest = true } } else { gehe(nr + 1, l) }
+                if s.aufgabe != nil, !geloest, falsch < 2 {
+                    Text("Du bist dran").font(.saira(.body, fett: true)).foregroundStyle(Farbe.leise).frame(maxWidth: .infinity, minHeight: 56).background(Farbe.flaeche, in: .capsule)
+                } else {
+                    Button(s.aufgabe != nil && !geloest ? "Zeig es mir" : "Weiter") {
+                        if s.aufgabe != nil, !geloest { withAnimation { geloest = true } } else { gehe(nr + 1, l) }
+                    }
+                    .buttonStyle(HauptKnopf())
                 }
-                .buttonStyle(HauptKnopf()).disabled(s.aufgabe != nil && !geloest && falsch < 2)
             }
         }
         .padding(.horizontal, 20).padding(.vertical, 8).background(Farbe.grund)
@@ -266,7 +270,7 @@ private struct Steinbild: View {
     var body: some View {
         let b = stein.b * k, h = stein.h * k
         switch stein.art {
-        case let .schach(f): Schachfigur(figur: f).frame(width: 12 * k, height: 12 * k)
+        case let .schach(f): Schachfigur(figur: f).frame(width: 12 * k, height: 12 * k).scaleEffect(1.25)
         case .scheibe, .dame: Spielstein(farbe: ton).frame(width: b)
         case .koenigin: Spielstein(farbe: ton, dame: true).frame(width: b)
         case .kasten: schrift(4.2).frame(width: b, height: h).background(Color(ink: ton), in: .rect(cornerRadius: min(2.4 * k, h / 3)))

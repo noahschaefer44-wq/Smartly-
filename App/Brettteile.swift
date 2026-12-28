@@ -113,9 +113,9 @@ struct Hausbild: View {
             let b = r.size.width
             ZStack {
                 if anzahl == 0 { Circle().fill(Color(ink: farbe)).overlay { Circle().strokeBorder(.white, lineWidth: max(1, b * 0.08)) }.padding(b * 0.2) } else {
-                    Hausform().fill(Color(ink: SlimeArt.mix(farbe, 0x0A1230, anzahl == 5 ? 0.35 : 0)))
+                    Hausform().fill(Color(ink: farbe))
                     Hausform().stroke(.white, lineWidth: max(1, b * 0.06))
-                    Text(anzahl == 5 ? "H" : "\(anzahl)").font(.custom("Saira-SemiBold", fixedSize: b * 0.46)).foregroundStyle(anzahl == 5 ? .white : Spielfarbe.schrift(auf: farbe)).offset(y: b * 0.12)
+                    Text(anzahl == 5 ? "H" : "\(anzahl)").font(.custom("Saira-SemiBold", fixedSize: b * 0.46)).foregroundStyle(Spielfarbe.schrift(auf: farbe)).offset(y: b * 0.12)
                 }
             }
         }

@@ -104,7 +104,7 @@ meer 48,70 72,68 74,78 48,80
 wort h 58,12 3.6 braun | Höhe von Pratzen
 truppe f1 22,20 8,14 blau
 truppe f2 22,38 8,14 blau
-truppe f3 22,60 6,8 blau | dünn
+truppe f3 22,60 6,8 blau
 = Er räumt sie freiwillig. Seine rechte Seite macht er absichtlich schwach. Er will, dass man ihn dort angreift.
 truppe a1 58,28 8,12 rot
 truppe a2 58,42 8,12 rot

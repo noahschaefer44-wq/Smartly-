@@ -66,6 +66,7 @@ jobs:
           foto 215-gabel -zeige lektion:gabel -lehrschritt 1; foto 216-orange -zeige lektion:orange-zuerst -lehrschritt 2; foto 217-startplatz -zeige lektion:startplatz -lehrschritt 3; foto 218-umfassung -zeige lektion:umfassung -lehrschritt 3
           foto 219-eisenhower -zeige lektion:eisenhower -lehrschritt 2; foto 220-potodds -zeige lektion:poker-ablauf -lehrschritt 5; foto 221-austerlitz-dunkel -zeige lektion:austerlitz -lehrschritt 3 -aussehen dunkel
           foto 222-stahlmann -zeige lektion:stahlmann -lehrschritt 4; foto 223-zwickmuehle -zeige lektion:zwickmuehle -lehrschritt 1; foto 224-dreihaeuser -zeige lektion:drei-haeuser -lehrschritt 4; foto 225-wochenquiz -zeige wochenquiz; foto 226-spielen -tab 3
+          foto 227-schach -zeige spiel:schach -schachprobe YES; foto 228-handeln -zeige lektion:verhandeln -lehrschritt 3; foto 229-poker-start -zeige spiel:poker
           foto 139-autos -zeige bereich:autos
           for n in 1 2 3 4; do sleep 0.3; timeout 60 xcrun simctl io "$id" screenshot "fotos/139-autos-$n.png" || true; done
           foto 135-debatte-dunkel -zeige debatte:tempolimit -aussehen dunkel

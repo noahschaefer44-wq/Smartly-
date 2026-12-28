@@ -48,7 +48,7 @@ struct SchleimhausenAnsicht: View {
         VStack(spacing: 12) {
             brett(g).padding(.horizontal, 8)
             leute(g).padding(.horizontal, 16)
-            Spielsatz(satz: g.meldungen.last.map(Anrede.du) ?? "Du fängst an. Würfle.", wer: g.amZug).padding(.horizontal, 20)
+            Spielsatz(satz: g.meldungen.last.map(Anrede.du) ?? "Du fängst an. Würfle.", wer: g.spieler.indices.first { g.meldungen.last?.hasPrefix(g.spieler[$0].name) ?? false } ?? 1).padding(.horizontal, 20)
             Spacer(minLength: 0)
             knoepfe(g).padding(.horizontal, 16).padding(.bottom, 8)
         }
@@ -119,6 +119,7 @@ struct SchleimhausenAnsicht: View {
                     if !g.wurf.isEmpty { HStack(spacing: 10) { ForEach(g.wurf.indices, id: \.self) { Wuerfelbild(augen: g.wurf[$0]).frame(width: 44) } }.id(g.meldungen.count > 0 ? g.wurf.description + "\(g.runde)\(g.dran)" : "").transition(.scale(scale: 0.5).combined(with: .opacity)) }
                     if let k = g.karte { Text(k).font(.saira(.subheadline)).multilineTextAlignment(.center).padding(12).background(Farbe.grund, in: .rect(cornerRadius: 12)) }
                     Text(g.runden.map { "Runde \(g.runde) von \($0)" } ?? "Runde \(g.runde)").font(.saira(.footnote)).foregroundStyle(Farbe.leise)
+                    if g.runde < 3 { Text("Tippe auf ein Feld, dann siehst du Preis und Miete.").font(.saira(.footnote)).foregroundStyle(Farbe.leise).multilineTextAlignment(.center) }
                 }
             }
             .animation(.snappy, value: g.wurf)
@@ -136,10 +137,10 @@ struct SchleimhausenAnsicht: View {
         HStack(spacing: 8) {
             ForEach(g.spieler.indices, id: \.self) { p in
                 let s = g.spieler[p]
-                HStack(spacing: 6) {
-                    Spielschleim(farbe: Spielfarbe.zahlen[p], stimmung: s.imGlas > 0 ? .sulky : .calm).frame(width: 30)
+                HStack(spacing: 4) {
+                    Spielschleim(farbe: Spielfarbe.zahlen[p], stimmung: s.imGlas > 0 ? .sulky : .calm).frame(width: 27)
                     VStack(alignment: .leading, spacing: -1) {
-                        Text(s.name).font(.saira(.footnote)).foregroundStyle(Farbe.leise).lineLimit(1)
+                        Text(s.name).font(.saira(.footnote)).foregroundStyle(Farbe.leise).lineLimit(1).minimumScaleFactor(0.75)
                         Text(s.pleite ? "pleite" : "\(s.geld)").font(.saira(.subheadline, fett: true)).monospacedDigit().contentTransition(.numericText()).lineLimit(1).minimumScaleFactor(0.7)
                     }
                 }

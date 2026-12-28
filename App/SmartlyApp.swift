@@ -15,7 +15,7 @@ struct SmartlyApp: App {
     var body: some Scene {
         WindowGroup {
             if let inhalte = modell.inhalte {
-                Hauptansicht().environment(modell).environment(Hoerer.gemeinsam).environment(Nachladen.gemeinsam).environment(\.inhalte, inhalte).environment(\.archiv, modell.archiv)
+                Hauptansicht().environment(\.locale, Locale(identifier: "de_DE")).environment(modell).environment(Hoerer.gemeinsam).environment(Nachladen.gemeinsam).environment(\.inhalte, inhalte).environment(\.archiv, modell.archiv)
                     .task { await modell.archivLaden(); await Nachladen.gemeinsam.lade() }
                     .task { await Posterlager.gemeinsam.vorladen(inhalte.kataloge.filter(\.hatPoster).flatMap(\.eintraege).compactMap { inhalte.poster(zu: $0.wiki) }) }
             } else {
