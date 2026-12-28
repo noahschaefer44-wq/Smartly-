@@ -14,6 +14,10 @@ on:
         description: Wie in der IPA, die App lädt den Rest selbst nach
         type: boolean
         default: false
+      leer:
+        description: Ohne Archiv und Stimme, geht viel schneller
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -24,7 +28,11 @@ jobs:
     timeout-minutes: 40
     steps:
       - uses: actions/checkout@v5
-      - run: tools/onnx.sh && tools/pakete.sh && if [ "${{ inputs.schlank }}" = true ]; then tools/schlank.sh; fi && brew install xcodegen coreutils && xcodegen generate
+      - uses: actions/cache@v4
+        with:
+          path: Packages/Onnx/onnxruntime.xcframework
+          key: onnx-${{ hashFiles('tools/onnx.sh') }}
+      - run: tools/onnx.sh && if [ "${{ inputs.leer }}" = true ]; then mkdir -p Wissen Stimme && touch Wissen/leer Stimme/leer; else tools/pakete.sh; fi && if [ "${{ inputs.schlank }}" = true ]; then tools/schlank.sh; fi && brew install xcodegen coreutils && xcodegen generate
       - name: Für den Simulator bauen
         run: |
           set -o pipefail
