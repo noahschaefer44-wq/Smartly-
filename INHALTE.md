@@ -54,7 +54,7 @@ Titel|zweite Zeile|Text|Profi-Text|Wikipedia-Titel
 
 `tools/archiv/zahlencheck.py` vergleicht die Zahlen in den Texten mit dem Wikipedia-Artikel.
 
-## Lektionen im Spieleregal
+## Lektionen und Fälle unter „Spielen“
 
 Quelle: `Content/lektionen/<schachtel>.txt`, gelesen von `Lehrstunde.lies`. Die Fläche ist 100 breit, Karten und Tafeln sind 80 hoch.
 
@@ -68,7 +68,18 @@ Quelle: `Content/lektionen/<schachtel>.txt`, gelesen von `Lehrstunde.lies`. Die 
     pfeil a1 h8 rot         nur in diesem Schritt
     tippe d8 | Aufgabe | Hinweis
     wahl Frage | richtig | falsch | falsch
+    folge 1 | Was passiert, wenn man die zweite Antwort nimmt
+    folge 0 | Was passiert, wenn man daneben tippt
+    tor | Einleitung, mit der die Aufgabe allein stehen kann
 
 Auf Tafeln und Karten: `kasten id x,y b,h farbe | Text`, `kreis`, `truppe`, `slime id x,y größe farbe | Name`, `wort id x,y höhe farbe | Text`, `karte id x,y Ah`, `wuerfel id x,y 5`. Ändern mit `geh`, `gross`, `farbe`, `text`, `zeig`. Gelände: `fluss`, `meer`, `wald`, `berg`, `hang`, `stadt`.
 
 Die ersten Schritte zeigen, danach macht man mit. Jede Lektion braucht mindestens fünf Schritte und eine Aufgabe. Du bist Orange, Slimely ist Blau.
+
+### Folgen, Tore, Wege
+
+- Jede falsche Antwort braucht eine `folge` (Nummer der Antwort ab 0, die richtige ist 0). Befehle danach (`geh`, `farbe`, `kasten` …) bewegen nur das Bild dieser Folge, beim nächsten `=` geht es vom alten Stand weiter. Höchstens 170 Zeichen. Bei Tippaufgaben auf Schach, Vier gewinnt, Insel und Straßenbrett rechnet die App die Folge selbst aus.
+- `tor` steht unter Aufgaben, die im Quiz vor einer Stufe vorkommen dürfen. Der Satz muss ohne die Lektion verständlich sein.
+- Welche Lektion in welche Stufe gehört, steht in `Lernpfad.plan`. Ein Test meldet, was fehlt.
+- `militaer`, `denken` und `debattieren` sind Fälle: Du-Form, sofort eine Entscheidung, danach die Folge. Titel = Name der Idee (kommt erst am Ende), Unterzeile = die Lage in den Worten des Nutzers. Zuordnung in `Lebenslage`.
+- `Content/raetsel/raetsel.txt` erzeugt `tools/raetsel`, nicht von Hand ändern.

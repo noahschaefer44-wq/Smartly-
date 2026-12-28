@@ -24,6 +24,10 @@ do {
         do { stunden += try Lehrstunde.lies(String(contentsOf: f, encoding: .utf8)) } catch { fehler.append("\(f.lastPathComponent): \(error)") }
     }
     for k in Spielkasten.alle where !stunden.contains(where: { $0.kasten == k.id }) { fehler.append("Schachtel \(k.id) ist leer") }
+    // Fehler sollen etwas zeigen: Jede falsche Antwort hat eine Folge.
+    for l in stunden { for (n, t) in l.schritte.enumerated() { if case let .wahl(_, a) = t.aufgabe, Set(t.folgen.keys) != Set(1..<a.count) { fehler.append("\(l.id), Schritt \(n + 1): Folge fehlt") } } }
+    let raetsel = try Lehrstunde.lies(String(contentsOf: lektionen.deletingLastPathComponent().appending(path: "raetsel/raetsel.txt"), encoding: .utf8))
+    if raetsel.count < 366 { fehler.append("Nur \(raetsel.count) Rätsel") }
     for e in inhalte.kataloge.first(where: { $0.id == "strategien" })?.eintraege ?? [] where !stunden.contains(where: { $0.id == Lehrstunde.ersatz(fuer: e.id) }) { fehler.append("Strategie \(e.id) hat keine Lektion") }
     print("\(stunden.count) Lektionen mit \(stunden.map(\.schritte.count).reduce(0, +)) Schritten")
     print("\(inhalte.bereiche.count) Bereiche, \(inhalte.bereiche.flatMap(\.kurse).count) Kurse, \(inhalte.themen.count) Themen, \(inhalte.spruenge.count) Denksprünge, \(inhalte.debatten.count) Debatten")

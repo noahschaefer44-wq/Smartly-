@@ -124,7 +124,7 @@ public struct Stationsspiel: Identifiable, Sendable {
             (titel, auftrag) = [("Zwei Türme", "Setz den König mit deinen zwei Türmen matt."), ("Dame gegen König", "Setz den König mit Dame und König matt. Pass auf, dass er immer noch ziehen kann."), ("Der letzte Bauer", "Bring den Bauern durch und mach eine Dame daraus.")][n]
             start = .schach(["8/8/3k4/8/8/8/R7/1R2K3 w - - 0 1", "8/8/3k4/8/8/8/4K3/3Q4 w - - 0 1", "4k3/8/4K3/4P3/8/8/8/8 w - - 0 1"][n])
         case .dame:
-            (titel, auftrag) = [("Fünf gegen drei", "Du hast zwei Steine mehr. Mach daraus einen Sieg."), ("Deine erste Dame", "Dein Weg ist frei. Hol dir die Dame und räum auf."), ("Endspiel", "Zwei gegen einen, aber der andere hat eine Dame in Sicht.")][n]
+            (titel, auftrag) = [("Fünf gegen drei", "Du hast zwei Steine mehr. Mach daraus einen Sieg."), ("Deine erste Dame", "Dein Weg ist frei. Hol dir die Dame und räum auf."), ("Endspiel", "Nur noch wenige Steine. Komm durch, bevor ich es tue.")][n]
             start = .dame(Dame([["........", "..s.....", ".......s", "....s...", ".....w..", "..w.w...", ".w......", "......w."],
                                 ["........", "s.....s.", ".w......", "......s.", "...w....", "......w.", ".....w..", "..w....."],
                                 ["........", "......s.", ".s......", "..w.....", ".....s..", "....w...", ".w...w..", "w......."]][n], dran: 1))
@@ -132,7 +132,7 @@ public struct Stationsspiel: Identifiable, Sendable {
             (titel, auftrag) = [("Mehr Steine", "Du hast sieben, ich habe vier. Schließ Mühlen, bis mir nur zwei bleiben."), ("Die Mühle steht", "Du hast eine Zwickmühle. Pendle, bis ich nicht mehr kann."), ("Eng wird es", "Gleich viele Steine, aber meine stehen schlecht.")][n]
             func brett(_ ich: [Int], _ er: [Int]) -> [Int8] { var f = [Int8](repeating: 0, count: 24); ich.forEach { f[$0] = 1 }; er.forEach { f[$0] = -1 }; return f }
             start = .muehle([Muehle(felder: brett([0, 1, 3, 9, 13, 15, 21], [4, 10, 18, 23]), dran: 1),
-                             Muehle(felder: brett([0, 1, 10, 8, 15, 23], [4, 5, 11, 19, 21]), dran: 1),
+                             Muehle(felder: brett([0, 6, 7, 8, 14, 17], [2, 4, 11, 12, 19, 21]), dran: 1),
                              Muehle(felder: brett([1, 9, 3, 13, 15, 7], [0, 2, 4, 6, 12, 20]), dran: 1)][n])
         case .vier:
             (titel, auftrag) = [("Fast geschafft", "Du bist im Vorteil. Finde die Reihe."), ("Mitten im Spiel", "Bau eine doppelte Drohung, bevor ich es tue."), ("Volles Brett", "Zähl die Felder. Wer muss am Ende wohin?")][n]

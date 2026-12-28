@@ -22,7 +22,9 @@
 - Keine Dosierungen, Kuren oder Selbstbehandlung, keine Bauanleitungen für Waffen, keine Bezugsquellen für Drogen.
 - Umstrittenes offen von beiden Seiten zeigen. Was klar belegt ist, als belegt nennen, Einwände trotzdem.
 
-- Spieleregal (`App/Spieleregal.swift`): je Spiel eine Schachtel (`Spielkasten`) mit Lektionen (`Content/lektionen`, Schreibweise in `INHALTE.md`) und Partie. Regeln und Gegner liegen in `SmartlyCore/Spiele`, alle Spiele sind `Codable` und merken sich die Partie. „Schleimhausen“ und „Neuland“ haben eigene Bretter, Namen, Preise und Karten. Nie das Brett oder die Karten von Monopoly oder Catan nachzeichnen. Poker nur mit Spielchips.
+- „Spielen“ hat drei Teile: Spiele, Strategien, Quiz (`App/Ueben.swift`). Je Spiel ein Weg mit Schleimspur durch eine eigene Welt (`App/Pfad.swift`, Welten in `Schleim/Welten.swift`), drei Stufen, Tore mit Quiz, kurze Partien, Endgegner (`Spiele/Lernpfad.swift`, `App/Station.swift`). Endgegner geben Hüte, Umhängesachen und Pokale her (`Schleim/Kleidung.swift`).
+- Strategien laufen über „Was ist gerade los?“ (`Lebenslage`, `App/Strategien.swift`) zu Fällen, die man selbst entscheidet. Fehler zeigen immer, was danach passiert.
+- Regeln und Gegner liegen in `SmartlyCore/Spiele`, alle Spiele sind `Codable` und merken sich die Partie. „Schleimhausen“ und „Neuland“ haben eigene Bretter, Namen, Preise und Karten. Nie das Brett oder die Karten von Monopoly oder Catan nachzeichnen. Poker nur mit Spielchips.
 - Meldungen der Spiele nennen den Menschen „Du“, `Anrede.du` macht daraus richtige Sätze. Neues Verb dort eintragen, der Test meldet fehlende.
 - Quizfragen stehen allein: `pruefe` meldet Fragen, die man ohne die Seite nicht versteht.
 - Tests mit `swift test -c release -Xswiftc -enable-testing`, ohne `-c release` dauern die Partien viel zu lang.
