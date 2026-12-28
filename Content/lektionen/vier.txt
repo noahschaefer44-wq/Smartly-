@@ -6,12 +6,14 @@ setz d2 blau
 = Hier hat Blau drei übereinander.
 stand blau c1 c2 c3 orange d1 e1
 tippe c1 | Verhindere die vier. In welche Spalte wirfst du? | Der Stein muss oben auf die drei.
+tor | Blau hat drei übereinander.
 = Zu. Übereinander ist am leichtesten zu sehen und am leichtesten zu stoppen.
 setz c4 orange
 = Schräg übersieht man am häufigsten. Schau dir diese Treppe an.
 stand orange a1 b2 c3 blau b1 c1 c2 d1 d2 orange d3
 mark a1 b2 c3 gruen
 tippe d1 | Vollende die Treppe. | Der vierte Stein muss eine Stufe höher liegen als der dritte.
+tor | Du bist Orange und hast schon drei schräg.
 = Gewonnen. Prüfe vor jedem Zug beide Schrägen, deine und seine.
 setz d4 orange
 mark a1 b2 c3 d4 gruen
@@ -26,6 +28,7 @@ mark a1 rot
 mark d3 d4 gruen
 = Deshalb gehört dein erster Stein in die mittlere Spalte.
 tippe d1 | Mach den ersten Zug. | Die Spalte genau in der Mitte.
+tor | Das Brett ist leer. Welche Spalte ist die beste?
 = Wer hier beginnt und danach keinen Fehler macht, gewinnt immer. Das haben 1988 zwei Leute unabhängig voneinander mit dem Computer bewiesen.
 setz d1 orange
 = Auch ohne Rechner hilft die Regel: Im Zweifel näher an die Mitte.
@@ -33,6 +36,9 @@ setz d2 blau
 setz d3 orange
 mark c1 e1 d4
 wahl Du beginnst. Welche Spalte ist am schwächsten? | Ganz außen | Neben der Mitte | Die mittlere
+tor |
+folge 1 | Von dort kommst du immer noch in viele Reihen. Es gibt eine Spalte mit viel weniger.
+folge 2 | Durch die Mitte gehen die meisten Viererreihen. Sie ist die stärkste.
 = Mit einem ersten Stein ganz außen schenkst du dem Gegner den Sieg, wenn er alles richtig macht.
 
 @vier-zwickmuehle | vier | Doppelte Drohung | Zwei Löcher, ein Stopfen
@@ -42,6 +48,7 @@ stand orange c1 d1 blau c2 d2
 mark a1 b1 e1 f1
 = Leg einen dritten daneben.
 tippe b1 e1 | Welche Spalte? | Direkt neben deine beiden Steine.
+tor | Du bist Orange und willst auf beiden Seiten gleichzeitig drohen.
 = Drei in einer Reihe und an beiden Enden offen. Er kann nur ein Loch stopfen.
 setz e1 orange
 mark b1 f1 gruen
@@ -53,6 +60,7 @@ mark c1 d1 e1 f1 gruen
 = Umgekehrt heißt das für dich:
 stand blau c1 d1 orange d2
 tippe b1 e1 | Blau hat zwei nebeneinander und du bist dran. Wo wirfst du hin? | Sofort daneben, bevor es drei werden.
+tor |
 = Gerettet. Zwei nebeneinander auf der untersten Reihe mit Platz auf beiden Seiten musst du immer sofort stören.
 setz e1 orange
 
@@ -66,6 +74,8 @@ mark e2 rot
 pfeil e2 e3
 = Also meiden beide die Spalte. Aber irgendwann sind alle anderen voll, und einer muss.
 wahl Blau muss auf e2 werfen. Was passiert? | Orange wirft auf e3 und gewinnt | Blau gewinnt | Das Spiel endet unentschieden
+folge 1 | Auf e2 hat Blau noch keine vier. Und schau, welches Feld dadurch frei wird.
+folge 2 | So weit kommt es nicht. Über e2 liegt jetzt ein Feld, auf das jemand wartet.
 = Genau so.
 setz e2 blau
 setz e3 orange

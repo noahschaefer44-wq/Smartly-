@@ -18,6 +18,7 @@ karte f4 75,39 9c
 = Zum Schluss der River. Wer jetzt noch dabei ist, bildet aus allen sieben Karten die besten fünf.
 karte f5 90,39 4h
 tippe a b f2 f3 f5 | Du hast fünf Karten einer Farbe. Tippe auf eine davon. | Schau auf Herz.
+tor | Unten liegen deine zwei Karten, oben der Tisch.
 = Ein Flush. Der andere deckt zwei Neunen auf, und du gewinnst.
 zeig x 9d
 zeig y 9s
@@ -69,6 +70,9 @@ zeig c 8s
 zeig d 9s
 zeig e Ts
 wahl Was schlägt was? | Ein Flush schlägt eine Straße | Eine Straße schlägt einen Flush | Zwei Paare schlagen einen Drilling
+tor |
+folge 1 | Umgekehrt. Fünf von einer Farbe kommen seltener als fünf in Reihe.
+folge 2 | Drei gleiche sind seltener als zwei Paare und schlagen sie deshalb.
 = Haben beide dasselbe Blatt, entscheidet die höhere Karte daneben. Man nennt sie Kicker.
 
 @poker-start | poker | Welche Karten spielen | Weniger ist mehr
@@ -90,6 +94,9 @@ text t | Ein Paar: jede 17. Hand
 zeig a 8d
 zeig b 8s
 wahl Welche Hand ist am besten? | Ass und König in derselben Farbe | Bube und Drei | Neun und Vier in derselben Farbe
+tor | Du bekommst deine zwei Startkarten.
+folge 1 | Eine hohe Karte, eine niedrige, und beide passen nicht zusammen. Die wirft man weg.
+folge 2 | Gleiche Farbe hilft nur ein wenig. Neun und Vier sind zu niedrig und liegen weit auseinander.
 = Zwei hohe Karten nebeneinander können Paar, Straße und Flush werden. Eine gemeinsame Farbe allein bringt nur wenig dazu.
 zeig a Ah
 zeig b Kh
@@ -120,6 +127,9 @@ weg s1 s2 s3 s4
 geh k 26,48
 mark a
 wahl Du hast eine mittelmäßige Hand. Wann spielst du sie eher? | Als Letzter, wenn vor dir alle gepasst haben | Als Erster | Immer gleich
+tor |
+folge 1 | Dann können noch alle hinter dir erhöhen, und du sitzt mit einer mittleren Hand fest.
+folge 2 | Der Platz ändert viel. Als Letzter weißt du schon, was alle anderen gemacht haben.
 = Vorn spielst du nur starke Hände, hinten darfst du mutiger sein.
 = Nach jeder Hand wandert der Knopf einen Platz weiter, so bekommt jeder den guten Sitz.
 geh k 38,24
@@ -135,6 +145,9 @@ karte f3 60,36 7c
 mark a b f1 f2
 = Karten, die dir helfen, heißen Outs. Es gibt dreizehn Herz, vier davon siehst du.
 wahl Wie viele Outs hast du? | 9 | 13 | 4
+tor | Du hast vier Herzkarten, dir fehlt eine zum Flush.
+folge 1 | Dreizehn gibt es insgesamt von einer Farbe. Vier davon siehst du schon.
+folge 2 | Vier hast du schon gesehen. Gesucht sind die, die noch im Stapel liegen.
 = Neun. Jetzt kommt der Trick zum Kopfrechnen: Kommen noch zwei Karten, nimm die Outs mal vier.
 wort t 50,12 7 | 9 mal 4 = 36 von 100
 = Kommt nur noch eine Karte, nimm sie mal zwei.
@@ -142,6 +155,9 @@ karte f4 75,36 2d
 text t | 9 mal 2 = 18 von 100
 = Die genauen Werte sind 35 und knapp 20. Für eine Entscheidung am Tisch reicht das völlig.
 wahl Du brauchst genau eine Lücke für die Straße, also vier Outs, und es kommt noch eine Karte. Wie gut stehen die Chancen? | Ungefähr 8 von 100 | Ungefähr 25 von 100 | Ungefähr 50 von 100
+tor |
+folge 1 | Das wären ungefähr zwölf Outs. Du hast vier. Rechne mal zwei.
+folge 2 | So gut wäre fast eine fertige Hand. Vier Karten von 46 helfen dir.
 = Vier mal zwei. Solche Träume kosten auf Dauer viele Chips.
 text t | 4 mal 2 = 8 von 100
 
@@ -157,6 +173,9 @@ geh preis 50,46
 wort t 50,70 6 | nötig: 17 von 100
 = Mit neun Outs und einer Karte hast du etwa 20 von 100.
 wahl Gehst du mit? | Ja, 20 ist mehr als 17 | Nein, ich verliere ja meistens | Nur mit einem Bluff
+tor | Du gewinnst 20 von 100 Mal und müsstest dafür 17 von 100 Mal gewinnen.
+folge 1 | Meistens schon. Aber wenn du gewinnst, bekommst du das Sechsfache deines Einsatzes.
+folge 2 | Dafür brauchst du keinen Bluff. Der Preis allein ist schon gut genug.
 = Du verlierst diese Hand meistens und machst trotzdem alles richtig, denn wenn du gewinnst, bekommst du genug.
 = Setzt er statt 20 gleich 80, sieht es anders aus.
 text topf | Topf 240
@@ -164,6 +183,8 @@ text preis | 80
 gross preis 30,12
 text t | nötig: 33 von 100
 wahl Du hast immer noch 20 von 100. Und jetzt? | Passen | Mitgehen | Alles setzen
+folge 1 | Jetzt zahlst du ein Drittel vom Topf für eine Chance von einem Fünftel. Auf Dauer verlierst du damit.
+folge 2 | Dann zahlst du noch mehr für dieselbe Chance. Und wenn er mitgeht, hängst du drin.
 = Der Preis entscheidet, nicht das Gefühl. In meinem Pokerspiel kannst du dir beide Zahlen einblenden lassen.
 
 @poker-bluff | poker | Bluffen | Eine Geschichte erzählen, die stimmt
@@ -176,6 +197,8 @@ karte f3 52,34 8h
 = Du hast nichts. Aber der Tisch sieht gefährlich aus, und dein Gegner weiß nicht, was du hast.
 = Ein Bluff ist eine Geschichte. Sie muss zu allem passen, was du vorher getan hast.
 wahl Du hast vor dem Flop erhöht. Welche Karte macht deine Geschichte glaubwürdig? | Das Ass auf dem Tisch | Deine Sechs | Die Acht auf dem Tisch
+folge 1 | Eine Sechs hattest du nach so einer Erhöhung kaum. Das glaubt dir niemand.
+folge 2 | Eine Acht passt nicht zu jemandem, der von Anfang an stark gespielt hat.
 = Wer erhöht, hat oft ein Ass. Du setzt, als hättest du es getroffen.
 mark f1 gruen
 kasten s 80,60 26,10 orange | setzt 60
@@ -187,6 +210,8 @@ slime g2 81,35 9 gruen
 slime g3 93,35 9 lila
 mark g1 g2 g3 rot
 wahl Gegen wen bluffst du besser nicht? | Gegen jemanden, der immer mitgeht | Gegen jemanden, der oft passt | Gegen einen vorsichtigen Spieler
+folge 1 | Bei dem klappt es doch gut. Er wirft seine Karten weg, sobald es teuer wird.
+folge 2 | Vorsichtige geben schnell auf. Gegen die lohnt sich ein Bluff.
 = Wer nie passt, hört deiner Geschichte nicht zu. Gegen ihn setzt du nur mit guten Karten, dafür aber hoch.
 
 @poker-kopf | poker | Ruhig bleiben | Warum gute Spieler oft verlieren
@@ -200,6 +225,8 @@ karte y 80,62 7d
 karte f 50,30 7h
 mark f rot
 wahl Hast du etwas falsch gemacht? | Nein, die Entscheidung war richtig | Ja, man sieht es am Ergebnis | Ja, Asse muss man vorsichtig spielen
+folge 1 | Ein einzelnes Ergebnis zeigt nur, wer diesmal Glück hatte. Auf Dauer gewinnst du damit.
+folge 2 | Mit Assen willst du viel Geld im Topf haben. Vorsichtig verschenkst du sie.
 = Bewerte die Entscheidung und nicht das Ergebnis. Im Poker und auch sonst.
 = Gefährlich wird es danach. Wer sich ärgert, will den Verlust sofort zurückholen und spielt jede Hand. Das nennt man Tilt.
 slime du 50,30 16 rot
@@ -207,4 +234,6 @@ weg f
 = Atme durch und spiel die nächsten Hände strenger als sonst.
 farbe du orange
 wahl Was hilft gegen Tilt am besten? | Eine Pause machen | Den Einsatz verdoppeln | Mehr Hände spielen
+folge 1 | Damit holst du es zurück oder verlierst doppelt. Mit Ärger im Bauch meistens das Zweite.
+folge 2 | Mehr Hände heißt mehr schlechte Entscheidungen, solange du dich ärgerst.
 = Deshalb gibt es hier auch nur Spielchips. Um echtes Geld gewinnt auf Dauer fast immer der Anbieter, und aufhören fällt schwerer, als man denkt.

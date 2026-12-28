@@ -8,7 +8,7 @@ extension Color {
 }
 
 /// Farbe und Sache aus dem Schrank
-struct SlimeLook: Equatable { var color: UInt32 = SlimeTint.blue.color; var gear = SlimeGear.none }
+struct SlimeLook: Equatable { var color: UInt32 = SlimeTint.blue.color; var gear = SlimeGear.none; var tragt: [String] = [] }
 
 /// Slimely ohne Bewegung, in deiner Farbe
 struct SlimeStill: View {
@@ -17,6 +17,7 @@ struct SlimeStill: View {
         Canvas { g, size in
             var m = SlimeSzene.Moment(farbe: look.color)
             m.sache = look.gear
+            m.tragt = look.tragt
             g.buehne(SlimeSzene.buehne(SlimeSzene["frei"], m), size)
         }
         .aspectRatio(SlimeSzene.rahmen.width / SlimeSzene.rahmen.height, contentMode: .fit).accessibilityHidden(true)

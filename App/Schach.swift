@@ -3,6 +3,7 @@ import SwiftUI
 
 /// Eine Partie gegen Slimely, offline und mit allen Regeln.
 struct SchachAnsicht: View {
+    @Environment(Stationspartie.self) private var station: Stationspartie?
     @AppStorage("schachStufe") private var stufe = 2
     @State private var spiel = Schachspiel()
     @State private var vorher: [Schachspiel] = []
@@ -30,19 +31,24 @@ struct SchachAnsicht: View {
                 HStack(spacing: 12) {
                     knopf("Zurück", "arrow.uturn.backward", aus: vorher.isEmpty || denkt) { zurueck() }
                     knopf("Tipp", "lightbulb", aus: !dran) { hilfe() }
-                    if ende || namen.isEmpty {
+                    if station == nil, ende || namen.isEmpty {
                         knopf(ichWeiss ? "Schwarz spielen" : "Weiß spielen", "arrow.up.arrow.down", aus: denkt) { ichWeiss.toggle(); neu() }
                     } else {
                         knopf("Aufgeben", "flag", aus: denkt) { aufgegeben = true }
                     }
                 }
-                if ende { Button("Neue Partie") { neu() }.buttonStyle(HauptKnopf()) }
-                Picker("Stärke", selection: $stufe) { Text("Leicht").tag(1); Text("Mittel").tag(2); Text("Schwer").tag(3) }.pickerStyle(.segmented)
+                if ende, station == nil { Button("Neue Partie") { neu() }.buttonStyle(HauptKnopf()) }
+                if station == nil { Picker("Stärke", selection: $stufe) { Text("Leicht").tag(1); Text("Mittel").tag(2); Text("Schwer").tag(3) }.pickerStyle(.segmented) }
                 if !namen.isEmpty { Text(verlauf).font(.saira(.footnote)).foregroundStyle(Farbe.leise).monospacedDigit() }
             }
             .padding(20)
         }
         .background(Farbe.grund)
+        .onAppear { if case let .schach(f?)? = station?.spiel.start, namen.isEmpty, let s = Schachspiel(fen: f) { spiel = s } }
+        .onChange(of: ende) { _, e in
+            guard e, let station else { return }
+            if case let .matt(weiss) = spiel.ende, !aufgegeben { station.ende(weiss == ichWeiss) } else { station.ende(false) }
+        }
         .navigationTitle("Schach gegen Slimely").navigationBarTitleDisplayMode(.inline)
         .confirmationDialog("Der Bauer wird zu", isPresented: .init(get: { !umwandlung.isEmpty }, set: { if !$0 { umwandlung = [] } }), titleVisibility: .visible) {
             ForEach(umwandlung, id: \.self) { z in Button(Schachfigur.namen[Int(z.wird)]) { mein(z) } }
@@ -137,7 +143,7 @@ struct SchachAnsicht: View {
     private func gegner() {
         guard !ende, spiel.weissAmZug != ichWeiss else { return }
         denkt = true
-        let s = spiel, n = stufe
+        let s = spiel, n = station?.spiel.staerke ?? stufe
         Task {
             async let zug = Self.rechne(s, n)
             try? await Task.sleep(for: .milliseconds(450))

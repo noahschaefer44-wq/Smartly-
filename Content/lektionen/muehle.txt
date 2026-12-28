@@ -7,6 +7,7 @@ setz b4 blau
 setz b6 orange
 setz d2 blau
 tippe f6 | Schließ die Mühle. | Die drei Punkte liegen in einer Reihe.
+tor | Du bist Orange.
 = Mühle. Dafür nimmst du dem Gegner einen Stein weg. Steine aus einer geschlossenen Mühle sind geschützt.
 setz f6 orange
 mark b6 d6 f6 gruen
@@ -20,6 +21,9 @@ zug d7 d6
 mark b6 d6 f6 gruen
 = Hat jemand nur noch drei Steine, darf er springen, wohin er will. Mit zweien hat er verloren, ebenso wenn er nicht mehr ziehen kann.
 wahl Wann darf man springen? | Mit genau drei Steinen | Nach jeder Mühle | In den ersten neun Zügen
+tor |
+folge 1 | Nach einer Mühle nimmst du einen Stein weg. Springen darfst du deshalb noch nicht.
+folge 2 | Am Anfang werden die Steine nur gesetzt, da bewegt sich noch keiner.
 = Genau. Und jetzt weißt du alles, was du zum Spielen brauchst.
 
 @muehle-anfang | muehle | Gut setzen | Kreuzungen statt schneller Mühlen
@@ -36,6 +40,7 @@ setz b4 orange
 setz d2 blau
 = Jetzt gibt es einen Punkt, der zwei Mühlen auf einmal vorbereitet.
 tippe b6 | Welcher Punkt liegt auf einer Linie mit beiden orangen Steinen? | Such den Punkt, an dem sich die Linie von d6 und die von b4 treffen.
+tor | Du bist Orange und willst zwei Mühlen auf einmal vorbereiten.
 = Zwei Drohungen, und der Gegner kann nur eine zumachen.
 setz b6 orange
 pfeil b6 f6 gruen
@@ -68,6 +73,9 @@ mark a7 d7 g7 gruen
 pfeil d7 d6
 = Dagegen hilft nur, sie gar nicht erst entstehen zu lassen.
 wahl Wie verhinderst du sie am besten? | Einen Stein auf den Punkt setzen, auf dem gependelt würde | Selbst schnell eine Mühle schließen | Alle Steine an den Rand stellen
+tor | Bei einer Zwickmühle schließt jeder Zug eine Mühle.
+folge 1 | Deine eine Mühle hilft einmal. Er schließt danach bei jedem Zug eine.
+folge 2 | Am Rand stören sie niemanden, und er pendelt gemütlich weiter.
 = Setz dich früh auf die Kreuzung zwischen zwei Mühlen. Ein einziger Stein dort macht den ganzen Plan kaputt.
 stand orange a7 g7 b6 f6 d7 blau d6
 mark d6 blau
@@ -89,4 +97,6 @@ zug d2 d1
 mark a1 a7 d7 g7 rot
 = Achte ab der Mitte des Spiels darauf, wie viele freie Punkte neben deinen eigenen Steinen liegen. Beweglichkeit ist wie Geld auf dem Konto.
 wahl Wo wird man am leichtesten eingesperrt? | In den Ecken | Auf den Kreuzungen | In der Mitte einer Linie
+folge 1 | Von einer Kreuzung führen bis zu vier Wege weg. Da ist es am schwersten.
+folge 2 | Von dort geht es in mindestens drei Richtungen weiter. Ein Punkt hat nur zwei.
 = Genau, weil von dort nur zwei Wege wegführen.

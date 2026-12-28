@@ -1,151 +1,209 @@
-@stahlmann | debattieren | Stahlmann | Erst stark machen, dann antworten
+@stahlmann | debattieren | Stahlmann | Er hört mir einfach nicht zu
 brett tafel
 slime d 16,56 13 orange | Du
-slime e 84,56 13 blau | Der andere
-= Er sagt: Man sollte in der Stadt langsamer fahren.
-kasten m 70,24 44,14 blau | Tempo 30, damit weniger passiert
-= Der Strohmann ist die schwache Version. Du machst daraus etwas, das niemand gesagt hat.
-kasten s 30,24 34,14 grau | Du willst Autos verbieten!
-wahl Was passiert jetzt wahrscheinlich? | Er ärgert sich und hört nicht mehr zu | Er gibt dir recht | Er wechselt das Thema freiwillig
-= Es fühlt sich an wie ein Treffer, bringt aber niemanden weiter.
-mark s rot
-= Der Stahlmann ist das Gegenteil. Du sagst seine Meinung so gut, dass er nickt.
-farbe s gruen
-text s | Dir geht es um Sicherheit, oder?
-= Erst wenn er „Genau“ sagt, kommt dein Punkt.
-kasten g 74,40 18,9 gruen | Genau.
-kasten p 34,42 40,11 orange | Auf der Hauptstraße hilft es kaum
-= Das nimmt Tempo heraus, und deine Kritik trifft, was er wirklich meint.
-wahl Welcher Satz ist ein Stahlmann? | „Wenn ich dich richtig verstehe, ist dir vor allem Sicherheit wichtig.“ | „Du bist also gegen Freiheit.“ | „Das sagen doch alle.“
-= Probier es beim nächsten Streit genau einmal aus. Der Ton ändert sich sofort.
+slime e 84,56 13 blau | Er
+kasten m 70,20 46,14 blau | Man sollte hier langsamer fahren
+= Ihr redet über Autos, und du siehst es ganz anders als er.
+wahl Was sagst du? | „Dir geht es um Sicherheit, oder?“ | „Du willst Autos verbieten!“ | „So ein Quatsch.“
+folge 1 | Das hat er nie gesagt. Er ärgert sich, und ab jetzt redet ihr über deine Übertreibung.
+kasten s 30,38 40,12 grau | Du willst Autos verbieten!
+kasten t 74,38 34,12 rot | Hab ich nie gesagt!
+folge 2 | „Selber Quatsch.“ Ab hier geht es nur noch darum, wer lauter ist.
+kasten t 74,38 34,12 rot | Selber Quatsch!
+= Er nickt und schaut dich zum ersten Mal richtig an.
+kasten s 30,38 40,12 gruen | Dir geht es um Sicherheit, oder?
+kasten g 74,38 18,9 gruen | Genau.
+= Jetzt will er sogar wissen, was du denkst.
+wahl Wann bringst du deinen eigenen Punkt? | Jetzt | Gar nicht, sonst streitet ihr wieder | Zusammen mit fünf anderen
+folge 1 | Dann glaubt er, du bist seiner Meinung. Das bist du aber nicht.
+folge 2 | Er hört noch bis zum zweiten zu.
+= Weil er sich verstanden fühlt, trifft dein Punkt jetzt das, was er wirklich meint.
+weg s
+kasten p 32,38 44,12 orange | Auf der Hauptstraße hilft es kaum
+= Der Strohmann macht die andere Meinung schwach, der Stahlmann macht sie stark. Und dann antwortest du auf die starke.
 
-@sokratische-fragen | debattieren | Sokratische Fragen | Fragen statt widersprechen
+@sokratische-fragen | debattieren | Sokratische Fragen | Er behauptet etwas viel zu Großes
 brett tafel
 slime d 16,56 13 orange | Du
-slime e 84,56 13 blau | Der andere
-kasten m 76,26 40,12 blau | Früher war alles besser
-= Du könntest widersprechen. Oder du fragst.
-= Frage eins klärt den Begriff.
+slime e 84,56 13 blau | Er
+kasten m 74,20 42,12 blau | Früher war alles besser
+= Du hättest sofort zehn Gegenbeispiele.
+wahl Was machst du? | „Was genau meinst du mit alles?“ | „Und die Zahnärzte?“ | Augen verdrehen
+folge 1 | Er findet zu jedem Beispiel ein anderes. Das geht den ganzen Abend so weiter.
+kasten t 74,38 42,12 rot | Dafür gab es weniger Zucker!
+folge 2 | Er hat es gesehen. Jetzt verteidigt er den Satz erst recht.
+farbe m rot
+= Er überlegt. Eigentlich meint er die Nachbarn.
 kasten a 27,14 46,10 orange | Was genau meinst du mit alles?
-= Frage zwei sucht den Grund.
-kasten b 27,27 46,10 orange | Woher weißt du das?
-= Frage drei ist die stärkste.
+text m | Man kannte seine Nachbarn
+wahl Und weiter? | „Woran hast du das gemerkt?“ | „Also doch nicht alles!“ | „Das stimmt nicht.“
+folge 1 | Punkt für dich, und das Gespräch ist zu Ende.
+farbe m grau
+folge 2 | Jetzt musst du beweisen, dass es nicht stimmt. Dabei war er gerade dran.
+= Er erzählt von früher und merkt selbst, wo es wackelt.
+kasten b 27,27 46,10 orange | Woran hast du das gemerkt?
+text m | Na ja, bei uns im Haus
+= Die stärkste Frage kommt zum Schluss: Was würde dich umstimmen?
 kasten c 27,40 46,10 orange | Was würde dich umstimmen?
-mark c gruen
-= Oft merkt er selbst, wo es wackelt.
-text m | Na ja, nicht alles
-farbe m hell
-wahl Warum ist Fragen in einer Debatte so bequem? | Wer fragt, muss selbst nichts beweisen | Man gewinnt automatisch | Man muss nicht zuhören
-= Aber hör auf, bevor es ein Verhör wird. Nach drei Fragen ist Zeit für deine eigene Meinung.
+wahl Du hast jetzt drei Fragen gestellt. Und nun? | Sagen, wie du es siehst | Die vierte stellen | Das Gespräch gewinnen
+folge 1 | „Ist das hier ein Verhör?“ Irgendwann ist jeder genervt, der nur gefragt wird.
+farbe m rot
+folge 2 | Wogegen denn? Er hat dir gerade etwas Ehrliches erzählt.
+= Fragen ist bequem, weil man selbst nichts beweisen muss. Fair ist es, wenn am Ende auch du etwas sagst.
 weg a b c
 kasten z 27,28 40,12 orange | Ich sehe es so …
-= Und wenn seine Antworten gut sind, ist das auch ein Ergebnis.
+= Und wenn seine Antworten gut waren, ist das auch ein Ergebnis.
 
-@beweislast | debattieren | Beweislast | Wer behauptet, belegt
+@beweislast | debattieren | Beweislast | Jetzt soll ich beweisen, dass es nicht stimmt
 brett tafel
 slime d 16,58 13 orange | Du
-slime e 84,58 13 blau | Der andere
-kasten m 74,20 46,12 blau | In diesem Haus spukt es
-= Er behauptet etwas. Du zweifelst.
-= Dann dreht er den Spieß um.
-kasten n 74,36 46,12 blau | Beweis du erst, dass es nicht spukt!
-mark n rot
-= Stell dir eine Kiste vor, die einer tragen muss. Sie gehört dem, der die Behauptung aufgestellt hat.
+slime e 84,58 13 blau | Er
+kasten m 74,16 46,12 blau | In diesem Haus spukt es
+kasten n 74,32 46,12 blau | Beweis du erst, dass es nicht spukt!
 kasten k 24,40 18,12 braun | Beweis
-tippe e | Wer muss sie tragen? | Wer hat mit der Behauptung angefangen?
-= Gib sie freundlich zurück.
-geh k 64,58
+= Er behauptet etwas, du zweifelst, und plötzlich steht die Kiste vor dir.
+tippe e | Wem gehört sie? | Wer hat mit der Behauptung angefangen?
+folge 0 | Du suchst die ganze Nacht nach etwas, das es nicht gibt. Wie soll man das auch finden?
+geh k 16,40
+wort q 40,58 6 | ???
+= Sie gehört dem, der angefangen hat.
+geh k 66,58
+wahl Wie gibst du sie zurück? | „Woran machst du das fest?“ | „Du spinnst doch.“ | „Na gut, dann spukt es eben.“
+folge 1 | Jetzt geht es darum, ob er spinnt. Die Kiste steht immer noch in der Mitte.
+geh k 50,58
+folge 2 | Morgen erzählt er, du seist derselben Meinung.
+= Er muss etwas zeigen. Vielleicht hat er sogar etwas.
 kasten a 27,20 40,12 orange | Woran machst du das fest?
+= Dann rutscht dir heraus: „Es gibt ganz sicher keine Geister.“
+kasten a2 27,36 40,12 orange | Es gibt sicher keine
+wahl Und jetzt? | Jetzt habe ich auch eine Kiste | Das muss ich nicht belegen
+folge 1 | Doch. Zweifeln kostet nichts, aber das war eine eigene Behauptung.
+= Wer behauptet, belegt. Das gilt in beide Richtungen.
+kasten k2 34,58 18,12 braun | Beweis
 = Bekannt ist der Satz als Hitchens’ Rasiermesser: Was ohne Beleg behauptet wird, darf man auch ohne Beleg ablehnen.
-wahl Und wenn du selbst sagst: „Das ist sicher falsch“? | Dann hast auch du etwas zu belegen | Dann musst du nichts belegen | Dann ist die Debatte vorbei
-= Zweifeln kostet nichts. Aber sobald du das Gegenteil behauptest, trägst du deine eigene Kiste.
-kasten k2 36,58 18,12 braun | Beweis
 
-@rahmen-setzen | debattieren | Rahmen setzen | Wörter lenken Gedanken
+@rahmen-setzen | debattieren | Rahmen setzen | Irgendetwas an der Frage ist komisch
 brett tafel
-= Dasselbe Geld, zwei Wörter.
+slime e 84,58 13 blau | Kollegin
+slime d 16,58 13 orange | Du
+kasten m 68,20 54,14 blau | Wie stoppen wir diese Flut von Mails?
+= Besprechung am Montag. Alle schauen dich an.
+wahl Was sagst du? | „Es sind 40 am Tag. Welche davon stören?“ | „Wir brauchen einen Damm!“ | „Gar nicht.“
+folge 1 | Zwei Stunden später plant ihr einen Damm. Ob es überhaupt zu viele sind, hat niemand gefragt.
+kasten t 32,40 40,12 rot | Projekt Damm
+folge 2 | Jetzt bist du der, dem die Flut egal ist.
+farbe m rot
+= Auf einmal reden alle ruhiger. Es stören genau zwei Verteiler.
+kasten n 32,40 40,12 hell | 40 Mails am Tag
+pfeil m n
+= „Flut“ klingt nach Gefahr. Das Wort hatte schon entschieden, bevor jemand nachgedacht hat.
+alles weg
 kasten a 28,24 40,14 rot | Steuerlast
 kasten b 72,24 40,14 blau | Steuerbeitrag
-= Bei der Last denkst du an Gewicht, das man loswerden will. Beim Beitrag an etwas, bei dem alle mitmachen.
+tippe a | Welches Wort will dir sagen, dass es zu viel ist? | Eins von beiden schleppt man auf dem Rücken.
+folge 0 | Ein Beitrag klingt nach etwas, bei dem alle mitmachen. Das andere Wort drückt.
+= Das Geld ist dasselbe. Eine Last will man loswerden, zu einem Beitrag gibt man etwas dazu.
 kreis a1 28,48 24,12 grau | schwer
 kreis b1 72,48 24,12 gruen | gemeinsam
-= Beide Wörter sind erlaubt. Aber wer das Wort wählt, hat die halbe Debatte schon gelenkt.
-wahl Jemand fragt: „Wie stoppen wir diese Flut von Mails?“ Was steckt im Wort „Flut“? | Dass es bedrohlich und zu viel ist | Eine genaue Zahl | Ein Lösungsvorschlag
-= Du musst das Bild nicht annehmen. Sag es einfach neutral.
-alles weg
-kasten c 28,34 40,14 rot | Flut von Mails
-kasten n 72,34 40,14 hell | 40 Mails am Tag
-pfeil c n
-= Oder mach es zum Thema: „Du nennst es Last. Ich finde Beitrag passender, und zwar deshalb.“
-= Rahmen setzen ist auch dein eigenes Werkzeug. Such dir vorher zwei Wörter aus, die dein Anliegen gut beschreiben.
-wahl Was ist die faire Grenze dabei? | Das Wort muss die Sache richtig beschreiben | Es muss möglichst stark klingen | Es darf niemandem auffallen
-= Genau. Ein gutes Bild macht etwas klarer, ein unfaires verdeckt es.
+wahl Du suchst selbst ein Wort für dein Anliegen. Welches nimmst du? | Eins, das die Sache richtig beschreibt | Das stärkste | Eins, das niemandem auffällt
+folge 1 | Es wirkt, bis der Erste nachfragt. Danach glaubt man dir auch den Rest nicht mehr.
+folge 2 | Bis es doch jemandem auffällt. Dann reden alle über das Wort und keiner über dein Anliegen.
+= Ein gutes Bild macht etwas klarer, ein unfaires verdeckt es. Du darfst das Wort auch zum Thema machen: „Ich finde Beitrag passender, und zwar deshalb.“
 
-@zugestaendnis | debattieren | Zugeständnis | Nachgeben macht stark
+@zugestaendnis | debattieren | Zugeständnis | Er hat leider in einem Punkt recht
 brett tafel
 slime d 16,56 13 orange | Du
-slime e 84,56 13 blau | Der andere
-= Zwei streiten, und keiner gibt etwas zu. Beide wirken irgendwann stur.
-= Jetzt sagst du: Da hast du recht, teuer ist es.
-kasten a 34,20 42,12 gruen | Stimmt, es ist teuer
-mark a gruen
+slime e 84,56 13 blau | Er
+kasten m 75,20 42,12 blau | Solar ist doch viel zu teuer!
+= Du willst eine Solaranlage, und es stimmt: Am Anfang ist sie wirklich teuer.
+wahl Was sagst du? | „Stimmt, teuer ist es.“ | „Quatsch, ist es nicht!“ | Schnell das Thema wechseln
+folge 1 | Er holt sein Handy heraus und zeigt dir den Preis. Ab jetzt glaubt er dir gar nichts mehr.
+farbe m rot
+folge 2 | Er hat es gemerkt. „Zu teuer“ steht jetzt für den Rest des Abends im Raum.
+mark m rot
 = Er entspannt sich. Und alle, die zuhören, denken: Der ist fair.
+kasten a 30,36 38,12 gruen | Stimmt, teuer ist es
 geh e 78,56
-= Dann kommt dein Punkt, und er wiegt mehr als vorher.
-kasten b 34,34 42,12 orange | Trotzdem spart es nach drei Jahren Geld
-wahl Was gibst du besser nicht zu? | Etwas, das gar nicht stimmt | Etwas, das stimmt, aber unangenehm ist | Etwas Nebensächliches
-= Ehrlich muss es sein, sonst ist es nur eine Floskel.
-= Stell das Zugeständnis nach vorn und deinen Punkt ans Ende. Das Letzte bleibt hängen.
-mark b
-wahl Welcher Satz wirkt stärker? | „Es ist teuer, aber es spart Energie.“ | „Es spart Energie, aber es ist teuer.“ | Beide gleich
-= Hinter dem „aber“ steht, was zählt. In der Rhetorik heißt das Ganze Concessio.
+wahl Was kommt danach? | „Aber sie holt das Geld wieder herein.“ | „Also hast du wohl recht.“ | „Dafür ist dein Auto auch teuer.“
+folge 1 | Du hast einen Punkt zugegeben und gleich alle anderen mit verschenkt.
+folge 2 | Und schon redet ihr über sein Auto.
+kasten t 72,36 40,12 rot | Lass mein Auto da raus!
+= Dein Punkt wiegt jetzt mehr, weil du vorher ehrlich warst.
+kasten b 30,20 38,12 orange | Aber sie holt das Geld wieder herein
+wahl Welcher Satz bleibt besser hängen? | „Sie ist teuer, aber sie spart.“ | „Sie spart, aber sie ist teuer.“
+folge 1 | Zu Hause erzählt er: „Die Dinger sind teuer.“
+= Hinter dem „aber“ steht, was zählt. Also nach vorn, was du zugibst, und ans Ende dein Punkt.
+= Zugeben darfst du nur, was wirklich stimmt, sonst ist es eine Floskel. In der Rhetorik heißt das Ganze Concessio.
 
-@gish-galopp | debattieren | Gish-Galopp | Zehn Behauptungen auf einmal
+@gish-galopp | debattieren | Gish-Galopp | Er bringt zehn Punkte auf einmal
 brett tafel
-slime e 88,40 13 blau
-slime d 12,40 13 orange
-= Jemand redet eine Minute und wirft dir zehn Punkte hin. Keiner davon ist gut.
-kasten a 66,12 20,9 blau | Punkt 1
-kasten b 44,18 20,9 blau | Punkt 2
-kasten c 66,28 20,9 blau | Punkt 3
-kasten f 44,36 20,9 blau | Punkt 4
-kasten g 66,46 20,9 blau | Punkt 5
-kasten h 44,54 20,9 blau | Punkt 6
-kasten i 66,64 20,9 blau | Punkt 7
-= Behaupten dauert fünf Sekunden, widerlegen eine Minute. Darauf baut der Trick.
-wahl Was ist die schlechteste Antwort? | Auf alle Punkte der Reihe nach eingehen | Einen herausgreifen | Den Trick benennen
-= Bei Punkt drei ist deine Zeit vorbei, und er sagt: Auf den Rest hatte er keine Antwort.
+slime e 88,40 13 blau | Er
+slime d 12,40 13 orange | Du
+kasten a 66,10 20,9 blau | Punkt 1
+kasten b 44,16 20,9 blau | Punkt 2
+kasten c 66,25 20,9 blau | Punkt 3
+kasten f 44,32 20,9 blau | Punkt 4
+kasten g 66,41 20,9 blau | Punkt 5
+kasten h 44,48 20,9 blau | Punkt 6
+kasten i 66,57 20,9 blau | Punkt 7
+= Er redet eine Minute ohne Pause und wirft dir einen Punkt nach dem anderen hin. Dann bist du dran, auch eine Minute.
+wahl Was machst du? | Den wichtigsten herausgreifen | Bei Punkt 1 anfangen | Selbst zehn Punkte bringen
+folge 1 | Bei Punkt 3 ist deine Zeit vorbei. Er sagt: „Auf den Rest hatte er keine Antwort.“
 farbe a grau
 farbe b grau
 farbe c grau
-= Such dir also einen aus. Am besten den, auf dem alles andere steht.
+folge 2 | Jetzt liegen zwanzig Punkte da, und niemand weiß mehr, worum es ging.
+kasten x1 30,60 20,9 orange | Punkt 8
+kasten x2 30,24 20,9 orange | Punkt 9
+kasten x3 88,64 20,9 orange | Punkt 10
+= Du nimmst den, auf dem alles andere steht, und sagst laut, was du tust.
 weg a b c f h i
-geh g 50,30
-gross g 34,16
-mark g
-= Sag laut, was du tust: „Das waren viele Punkte. Ich nehme den wichtigsten, und bei dem bleiben wir.“
-kasten m 50,58 56,14 orange | Bleiben wir bei Punkt 5
-= Springt er weiter, hol ihn freundlich zurück. Einmal, zweimal, dreimal.
-wahl Und wenn du selbst viele Argumente hast? | Die zwei besten nennen | Alle schnell hintereinander sagen | Mit dem schwächsten anfangen
+geh g 50,26
+gross g 34,14
+kasten m 50,50 56,14 orange | Das waren viele. Bleiben wir bei Punkt 5
+= Er springt weiter: „Und was ist mit Punkt 8?“
+kasten x 78,12 24,9 blau | Punkt 8
+wahl Und du? | Freundlich zu Punkt 5 zurückholen | Kurz auf Punkt 8 eingehen
+folge 1 | Danach kommt Punkt 9. Er hat noch sehr viele.
+kasten y 78,24 24,9 blau | Punkt 9
+kasten z 78,64 24,9 blau | Punkt 10
+= Einmal, zweimal, dreimal. Dann merken alle, dass er zu Punkt 5 nichts sagt.
+farbe g grau
+= Behaupten dauert fünf Sekunden, widerlegen eine Minute. Darauf baut der Trick, benannt nach dem Redner Duane Gish.
+wahl Du selbst hast neun gute und schlechte Gründe. Wie viele nennst du? | Die zwei besten | Alle neun | Zuerst den schwächsten
+folge 1 | Man merkt sich den schlechtesten und redet nur noch über den.
+folge 2 | Nach dem hört schon keiner mehr richtig zu.
 = Zwei gute Gründe überzeugen mehr als neun, denn jeder schwache zieht die anderen mit herunter.
 
-@whataboutism | debattieren | Whataboutism | „Und was ist mit …?“
+@whataboutism | debattieren | Whataboutism | Plötzlich geht es um mich
 brett tafel
 slime d 14,58 12 orange | Du
-slime e 86,58 12 blau | Der andere
-kasten t 50,30 26,13 orange | Dein Müll im Flur
-= Du sprichst ein Problem an. Es liegt auf dem Tisch.
-= Statt einer Antwort kommt: Und was ist mit deiner lauten Musik?
-kasten w 78,30 26,13 blau | Deine Musik
+slime e 86,58 12 blau | Er
+kasten t 36,30 30,13 orange | Dein Müll steht im Flur
+kasten w 76,30 30,13 blau | Und deine laute Musik?
 pfeil t w
-= Der Blick wandert weg, und plötzlich verteidigst du dich.
-farbe t grau
-mark w
+= Du sprichst deinen Mitbewohner auf den Müll an.
 wahl Was sagst du? | „Gern gleich danach. Zuerst der Flur.“ | „Meine Musik ist gar nicht laut!“ | „Dann reden wir eben gar nicht.“
+folge 1 | Ihr streitet eine halbe Stunde über deine Musik. Der Müll steht noch da.
+farbe t grau
+mark w rot
+folge 2 | Der Müll steht noch da, und jetzt ist auch die Stimmung schlecht.
+farbe w grau
 = Du nimmst ihn ernst und bleibst trotzdem bei deinem Punkt.
-farbe t orange
-geh w 78,12
+geh w 76,12
 mark t gruen
-= Manchmal ist der Vergleich aber berechtigt. Wer andere für etwas kritisiert, das er selbst tut, darf danach gefragt werden.
-wahl Woran erkennst du den Unterschied? | Es geht um denselben Maßstab für beide | Der andere redet lauter | Es kommt ein „aber“ vor
-= „Du verlangst Pünktlichkeit und kommst selbst zu spät“ ist ein fairer Einwand. Der Hinweis auf die Musik war nur eine Ablenkung.
+= Der Müll ist weg. Jetzt ist die Musik dran, das hattest du ja versprochen.
+weg t
+geh w 50,30
+= Andere Runde: Du sagst, er sei unpünktlich. Er sagt: „Du kommst selbst immer zu spät.“
+alles weg
+slime d 14,58 12 orange | Du
+slime e 86,58 12 blau | Er
+kasten t 30,30 34,13 orange | Du bist unpünktlich
+kasten w 72,30 34,13 blau | Du doch auch
+wahl Ist das wieder nur eine Ablenkung? | Nein, da hat er einen Punkt | Ja, genau derselbe Trick
+folge 1 | Schau noch einmal hin: Diesmal geht es um dieselbe Sache. Du verlangst etwas, das du selbst nicht machst.
+mark t w
+= Wer andere für etwas kritisiert, das er selbst tut, darf danach gefragt werden.
+mark w gruen
+= Frag dich also: Geht es um denselben Maßstab für beide oder um ein ganz neues Thema?

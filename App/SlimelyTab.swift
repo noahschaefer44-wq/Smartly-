@@ -1,7 +1,7 @@
 import SmartlyCore
 import SwiftUI
 
-extension Lernstand { var schleim: SlimeLook { SlimeLook(color: schleimfarbe.color, gear: schleimsache) } }
+extension Lernstand { var schleim: SlimeLook { SlimeLook(color: schleimfarbe.color, gear: hut == nil || [.glasses, .bow].contains(schleimsache) ? schleimsache : .none, tragt: tracht) } }
 
 /// Slimely selbst, in deiner Farbe und mit deiner Sache aus dem Schrank. Antippen: Er winkt und lacht.
 struct LebenderSlimely: View {
@@ -22,6 +22,7 @@ struct LebenderSlimely: View {
             Canvas { g, size in
                 var m = SlimeSzene.Moment(farbe: look.color)
                 m.sache = szene == nil ? look.gear : .none
+                if szene?.koerperfrei ?? true { m.tragt = look.tragt }
                 m.stimmung = szene == nil ? stimmung : .calm
                 if !ruhig { m.zeit = t.date.timeIntervalSinceReferenceDate; m.aktion = tat.map { t.date.timeIntervalSince($0) } }
                 g.buehne(SlimeSzene.buehne(szene ?? SlimeSzene["frei"], m), size)
@@ -90,7 +91,8 @@ private struct Schrank: View {
         let l = modell.stand.level
         Block(titel: "Schrank") {
             reihe("Farbe", SlimeTint.allCases, gewaehlt: m.stand.schleimfarbe, l, name: \.name, level: \.level, look: { SlimeLook(color: $0.color, gear: .none) }) { m.stand.schleimfarbe = $0 }
-            reihe("Sachen", SlimeGear.allCases, gewaehlt: m.stand.schleimsache, l, name: \.name, level: \.level, look: { SlimeLook(color: m.stand.schleimfarbe.color, gear: $0) }) { m.stand.schleimsache = $0 }
+            reihe("Sachen", SlimeGear.allCases, gewaehlt: m.stand.schleimsache, l, name: \.name, level: \.level, look: { SlimeLook(color: m.stand.schleimfarbe.color, gear: $0) }) { m.stand.schleimsache = $0; if ![.none, .glasses, .bow].contains($0) { m.stand.hut = nil } }
+            NavigationLink(value: Ziel.schrank) { Zeile(titel: "Pokale und gewonnene Sachen", unten: "\(Kleidung.alle.count { m.stand.hat($0) }) von \(Kleidung.alle.count), von den Endgegnern in „Spielen“", slimely: "rekorde") }
         }
     }
 

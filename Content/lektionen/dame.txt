@@ -14,6 +14,7 @@ zug d4 f6
 = Steht danach der nächste Gegner bereit, springst du im selben Zug weiter.
 stand orange b2 blau c3 e5 g7
 tippe d4 f6 h8 | Wo landet dein Stein nach allen Sprüngen? | Zähl mit: über c3, dann über e5, dann über g7.
+tor | Du bist Orange und musst schlagen, so oft es geht.
 = Drei auf einmal. Und weil er die letzte Reihe erreicht hat, wird er zur Dame.
 weg c3 e5 g7
 zug b2 h8 dame
@@ -21,6 +22,9 @@ zug b2 h8 dame
 mark a1 b2 c3 d4 e5 f6 g7
 = Gewonnen hast du, wenn der Gegner keine Steine mehr hat oder nicht mehr ziehen kann.
 wahl Dein Stein könnte schlagen, du willst lieber anders ziehen. Geht das? | Nein, Schlagen ist Pflicht | Ja, wenn man es ansagt | Ja, aber nur einmal im Spiel
+tor |
+folge 1 | Ansagen hilft nicht. Dein Zug zählt nicht, und du musst doch schlagen.
+folge 2 | Auch nicht einmal. Solange jemand schlagen kann, geht kein anderer Zug.
 = Genau. Aus dieser Pflicht entstehen die schönsten Fallen, dazu gibt es eine eigene Lektion.
 
 @dame-mitte | dame | Mitte halten | Warum Steine am Rand weniger können
@@ -41,6 +45,9 @@ setz e5 blau
 mark c3 e3 gruen
 = Ohne den Stein dahinter wärst du weg.
 wahl Was schützt einen Stein in der Mitte am besten? | Ein eigener Stein direkt schräg dahinter | Ein freies Feld dahinter | Möglichst viel Abstand zu den eigenen Steinen
+tor |
+folge 1 | Genau dort landet der Gegner, wenn er springt. Ein freies Feld ist die Einladung.
+folge 2 | Dann steht er allein, und hinter ihm ist überall Platz zum Landen.
 = Rück also in Ketten vor und nicht mit Einzelgängern.
 setz b2 orange
 mark b2 c3 d4 gruen
@@ -68,6 +75,7 @@ zug d4 e3
 = Er geht nach d2.
 zug e3 d2
 tippe e3 | Wo landet dein Stein von c1, wenn er schlägt? | Er springt schräg über d2.
+tor | Der blaue Stein steht auf d2.
 = Weg ist er. Lass diese zwei möglichst lange stehen, erst im Endspiel müssen auch sie los.
 weg d2
 zug c1 e3
@@ -97,4 +105,6 @@ zug c5 e7
 pfeil e7 d8 gruen
 = So findest du Opfer: Schau nicht, was du schlagen kannst, sondern wohin du den anderen mit seiner Pflicht schicken kannst.
 wahl Wann lohnt ein Opfer? | Wenn du nach dem erzwungenen Zug mehr zurückholst | Wenn du mehr Steine hast | Wenn du schnell fertig werden willst
+folge 1 | Auch mit mehr Steinen ist ein verschenkter Stein weg. Es kommt darauf an, was danach passiert.
+folge 2 | Schneller fertig bist du damit. Nur leider als Verlierer.
 = Rechne es immer bis zum Ende durch. Ein halbes Opfer ist nur ein verlorener Stein.

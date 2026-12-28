@@ -25,6 +25,8 @@ wuerfel b1 70,30 5 blau
 wuerfel b2 84,30 4 blau
 wort t 50,60 5 | Beide verlieren hier eine Armee
 wahl Du greifst mit vielen Armeen an. Was ist auf Dauer besser? | Weiter angreifen, solange du drei Würfel hast | Nach jedem Kampf aufhören | Immer mit nur einem Würfel angreifen
+folge 1 | Dann bekommt der andere eine Pause und stellt neue Armeen auf.
+folge 2 | Mit einem Würfel bist du klar im Nachteil. Mit dreien bist du der Stärkere.
 = Greif an, wenn du deutlich mehr hast, und hör auf, bevor du dünn wirst. Der Nächste am Tisch wartet nur darauf.
 
 @carcassonne | klassiker | Carcassonne | Wiesen entscheiden am Ende
@@ -44,6 +46,8 @@ mark n
 kasten s2 64,28 16,14 braun | Stadt
 kasten s3 70,50 14,12 braun | Stadt
 wahl Drei fertige Städte liegen an deiner Wiese. Wie viele Punkte bringt sie? | 9 | 3 | 27
+folge 1 | So viel wäre es bei einem Punkt pro Stadt. Jede fertige Stadt zählt aber mehr.
+folge 2 | So viel wäre es bei neun Punkten pro Stadt. Ganz so gut sind Wiesen nicht.
 = Eine große Wiese ist oft mehr wert als alles andere zusammen. Aber wer zu früh drei Leute hinlegt, dem fehlen sie den Rest des Spiels.
 = Zwei Regeln tragen dich weit: Halte immer einen Gefolgsmann zurück, und schau jede Runde, ob du bei jemandem in Stadt oder Wiese mit hineinkommst.
 slime e 48,56 8 blau
@@ -65,7 +69,11 @@ mark s gruen
 mark c rot
 pfeil c s
 wahl Dein Gegner hat gerade mit Stein gewonnen. Was nimmst du? | Papier | Schere | Stein
+folge 1 | Viele bleiben bei dem, was gewonnen hat. Kommt wieder Stein, ist deine Schere kaputt.
+folge 2 | Bleibt er bei Stein, gibt es nur ein Unentschieden. Es geht besser.
 = Er bleibt wahrscheinlich bei Stein, und Papier gewinnt.
 mark p gruen
 wahl Du hast gerade gewonnen und willst nicht berechenbar sein. Was tust du? | Wechseln | Immer dasselbe nehmen | Das nehmen, was der andere hatte
+folge 1 | Damit rechnet jeder, der diese Lektion auch kennt.
+folge 2 | Danach schauen viele zuerst. Auch das kann man erraten.
 = Genau. Wer weiß, was Menschen gern tun, kann auch verhindern, es selbst zu tun.

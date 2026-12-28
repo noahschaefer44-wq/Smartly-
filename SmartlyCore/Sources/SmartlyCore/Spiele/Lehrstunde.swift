@@ -25,11 +25,20 @@ public struct Lehrstunde: Identifiable, Sendable, Hashable {
         /// Die erste Antwort ist die richtige.
         case wahl(frage: String, antworten: [String])
     }
-    public struct Schritt: Sendable, Hashable {
-        public internal(set) var satz: String
-        public internal(set) var steine: [Stein] = []
+    /// Was passiert, wenn man sich falsch entscheidet: ein Satz und ein oder mehrere Bilder nacheinander
+    public struct Folge: Sendable, Hashable {
+        public internal(set) var satz: String, bilder: [[Stein]]
         public internal(set) var marken: [Marke] = [], pfeile: [Pfeil] = []
-        public internal(set) var aufgabe: Aufgabe?
+    }
+    public struct Schritt: Sendable, Hashable {
+        public var satz: String
+        public var steine: [Stein] = []
+        public var marken: [Marke] = [], pfeile: [Pfeil] = []
+        public var aufgabe: Aufgabe?
+        /// Nach der Nummer der falschen Antwort. 0 gilt für jeden falschen Tipp aufs Brett.
+        public var folgen: [Int: Folge] = [:]
+        /// Einleitung, mit der die Aufgabe allein stehen kann. Nur solche kommen in die Tore vor den Stufen.
+        public var tor: String?
     }
     /// Unbewegter Untergrund einer Landkarte
     public struct Gelaende: Sendable, Hashable { public let art: String, punkte: [Double] }
@@ -89,7 +98,9 @@ public struct Lehrstunde: Identifiable, Sendable, Hashable {
     public struct Fehler: Error, CustomStringConvertible { public let description: String }
 
     public static func lies(_ text: String) throws -> [Lehrstunde] {
-        var alle: [Lehrstunde] = [], jetzt: Lehrstunde?, stand: [Stein] = [], zeile = 0
+        var alle: [Lehrstunde] = [], jetzt: Lehrstunde?, stand: [Stein] = [], zeile = 0, zweig: Int?, haupt: [Stein] = []
+        // Ein Zweig endet mit dem nächsten Satz, dann geht es auf dem Hauptweg weiter.
+        func zurueck() { if zweig != nil { stand = haupt; zweig = nil } }
         func f(_ s: String) -> Fehler { Fehler(description: "Zeile \(zeile), \(jetzt?.id ?? "?"): \(s)") }
         func teile(_ s: Substring) -> [String] { s.split(separator: "|", omittingEmptySubsequences: false).map { $0.trimmingCharacters(in: .whitespaces) } }
 
@@ -98,6 +109,7 @@ public struct Lehrstunde: Identifiable, Sendable, Hashable {
             let z = roh.trimmingCharacters(in: .whitespaces)
             if z.isEmpty || z.hasPrefix("#") { continue }
             if z.hasPrefix("@") {
+                zurueck()
                 if let j = jetzt { alle.append(j) }
                 let t = teile(z.dropFirst())
                 guard t.count == 4 else { jetzt = nil; throw f("Kopf braucht Kennung, Kasten, Titel und Unterzeile") }
@@ -107,6 +119,7 @@ public struct Lehrstunde: Identifiable, Sendable, Hashable {
             }
             guard var l = jetzt else { throw f("Zeile vor der ersten Lektion") }
             if z.hasPrefix("=") {
+                zurueck()
                 l.schritte.append(.init(satz: z.dropFirst().trimmingCharacters(in: .whitespaces), steine: stand))
                 jetzt = l
                 continue
@@ -138,6 +151,22 @@ public struct Lehrstunde: Identifiable, Sendable, Hashable {
             func neu(_ s: Stein) throws { if stand.contains(where: { $0.id == s.id }) { throw f("„\(s.id)“ gibt es schon") }; stand.append(s) }
             func frisch() -> String { "\(l.id)-\(zeile)-\(stand.count)" }
 
+            if befehl == "folge" {
+                guard let n = w.first.flatMap({ Int($0) }), !schild.isEmpty, !l.schritte.isEmpty else { throw f("folge Nummer | Satz") }
+                if case let .wahl(_, a) = l.schritte[l.schritte.count - 1].aufgabe, n == 0 || n >= a.count { throw f("Antwort \(n) gibt es nicht oder sie ist richtig") }
+                zurueck()
+                haupt = stand
+                zweig = n
+                l.schritte[l.schritte.count - 1].folgen[n] = Folge(satz: schild, bilder: [stand])
+                jetzt = l
+                continue
+            }
+            if befehl == "tor" {
+                guard !l.schritte.isEmpty, l.schritte[l.schritte.count - 1].aufgabe != nil else { throw f("tor gehört unter eine Aufgabe") }
+                l.schritte[l.schritte.count - 1].tor = schild
+                jetzt = l
+                continue
+            }
             switch befehl {
             case "brett":
                 guard let b = Brettart(rawValue: rest) else { throw f("Brett „\(rest)“ gibt es nicht") }
@@ -211,7 +240,9 @@ public struct Lehrstunde: Identifiable, Sendable, Hashable {
 
             // Was zum aktuellen Satz gehört und danach wieder verschwindet
             if var s = l.schritte.last {
-                s.steine = stand
+                // Im Zweig sammeln sich die Bilder in der Folge, der Schritt selbst bleibt, wie er ist.
+                let vorher = s
+                if zweig != nil { (s.marken, s.pfeile) = (s.folgen[zweig!]!.marken, s.folgen[zweig!]!.pfeile) } else { s.steine = stand }
                 switch befehl {
                 case "mark":
                     let c = w.last.flatMap { farben[$0] == nil ? nil : $0 }
@@ -251,14 +282,21 @@ public struct Lehrstunde: Identifiable, Sendable, Hashable {
                     s.aufgabe = .wahl(frage: t[0], antworten: Array(t.dropFirst()))
                 default: break
                 }
+                if let n = zweig {
+                    var v = vorher
+                    v.folgen[n]!.bilder = [stand]
+                    (v.folgen[n]!.marken, v.folgen[n]!.pfeile) = (s.marken, s.pfeile)
+                    s = v
+                }
                 l.schritte[l.schritte.count - 1] = s
             }
             jetzt = l
         }
         if let j = jetzt { alle.append(j) }
         for l in alle {
-            if l.schritte.count < 5 { throw Fehler(description: "\(l.id): nur \(l.schritte.count) Schritte") }
+            if l.schritte.count < 5, l.kasten != "raetsel" { throw Fehler(description: "\(l.id): nur \(l.schritte.count) Schritte") }
             if !l.schritte.contains(where: { $0.aufgabe != nil }) { throw Fehler(description: "\(l.id): nichts zum Mitmachen") }
+            for s in l.schritte { for g in s.folgen.values where g.satz.count > 170 { throw Fehler(description: "\(l.id): Folge zu lang: \(g.satz.prefix(40))") } }
             for s in l.schritte where s.satz.count > 230 { throw Fehler(description: "\(l.id): Satz zu lang (\(s.satz.count)): \(s.satz.prefix(40))") }
             for s in l.schritte { for t in s.steine where t.x < 0 || t.x > 100 || t.y < -1 || t.y > l.brett.hoehe + 1 { throw Fehler(description: "\(l.id): \(t.id) liegt außerhalb") } }
         }

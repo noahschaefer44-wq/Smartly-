@@ -51,11 +51,13 @@ public struct Lernstand: Codable, Sendable {
     public private(set) var lektionen: Set<String> = []
     public var schleimfarbe = SlimeTint.blue
     public var schleimsache = SlimeGear.none
+    /// Angezogene Stücke aus `Kleidung`, gewonnen gegen die Endgegner
+    public var hut: String?, kleid: String?
 
     public init() {}
 
     private enum K: String, CodingKey {
-        case fertig, karten, tage, gemerkt, faden, faeden, spruenge, debattiert, spieleGewonnen, letztes, verlauf, punkte, interessen, kurse, lektionen, schleimfarbe, schleimsache
+        case fertig, karten, tage, gemerkt, faden, faeden, spruenge, debattiert, spieleGewonnen, letztes, verlauf, punkte, interessen, kurse, lektionen, schleimfarbe, schleimsache, hut, kleid
     }
 
     /// Fehlende Felder sind erlaubt, damit ein Update nie den Lernstand löscht.
@@ -73,6 +75,8 @@ public struct Lernstand: Codable, Sendable {
         lektionen = try c.decodeIfPresent(Set<String>.self, forKey: .lektionen) ?? []
         schleimfarbe = (try? c.decodeIfPresent(SlimeTint.self, forKey: .schleimfarbe)) ?? .blue
         schleimsache = (try? c.decodeIfPresent(SlimeGear.self, forKey: .schleimsache)) ?? .none
+        hut = try? c.decodeIfPresent(String.self, forKey: .hut)
+        kleid = try? c.decodeIfPresent(String.self, forKey: .kleid)
         // Wer schon gelernt hat, fängt nicht bei null an.
         punkte = try c.decodeIfPresent(Int.self, forKey: .punkte) ?? fertig.count * 5
         spruenge = try c.decodeIfPresent(Int.self, forKey: .spruenge) ?? 0

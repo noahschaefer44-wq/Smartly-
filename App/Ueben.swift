@@ -2,14 +2,33 @@ import SmartlyCore
 import SwiftUI
 
 struct UebenAnsicht: View {
+    enum Teil: String, CaseIterable { case spiele = "Spiele", strategien = "Strategien", quiz = "Quiz" }
     @Environment(AppModell.self) private var modell
+    @AppStorage("spielenTeil") private var teil = Teil.spiele
 
     var body: some View {
-        let n = modell.stand.faellig().count
         NavigationStack {
             ScrollView {
-                Regalbrett().padding(.top, 8)
-                VStack(spacing: 0) {
+                VStack(alignment: .leading, spacing: 18) {
+                    Picker("Bereich", selection: $teil) { ForEach(Teil.allCases, id: \.self) { Text($0.rawValue).tag($0) } }.pickerStyle(.segmented).padding(.horizontal, 24)
+                    switch teil {
+                    case .spiele: Spielebereich()
+                    case .strategien: Strategiebereich()
+                    case .quiz: quiz
+                    }
+                }
+                .padding(.top, 8).padding(.bottom, 24)
+            }
+            .defaultScrollAnchor(Startwunsch.anker, for: .initialOffset)
+            .background(Farbe.grund)
+            .navigationTitle("Spielen")
+            .mitZielen()
+        }
+    }
+
+    private var quiz: some View {
+        let n = modell.stand.faellig().count
+        return VStack(spacing: 0) {
                     NavigationLink(value: Ziel.quiz) { Zeile(titel: "Quiz über alles", unten: "Bilder raten, schätzen, vier Antworten", slimely: "schule") }
                     Divider()
                     NavigationLink(value: Ziel.mythen) { Zeile(titel: "Mythos oder wahr", unten: "Wischen, dann kommt die Auflösung", slimely: "mythen") }
@@ -27,11 +46,6 @@ struct UebenAnsicht: View {
                     }
                 }
                 .padding(.horizontal, 24)
-            }
-            .background(Farbe.grund)
-            .navigationTitle("Spielen")
-            .mitZielen()
-        }
     }
 }
 

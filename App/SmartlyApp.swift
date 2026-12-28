@@ -41,6 +41,11 @@ final class AppModell {
 
     init() {
         stand = (try? Data(contentsOf: Self.datei)).flatMap { try? JSONDecoder().decode(Lernstand.self, from: $0) } ?? Lernstand()
+        // Für Bildschirmfotos: ein Stück Weg in jedem Spiel
+        if let n = UserDefaults.standard.string(forKey: "pfadprobe").flatMap(Int.init) {
+            for k in Spielwelt.kaesten { for x in (Lernpfad.zu(k)?.stationen ?? []).filter({ $0.art != .tor }).prefix(k == "vier" ? 99 : n) { stand.lektionFertig(x.id) } }
+            (stand.hut, stand.kleid) = ("strohhut", nil)
+        }
         guard let ordner = Bundle.main.url(forResource: "Content", withExtension: nil) else { return }
         do { inhalte = try Inhalte(ordner: ordner) } catch { ladefehler = "\(error)" }
     }
@@ -93,7 +98,7 @@ enum Ziel: Hashable {
     case katalog(String), eintrag(String, String)
     case artikel(Int), rubrik(Int), marken, rangliste(String), vergleich(Int, Int?), zeitmaschine(Int), mythen, debatten
     case top(String), modelle
-    case regal, kasten(String), lektion(String), spiel(Spielkasten.Spiel)
+    case regal, kasten(String), lektion(String), spiel(Spielkasten.Spiel), station(Lernpfad.Station), tor(String, Int), lage(String), schrank
     case route(String), routen(String?), deutschland
     case verlauf, ich, mitreden, schnellkurs(String), gespraech
 }
@@ -111,7 +116,7 @@ extension View {
             case .wiederholen: WiederholenAnsicht()
             case .sprungspiel: SprungspielAnsicht()
             case .partien: PartienListe()
-            case let .katalog(id): if id == "strategien" { Spieleregal() } else { KatalogAnsicht(id: id) }
+            case let .katalog(id): if id == "strategien" { KastenAnsicht(id: "denken") } else { KatalogAnsicht(id: id) }
             case let .eintrag(k, e): if k == "strategien", Lehrbuch.lektion(Lehrstunde.ersatz(fuer: e)) != nil { LehrAnsicht(id: Lehrstunde.ersatz(fuer: e)) } else { EintragAnsicht(katalog: k, id: e) }
             case let .artikel(nr): ArtikelAnsicht(nr: nr)
             case let .rubrik(id): RubrikAnsicht(id: id)
@@ -125,7 +130,11 @@ extension View {
             case let .routen(b): RoutenListe(bereich: b)
             case let .top(b): TopListe(bereich: b)
             case .modelle: ModellListe()
-            case .regal: Spieleregal()
+            case .regal: ScrollView { Spielebereich().padding(.top, 12) }.background(Farbe.grund).navigationTitle("Spiele")
+            case let .station(s): if s.art == .lektion { LehrAnsicht(id: s.id) } else { StationsAnsicht(station: s) }
+            case let .tor(k, n): TorAnsicht(kasten: k, stufe: n)
+            case let .lage(id): LageAnsicht(id: id)
+            case .schrank: SchrankAnsicht()
             case let .kasten(id): KastenAnsicht(id: id)
             case let .lektion(id): LehrAnsicht(id: id)
             case let .spiel(s): SpielAnsicht(spiel: s)
@@ -166,6 +175,11 @@ enum Startwunsch {
         case "modelle": [.modelle]
         case "schach": [.spiel(.schach)]
         case "regal": [.regal]
+        case "schrank": [.schrank]
+        case "raetsel": Lehrbuch.heute().map { [.lektion($0.id)] } ?? []
+        case "lage" where t.count == 2: [.lage(t[1])]
+        case "tor" where t.count == 3: [.tor(t[1], Int(t[2]) ?? 1)]
+        case "station" where t.count == 4: (Lernpfad.zu(t[2])?.stationen.first { $0.id == t[1...].joined(separator: ":") }).map { [.station($0)] } ?? []
         case "kasten" where t.count == 2: [.kasten(t[1])]
         case "lektion" where t.count == 2: [.lektion(t[1])]
         case "spiel" where t.count == 2: Spielkasten.Spiel(rawValue: t[1]).map { [.spiel($0)] } ?? []

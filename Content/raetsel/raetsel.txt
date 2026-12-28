@@ -1,0 +1,5290 @@
+# Rätsel des Tages. Erzeugt mit tools/raetsel, bitte nicht von Hand ändern.
+
+@tag-1 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange a1 b1 f1 a2 e2 f2 e3 blau c1 d1 e1 g1 a3 a4 e4
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe d2 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt drohen zwei Stellen auf einmal.
+setz d2 orange
+= Eine macht Blau zu.
+setz g2 blau
+tippe c2 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz c2 orange
+mark c2 d2 e2 f2 gelb
+
+@tag-2 | raetsel | Schach | schach
+brett schach
+stand rnb1k3/2qp4/1p3P2/p1p1N2r/P7/3P4/RPP2PP1/2BQKB2
+= Du bist Weiß und setzt in zwei Zügen matt.
+tippe h5 | Wohin geht dein erster Zug? | Fang mit einem Schach an. Nimm die Dame.
+= Schach. Schwarz hat kaum Auswahl.
+zug d1 h5
+= So weicht er aus.
+zug e8 f8
+tippe h8 f7 | Und jetzt matt. | Welche Figur kommt dem König am nächsten, ohne geschlagen zu werden?
+= Schachmatt.
+zug h5 h8
+mark h8 gruen
+
+@tag-3 | raetsel | Mühle | muehle
+brett muehle
+stand orange a1 a4 c5 d5 c4 blau a7 f6 b2 e5
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark c4 gelb
+tippe b4 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug c4 b4
+= Blau zieht und kann nichts dagegen tun.
+zug f6 f4
+tippe c4 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug c5 c4
+weg a7
+mark a4 b4 c4 gruen
+
+@tag-4 | raetsel | Dame | dame
+brett dame
+stand orange a5 g5 b4 f4 a3 g3 b2 d2 f2 h2 e1 g1 blau b8 h8 c7 e7 g7 b6 d6 f6 h6 e5 d4 h4
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark b4 gelb
+tippe c5 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug b4 c5
+= Blau muss schlagen.
+zug d6 b4
+weg c5
+tippe f8 a7 | Wo landest du am Ende deiner Sprünge? | Es sind zwei Sprünge in einem Zug.
+= Zwei auf einmal. Das hat sich gelohnt.
+zug f4 f8 dame
+weg e5
+weg e7
+
+@tag-5 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange c1 e1 f1 d2 e2 a4 blau a1 b1 d1 a2 a3 d3
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe c2 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt drohen zwei Stellen auf einmal.
+setz c2 orange
+= Eine macht Blau zu.
+setz f2 blau
+tippe b2 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz b2 orange
+mark b2 c2 d2 e2 gelb
+
+@tag-6 | raetsel | Schach | schach
+brett schach
+stand R1Q5/6kp/8/3p1B2/1p1P4/6P1/2P1PP1P/3Q1RK1
+= Du bist Weiß und setzt in einem Zug matt.
+tippe f8 | Tippe auf das Feld, auf dem deine Figur mattsetzt. | Deine Dame macht es.
+= Schachmatt. Der König hat kein Feld mehr.
+zug c8 f8
+mark f8 gruen
+
+@tag-7 | raetsel | Mühle | muehle
+brett muehle
+stand orange a7 d7 a1 f2 d5 e3 blau g7 d1 b6 f6 c5
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark a7 gelb
+tippe a4 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug a7 a4
+= Blau zieht und kann nichts dagegen tun.
+zug d1 g1
+tippe a7 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug d7 a7
+weg g7
+mark a1 a4 a7 gruen
+
+@tag-8 | raetsel | Dame | dame
+brett dame
+stand orange a3 g3 f2 h2 g1 orange:koenigin d8 a5 blau b8 h8 a7 h6 g5 h4 blau:koenigin f6 b2
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark g3 gelb
+tippe f4 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug g3 f4
+= Blau muss schlagen.
+zug g5 e3
+weg f4
+tippe d2 c1 | Wo landest du am Ende deiner Sprünge? | Es sind zwei Sprünge in einem Zug.
+= Zwei auf einmal. Das hat sich gelohnt.
+zug d8 d2
+weg f6
+weg e3
+
+@tag-9 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange c1 f1 g1 c2 g2 e3 f4 g4 f5 blau d1 e1 d2 e2 f2 c3 f3 g3 f6
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe e4 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt muss Blau etwas tun.
+setz e4 orange
+= Eine macht Blau zu.
+setz d3 blau
+tippe d4 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz d4 orange
+mark d4 e4 f4 g4 gelb
+
+@tag-10 | raetsel | Schach | schach
+brett schach
+stand 2k5/2p1bpp1/2P1pn1r/3p3p/3P1P1P/P7/1P1NQ1P1/R1B2RK1
+= Du bist Weiß und setzt in zwei Zügen matt.
+tippe a6 | Wohin geht dein erster Zug? | Fang mit einem Schach an. Nimm die Dame.
+= Schach. Schwarz hat kaum Auswahl.
+zug e2 a6
+= So weicht er aus.
+zug c8 d8
+tippe a8 | Und jetzt matt. | Welche Figur kommt dem König am nächsten, ohne geschlagen zu werden?
+= Schachmatt.
+zug a6 a8
+mark a8 gruen
+
+@tag-11 | raetsel | Mühle | muehle
+brett muehle
+stand orange a7 a1 f4 f2 b2 blau f6 d2 e3 d3
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark b2 gelb
+tippe b4 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug b2 b4
+= Blau zieht und kann nichts dagegen tun.
+zug d2 b2
+tippe a4 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug b4 a4
+weg f6
+mark a1 a4 a7 gruen
+
+@tag-12 | raetsel | Dame | dame
+brett dame
+stand orange d4 f4 h4 c3 e3 g3 b2 d2 f2 h2 c1 blau f8 h8 a7 e7 g7 b6 f6 h6 a5 g5 b4
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark d4 gelb
+tippe e5 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug d4 e5
+= Blau muss schlagen.
+zug f6 d4
+weg e5
+tippe d8 | Wo landest du am Ende deiner Sprünge? | Es sind zwei Sprünge in einem Zug.
+= Zwei auf einmal. Das hat sich gelohnt.
+zug h4 d8 dame
+weg g5
+weg e7
+
+@tag-13 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange b1 e1 g1 b2 d2 e2 g2 c3 g3 f4 d6 blau c1 d1 f1 c2 f2 d3 f3 c4 d4 g4 d5
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe e3 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt drohen zwei Stellen auf einmal.
+setz e3 orange
+= Eine macht Blau zu.
+setz e4 blau
+tippe e5 g5 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz e5 orange
+mark d6 e5 f4 g3 gelb
+
+@tag-14 | raetsel | Schach | schach
+brett schach
+stand 8/k7/8/6Q1/2B2P2/2P2N2/PP1N1P2/R3R1K1
+= Du bist Weiß und setzt in zwei Zügen matt.
+tippe e7 | Wohin geht dein erster Zug? | Fang mit einem Schach an. Nimm den Turm.
+= Schach. Schwarz hat kaum Auswahl.
+zug e1 e7
+= So weicht er aus.
+zug a7 a8
+tippe g8 | Und jetzt matt. | Welche Figur kommt dem König am nächsten, ohne geschlagen zu werden?
+= Schachmatt.
+zug g5 g8
+mark g8 gruen
+
+@tag-15 | raetsel | Mühle | muehle
+brett muehle
+stand orange a7 g7 d1 a1 f4 e3 blau g1 d6 e4 d3 c3 c4
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark a1 gelb
+tippe a4 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug a1 a4
+= Blau zieht und kann nichts dagegen tun.
+zug d3 d2
+tippe a1 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug d1 a1
+weg g1
+mark a1 a4 a7 gruen
+
+@tag-16 | raetsel | Dame | dame
+brett dame
+stand orange c7 d6 blau f8 a7 g7 f6 a5 g5 d4 blau:koenigin f4 c3 g1
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark c7 gelb
+tippe b8 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug c7 b8 dame
+= Blau muss schlagen.
+zug f4 c7
+weg d6
+tippe h6 | Wo landest du am Ende deiner Sprünge? | Es sind zwei Sprünge in einem Zug.
+= Zwei auf einmal. Das hat sich gelohnt.
+zug b8 h6
+weg c7
+weg g5
+
+@tag-17 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange d1 e1 c2 d2 e2 c3 e3 f3 f4 blau c1 f1 g1 f2 g2 d3 c4 d4 e4
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe g3 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt muss Blau etwas tun.
+setz g3 orange
+= Eine macht Blau zu.
+setz g4 blau
+tippe g5 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz g5 orange
+mark d2 e3 f4 g5 gelb
+
+@tag-18 | raetsel | Schach | schach
+brett schach
+stand 4kr2/2Q2ppR/P1p2n2/1p6/1P2NPP1/B6N/P3B3/R3K3
+= Du bist Weiß und setzt in einem Zug matt.
+tippe d6 | Tippe auf das Feld, auf dem deine Figur mattsetzt. | Dein Springer macht es.
+= Schachmatt. Der König hat kein Feld mehr.
+zug e4 d6
+mark d6 gruen
+
+@tag-19 | raetsel | Mühle | muehle
+brett muehle
+stand orange a1 a4 d2 c5 e4 c4 blau a7 f4 b4 d5 e5
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark d2 gelb
+tippe d3 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug d2 d3
+= Blau zieht und kann nichts dagegen tun.
+zug d5 d6
+tippe c3 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug d3 c3
+weg a7
+mark c3 c4 c5 gruen
+
+@tag-20 | raetsel | Dame | dame
+brett dame
+stand orange a5 b4 d4 f4 a3 e3 b2 d2 blau d8 a7 c7 b6 d6 h6 c5 g5 h4
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark f4 gelb
+tippe e5 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug f4 e5
+= Blau muss schlagen.
+zug d6 f4
+weg e5
+tippe b8 | Wo landest du am Ende deiner Sprünge? | Es sind zwei Sprünge in einem Zug.
+= Zwei auf einmal. Das hat sich gelohnt.
+zug b4 b8 dame
+weg c5
+weg c7
+
+@tag-21 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange d1 e1 c2 d2 e2 d3 e3 f4 g4 d5 e5 f5 blau b1 c1 f1 g1 b2 f2 g2 f3 g3 d4 e4 g5
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe c3 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt muss Blau etwas tun.
+setz c3 orange
+= Eine macht Blau zu.
+setz b3 blau
+tippe b4 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz b4 orange
+mark b4 c3 d2 e1 gelb
+
+@tag-22 | raetsel | Schach | schach
+brett schach
+stand 3Q3r/5pb1/3pkP2/1Bp1p2p/P7/2N3PR/1PPPNP2/R1B1K3
+= Du bist Weiß und setzt in einem Zug matt.
+tippe d7 | Tippe auf das Feld, auf dem deine Figur mattsetzt. | Dein Läufer macht es.
+= Schachmatt. Der König hat kein Feld mehr.
+zug b5 d7
+mark d7 gruen
+
+@tag-23 | raetsel | Mühle | muehle
+brett muehle
+stand orange d7 d1 b4 c5 e4 d3 blau a4 f6 c3 c4
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark b4 gelb
+tippe b2 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug b4 b2
+= Blau zieht und kann nichts dagegen tun.
+zug f6 f4
+tippe d2 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug b2 d2
+weg a4
+mark d1 d2 d3 gruen
+
+@tag-24 | raetsel | Dame | dame
+brett dame
+stand orange a5 d4 h4 c3 e3 g3 b2 d2 h2 c1 blau d8 a7 c7 g7 b6 f6 h6 c5 e5 g5 a3
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark e3 gelb
+tippe f4 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug e3 f4
+= Blau muss schlagen.
+zug c5 e3
+weg d4
+tippe b8 | Wo landest du am Ende deiner Sprünge? | Es sind zwei Sprünge in einem Zug.
+= Zwei auf einmal. Das hat sich gelohnt.
+zug f4 b8 dame
+weg e5
+weg c7
+
+@tag-25 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange c1 d1 e1 d2 e2 blau b1 f1 g1 g2 e3
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe c2 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt drohen zwei Stellen auf einmal.
+setz c2 orange
+= Eine macht Blau zu.
+setz f2 blau
+tippe b2 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz b2 orange
+mark b2 c2 d2 e2 gelb
+
+@tag-26 | raetsel | Schach | schach
+brett schach
+stand rnQ2b1N/1p4pp/3k4/p3p3/2B1P3/2N5/PBPP1PPP/R3K2R
+= Du bist Weiß und setzt in einem Zug matt.
+tippe a3 | Tippe auf das Feld, auf dem deine Figur mattsetzt. | Dein Läufer macht es.
+= Schachmatt. Der König hat kein Feld mehr.
+zug b2 a3
+mark a3 gruen
+
+@tag-27 | raetsel | Mühle | muehle
+brett muehle
+stand orange g4 d1 d2 c5 e4 blau g1 a4 b6 f6 b4
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark e4 gelb
+tippe e3 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug e4 e3
+= Blau zieht und kann nichts dagegen tun.
+zug b4 c4
+tippe d3 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug e3 d3
+weg g1
+mark d1 d2 d3 gruen
+
+@tag-28 | raetsel | Dame | dame
+brett dame
+stand orange a3 e3 g3 b2 f2 h2 blau d8 g7 f6 c5 e5 g5 d4 h4 blau:koenigin e1
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark g3 gelb
+tippe f4 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug g3 f4
+= Blau muss schlagen.
+zug e5 g3
+weg f4
+tippe f8 | Wo landest du am Ende deiner Sprünge? | Es sind drei Sprünge in einem Zug.
+= Drei auf einmal. Das hat sich gelohnt.
+zug h2 f8 dame
+weg g3
+weg g5
+weg g7
+
+@tag-29 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange b1 f1 c2 e2 g2 f3 g3 f4 blau c1 d1 e1 g1 d2 f2 c3 f5
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe d3 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt drohen zwei Stellen auf einmal.
+setz d3 orange
+= Eine macht Blau zu.
+setz e3 blau
+tippe c4 e4 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz c4 orange
+mark c4 d3 e2 f1 gelb
+
+@tag-30 | raetsel | Schach | schach
+brett schach
+stand r1k2b1r/3n1R2/P1p5/3p1Q2/1P1P1P2/R1P5/3N1P2/2B2K2
+= Du bist Weiß und setzt in zwei Zügen matt.
+tippe d7 | Wohin geht dein erster Zug? | Fang mit einem Schach an. Nimm die Dame.
+= Schach. Schwarz hat nur einen Zug.
+zug f5 d7
+= So weicht er aus.
+zug c8 b8
+tippe d8 e8 b7 c7 | Und jetzt matt. | Welche Figur kommt dem König am nächsten, ohne geschlagen zu werden?
+= Schachmatt.
+zug d7 c7
+mark c7 gruen
+
+@tag-31 | raetsel | Mühle | muehle
+brett muehle
+stand orange a1 c5 e4 e3 blau d7 g4 d6 f2
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark c5 gelb
+tippe d5 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug c5 d5
+= Blau zieht und kann nichts dagegen tun.
+zug g4 f4
+tippe e5 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug d5 e5
+weg d7
+mark e5 e4 e3 gruen
+
+@tag-32 | raetsel | Dame | dame
+brett dame
+stand orange d4 f4 a3 c3 e3 b2 d2 f2 h2 a1 e1 orange:koenigin c7 blau h8 a7 e7 g7 b6 f6 h6 a5 c5 g5 h4
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark c3 gelb
+tippe b4 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug c3 b4
+= Blau muss schlagen.
+zug a5 c3
+weg b4
+tippe f8 | Wo landest du am Ende deiner Sprünge? | Es sind drei Sprünge in einem Zug.
+= Drei auf einmal. Das hat sich gelohnt.
+zug d2 f8 dame
+weg c3
+weg c5
+weg e7
+
+@tag-33 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange b1 c1 f1 b2 e2 b3 d3 g3 blau d1 e1 g1 c2 d2 f2 g2 b4
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe c3 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt drohen zwei Stellen auf einmal.
+setz c3 orange
+= Eine macht Blau zu.
+setz c4 blau
+tippe e3 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz e3 orange
+mark b3 c3 d3 e3 gelb
+
+@tag-34 | raetsel | Schach | schach
+brett schach
+stand 3n4/3k4/5p1r/2Qp3p/3P1P1P/5B2/PP1N1P2/R3R1K1
+= Du bist Weiß und setzt in einem Zug matt.
+tippe e7 | Tippe auf das Feld, auf dem deine Figur mattsetzt. | Dein Turm macht es.
+= Schachmatt. Der König hat kein Feld mehr.
+zug e1 e7
+mark e7 gruen
+
+@tag-35 | raetsel | Mühle | muehle
+brett muehle
+stand orange d1 d2 b4 e4 blau a1 b6 f2 c5 e5 c4
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark e4 gelb
+tippe e3 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug e4 e3
+= Blau zieht und kann nichts dagegen tun.
+zug b6 d6
+tippe d3 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug e3 d3
+weg a1
+mark d1 d2 d3 gruen
+
+@tag-36 | raetsel | Dame | dame
+brett dame
+stand orange b6 f4 a3 e3 d2 f2 h2 g1 blau d8 c7 f6 h6 a5 c5 b4 h4
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark f4 gelb
+tippe g5 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug f4 g5
+= Blau muss schlagen.
+zug h6 f4
+weg g5
+tippe e7 | Wo landest du am Ende deiner Sprünge? | Es sind zwei Sprünge in einem Zug.
+= Zwei auf einmal. Das hat sich gelohnt.
+zug e3 e7
+weg f4
+weg f6
+
+@tag-37 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange c1 g1 b2 c2 b3 e3 blau b1 d1 e1 d2 e2 g2
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe c3 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt drohen zwei Stellen auf einmal.
+setz c3 orange
+= Eine macht Blau zu.
+setz d3 blau
+tippe c4 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz c4 orange
+mark c1 c2 c3 c4 gelb
+
+@tag-38 | raetsel | Schach | schach
+brett schach
+stand 5k2/pp3ppR/3p4/P7/4R1P1/1P4P1/2P1PP2/2Q1KBN1
+= Du bist Weiß und setzt in einem Zug matt.
+tippe h8 | Tippe auf das Feld, auf dem deine Figur mattsetzt. | Dein Turm macht es.
+= Schachmatt. Der König hat kein Feld mehr.
+zug h7 h8
+mark h8 gruen
+
+@tag-39 | raetsel | Mühle | muehle
+brett muehle
+stand orange g1 a4 f4 e5 c3 blau a7 g7 f6 b2 d5 c4
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark g1 gelb
+tippe g4 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug g1 g4
+= Blau zieht und kann nichts dagegen tun.
+zug b2 d2
+tippe e4 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug e5 e4
+weg a7
+mark g4 f4 e4 gruen
+
+@tag-40 | raetsel | Dame | dame
+brett dame
+stand orange a5 g5 b4 h4 f2 h2 a1 c1 e1 blau f8 h8 a7 e7 d6 f6 h6
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark f2 gelb
+tippe g3 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug f2 g3
+= Blau muss schlagen.
+zug h6 f4
+weg g5
+tippe c7 g7 | Wo landest du am Ende deiner Sprünge? | Es sind zwei Sprünge in einem Zug.
+= Zwei auf einmal. Das hat sich gelohnt.
+zug g3 c7
+weg f4
+weg d6
+
+@tag-41 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange c1 e1 g1 b2 e2 f2 b3 e3 f3 b5 blau a1 b1 d1 f1 c2 d2 b4 e4 f4 e5
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe d3 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt drohen zwei Stellen auf einmal.
+setz d3 orange
+= Eine macht Blau zu.
+setz d4 blau
+tippe c3 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz c3 orange
+mark b3 c3 d3 e3 gelb
+
+@tag-42 | raetsel | Schach | schach
+brett schach
+stand 1rbqk3/p2pp1bn/P6p/1B2NP1p/3P4/2N5/P4PPP/R2Q1K1R
+= Du bist Weiß und setzt in zwei Zügen matt.
+tippe h5 | Wohin geht dein erster Zug? | Fang mit einem Schach an. Nimm die Dame.
+= Schach. Schwarz hat nur einen Zug.
+zug d1 h5
+= So weicht er aus.
+zug e8 f8
+tippe f7 | Und jetzt matt. | Welche Figur kommt dem König am nächsten, ohne geschlagen zu werden?
+= Schachmatt.
+zug h5 f7
+mark f7 gruen
+
+@tag-43 | raetsel | Mühle | muehle
+brett muehle
+stand orange a7 g7 f6 c5 blau d1 a4 b6 b4
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark f6 gelb
+tippe d6 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug f6 d6
+= Blau zieht und kann nichts dagegen tun.
+zug a4 a1
+tippe d7 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug d6 d7
+weg d1
+mark a7 d7 g7 gruen
+
+@tag-44 | raetsel | Dame | dame
+brett dame
+stand orange f6 a5 e5 b4 b2 d2 f2 h2 a1 e1 g1 blau b8 d8 h8 a7 c7 g7 d6 g5 d4 f4 h4
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark f2 gelb
+tippe g3 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug f2 g3
+= Blau muss schlagen.
+zug h4 f2
+weg g3
+tippe e7 | Wo landest du am Ende deiner Sprünge? | Es sind drei Sprünge in einem Zug.
+= Drei auf einmal. Das hat sich gelohnt.
+zug g1 e7
+weg f2
+weg d4
+weg d6
+
+@tag-45 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange d1 e1 d2 e2 d4 blau c1 f1 g1 d3 e3
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe f2 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt drohen zwei Stellen auf einmal.
+setz f2 orange
+= Eine macht Blau zu.
+setz c2 blau
+tippe g2 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz g2 orange
+mark d2 e2 f2 g2 gelb
+
+@tag-46 | raetsel | Schach | schach
+brett schach
+stand 5k2/3Q4/5p2/PP4p1/4P2P/4B1P1/1R1N1P2/2R3K1
+= Du bist Weiß und setzt in einem Zug matt.
+tippe c8 | Tippe auf das Feld, auf dem deine Figur mattsetzt. | Dein Turm macht es.
+= Schachmatt. Der König hat kein Feld mehr.
+zug c1 c8
+mark c8 gruen
+
+@tag-47 | raetsel | Mühle | muehle
+brett muehle
+stand orange a7 a1 f2 b2 c5 blau g1 a4 d6 f6 e4 c4
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark a1 gelb
+tippe d1 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug a1 d1
+= Blau zieht und kann nichts dagegen tun.
+zug g1 g4
+tippe d2 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug d1 d2
+weg g4
+mark f2 d2 b2 gruen
+
+@tag-48 | raetsel | Dame | dame
+brett dame
+stand orange e5 d4 f4 h4 c3 e3 g3 b2 a1 g1 blau h8 a7 c7 e7 g7 b6 f6 h6 a5 c5
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark e5 gelb
+tippe d6 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug e5 d6
+= Blau muss schlagen.
+zug c7 e5
+weg d6
+tippe f8 | Wo landest du am Ende deiner Sprünge? | Es sind zwei Sprünge in einem Zug.
+= Zwei auf einmal. Das hat sich gelohnt.
+zug f4 f8 dame
+weg e5
+weg e7
+
+@tag-49 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange b1 c1 e1 g1 d2 f2 c3 e3 blau a1 d1 f1 b2 c2 e2 c4 e4
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe d3 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt drohen zwei Stellen auf einmal.
+setz d3 orange
+= Eine macht Blau zu.
+setz f3 blau
+tippe b3 d4 f4 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz b3 orange
+mark b3 c3 d3 e3 gelb
+
+@tag-50 | raetsel | Schach | schach
+brett schach
+stand 5k2/8/4B2p/p1pQ3N/5P1P/1P6/R1P5/5RK1
+= Du bist Weiß und setzt in einem Zug matt.
+tippe d8 | Tippe auf das Feld, auf dem deine Figur mattsetzt. | Deine Dame macht es.
+= Schachmatt. Der König hat kein Feld mehr.
+zug d5 d8
+mark d8 gruen
+
+@tag-51 | raetsel | Mühle | muehle
+brett muehle
+stand orange d7 d6 d2 d3 c3 c4 blau b6 f6 f4 c5
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark d3 gelb
+tippe e3 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug d3 e3
+= Blau zieht und kann nichts dagegen tun.
+zug b6 b4
+tippe d3 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug d2 d3
+weg f6
+mark e3 d3 c3 gruen
+
+@tag-52 | raetsel | Dame | dame
+brett dame
+stand orange a5 b4 f4 a3 e3 g3 b2 d2 f2 h2 a1 orange:koenigin h8 blau c7 e7 b6 d6 h6 c5 g5 h4
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark f4 gelb
+tippe e5 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug f4 e5
+= Blau muss schlagen.
+zug d6 f4
+weg e5
+tippe b8 f8 | Wo landest du am Ende deiner Sprünge? | Es sind zwei Sprünge in einem Zug.
+= Zwei auf einmal. Das hat sich gelohnt.
+zug b4 b8 dame
+weg c5
+weg c7
+
+@tag-53 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange b1 c1 e1 g1 b2 c2 d2 c3 e3 blau a1 d1 f1 a2 e2 f2 g2 c4 e4
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe d3 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt drohen zwei Stellen auf einmal.
+setz d3 orange
+= Eine macht Blau zu.
+setz f3 blau
+tippe b3 f4 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz b3 orange
+mark b3 c3 d3 e3 gelb
+
+@tag-54 | raetsel | Schach | schach
+brett schach
+stand rn2k1nr/5p2/pp4pp/2p1P3/1PP3Q1/2N5/P3P1P1/R3KBNR
+= Du bist Weiß und setzt in zwei Zügen matt.
+tippe c8 | Wohin geht dein erster Zug? | Fang mit einem Schach an. Nimm die Dame.
+= Schach. Schwarz hat nur einen Zug.
+zug g4 c8
+= So weicht er aus.
+zug e8 e7
+tippe d5 | Und jetzt matt. | Welche Figur kommt dem König am nächsten, ohne geschlagen zu werden?
+= Schachmatt.
+zug c3 d5
+mark d5 gruen
+
+@tag-55 | raetsel | Mühle | muehle
+brett muehle
+stand orange g4 g1 d6 e3 c4 blau d2 b2 c5 d3 c3
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark d6 gelb
+tippe d7 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug d6 d7
+= Blau zieht und kann nichts dagegen tun.
+zug c5 d5
+tippe g7 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug d7 g7
+weg d2
+mark g7 g4 g1 gruen
+
+@tag-56 | raetsel | Dame | dame
+brett dame
+stand orange c3 e3 b2 f2 a1 orange:koenigin e7 blau g7 d6 h6 c5 blau:koenigin g1
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark f2 gelb
+tippe g3 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug f2 g3
+= Blau muss schlagen.
+zug g1 d4
+weg e3
+tippe c7 | Wo landest du am Ende deiner Sprünge? | Es sind zwei Sprünge in einem Zug.
+= Zwei auf einmal. Das hat sich gelohnt.
+zug c3 c7
+weg d4
+weg d6
+
+@tag-57 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange b1 c1 f1 b2 c2 f2 g2 d3 e3 blau a1 d1 e1 g1 a2 d2 e2 c3 e4
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe f3 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt drohen zwei Stellen auf einmal.
+setz f3 orange
+= Eine macht Blau zu.
+setz g3 blau
+tippe f4 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz f4 orange
+mark f1 f2 f3 f4 gelb
+
+@tag-58 | raetsel | Schach | schach
+brett schach
+stand 3r1b2/pp2k3/3p1p2/1B2pPPQ/1P6/B7/P1PN2P1/R2K4
+= Du bist Weiß und setzt in zwei Zügen matt.
+tippe h7 | Wohin geht dein erster Zug? | Fang mit einem Schach an. Nimm die Dame.
+= Schach. Schwarz hat nur einen Zug.
+zug h5 h7
+= So weicht er aus.
+zug f8 g7
+tippe g7 | Und jetzt matt. | Welche Figur kommt dem König am nächsten, ohne geschlagen zu werden?
+= Schachmatt.
+zug h7 g7
+mark g7 gruen
+
+@tag-59 | raetsel | Mühle | muehle
+brett muehle
+stand orange g1 a1 f6 e4 c3 blau g7 b2 c5 d5 d3 c4
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark g1 gelb
+tippe g4 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug g1 g4
+= Blau zieht und kann nichts dagegen tun.
+zug g7 d7
+tippe f4 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug f6 f4
+weg d7
+mark g4 f4 e4 gruen
+
+@tag-60 | raetsel | Dame | dame
+brett dame
+stand orange g5 b4 f4 a3 g3 b2 h2 a1 blau h8 a7 c7 e7 d6 h6 a5 e5 h4 e3 f2
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark b4 gelb
+tippe c5 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug b4 c5
+= Blau muss schlagen.
+zug d6 b4
+weg c5
+tippe b8 f8 | Wo landest du am Ende deiner Sprünge? | Es sind zwei Sprünge in einem Zug.
+= Zwei auf einmal. Das hat sich gelohnt.
+zug f4 b8 dame
+weg e5
+weg c7
+
+@tag-61 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange c1 f1 c2 d2 f2 c3 d3 e4 d5 blau b1 d1 e1 g1 e2 g2 e3 c4 d4
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe f3 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt muss Blau etwas tun.
+setz f3 orange
+= Eine macht Blau zu.
+setz f4 blau
+tippe f5 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz f5 orange
+mark c2 d3 e4 f5 gelb
+
+@tag-62 | raetsel | Schach | schach
+brett schach
+stand rn1q3r/1pk2ppp/7n/p1BQ3b/7P/6P1/PP2PPB1/RN2K1NR
+= Du bist Weiß und setzt in einem Zug matt.
+tippe b7 | Tippe auf das Feld, auf dem deine Figur mattsetzt. | Deine Dame macht es.
+= Schachmatt. Der König hat kein Feld mehr.
+zug d5 b7
+mark b7 gruen
+
+@tag-63 | raetsel | Mühle | muehle
+brett muehle
+stand orange a7 g7 g4 d2 c5 c3 blau g1 b6 f4 d3
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark g7 gelb
+tippe d7 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug g7 d7
+= Blau zieht und kann nichts dagegen tun.
+zug b6 d6
+tippe g7 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug g4 g7
+weg g1
+mark a7 d7 g7 gruen
+
+@tag-64 | raetsel | Dame | dame
+brett dame
+stand orange e5 a3 c3 g3 a1 orange:koenigin d8 blau h8 g7 b6 a5 c5 b4 blau:koenigin c1
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark c3 gelb
+tippe d4 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug c3 d4
+= Blau muss schlagen.
+zug c5 e3
+weg d4
+tippe a7 | Wo landest du am Ende deiner Sprünge? | Es sind zwei Sprünge in einem Zug.
+= Zwei auf einmal. Das hat sich gelohnt.
+zug a3 a7
+weg b4
+weg b6
+
+@tag-65 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange d1 g1 d2 f2 g2 f3 g3 c4 d4 blau b1 c1 f1 c2 c3 d3 f4 g4 g5
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe e1 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt muss Blau etwas tun.
+setz e1 orange
+= Eine macht Blau zu.
+setz e2 blau
+tippe e3 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz e3 orange
+mark d4 e3 f2 g1 gelb
+
+@tag-66 | raetsel | Schach | schach
+brett schach
+stand 2bQ3r/rpb1n1kp/4p3/p3P3/2P1B2R/P5P1/1P2NP2/RNB1K3
+= Du bist Weiß und setzt in zwei Zügen matt.
+tippe e7 | Wohin geht dein erster Zug? | Fang mit einem Schach an. Nimm die Dame.
+= Schach. Schwarz hat nur einen Zug.
+zug d8 e7
+= So weicht er aus.
+zug g7 g8
+tippe g4 | Und jetzt matt. | Welche Figur kommt dem König am nächsten, ohne geschlagen zu werden?
+= Schachmatt.
+zug h4 g4
+mark g4 gruen
+
+@tag-67 | raetsel | Mühle | muehle
+brett muehle
+stand orange a1 f6 f2 d2 blau g4 d6 b4 c3
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark f2 gelb
+tippe f4 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug f2 f4
+= Blau zieht und kann nichts dagegen tun.
+zug c3 c4
+tippe f2 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug d2 f2
+weg g4
+mark f6 f4 f2 gruen
+
+@tag-68 | raetsel | Dame | dame
+brett dame
+stand orange a5 c5 e5 h4 a3 c3 d2 h2 g1 orange:koenigin d4 blau c7 e7 g7 f6 g5 f4 blau:koenigin g3
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark d2 gelb
+tippe e3 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug d2 e3
+= Blau muss schlagen.
+zug f4 d2
+weg e3
+tippe f8 | Wo landest du am Ende deiner Sprünge? | Es sind drei Sprünge in einem Zug.
+= Drei auf einmal. Das hat sich gelohnt.
+zug h2 f8 dame
+weg g3
+weg g5
+weg g7
+
+@tag-69 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange d1 e1 e2 f2 f3 d4 blau c1 f1 c2 d2 d3 d5
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe e3 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt drohen zwei Stellen auf einmal.
+setz e3 orange
+= Eine macht Blau zu.
+setz g1 blau
+tippe e4 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz e4 orange
+mark e1 e2 e3 e4 gelb
+
+@tag-70 | raetsel | Schach | schach
+brett schach
+stand rnb3r1/ppp2ppp/3p4/3PP3/2B3k1/2NQ1N2/P1P2PPP/R3K2R
+= Du bist Weiß und setzt in zwei Zügen matt.
+tippe h3 | Wohin geht dein erster Zug? | Fang mit einem Schach an. Nimm den Bauern.
+= Schach. Schwarz hat kaum Auswahl.
+zug h2 h3
+= So weicht er aus.
+zug g4 h5
+tippe h7 | Und jetzt matt. | Welche Figur kommt dem König am nächsten, ohne geschlagen zu werden?
+= Schachmatt.
+zug d3 h7
+mark h7 gruen
+
+@tag-71 | raetsel | Mühle | muehle
+brett muehle
+stand orange a1 a4 f4 d3 c4 blau d7 g4 b2 c5 e3
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark a4 gelb
+tippe b4 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug a4 b4
+= Blau zieht und kann nichts dagegen tun.
+zug e3 e4
+tippe a4 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug a1 a4
+weg d7
+mark a4 b4 c4 gruen
+
+@tag-72 | raetsel | Dame | dame
+brett dame
+stand orange a3 e3 d2 f2 h2 e1 g1 blau f8 a7 g7 d6 f6 h6 g5 f4 h4 blau:koenigin a1
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark f2 gelb
+tippe g3 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug f2 g3
+= Blau muss schlagen.
+zug h4 f2
+weg g3
+tippe c7 | Wo landest du am Ende deiner Sprünge? | Es sind drei Sprünge in einem Zug.
+= Drei auf einmal. Das hat sich gelohnt.
+zug e1 c7
+weg f2
+weg f4
+weg d6
+
+@tag-73 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange b1 c1 e1 b2 e2 c3 a4 c4 blau a1 d1 a2 c2 d2 a3 b3 b4
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe d3 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt drohen zwei Stellen auf einmal.
+setz d3 orange
+= Eine macht Blau zu.
+setz f1 blau
+tippe b5 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz b5 orange
+mark b5 c4 d3 e2 gelb
+
+@tag-74 | raetsel | Schach | schach
+brett schach
+stand rn1k1br1/pb3Q2/3NP1p1/1pp4P/1P6/2BB4/P1P4P/2R1K1NR
+= Du bist Weiß und setzt in zwei Zügen matt.
+tippe f6 | Wohin geht dein erster Zug? | Fang mit einem Schach an. Nimm den Läufer.
+= Schach. Schwarz hat nur einen Zug.
+zug c3 f6
+= So weicht er aus.
+zug f8 e7
+tippe e7 | Und jetzt matt. | Welche Figur kommt dem König am nächsten, ohne geschlagen zu werden?
+= Schachmatt.
+zug f7 e7
+mark e7 gruen
+
+@tag-75 | raetsel | Mühle | muehle
+brett muehle
+stand orange b4 e5 e3 d3 blau d1 f6 b2 d5 c4
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark e3 gelb
+tippe e4 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug e3 e4
+= Blau zieht und kann nichts dagegen tun.
+zug f6 d6
+tippe e3 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug d3 e3
+weg d1
+mark e5 e4 e3 gruen
+
+@tag-76 | raetsel | Dame | dame
+brett dame
+stand orange h6 b4 a3 c3 g3 b2 f2 h2 c1 blau d8 h8 e7 b6 d6 a5 e5 d4 h4
+= Du bist Orange. Gib etwas her und hol dir mehr zurück.
+mark b4 gelb
+tippe c5 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug b4 c5
+= Blau muss schlagen.
+zug d6 d2
+weg c5
+weg c3
+tippe a7 | Wo landest du am Ende deiner Sprünge? | Es sind drei Sprünge in einem Zug.
+= Drei auf einmal. Das hat sich gelohnt.
+zug c1 a7
+weg d2
+weg d4
+weg b6
+
+@tag-77 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange a1 c1 d1 c2 d2 blau b1 e1 g1 c3 d3
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe b2 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt drohen zwei Stellen auf einmal.
+setz b2 orange
+= Eine macht Blau zu.
+setz e2 blau
+tippe a2 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz a2 orange
+mark a2 b2 c2 d2 gelb
+
+@tag-78 | raetsel | Schach | schach
+brett schach
+stand 1rbkr3/1p5p/pP2p1p1/3PBp2/P3P3/6P1/R3P1BP/3Q1K1R
+= Du bist Weiß und setzt in zwei Zügen matt.
+tippe e6 | Wohin geht dein erster Zug? | Fang mit einem Schach an. Nimm den Bauern.
+= Schach. Schwarz hat kaum Auswahl.
+zug d5 e6
+= So weicht er aus.
+zug d8 e7
+tippe d6 | Und jetzt matt. | Welche Figur kommt dem König am nächsten, ohne geschlagen zu werden?
+= Schachmatt.
+zug d1 d6
+mark d6 gruen
+
+@tag-79 | raetsel | Mühle | muehle
+brett muehle
+stand orange d7 g7 d5 c3 c4 blau b4 c5 e5 e3 d3
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark d7 gelb
+tippe d6 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug d7 d6
+= Blau zieht und kann nichts dagegen tun.
+zug e3 e4
+tippe d7 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug g7 d7
+weg b4
+mark d7 d6 d5 gruen
+
+@tag-80 | raetsel | Dame | dame
+brett dame
+stand orange a5 e5 b4 d4 a3 g3 f2 h2 orange:koenigin d8 f8 blau b8 a7 c7 b6 g5 h4 blau:koenigin c1
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark d4 gelb
+tippe c5 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug d4 c5
+= Blau muss schlagen.
+zug b6 d4
+weg c5
+tippe h6 | Wo landest du am Ende deiner Sprünge? | Es sind drei Sprünge in einem Zug.
+= Drei auf einmal. Das hat sich gelohnt.
+zug d8 h6
+weg c7
+weg d4
+weg g5
+
+@tag-81 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange a1 c1 d1 f1 c2 e2 c4 blau b1 e1 f2 c3 e3 f3 c5
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe b2 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt muss Blau etwas tun.
+setz b2 orange
+= Eine macht Blau zu.
+setz d2 blau
+tippe d3 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz d3 orange
+mark c4 d3 e2 f1 gelb
+
+@tag-82 | raetsel | Schach | schach
+brett schach
+stand 8/8/8/P1B3k1/P3Q1P1/4p3/1P5P/2KR2NR
+= Du bist Weiß und setzt in zwei Zügen matt.
+tippe f5 | Wohin geht dein erster Zug? | Fang mit einem Schach an. Nimm die Dame.
+= Schach. Schwarz hat kaum Auswahl.
+zug e4 f5
+= So weicht er aus.
+zug g5 h6
+tippe f8 | Und jetzt matt. | Welche Figur kommt dem König am nächsten, ohne geschlagen zu werden?
+= Schachmatt.
+zug c5 f8
+mark f8 gruen
+
+@tag-83 | raetsel | Mühle | muehle
+brett muehle
+stand orange b6 d6 f2 d2 b4 d3 blau a7 d1 b2 e5 e3 c4
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark f2 gelb
+tippe f4 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug f2 f4
+= Blau zieht und kann nichts dagegen tun.
+zug a7 d7
+tippe f6 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug f4 f6
+weg d7
+mark b6 d6 f6 gruen
+
+@tag-84 | raetsel | Dame | dame
+brett dame
+stand orange a5 b4 f4 a3 c3 e3 g3 b2 f2 h2 e1 g1 blau b8 d8 a7 c7 e7 g7 d6 h6 c5 e5 g5 h4
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark e3 gelb
+tippe d4 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug e3 d4
+= Blau muss schlagen.
+zug c5 e3
+weg d4
+tippe h8 | Wo landest du am Ende deiner Sprünge? | Es sind drei Sprünge in einem Zug.
+= Drei auf einmal. Das hat sich gelohnt.
+zug f2 h8 dame
+weg e3
+weg e5
+weg g7
+
+@tag-85 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange b1 e1 d2 e2 f2 d3 e3 f3 g4 blau d1 f1 g1 b2 g2 g3 d4 e4 f4
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe c1 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt muss Blau etwas tun.
+setz c1 orange
+= Eine macht Blau zu.
+setz c2 blau
+tippe c3 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz c3 orange
+mark c3 d3 e3 f3 gelb
+
+@tag-86 | raetsel | Schach | schach
+brett schach
+stand 8/7k/RB1Q4/8/2P5/P1N1PNP1/P1P5/R3KB2
+= Du bist Weiß und setzt in zwei Zügen matt.
+tippe a7 | Wohin geht dein erster Zug? | Fang mit einem Schach an. Nimm den Turm.
+= Schach. Schwarz hat kaum Auswahl.
+zug a6 a7
+= So weicht er aus.
+zug h7 h8
+tippe b8 d8 f8 | Und jetzt matt. | Welche Figur kommt dem König am nächsten, ohne geschlagen zu werden?
+= Schachmatt.
+zug d6 d8
+mark d8 gruen
+
+@tag-87 | raetsel | Mühle | muehle
+brett muehle
+stand orange d1 f4 b4 c4 blau g1 f6 f2 e4 e3
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark d1 gelb
+tippe a1 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug d1 a1
+= Blau zieht und kann nichts dagegen tun.
+zug g1 d1
+tippe a4 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug a1 a4
+weg d1
+mark a4 b4 c4 gruen
+
+@tag-88 | raetsel | Dame | dame
+brett dame
+stand orange a5 d4 h4 a3 e3 d2 f2 h2 c1 e1 blau b8 c7 e7 g7 b6 f6 h6 c5 g5 f4
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark d4 gelb
+tippe e5 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug d4 e5
+= Blau muss schlagen.
+zug f6 d4
+weg e5
+tippe d8 h8 | Wo landest du am Ende deiner Sprünge? | Es sind zwei Sprünge in einem Zug.
+= Zwei auf einmal. Das hat sich gelohnt.
+zug h4 h8 dame
+weg g5
+weg g7
+
+@tag-89 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange b1 c1 f1 g1 d2 f2 c3 f3 g3 d4 e4 blau d1 e1 c2 e2 g2 d3 e3 c4 f4 g4 g5
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe b2 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt drohen zwei Stellen auf einmal.
+setz b2 orange
+= Eine macht Blau zu.
+setz e5 blau
+tippe a1 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz a1 orange
+mark a1 b2 c3 d4 gelb
+
+@tag-90 | raetsel | Schach | schach
+brett schach
+stand 2N1brk1/5p2/n1rN3Q/p1p2P2/Pb2P2P/4B1P1/1PP3B1/R5KR
+= Du bist Weiß und setzt in einem Zug matt.
+tippe e7 | Tippe auf das Feld, auf dem deine Figur mattsetzt. | Dein Springer macht es.
+= Schachmatt. Der König hat kein Feld mehr.
+zug c8 e7
+mark e7 gruen
+
+@tag-91 | raetsel | Mühle | muehle
+brett muehle
+stand orange d1 b6 f4 b4 c5 blau g1 d6 f6 d5 e5 c3
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark d1 gelb
+tippe d2 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug d1 d2
+= Blau zieht und kann nichts dagegen tun.
+zug g1 d1
+tippe b2 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug d2 b2
+weg d1
+mark b2 b4 b6 gruen
+
+@tag-92 | raetsel | Dame | dame
+brett dame
+stand orange e5 f4 g3 b2 f2 a1 c1 blau h8 a7 c7 g7 h6 a5 b4 h4 a3 blau:koenigin e1
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark e5 gelb
+tippe f6 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug e5 f6
+= Blau muss schlagen.
+zug g7 e5
+weg f6
+tippe b8 | Wo landest du am Ende deiner Sprünge? | Es sind zwei Sprünge in einem Zug.
+= Zwei auf einmal. Das hat sich gelohnt.
+zug f4 b8 dame
+weg e5
+weg c7
+
+@tag-93 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange c1 d1 c2 d2 e2 b3 f3 c4 d4 blau b1 e1 f1 b2 f2 c3 d3 e3 d5
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe e4 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt drohen zwei Stellen auf einmal.
+setz e4 orange
+= Eine macht Blau zu.
+setz f4 blau
+tippe b4 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz b4 orange
+mark b4 c4 d4 e4 gelb
+
+@tag-94 | raetsel | Schach | schach
+brett schach
+stand r3qkr1/1p1pNp2/p1p2P2/P6p/3NP2Q/3P2P1/1P3P1P/R1B1K2R
+= Du bist Weiß und setzt in zwei Zügen matt.
+tippe h6 | Wohin geht dein erster Zug? | Fang mit einem Schach an. Nimm den Läufer.
+= Schach. Schwarz hat nur einen Zug.
+zug c1 h6
+= So weicht er aus.
+zug g8 g7
+tippe g7 | Und jetzt matt. | Welche Figur kommt dem König am nächsten, ohne geschlagen zu werden?
+= Schachmatt.
+zug f6 g7
+mark g7 gruen
+
+@tag-95 | raetsel | Mühle | muehle
+brett muehle
+stand orange g4 a1 d6 e4 blau a7 g7 a4 b2 c3
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark d6 gelb
+tippe f6 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug d6 f6
+= Blau zieht und kann nichts dagegen tun.
+zug c3 c4
+tippe f4 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug f6 f4
+weg a7
+mark g4 f4 e4 gruen
+
+@tag-96 | raetsel | Dame | dame
+brett dame
+stand orange d4 f4 h4 c3 e3 g3 b2 f2 h2 a1 c1 blau f8 h8 c7 e7 g7 b6 d6 f6 h6 a5 e5 a3
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark h4 gelb
+tippe g5 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug h4 g5
+= Blau muss schlagen.
+zug f6 h4
+weg g5
+tippe d8 | Wo landest du am Ende deiner Sprünge? | Es sind zwei Sprünge in einem Zug.
+= Zwei auf einmal. Das hat sich gelohnt.
+zug d4 d8 dame
+weg e5
+weg e7
+
+@tag-97 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange c1 d1 f1 c2 d2 blau b1 e1 g1 g2 c3
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe e2 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt drohen zwei Stellen auf einmal.
+setz e2 orange
+= Eine macht Blau zu.
+setz b2 blau
+tippe f2 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz f2 orange
+mark c2 d2 e2 f2 gelb
+
+@tag-98 | raetsel | Schach | schach
+brett schach
+stand 2B2kn1/4pp2/2P4p/p2pP3/2pN4/2P2R2/3BP2P/2RQK3
+= Du bist Weiß und setzt in zwei Zügen matt.
+tippe e6 | Wohin geht dein erster Zug? | Fang mit einem Schach an. Nimm den Springer.
+= Schach. Schwarz hat nur einen Zug.
+zug d4 e6
+= So weicht er aus.
+zug f8 e8
+tippe d7 | Und jetzt matt. | Welche Figur kommt dem König am nächsten, ohne geschlagen zu werden?
+= Schachmatt.
+zug c8 d7
+mark d7 gruen
+
+@tag-99 | raetsel | Mühle | muehle
+brett muehle
+stand orange a1 a4 f4 c4 blau b6 f6 f2 d2 c3
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark a4 gelb
+tippe b4 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug a4 b4
+= Blau zieht und kann nichts dagegen tun.
+zug c3 d3
+tippe a4 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug a1 a4
+weg b6
+mark a4 b4 c4 gruen
+
+@tag-100 | raetsel | Dame | dame
+brett dame
+stand orange c5 d4 a3 h2 orange:koenigin d6 blau h8 a7 g7 b6 f6 e5 f4 c3 f2 blau:koenigin g1
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark h2 gelb
+tippe g3 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug h2 g3
+= Blau muss schlagen.
+zug f4 h2
+weg g3
+tippe g5 h4 | Wo landest du am Ende deiner Sprünge? | Es sind fünf Sprünge in einem Zug.
+= Fünf auf einmal. Das hat sich gelohnt.
+zug d6 g5
+weg e5
+weg f2
+weg c3
+weg b6
+weg f6
+
+@tag-101 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange a1 d1 e1 d2 e2 blau c1 f1 g1 a2 e3
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe f2 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt drohen zwei Stellen auf einmal.
+setz f2 orange
+= Eine macht Blau zu.
+setz g2 blau
+tippe c2 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz c2 orange
+mark c2 d2 e2 f2 gelb
+
+@tag-102 | raetsel | Schach | schach
+brett schach
+stand 3bk1nr/p6p/n5p1/1Np1N3/5B2/P3P3/1P3PPP/R2QK2R
+= Du bist Weiß und setzt in zwei Zügen matt.
+tippe d7 | Wohin geht dein erster Zug? | Fang mit einem Schach an. Nimm die Dame.
+= Schach. Schwarz hat nur einen Zug.
+zug d1 d7
+= So weicht er aus.
+zug e8 f8
+tippe f7 | Und jetzt matt. | Welche Figur kommt dem König am nächsten, ohne geschlagen zu werden?
+= Schachmatt.
+zug d7 f7
+mark f7 gruen
+
+@tag-103 | raetsel | Mühle | muehle
+brett muehle
+stand orange g7 g1 f6 c5 blau d7 a4 d5 e3 c3
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark f6 gelb
+tippe f4 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug f6 f4
+= Blau zieht und kann nichts dagegen tun.
+zug a4 b4
+tippe g4 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug f4 g4
+weg d7
+mark g7 g4 g1 gruen
+
+@tag-104 | raetsel | Dame | dame
+brett dame
+stand orange h6 a3 c3 b2 h2 orange:koenigin f8 blau h8 a7 c7 b6 d6 a5 c5 h4 blau:koenigin d2
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark c3 gelb
+tippe d4 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug c3 d4
+= Blau muss schlagen.
+zug c5 e3
+weg d4
+tippe f2 e1 g1 | Wo landest du am Ende deiner Sprünge? | Es sind zwei Sprünge in einem Zug.
+= Zwei auf einmal. Das hat sich gelohnt.
+zug f8 e1
+weg d6
+weg d2
+
+@tag-105 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange a1 b1 d1 b2 c2 g2 d3 f3 c4 d4 d5 c6 blau c1 e1 f1 g1 a2 d2 e2 f2 c3 f4 c5 d6
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe e3 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt drohen zwei Stellen auf einmal.
+setz e3 orange
+= Eine macht Blau zu.
+setz g3 blau
+tippe e4 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz e4 orange
+mark b1 c2 d3 e4 gelb
+
+@tag-106 | raetsel | Schach | schach
+brett schach
+stand Nn4n1/pp2kp2/7B/4NB2/PP1Q3p/6P1/2P2P2/R4RK1
+= Du bist Weiß und setzt in zwei Zügen matt.
+tippe c5 | Wohin geht dein erster Zug? | Fang mit einem Schach an. Nimm die Dame.
+= Schach. Schwarz hat kaum Auswahl.
+zug d4 c5
+= So weicht er aus.
+zug e7 f6
+tippe g4 | Und jetzt matt. | Welche Figur kommt dem König am nächsten, ohne geschlagen zu werden?
+= Schachmatt.
+zug e5 g4
+mark g4 gruen
+
+@tag-107 | raetsel | Mühle | muehle
+brett muehle
+stand orange f6 f4 e3 d3 blau g4 g1 a1 b6 e4
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark d3 gelb
+tippe d2 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug d3 d2
+= Blau zieht und kann nichts dagegen tun.
+zug b6 b4
+tippe f2 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug d2 f2
+weg g4
+mark f6 f4 f2 gruen
+
+@tag-108 | raetsel | Dame | dame
+brett dame
+stand orange d4 f4 h4 c3 g3 b2 c1 blau a7 e7 g7 b6 d6 f6 h6 a5 a3 blau:koenigin h2
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark d4 gelb
+tippe e5 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug d4 e5
+= Blau muss schlagen.
+zug f6 d4
+weg e5
+tippe c7 | Wo landest du am Ende deiner Sprünge? | Es sind zwei Sprünge in einem Zug.
+= Zwei auf einmal. Das hat sich gelohnt.
+zug c3 c7
+weg d4
+weg d6
+
+@tag-109 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange d1 e1 c2 d2 e2 c3 f3 c4 e4 blau c1 f1 g1 f2 g2 e3 f4 c5 e5
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe b1 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt drohen zwei Stellen auf einmal.
+setz b1 orange
+= Eine macht Blau zu.
+setz d3 blau
+tippe b2 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz b2 orange
+mark b2 c2 d2 e2 gelb
+
+@tag-110 | raetsel | Schach | schach
+brett schach
+stand 1r1k3r/1p1b3p/2P5/4N3/N4P1P/1P1Q4/P3BP2/R3KR2
+= Du bist Weiß und setzt in einem Zug matt.
+tippe d7 | Tippe auf das Feld, auf dem deine Figur mattsetzt. | Deine Dame macht es.
+= Schachmatt. Der König hat kein Feld mehr.
+zug d3 d7
+mark d7 gruen
+
+@tag-111 | raetsel | Mühle | muehle
+brett muehle
+stand orange g1 b6 b4 e4 e3 c3 blau g4 d1 d6 c5 d5 c4
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark e3 gelb
+tippe d3 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug e3 d3
+= Blau zieht und kann nichts dagegen tun.
+zug g4 g7
+tippe e3 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug e4 e3
+weg g7
+mark e3 d3 c3 gruen
+
+@tag-112 | raetsel | Dame | dame
+brett dame
+stand orange e5 d4 f4 a3 c3 e3 g3 b2 d2 f2 h2 a1 blau b8 h8 c7 e7 g7 b6 d6 h6 a5 c5 g5 h4
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark e5 gelb
+tippe f6 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug e5 f6
+= Blau muss schlagen.
+zug g7 e5
+weg f6
+tippe d8 | Wo landest du am Ende deiner Sprünge? | Es sind zwei Sprünge in einem Zug.
+= Zwei auf einmal. Das hat sich gelohnt.
+zug d4 d8 dame
+weg e5
+weg e7
+
+@tag-113 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange b1 e1 b2 c2 e2 c3 a4 b4 c4 b5 e6 blau a1 c1 g1 a2 g2 a3 b3 e3 e4 c5 e5
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe d1 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt muss Blau etwas tun.
+setz d1 orange
+= Eine macht Blau zu.
+setz d2 blau
+tippe d3 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz d3 orange
+mark b5 c4 d3 e2 gelb
+
+@tag-114 | raetsel | Schach | schach
+brett schach
+stand 6k1/2R2p1p/1p3B2/1P1p4/3P1PPP/r1NP4/P2N4/5K1R
+= Du bist Weiß und setzt in einem Zug matt.
+tippe c8 | Tippe auf das Feld, auf dem deine Figur mattsetzt. | Dein Turm macht es.
+= Schachmatt. Der König hat kein Feld mehr.
+zug c7 c8
+mark c8 gruen
+
+@tag-115 | raetsel | Mühle | muehle
+brett muehle
+stand orange g4 a4 d2 c5 d5 e4 blau d7 e5 d3 c3 c4
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark d2 gelb
+tippe f2 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug d2 f2
+= Blau zieht und kann nichts dagegen tun.
+zug d7 d6
+tippe f4 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug f2 f4
+weg d6
+mark g4 f4 e4 gruen
+
+@tag-116 | raetsel | Dame | dame
+brett dame
+stand orange b4 h4 a3 c3 g3 b2 e1 g1 orange:koenigin b8 blau h8 c7 e7 g7 d6 f6 a5 g5 blau:koenigin c1
+= Du bist Orange. Gib etwas her und hol dir mehr zurück.
+mark b4 gelb
+tippe c5 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug b4 c5
+= Blau muss schlagen.
+zug d6 d2
+weg c5
+weg c3
+tippe d6 c5 b4 f4 e3 | Wo landest du am Ende deiner Sprünge? | Es sind vier Sprünge in einem Zug.
+= Vier auf einmal. Das hat sich gelohnt.
+zug b8 f4
+weg c7
+weg e7
+weg g7
+weg g5
+
+@tag-117 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange b1 e1 a2 b2 d2 d4 e4 e5 blau a1 d1 f1 g1 e2 b3 d3 e3
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe c1 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt muss Blau etwas tun.
+setz c1 orange
+= Eine macht Blau zu.
+setz c2 blau
+tippe c3 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz c3 orange
+mark b2 c3 d4 e5 gelb
+
+@tag-118 | raetsel | Schach | schach
+brett schach
+stand 3qk3/3p4/P1p1pnpB/2Q2p2/P6p/2NP4/5PPP/R2K1B1R
+= Du bist Weiß und setzt in einem Zug matt.
+tippe f8 | Tippe auf das Feld, auf dem deine Figur mattsetzt. | Deine Dame macht es.
+= Schachmatt. Der König hat kein Feld mehr.
+zug c5 f8
+mark f8 gruen
+
+@tag-119 | raetsel | Mühle | muehle
+brett muehle
+stand orange a7 g1 b6 d6 e4 e3 blau b2 b4 d5 d3
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark e4 gelb
+tippe f4 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug e4 f4
+= Blau zieht und kann nichts dagegen tun.
+zug b2 d2
+tippe f6 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug f4 f6
+weg d2
+mark b6 d6 f6 gruen
+
+@tag-120 | raetsel | Dame | dame
+brett dame
+stand orange a5 b4 d4 h4 a3 e3 b2 d2 f2 h2 a1 g1 blau b8 h8 a7 c7 e7 b6 d6 f6 h6 c5 g5 f4
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark d4 gelb
+tippe e5 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug d4 e5
+= Blau muss schlagen.
+zug f6 d4
+weg e5
+tippe d8 | Wo landest du am Ende deiner Sprünge? | Es sind zwei Sprünge in einem Zug.
+= Zwei auf einmal. Das hat sich gelohnt.
+zug h4 d8 dame
+weg g5
+weg e7
+
+@tag-121 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange a1 c1 d1 e1 c2 g2 d3 f3 g3 d4 e5 g5 blau b1 f1 g1 a2 d2 e2 f2 c3 e3 e4 f4 g4
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe d5 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt drohen zwei Stellen auf einmal.
+setz d5 orange
+= Eine macht Blau zu.
+setz f5 blau
+tippe d6 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz d6 orange
+mark d3 d4 d5 d6 gelb
+
+@tag-122 | raetsel | Schach | schach
+brett schach
+stand 2r2N2/2pb1k2/npN2p2/pP1Pp3/P1P5/3QB1P1/4P1P1/2KR1B2
+= Du bist Weiß und setzt in zwei Zügen matt.
+tippe g6 | Wohin geht dein erster Zug? | Fang mit einem Schach an. Nimm die Dame.
+= Schach. Schwarz hat nur einen Zug.
+zug d3 g6
+= So weicht er aus.
+zug f7 f8
+tippe h6 | Und jetzt matt. | Welche Figur kommt dem König am nächsten, ohne geschlagen zu werden?
+= Schachmatt.
+zug e3 h6
+mark h6 gruen
+
+@tag-123 | raetsel | Mühle | muehle
+brett muehle
+stand orange a7 d7 b6 b2 d3 blau g7 g1 c5 d5 e3
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark a7 gelb
+tippe a4 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug a7 a4
+= Blau zieht und kann nichts dagegen tun.
+zug e3 e4
+tippe b4 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug a4 b4
+weg g7
+mark b2 b4 b6 gruen
+
+@tag-124 | raetsel | Dame | dame
+brett dame
+stand orange h4 a3 c3 e3 b2 d2 f2 orange:koenigin b8 blau e7 g7 b6 f6 h6 a5 g5 blau:koenigin g1
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark b8 gelb
+tippe e5 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug b8 e5
+= Blau muss schlagen.
+zug f6 d4
+weg e5
+tippe d8 h8 a7 | Wo landest du am Ende deiner Sprünge? | Es sind zwei Sprünge in einem Zug.
+= Zwei auf einmal. Das hat sich gelohnt.
+zug h4 d8 dame
+weg g5
+weg e7
+
+@tag-125 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange c1 g1 e2 g2 d3 e3 g3 d4 e4 blau b1 d1 e1 b2 c2 d2 g4 d5 e5
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe f1 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt muss Blau etwas tun.
+setz f1 orange
+= Eine macht Blau zu.
+setz f2 blau
+tippe f3 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz f3 orange
+mark d3 e3 f3 g3 gelb
+
+@tag-126 | raetsel | Schach | schach
+brett schach
+stand 5R2/1p1k4/4p1B1/pp4P1/2PpP1Q1/B2N4/P2P4/RN4K1
+= Du bist Weiß und setzt in zwei Zügen matt.
+tippe e6 | Wohin geht dein erster Zug? | Fang mit einem Schach an. Nimm die Dame.
+= Schach. Schwarz hat kaum Auswahl.
+zug g4 e6
+= So weicht er aus.
+zug d7 c7
+tippe c8 d6 | Und jetzt matt. | Welche Figur kommt dem König am nächsten, ohne geschlagen zu werden?
+= Schachmatt.
+zug f8 c8
+mark c8 gruen
+
+@tag-127 | raetsel | Mühle | muehle
+brett muehle
+stand orange a7 g4 f4 b4 c5 blau a1 b6 f2 d5 e5
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark a7 gelb
+tippe a4 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug a7 a4
+= Blau zieht und kann nichts dagegen tun.
+zug b6 d6
+tippe c4 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug c5 c4
+weg a1
+mark a4 b4 c4 gruen
+
+@tag-128 | raetsel | Dame | dame
+brett dame
+stand orange g5 b4 a3 c3 g3 b2 d2 f2 h2 g1 blau d8 h8 c7 e7 b6 d6 f6 a5 e5 d4 h4
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark b4 gelb
+tippe c5 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug b4 c5
+= Blau muss schlagen.
+zug d6 b4
+weg c5
+tippe a7 | Wo landest du am Ende deiner Sprünge? | Es sind zwei Sprünge in einem Zug.
+= Zwei auf einmal. Das hat sich gelohnt.
+zug a3 a7
+weg b4
+weg b6
+
+@tag-129 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange d1 e1 f1 d2 e2 f2 d3 g4 d5 f5 g5 blau c1 g1 c2 g2 e3 f3 g3 d4 f4 d6 f6
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe g6 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt muss Blau etwas tun.
+setz g6 orange
+= Eine macht Blau zu.
+setz e4 blau
+tippe e5 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz e5 orange
+mark d5 e5 f5 g5 gelb
+
+@tag-130 | raetsel | Schach | schach
+brett schach
+stand Q4b1r/3kp1pp/3N1p2/5P2/P2P4/3P3P/1P1BPP2/RN2KB1R
+= Du bist Weiß und setzt in zwei Zügen matt.
+tippe b7 | Wohin geht dein erster Zug? | Fang mit einem Schach an. Nimm die Dame.
+= Schach. Schwarz hat kaum Auswahl.
+zug a8 b7
+= So weicht er aus.
+zug d7 d8
+tippe c8 a5 | Und jetzt matt. | Welche Figur kommt dem König am nächsten, ohne geschlagen zu werden?
+= Schachmatt.
+zug b7 c8
+mark c8 gruen
+
+@tag-131 | raetsel | Mühle | muehle
+brett muehle
+stand orange d6 f6 f2 d3 c3 blau a7 g1 a1 e3
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark f6 gelb
+tippe f4 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug f6 f4
+= Blau zieht und kann nichts dagegen tun.
+zug a7 d7
+tippe f6 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug d6 f6
+weg d7
+mark f6 f4 f2 gruen
+
+@tag-132 | raetsel | Dame | dame
+brett dame
+stand orange b4 f4 h4 a3 c3 e3 b2 d2 f2 e1 blau d8 c7 e7 g7 d6 f6 h6 a5 c5 g5
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark f4 gelb
+tippe e5 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug f4 e5
+= Blau muss schlagen.
+zug f6 d4
+weg e5
+tippe h8 | Wo landest du am Ende deiner Sprünge? | Es sind zwei Sprünge in einem Zug.
+= Zwei auf einmal. Das hat sich gelohnt.
+zug h4 h8 dame
+weg g5
+weg g7
+
+@tag-133 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange c1 d1 e1 d2 d3 e3 g3 e4 blau b1 f1 g1 e2 g2 d4 e5 e6
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe f2 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt muss Blau etwas tun.
+setz f2 orange
+= Eine macht Blau zu.
+setz f3 blau
+tippe f4 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz f4 orange
+mark c1 d2 e3 f4 gelb
+
+@tag-134 | raetsel | Schach | schach
+brett schach
+stand 4kbnr/Bb2p1p1/pN1p1p1p/1p2P3/2PN1P1P/1P1B4/P2P2P1/R2Q1RK1
+= Du bist Weiß und setzt in zwei Zügen matt.
+tippe g6 | Wohin geht dein erster Zug? | Fang mit einem Schach an. Nimm den Läufer.
+= Schach. Schwarz hat nur einen Zug.
+zug d3 g6
+= So weicht er aus.
+zug e8 d8
+tippe e6 | Und jetzt matt. | Welche Figur kommt dem König am nächsten, ohne geschlagen zu werden?
+= Schachmatt.
+zug d4 e6
+mark e6 gruen
+
+@tag-135 | raetsel | Mühle | muehle
+brett muehle
+stand orange a4 d6 f6 d2 d5 e5 blau d1 b6 f2 c5
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark a4 gelb
+tippe a7 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug a4 a7
+= Blau zieht und kann nichts dagegen tun.
+zug f2 f4
+tippe d7 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug a7 d7
+weg d1
+mark d7 d6 d5 gruen
+
+@tag-136 | raetsel | Dame | dame
+brett dame
+stand orange a5 b4 f4 a3 c3 e3 g3 b2 f2 a1 e1 orange:koenigin h8 blau f8 a7 c7 b6 d6 f6 h6 c5 e5 d4
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark g3 gelb
+tippe h4 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug g3 h4
+= Blau muss schlagen.
+zug e5 g3
+weg f4
+tippe g7 h2 | Wo landest du am Ende deiner Sprünge? | Es sind zwei Sprünge in einem Zug.
+= Zwei auf einmal. Das hat sich gelohnt.
+zug h8 h2
+weg f6
+weg g3
+
+@tag-137 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange c1 d1 f1 g1 c2 d2 e2 blau b1 e1 b2 f2 g2 c3 e3
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe d3 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt drohen zwei Stellen auf einmal.
+setz d3 orange
+= Eine macht Blau zu.
+setz d4 blau
+tippe c4 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz c4 orange
+mark c4 d3 e2 f1 gelb
+
+@tag-138 | raetsel | Schach | schach
+brett schach
+stand 3rkb1Q/2pbp3/2p5/p4p2/P3P3/1PN2N2/2PQ1PP1/R1B2RK1
+= Du bist Weiß und setzt in einem Zug matt.
+tippe h5 | Tippe auf das Feld, auf dem deine Figur mattsetzt. | Deine Dame macht es.
+= Schachmatt. Der König hat kein Feld mehr.
+zug h8 h5
+mark h5 gruen
+
+@tag-139 | raetsel | Mühle | muehle
+brett muehle
+stand orange g7 f4 f2 d5 d3 blau d2 b2 c5 c4
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark d5 gelb
+tippe d6 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug d5 d6
+= Blau zieht und kann nichts dagegen tun.
+zug b2 b4
+tippe f6 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug d6 f6
+weg d2
+mark f6 f4 f2 gruen
+
+@tag-140 | raetsel | Dame | dame
+brett dame
+stand orange a5 b4 f4 e3 g3 f2 h2 g1 orange:koenigin d8 blau b8 h8 a7 d6 f6 h6 e5 g5 h4 blau:koenigin c3
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark e3 gelb
+tippe d4 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug e3 d4
+= Blau muss schlagen.
+zug g5 e3
+weg f4
+tippe d2 c1 | Wo landest du am Ende deiner Sprünge? | Es sind zwei Sprünge in einem Zug.
+= Zwei auf einmal. Das hat sich gelohnt.
+zug d8 c1
+weg f6
+weg e3
+
+@tag-141 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange a1 b1 c1 e1 f1 b2 f2 c3 f3 c5 f5 b6 blau d1 a2 c2 d2 e2 b3 b4 c4 f4 b5 c6 f6
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe d3 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt drohen zwei Stellen auf einmal.
+setz d3 orange
+= Eine macht Blau zu.
+setz e3 blau
+tippe d4 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz d4 orange
+mark a1 b2 c3 d4 gelb
+
+@tag-142 | raetsel | Schach | schach
+brett schach
+stand 5Q2/p7/1p1Bp1k1/8/P6p/5N2/1PP1PP1P/R3K2R
+= Du bist Weiß und setzt in zwei Zügen matt.
+tippe g1 | Wohin geht dein erster Zug? | Fang mit einem Schach an. Nimm den Turm.
+= Schach. Schwarz hat kaum Auswahl.
+zug h1 g1
+= So weicht er aus.
+zug g6 h5
+tippe h8 g5 | Und jetzt matt. | Welche Figur kommt dem König am nächsten, ohne geschlagen zu werden?
+= Schachmatt.
+zug f8 h8
+mark h8 gruen
+
+@tag-143 | raetsel | Mühle | muehle
+brett muehle
+stand orange d7 a1 b6 d2 c5 c4 blau g7 a4 d6 f4 d3
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark c4 gelb
+tippe b4 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug c4 b4
+= Blau zieht und kann nichts dagegen tun.
+zug g7 g4
+tippe b2 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug d2 b2
+weg g4
+mark b2 b4 b6 gruen
+
+@tag-144 | raetsel | Dame | dame
+brett dame
+stand orange a5 g5 b4 f4 h4 a3 g3 b2 h2 blau a7 c7 e7 g7 d6 f6 h6 e5 d4 blau:koenigin c1
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark b4 gelb
+tippe c5 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug b4 c5
+= Blau muss schlagen.
+zug d6 b4
+weg c5
+tippe b8 f8 | Wo landest du am Ende deiner Sprünge? | Es sind zwei Sprünge in einem Zug.
+= Zwei auf einmal. Das hat sich gelohnt.
+zug f4 f8 dame
+weg e5
+weg e7
+
+@tag-145 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange c1 d1 f2 c3 blau f1 c2 d2 f3
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe b1 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt drohen zwei Stellen auf einmal.
+setz b1 orange
+= Eine macht Blau zu.
+setz a1 blau
+tippe e1 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz e1 orange
+mark b1 c1 d1 e1 gelb
+
+@tag-146 | raetsel | Schach | schach
+brett schach
+stand 1rb2rk1/1p1p3p/2p4P/p7/P2Q4/2N2P2/1PP5/R1B1K1NR
+= Du bist Weiß und setzt in einem Zug matt.
+tippe g7 | Tippe auf das Feld, auf dem deine Figur mattsetzt. | Deine Dame macht es.
+= Schachmatt. Der König hat kein Feld mehr.
+zug d4 g7
+mark g7 gruen
+
+@tag-147 | raetsel | Mühle | muehle
+brett muehle
+stand orange g1 d2 b2 c3 blau a7 a1 b6 d5
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark g1 gelb
+tippe d1 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug g1 d1
+= Blau zieht und kann nichts dagegen tun.
+zug b6 d6
+tippe d3 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug c3 d3
+weg a7
+mark d1 d2 d3 gruen
+
+@tag-148 | raetsel | Dame | dame
+brett dame
+stand orange c5 h4 e1 orange:koenigin b6 blau f8 g7 h6 a5 b4 c3 blau:koenigin e3
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark b6 gelb
+tippe a7 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug b6 a7
+= Blau muss schlagen.
+zug e3 b6
+weg c5
+tippe h8 b2 a1 | Wo landest du am Ende deiner Sprünge? | Es sind drei Sprünge in einem Zug.
+= Drei auf einmal. Das hat sich gelohnt.
+zug a7 b2
+weg b6
+weg g7
+weg c3
+
+@tag-149 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange b1 c1 g1 d2 e2 blau d1 e1 f1 g2 d3
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe c2 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt drohen zwei Stellen auf einmal.
+setz c2 orange
+= Eine macht Blau zu.
+setz b2 blau
+tippe f2 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz f2 orange
+mark c2 d2 e2 f2 gelb
+
+@tag-150 | raetsel | Schach | schach
+brett schach
+stand rnbq1kr1/p1p2P1p/3p4/6pP/1pB1P3/2P2NP1/PP3P2/RN1QK2R
+= Du bist Weiß und setzt in zwei Zügen matt.
+tippe g8 | Wohin geht dein erster Zug? | Fang mit einem Schach an. Nimm den Bauern.
+= Schach. Schwarz hat nur einen Zug.
+zug f7 g8 dame
+= So weicht er aus.
+zug f8 e7
+tippe f7 | Und jetzt matt. | Welche Figur kommt dem König am nächsten, ohne geschlagen zu werden?
+= Schachmatt.
+zug g8 f7
+mark f7 gruen
+
+@tag-151 | raetsel | Mühle | muehle
+brett muehle
+stand orange d1 a4 f4 b4 e4 e3 blau d7 g7 a1 f2 b2
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark e4 gelb
+tippe e5 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug e4 e5
+= Blau zieht und kann nichts dagegen tun.
+zug d7 a7
+tippe e4 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug f4 e4
+weg a7
+mark e5 e4 e3 gruen
+
+@tag-152 | raetsel | Dame | dame
+brett dame
+stand orange e5 b4 d4 f4 a3 c3 e3 b2 d2 h2 g1 blau b8 h8 c7 e7 g7 b6 d6 h6 a5 g5 g3
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark e5 gelb
+tippe f6 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug e5 f6
+= Blau muss schlagen.
+zug g7 e5
+weg f6
+tippe d8 | Wo landest du am Ende deiner Sprünge? | Es sind zwei Sprünge in einem Zug.
+= Zwei auf einmal. Das hat sich gelohnt.
+zug d4 d8 dame
+weg e5
+weg e7
+
+@tag-153 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange b1 e1 b2 c2 d2 g2 b3 g3 c4 d4 e4 g4 blau c1 d1 f1 g1 e2 f2 c3 d3 e3 b4 g5 g6
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe f3 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt drohen zwei Stellen auf einmal.
+setz f3 orange
+= Eine macht Blau zu.
+setz d5 blau
+tippe f4 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz f4 orange
+mark c4 d4 e4 f4 gelb
+
+@tag-154 | raetsel | Schach | schach
+brett schach
+stand 8/8/1k5B/3PQ3/4P1PR/1PP2N2/5P2/1R2K3
+= Du bist Weiß und setzt in zwei Zügen matt.
+tippe b8 | Wohin geht dein erster Zug? | Fang mit einem Schach an. Nimm die Dame.
+= Schach. Schwarz hat kaum Auswahl.
+zug e5 b8
+= So weicht er aus.
+zug b6 a6
+tippe a1 | Und jetzt matt. | Welche Figur kommt dem König am nächsten, ohne geschlagen zu werden?
+= Schachmatt.
+zug b1 a1
+mark a1 gruen
+
+@tag-155 | raetsel | Mühle | muehle
+brett muehle
+stand orange g7 g4 a4 d6 d2 e5 blau g1 b6 f6 b4 d5 d3
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark a4 gelb
+tippe a7 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug a4 a7
+= Blau zieht und kann nichts dagegen tun.
+zug f6 f4
+tippe d7 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug d6 d7
+weg g1
+mark a7 d7 g7 gruen
+
+@tag-156 | raetsel | Dame | dame
+brett dame
+stand orange a5 b4 d4 f4 a3 e3 b2 d2 h2 orange:koenigin d8 blau c7 e7 b6 d6 f6 h6 c5 h4
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark f4 gelb
+tippe e5 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug f4 e5
+= Blau muss schlagen.
+zug d6 f4
+weg e5
+tippe b8 f8 | Wo landest du am Ende deiner Sprünge? | Es sind zwei Sprünge in einem Zug.
+= Zwei auf einmal. Das hat sich gelohnt.
+zug b4 b8 dame
+weg c5
+weg c7
+
+@tag-157 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange a1 b1 d1 f1 a2 b2 f2 b4 d4 g4 g6 blau c1 e1 g1 d2 g2 b3 d3 g3 d5 g5 d6
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe f3 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt drohen zwei Stellen auf einmal.
+setz f3 orange
+= Eine macht Blau zu.
+setz f4 blau
+tippe e2 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz e2 orange
+mark d1 e2 f3 g4 gelb
+
+@tag-158 | raetsel | Schach | schach
+brett schach
+stand 1rk3nr/6pp/p4p2/1B3P2/8/5N2/1PP2PPP/RN1Q1RK1
+= Du bist Weiß und setzt in einem Zug matt.
+tippe d7 | Tippe auf das Feld, auf dem deine Figur mattsetzt. | Deine Dame macht es.
+= Schachmatt. Der König hat kein Feld mehr.
+zug d1 d7
+mark d7 gruen
+
+@tag-159 | raetsel | Mühle | muehle
+brett muehle
+stand orange d7 d1 b6 b4 c5 e5 blau a4 d6 f6 f2 d5
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark d1 gelb
+tippe d2 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug d1 d2
+= Blau zieht und kann nichts dagegen tun.
+zug f6 f4
+tippe b2 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug d2 b2
+weg a4
+mark b2 b4 b6 gruen
+
+@tag-160 | raetsel | Dame | dame
+brett dame
+stand orange b4 h4 a3 c3 b2 orange:koenigin c7 blau h8 a7 e7 g7 f6 h6 a5 f2 blau:koenigin e1 g1
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark c7 gelb
+tippe b6 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug c7 b6
+= Blau muss schlagen.
+zug a7 c5
+weg b6
+tippe f8 | Wo landest du am Ende deiner Sprünge? | Es sind zwei Sprünge in einem Zug.
+= Zwei auf einmal. Das hat sich gelohnt.
+zug b4 f8 dame
+weg c5
+weg e7
+
+@tag-161 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange b1 c1 d1 f1 g1 c2 f2 e3 c5 g5 blau a1 e1 b2 d2 e2 g2 c3 g3 c4 g4
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe e4 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt muss Blau etwas tun.
+setz e4 orange
+= Eine macht Blau zu.
+setz d3 blau
+tippe d4 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz d4 orange
+mark d4 e3 f2 g1 gelb
+
+@tag-162 | raetsel | Schach | schach
+brett schach
+stand rnb2q1r/3p2kB/p1pb4/5Q2/PpPP1BpP/6P1/1P1NPP2/1NR2RK1
+= Du bist Weiß und setzt in einem Zug matt.
+tippe g6 | Tippe auf das Feld, auf dem deine Figur mattsetzt. | Deine Dame macht es.
+= Schachmatt. Der König hat kein Feld mehr.
+zug f5 g6
+mark g6 gruen
+
+@tag-163 | raetsel | Mühle | muehle
+brett muehle
+stand orange a7 g7 g4 f2 c3 blau g1 f4 d2 b4 c4
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark g7 gelb
+tippe d7 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug g7 d7
+= Blau zieht und kann nichts dagegen tun.
+zug g1 d1
+tippe g7 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug g4 g7
+weg d1
+mark a7 d7 g7 gruen
+
+@tag-164 | raetsel | Dame | dame
+brett dame
+stand orange a5 b4 f4 h4 a3 e3 b2 d2 f2 h2 a1 e1 blau d8 h8 a7 c7 e7 b6 d6 f6 h6 c5 g5 d4
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark f4 gelb
+tippe e5 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug f4 e5
+= Blau muss schlagen.
+zug d6 f4
+weg e5
+tippe b8 f8 | Wo landest du am Ende deiner Sprünge? | Es sind zwei Sprünge in einem Zug.
+= Zwei auf einmal. Das hat sich gelohnt.
+zug b4 b8 dame
+weg c5
+weg c7
+
+@tag-165 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange d1 e1 c2 d2 e2 d3 e3 blau c1 f1 g1 f2 g2 d4 e4
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe f3 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt drohen zwei Stellen auf einmal.
+setz f3 orange
+= Eine macht Blau zu.
+setz c3 blau
+tippe g3 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz g3 orange
+mark d3 e3 f3 g3 gelb
+
+@tag-166 | raetsel | Schach | schach
+brett schach
+stand 1q1k2r1/2pp2P1/b3pp2/p1Q4p/3NP3/P2P4/1P3RPP/RNB3K1
+= Du bist Weiß und setzt in zwei Zügen matt.
+tippe f8 | Wohin geht dein erster Zug? | Fang mit einem Schach an. Nimm die Dame.
+= Schach. Schwarz hat nur einen Zug.
+zug c5 f8
+= So weicht er aus.
+zug g8 f8
+tippe f8 | Und jetzt matt. | Welche Figur kommt dem König am nächsten, ohne geschlagen zu werden?
+= Schachmatt.
+zug g7 f8 dame
+mark f8 gruen
+
+@tag-167 | raetsel | Mühle | muehle
+brett muehle
+stand orange d7 b6 b2 c5 blau f6 e4 e3 c4
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark b6 gelb
+tippe d6 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug b6 d6
+= Blau zieht und kann nichts dagegen tun.
+zug f6 f4
+tippe d5 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug c5 d5
+weg f4
+mark d7 d6 d5 gruen
+
+@tag-168 | raetsel | Dame | dame
+brett dame
+stand orange b4 f4 c3 e3 g3 b2 d2 f2 h2 a1 blau d8 a7 c7 b6 d6 f6 h6 a5 e5 h4
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark b4 gelb
+tippe c5 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug b4 c5
+= Blau muss schlagen.
+zug b6 d4
+weg c5
+tippe e7 | Wo landest du am Ende deiner Sprünge? | Es sind zwei Sprünge in einem Zug.
+= Zwei auf einmal. Das hat sich gelohnt.
+zug e3 e7
+weg d4
+weg d6
+
+@tag-169 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange b1 c1 d1 c2 d2 blau a1 e1 f1 f2 c3
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe b2 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt drohen zwei Stellen auf einmal.
+setz b2 orange
+= Eine macht Blau zu.
+setz e2 blau
+tippe a2 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz a2 orange
+mark a2 b2 c2 d2 gelb
+
+@tag-170 | raetsel | Schach | schach
+brett schach
+stand 1nr4k/2p5/1p1pNPp1/p6p/P1P2P1P/RP6/3PN3/Q3K2R
+= Du bist Weiß und setzt in zwei Zügen matt.
+tippe f7 | Wohin geht dein erster Zug? | Fang mit einem Schach an. Nimm den Bauern.
+= Schach. Schwarz hat nur einen Zug.
+zug f6 f7
+= So weicht er aus.
+zug h8 h7
+tippe g7 | Und jetzt matt. | Welche Figur kommt dem König am nächsten, ohne geschlagen zu werden?
+= Schachmatt.
+zug a1 g7
+mark g7 gruen
+
+@tag-171 | raetsel | Mühle | muehle
+brett muehle
+stand orange a7 g1 a4 f4 d3 blau g4 b6 c5 e3
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark g1 gelb
+tippe d1 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug g1 d1
+= Blau zieht und kann nichts dagegen tun.
+zug b6 d6
+tippe a1 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug d1 a1
+weg g4
+mark a1 a4 a7 gruen
+
+@tag-172 | raetsel | Dame | dame
+brett dame
+stand orange h6 d4 h4 a3 c3 e3 g3 d2 f2 a1 e1 blau f8 h8 e7 g7 b6 f6 a5 c5 e5 b4
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark h4 gelb
+tippe g5 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug h4 g5
+= Blau muss schlagen.
+zug f6 h4
+weg g5
+tippe d8 | Wo landest du am Ende deiner Sprünge? | Es sind zwei Sprünge in einem Zug.
+= Zwei auf einmal. Das hat sich gelohnt.
+zug d4 d8 dame
+weg e5
+weg e7
+
+@tag-173 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange a1 c1 g1 c2 f2 d3 c4 d4 blau d1 e1 f1 d2 e2 c3 e3 f3
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe e4 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt drohen zwei Stellen auf einmal.
+setz e4 orange
+= Eine macht Blau zu.
+setz b1 blau
+tippe f4 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz f4 orange
+mark c4 d4 e4 f4 gelb
+
+@tag-174 | raetsel | Schach | schach
+brett schach
+stand N5Q1/3kp2r/2p3pp/4P3/1P1pPp1P/B4N2/P4PP1/R2QKR2
+= Du bist Weiß und setzt in einem Zug matt.
+tippe d4 | Tippe auf das Feld, auf dem deine Figur mattsetzt. | Deine Dame macht es.
+= Schachmatt. Der König hat kein Feld mehr.
+zug d1 d4
+mark d4 gruen
+
+@tag-175 | raetsel | Mühle | muehle
+brett muehle
+stand orange d1 a4 f2 d2 d5 e5 blau d7 g1 b6 c5 d3
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark a4 gelb
+tippe b4 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug a4 b4
+= Blau zieht und kann nichts dagegen tun.
+zug d7 g7
+tippe b2 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug b4 b2
+weg g7
+mark f2 d2 b2 gruen
+
+@tag-176 | raetsel | Dame | dame
+brett dame
+stand orange c5 b4 d4 h4 a3 c3 g3 d2 f2 h2 c1 e1 blau f8 a7 c7 e7 g7 b6 d6 f6 h6 a5 e5 f4
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark h4 gelb
+tippe g5 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug h4 g5
+= Blau muss schlagen.
+zug f6 h4
+weg g5
+tippe d8 h8 | Wo landest du am Ende deiner Sprünge? | Es sind zwei Sprünge in einem Zug.
+= Zwei auf einmal. Das hat sich gelohnt.
+zug d4 d8 dame
+weg e5
+weg e7
+
+@tag-177 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange b1 c1 d1 d2 e2 f2 f3 blau a1 e1 f1 b2 c2 b3 d3
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe f4 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt drohen zwei Stellen auf einmal.
+setz f4 orange
+= Eine macht Blau zu.
+setz e3 blau
+tippe f5 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz f5 orange
+mark f2 f3 f4 f5 gelb
+
+@tag-178 | raetsel | Schach | schach
+brett schach
+stand r1k2bn1/2p3p1/2Q1pp1r/p3P3/5P2/4B2N/PPP3PP/RN1R2K1
+= Du bist Weiß und setzt in einem Zug matt.
+tippe a8 | Tippe auf das Feld, auf dem deine Figur mattsetzt. | Deine Dame macht es.
+= Schachmatt. Der König hat kein Feld mehr.
+zug c6 a8
+mark a8 gruen
+
+@tag-179 | raetsel | Mühle | muehle
+brett muehle
+stand orange d1 a4 f2 c5 d5 e3 blau d7 g7 f6 b4 d3 c3
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark e3 gelb
+tippe e4 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug e3 e4
+= Blau zieht und kann nichts dagegen tun.
+zug g7 g4
+tippe e5 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug e4 e5
+weg d7
+mark c5 d5 e5 gruen
+
+@tag-180 | raetsel | Dame | dame
+brett dame
+stand orange b4 f4 c3 b2 c1 blau b8 c7 e7 d6 h6 c5 h4 a3 e3 blau:koenigin e1
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark c3 gelb
+tippe d4 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug c3 d4
+= Blau muss schlagen.
+zug e1 a5
+weg b4
+tippe d8 | Wo landest du am Ende deiner Sprünge? | Es sind zwei Sprünge in einem Zug.
+= Zwei auf einmal. Das hat sich gelohnt.
+zug d4 d8 dame
+weg c5
+weg c7
+
+@tag-181 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange c1 e1 d2 e2 d4 blau b1 d1 f1 d3 e3
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe c2 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt drohen zwei Stellen auf einmal.
+setz c2 orange
+= Eine macht Blau zu.
+setz b2 blau
+tippe f2 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz f2 orange
+mark c2 d2 e2 f2 gelb
+
+@tag-182 | raetsel | Schach | schach
+brett schach
+stand 1rbRr1k1/8/1p1b1pP1/pQp1p3/P1P1P1P1/2N1B3/RP2N3/2nK1B2
+= Du bist Weiß und setzt in zwei Zügen matt.
+tippe e8 | Wohin geht dein erster Zug? | Fang mit einem Schach an. Nimm die Dame.
+= Schach. Schwarz hat kaum Auswahl.
+zug b5 e8
+= So weicht er aus.
+zug d6 f8
+tippe f8 | Und jetzt matt. | Welche Figur kommt dem König am nächsten, ohne geschlagen zu werden?
+= Schachmatt.
+zug e8 f8
+mark f8 gruen
+
+@tag-183 | raetsel | Mühle | muehle
+brett muehle
+stand orange d7 f4 f2 b4 c4 blau g7 d6 d2 e3
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark d7 gelb
+tippe a7 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug d7 a7
+= Blau zieht und kann nichts dagegen tun.
+zug e3 d3
+tippe a4 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug a7 a4
+weg g7
+mark a4 b4 c4 gruen
+
+@tag-184 | raetsel | Dame | dame
+brett dame
+stand orange a5 e5 d4 f4 h4 a3 e3 g3 a1 e1 blau a7 c7 e7 g7 b6 f6 h6 c5 g5 c3
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark e5 gelb
+tippe d6 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug e5 d6
+= Blau muss schlagen.
+zug c7 e5
+weg d6
+tippe f8 | Wo landest du am Ende deiner Sprünge? | Es sind zwei Sprünge in einem Zug.
+= Zwei auf einmal. Das hat sich gelohnt.
+zug f4 f8 dame
+weg e5
+weg e7
+
+@tag-185 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange a1 d1 e1 f1 c2 d2 blau b1 c1 g1 f2 g2 d3
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe b2 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt drohen zwei Stellen auf einmal.
+setz b2 orange
+= Eine macht Blau zu.
+setz e2 blau
+tippe a2 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz a2 orange
+mark a2 b2 c2 d2 gelb
+
+@tag-186 | raetsel | Schach | schach
+brett schach
+stand 2b1kb1Q/1p2p3/n1pP1n1p/p2p4/3P1P1P/2N5/PPP1Q3/R1B1K1NR
+= Du bist Weiß und setzt in einem Zug matt.
+tippe e7 | Tippe auf das Feld, auf dem deine Figur mattsetzt. | Deine Dame macht es.
+= Schachmatt. Der König hat kein Feld mehr.
+zug e2 e7
+mark e7 gruen
+
+@tag-187 | raetsel | Mühle | muehle
+brett muehle
+stand orange g7 g1 a1 b4 e4 e3 blau d7 a4 b2 c4
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark e4 gelb
+tippe f4 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug e4 f4
+= Blau zieht und kann nichts dagegen tun.
+zug b2 d2
+tippe g4 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug f4 g4
+weg d7
+mark g7 g4 g1 gruen
+
+@tag-188 | raetsel | Dame | dame
+brett dame
+stand orange f4 a3 c3 e3 g3 b2 f2 h2 a1 e1 blau d8 f8 a7 g7 b6 d6 h6 a5 c5 e5 h4
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark c3 gelb
+tippe b4 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug c3 b4
+= Blau muss schlagen.
+zug a5 c3
+weg b4
+tippe h8 | Wo landest du am Ende deiner Sprünge? | Es sind drei Sprünge in einem Zug.
+= Drei auf einmal. Das hat sich gelohnt.
+zug b2 h8 dame
+weg c3
+weg e5
+weg g7
+
+@tag-189 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange b1 d1 e1 f1 b2 e2 b3 e3 blau a1 c1 g1 a2 c2 d2 b4 e4
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe d3 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt muss Blau etwas tun.
+setz d3 orange
+= Eine macht Blau zu.
+setz c3 blau
+tippe c4 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz c4 orange
+mark c4 d3 e2 f1 gelb
+
+@tag-190 | raetsel | Schach | schach
+brett schach
+stand 1Q4n1/4k3/5prb/4B1p1/4P1p1/1QNP3B/4N2P/R3K2R
+= Du bist Weiß und setzt in einem Zug matt.
+tippe a7 | Tippe auf das Feld, auf dem deine Figur mattsetzt. | Dein Turm macht es.
+= Schachmatt. Der König hat kein Feld mehr.
+zug a1 a7
+mark a7 gruen
+
+@tag-191 | raetsel | Mühle | muehle
+brett muehle
+stand orange g4 a1 f4 d3 blau a7 g1 b6 d2 d5
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark d3 gelb
+tippe e3 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug d3 e3
+= Blau zieht und kann nichts dagegen tun.
+zug a7 d7
+tippe e4 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug e3 e4
+weg d7
+mark g4 f4 e4 gruen
+
+@tag-192 | raetsel | Dame | dame
+brett dame
+stand orange a5 f4 h4 a3 c3 e3 g3 b2 f2 h2 a1 c1 blau d8 h8 a7 c7 g7 b6 d6 f6 h6 c5 e5 d4
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark a3 gelb
+tippe b4 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug a3 b4
+= Blau muss schlagen.
+zug c5 a3
+weg b4
+tippe e7 | Wo landest du am Ende deiner Sprünge? | Es sind zwei Sprünge in einem Zug.
+= Zwei auf einmal. Das hat sich gelohnt.
+zug e3 e7
+weg d4
+weg d6
+
+@tag-193 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange c1 d1 b2 d2 f2 g2 c3 d3 blau b1 e1 f1 g1 c2 e2 d4 d5
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe e3 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt drohen zwei Stellen auf einmal.
+setz e3 orange
+= Eine macht Blau zu.
+setz b3 blau
+tippe f3 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz f3 orange
+mark c3 d3 e3 f3 gelb
+
+@tag-194 | raetsel | Schach | schach
+brett schach
+stand 2b1kb1r/r2p1ppp/p7/1Pp1p1B1/3QP2P/8/1PP2PP1/RN2KB1R
+= Du bist Weiß und setzt in zwei Zügen matt.
+tippe e5 | Wohin geht dein erster Zug? | Fang mit einem Schach an. Nimm die Dame.
+= Schach. Schwarz hat nur einen Zug.
+zug d4 e5
+= So weicht er aus.
+zug f8 e7
+tippe e7 | Und jetzt matt. | Welche Figur kommt dem König am nächsten, ohne geschlagen zu werden?
+= Schachmatt.
+zug e5 e7
+mark e7 gruen
+
+@tag-195 | raetsel | Mühle | muehle
+brett muehle
+stand orange g4 a4 f6 f4 d2 d3 blau g1 d1 f2 b4 c3
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark d3 gelb
+tippe e3 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug d3 e3
+= Blau zieht und kann nichts dagegen tun.
+zug d1 a1
+tippe e4 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug e3 e4
+weg g1
+mark g4 f4 e4 gruen
+
+@tag-196 | raetsel | Dame | dame
+brett dame
+stand orange g3 orange:koenigin e7 blau c7 d6 h6 c5 c3 blau:koenigin c1 e1 g1
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark e7 gelb
+tippe d8 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug e7 d8
+= Blau muss schlagen.
+zug e1 h4
+weg g3
+tippe b2 a1 | Wo landest du am Ende deiner Sprünge? | Es sind drei Sprünge in einem Zug.
+= Drei auf einmal. Das hat sich gelohnt.
+zug d8 a1
+weg c7
+weg c5
+weg c3
+
+@tag-197 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange a1 d1 f1 c2 d2 c3 d3 e3 e4 a5 c6 blau b1 c1 e1 a2 e2 a3 a4 c4 d4 c5 e5
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe b2 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt muss Blau etwas tun.
+setz b2 orange
+= Eine macht Blau zu.
+setz b3 blau
+tippe b4 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz b4 orange
+mark a5 b4 c3 d2 gelb
+
+@tag-198 | raetsel | Schach | schach
+brett schach
+stand 1r2k3/2pn2b1/Bp6/p2N1pQ1/P2P1P1B/8/1PP3P1/R2QK1NR
+= Du bist Weiß und setzt in einem Zug matt.
+tippe e7 | Tippe auf das Feld, auf dem deine Figur mattsetzt. | Deine Dame macht es.
+= Schachmatt. Der König hat kein Feld mehr.
+zug g5 e7
+mark e7 gruen
+
+@tag-199 | raetsel | Mühle | muehle
+brett muehle
+stand orange f2 b2 b4 d5 e4 blau a7 g1 a4 b6
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark b2 gelb
+tippe d2 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug b2 d2
+= Blau zieht und kann nichts dagegen tun.
+zug a4 a1
+tippe b2 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug b4 b2
+weg a7
+mark f2 d2 b2 gruen
+
+@tag-200 | raetsel | Dame | dame
+brett dame
+stand orange f4 a3 e3 g3 b2 f2 a1 g1 orange:koenigin a5 blau h8 a7 g7 d6 h6 e5 g5 h4 blau:koenigin e1
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark b2 gelb
+tippe c3 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug b2 c3
+= Blau muss schlagen.
+zug e1 b4
+weg c3
+tippe e7 f6 | Wo landest du am Ende deiner Sprünge? | Es sind zwei Sprünge in einem Zug.
+= Zwei auf einmal. Das hat sich gelohnt.
+zug a3 e7
+weg b4
+weg d6
+
+@tag-201 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange a1 c1 d1 d2 g2 d3 c4 d5 blau b1 e1 g1 c2 c3 d4 c5 d6
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe e2 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt muss Blau etwas tun.
+setz e2 orange
+= Eine macht Blau zu.
+setz f1 blau
+tippe f2 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz f2 orange
+mark d2 e2 f2 g2 gelb
+
+@tag-202 | raetsel | Schach | schach
+brett schach
+stand r2qkbnr/ppp1p2p/4P3/5pp1/7P/P1PP2R1/2P2PP1/R1BQKBN1
+= Du bist Weiß und setzt in einem Zug matt.
+tippe h5 | Tippe auf das Feld, auf dem deine Figur mattsetzt. | Deine Dame macht es.
+= Schachmatt. Der König hat kein Feld mehr.
+zug d1 h5
+mark h5 gruen
+
+@tag-203 | raetsel | Mühle | muehle
+brett muehle
+stand orange g1 c5 d5 c3 blau g7 d1 f2 b4
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark c5 gelb
+tippe c4 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug c5 c4
+= Blau zieht und kann nichts dagegen tun.
+zug d1 a1
+tippe c5 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug d5 c5
+weg g7
+mark c3 c4 c5 gruen
+
+@tag-204 | raetsel | Dame | dame
+brett dame
+stand orange c5 d4 h4 c3 b2 d2 a1 c1 blau d8 a7 e7 g7 b6 f6 a5 e5 h2
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark h4 gelb
+tippe g5 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug h4 g5
+= Blau muss schlagen.
+zug f6 h4
+weg g5
+tippe h8 | Wo landest du am Ende deiner Sprünge? | Es sind zwei Sprünge in einem Zug.
+= Zwei auf einmal. Das hat sich gelohnt.
+zug d4 h8 dame
+weg e5
+weg g7
+
+@tag-205 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange a1 c1 d1 b2 d2 e2 c3 d3 e3 g3 c4 e5 blau b1 e1 f1 g1 a2 c2 g2 b3 d4 e4 g4 c5
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe f2 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt muss Blau etwas tun.
+setz f2 orange
+= Eine macht Blau zu.
+setz f3 blau
+tippe f4 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz f4 orange
+mark c1 d2 e3 f4 gelb
+
+@tag-206 | raetsel | Schach | schach
+brett schach
+stand 4kb1Q/r3p3/P6p/7P/2pP1PQ1/2P5/2P5/R1BK3R
+= Du bist Weiß und setzt in zwei Zügen matt.
+tippe c8 | Wohin geht dein erster Zug? | Fang mit einem Schach an. Nimm die Dame.
+= Schach. Schwarz hat nur einen Zug.
+zug g4 c8
+= So weicht er aus.
+zug e8 f7
+tippe f8 | Und jetzt matt. | Welche Figur kommt dem König am nächsten, ohne geschlagen zu werden?
+= Schachmatt.
+zug h8 f8
+mark f8 gruen
+
+@tag-207 | raetsel | Mühle | muehle
+brett muehle
+stand orange d7 d2 c5 d5 blau d1 b6 f2 e3
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark d5 gelb
+tippe d6 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug d5 d6
+= Blau zieht und kann nichts dagegen tun.
+zug b6 b4
+tippe d5 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug c5 d5
+weg d1
+mark d7 d6 d5 gruen
+
+@tag-208 | raetsel | Dame | dame
+brett dame
+stand orange a5 b4 h4 a3 c3 b2 a1 orange:koenigin h8 blau d8 a7 c7 e7 b6 d6 h6 c5 blau:koenigin c1 e1
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark h8 gelb
+tippe e5 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug h8 e5
+= Blau muss schlagen.
+zug d6 f4
+weg e5
+tippe b8 f8 | Wo landest du am Ende deiner Sprünge? | Es sind zwei Sprünge in einem Zug.
+= Zwei auf einmal. Das hat sich gelohnt.
+zug b4 b8 dame
+weg c5
+weg c7
+
+@tag-209 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange c1 e1 g1 g2 e3 f4 blau f1 c2 e2 f2 f3 g3
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe b1 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt muss Blau etwas tun.
+setz b1 orange
+= Eine macht Blau zu.
+setz d1 blau
+tippe d2 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz d2 orange
+mark c1 d2 e3 f4 gelb
+
+@tag-210 | raetsel | Schach | schach
+brett schach
+stand 4r1kr/3N2b1/p4PP1/3n3p/P7/3P3P/1PQ1N3/R1B1KBR1
+= Du bist Weiß und setzt in einem Zug matt.
+tippe f7 | Tippe auf das Feld, auf dem deine Figur mattsetzt. | Dein Bauer macht es.
+= Schachmatt. Der König hat kein Feld mehr.
+zug f6 f7
+mark f7 gruen
+
+@tag-211 | raetsel | Mühle | muehle
+brett muehle
+stand orange a4 d6 f6 b4 d5 blau b6 f4 c5 e4 e3
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark a4 gelb
+tippe a7 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug a4 a7
+= Blau zieht und kann nichts dagegen tun.
+zug c5 c4
+tippe d7 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug a7 d7
+weg b6
+mark d7 d6 d5 gruen
+
+@tag-212 | raetsel | Dame | dame
+brett dame
+stand orange a5 d4 c3 f2 a1 e1 g1 orange:koenigin f8 blau b8 a7 c7 b6 d6 h6 blau:koenigin e7
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark d4 gelb
+tippe e5 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug d4 e5
+= Blau muss schlagen.
+zug d6 f4
+weg e5
+tippe g3 h2 | Wo landest du am Ende deiner Sprünge? | Es sind zwei Sprünge in einem Zug.
+= Zwei auf einmal. Das hat sich gelohnt.
+zug f8 g3
+weg e7
+weg f4
+
+@tag-213 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange b1 c1 d1 c2 d2 blau a1 e1 f1 f2 c3
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe b2 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt drohen zwei Stellen auf einmal.
+setz b2 orange
+= Eine macht Blau zu.
+setz a2 blau
+tippe e2 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz e2 orange
+mark b2 c2 d2 e2 gelb
+
+@tag-214 | raetsel | Schach | schach
+brett schach
+stand 1rb1qr2/ppp2pp1/nk3n2/1P1ppP1p/P2P3P/2P1N3/4P1P1/R2QKBNR
+= Du bist Weiß und setzt in zwei Zügen matt.
+tippe a5 | Wohin geht dein erster Zug? | Fang mit einem Schach an. Nimm den Bauern.
+= Schach. Schwarz hat nur einen Zug.
+zug a4 a5
+= So weicht er aus.
+zug b6 b5
+tippe a4 | Und jetzt matt. | Welche Figur kommt dem König am nächsten, ohne geschlagen zu werden?
+= Schachmatt.
+zug d1 a4
+mark a4 gruen
+
+@tag-215 | raetsel | Mühle | muehle
+brett muehle
+stand orange g7 g1 f2 c4 blau a7 a4 b6 d6 c5
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark f2 gelb
+tippe f4 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug f2 f4
+= Blau zieht und kann nichts dagegen tun.
+zug c5 d5
+tippe g4 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug f4 g4
+weg a7
+mark g7 g4 g1 gruen
+
+@tag-216 | raetsel | Dame | dame
+brett dame
+stand orange a5 a3 c3 h2 g1 blau b8 d8 f8 c7 b6 h6 e5 h4 e3 f2 blau:koenigin c1 e1
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark h2 gelb
+tippe g3 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug h2 g3
+= Blau muss schlagen.
+zug e1 b4
+weg c3
+tippe a7 | Wo landest du am Ende deiner Sprünge? | Es sind zwei Sprünge in einem Zug.
+= Zwei auf einmal. Das hat sich gelohnt.
+zug a3 a7
+weg b4
+weg b6
+
+@tag-217 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange b1 f1 b2 f2 d3 e3 f3 e4 blau d1 e1 d2 e2 b3 d4 f4 d5
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe c1 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt muss Blau etwas tun.
+setz c1 orange
+= Eine macht Blau zu.
+setz c2 blau
+tippe c3 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz c3 orange
+mark c3 d3 e3 f3 gelb
+
+@tag-218 | raetsel | Schach | schach
+brett schach
+stand rnbb2Q1/pp1k2p1/2p1p3/1P1p1p2/3P2P1/B4P2/P1P1P3/RN1QKBN1
+= Du bist Weiß und setzt in zwei Zügen matt.
+tippe f7 | Wohin geht dein erster Zug? | Fang mit einem Schach an. Nimm die Dame.
+= Schach. Schwarz hat nur einen Zug.
+zug g8 f7
+= So weicht er aus.
+zug d8 e7
+tippe e7 | Und jetzt matt. | Welche Figur kommt dem König am nächsten, ohne geschlagen zu werden?
+= Schachmatt.
+zug f7 e7
+mark e7 gruen
+
+@tag-219 | raetsel | Mühle | muehle
+brett muehle
+stand orange d7 d6 f2 b2 e4 blau g4 b6 f6 d2
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark e4 gelb
+tippe e5 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug e4 e5
+= Blau zieht und kann nichts dagegen tun.
+zug f6 f4
+tippe d5 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug e5 d5
+weg g4
+mark d7 d6 d5 gruen
+
+@tag-220 | raetsel | Dame | dame
+brett dame
+stand orange h6 b4 a3 c3 g3 b2 d2 f2 h2 g1 blau d8 h8 c7 e7 b6 d6 a5 e5 d4 h4
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark b4 gelb
+tippe c5 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug b4 c5
+= Blau muss schlagen.
+zug d6 b4
+weg c5
+tippe a7 | Wo landest du am Ende deiner Sprünge? | Es sind zwei Sprünge in einem Zug.
+= Zwei auf einmal. Das hat sich gelohnt.
+zug a3 a7
+weg b4
+weg b6
+
+@tag-221 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange c1 f1 g1 f2 g2 c3 d3 f3 g3 b4 blau b1 d1 e1 b2 c2 d2 b3 d4 f4 g4
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe e2 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt drohen zwei Stellen auf einmal.
+setz e2 orange
+= Eine macht Blau zu.
+setz c4 blau
+tippe e3 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz e3 orange
+mark c3 d3 e3 f3 gelb
+
+@tag-222 | raetsel | Schach | schach
+brett schach
+stand r1bq1b1r/2pk2pp/ppnppp2/8/3NN1QP/P3P1P1/1PPP1P2/R1B1KB1R
+= Du bist Weiß und setzt in einem Zug matt.
+tippe e6 | Tippe auf das Feld, auf dem deine Figur mattsetzt. | Deine Dame macht es.
+= Schachmatt. Der König hat kein Feld mehr.
+zug g4 e6
+mark e6 gruen
+
+@tag-223 | raetsel | Mühle | muehle
+brett muehle
+stand orange g1 a1 d6 b2 c5 blau g7 b4 d5 e4 d3 c4
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark b2 gelb
+tippe d2 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug b2 d2
+= Blau zieht und kann nichts dagegen tun.
+zug g7 g4
+tippe d1 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug d2 d1
+weg g4
+mark g1 d1 a1 gruen
+
+@tag-224 | raetsel | Dame | dame
+brett dame
+stand orange c5 d4 h4 e3 g3 d2 f2 h2 a1 e1 orange:koenigin c7 blau d8 h8 a7 e7 g7 f6 a5 g5
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark g3 gelb
+tippe f4 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug g3 f4
+= Blau muss schlagen.
+zug d8 b6
+weg c7
+tippe f8 | Wo landest du am Ende deiner Sprünge? | Es sind zwei Sprünge in einem Zug.
+= Zwei auf einmal. Das hat sich gelohnt.
+zug f4 f8 dame
+weg g5
+weg g7
+
+@tag-225 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange c1 d1 f1 g1 a2 e2 f2 g2 b3 d3 blau a1 b1 e1 b2 c2 d2 e3 g3 d4 e4
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe c3 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt drohen zwei Stellen auf einmal.
+setz c3 orange
+= Eine macht Blau zu.
+setz a3 blau
+tippe c4 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz c4 orange
+mark c4 d3 e2 f1 gelb
+
+@tag-226 | raetsel | Schach | schach
+brett schach
+stand 7b/p2k3p/p7/1NQ1P1N1/7P/3PP3/PPPB4/R5K1
+= Du bist Weiß und setzt in zwei Zügen matt.
+tippe d6 | Wohin geht dein erster Zug? | Fang mit einem Schach an. Nimm die Dame.
+= Schach. Schwarz hat kaum Auswahl.
+zug c5 d6
+= So weicht er aus.
+zug d7 e8
+tippe c7 | Und jetzt matt. | Welche Figur kommt dem König am nächsten, ohne geschlagen zu werden?
+= Schachmatt.
+zug b5 c7
+mark c7 gruen
+
+@tag-227 | raetsel | Mühle | muehle
+brett muehle
+stand orange g4 d1 a1 f4 d3 blau g1 a4 d5 e5 e4
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark f4 gelb
+tippe f2 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug f4 f2
+= Blau zieht und kann nichts dagegen tun.
+zug a4 b4
+tippe d2 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug f2 d2
+weg g1
+mark d1 d2 d3 gruen
+
+@tag-228 | raetsel | Dame | dame
+brett dame
+stand orange a5 b4 d4 f4 a3 e3 b2 a1 blau b8 a7 c7 e7 b6 d6 h6 c5 h4 blau:koenigin h2
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark b2 gelb
+tippe c3 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug b2 c3
+= Blau muss schlagen.
+zug h2 e5
+weg f4
+tippe d8 | Wo landest du am Ende deiner Sprünge? | Es sind zwei Sprünge in einem Zug.
+= Zwei auf einmal. Das hat sich gelohnt.
+zug d4 d8 dame
+weg e5
+weg e7
+
+@tag-229 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange c1 d1 c2 d2 f2 b4 c4 f4 blau a1 b1 f1 b2 b3 c3 f3 f5
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe e1 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt muss Blau etwas tun.
+setz e1 orange
+= Eine macht Blau zu.
+setz e2 blau
+tippe e3 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz e3 orange
+mark c1 d2 e3 f4 gelb
+
+@tag-230 | raetsel | Schach | schach
+brett schach
+stand 5k2/4Np2/1N3p2/P6B/1p1P3P/1Q1R4/1PPB1P2/R5K1
+= Du bist Weiß und setzt in einem Zug matt.
+tippe f7 | Tippe auf das Feld, auf dem deine Figur mattsetzt. | Deine Dame macht es.
+= Schachmatt. Der König hat kein Feld mehr.
+zug b3 f7
+mark f7 gruen
+
+@tag-231 | raetsel | Mühle | muehle
+brett muehle
+stand orange g4 g1 f4 b4 blau a7 b6 f2 c5 e3 c3
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark g4 gelb
+tippe g7 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug g4 g7
+= Blau zieht und kann nichts dagegen tun.
+zug a7 d7
+tippe g4 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug f4 g4
+weg d7
+mark g7 g4 g1 gruen
+
+@tag-232 | raetsel | Dame | dame
+brett dame
+stand orange a5 b4 f4 a3 c3 e3 b2 d2 blau h8 a7 c7 e7 b6 d6 h6 c5 g3
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark f4 gelb
+tippe e5 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug f4 e5
+= Blau muss schlagen.
+zug d6 f4
+weg e5
+tippe b8 f8 | Wo landest du am Ende deiner Sprünge? | Es sind zwei Sprünge in einem Zug.
+= Zwei auf einmal. Das hat sich gelohnt.
+zug b4 b8 dame
+weg c5
+weg c7
+
+@tag-233 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange a1 c1 d1 c2 d2 f2 f3 f4 blau b1 f1 g1 a2 g2 c3 c4 f5
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe e1 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt muss Blau etwas tun.
+setz e1 orange
+= Eine macht Blau zu.
+setz e2 blau
+tippe e3 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz e3 orange
+mark c1 d2 e3 f4 gelb
+
+@tag-234 | raetsel | Schach | schach
+brett schach
+stand 3B2k1/6p1/p2N4/1p1N3P/3PQP2/P1P5/1P3K2/R4B1R
+= Du bist Weiß und setzt in zwei Zügen matt.
+tippe e7 | Wohin geht dein erster Zug? | Fang mit einem Schach an. Nimm den Springer.
+= Schach. Schwarz hat kaum Auswahl.
+zug d5 e7
+= So weicht er aus.
+zug g8 h8
+tippe f7 | Und jetzt matt. | Welche Figur kommt dem König am nächsten, ohne geschlagen zu werden?
+= Schachmatt.
+zug d6 f7
+mark f7 gruen
+
+@tag-235 | raetsel | Mühle | muehle
+brett muehle
+stand orange a7 g7 g1 e4 blau d7 a1 a4 b2 e5 c3
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark e4 gelb
+tippe f4 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug e4 f4
+= Blau zieht und kann nichts dagegen tun.
+zug c3 c4
+tippe g4 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug f4 g4
+weg d7
+mark g7 g4 g1 gruen
+
+@tag-236 | raetsel | Dame | dame
+brett dame
+stand orange e7 b2 blau b8 h8 h6 c5 g5 f4 blau:koenigin a3 d2
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark e7 gelb
+tippe f8 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug e7 f8 dame
+= Blau muss schlagen.
+zug a3 c1
+weg b2
+tippe e1 | Wo landest du am Ende deiner Sprünge? | Es sind zwei Sprünge in einem Zug.
+= Zwei auf einmal. Das hat sich gelohnt.
+zug f8 e1
+weg c5
+weg d2
+
+@tag-237 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange a1 b1 f1 d2 g2 e3 f3 d4 e4 f4 blau c1 d1 e1 g1 e2 f2 d3 d5 e5 f5
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe g3 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt muss Blau etwas tun.
+setz g3 orange
+= Eine macht Blau zu.
+setz g4 blau
+tippe g5 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz g5 orange
+mark d2 e3 f4 g5 gelb
+
+@tag-238 | raetsel | Schach | schach
+brett schach
+stand 1r2kb2/p2pp3/b4pp1/1p1QP2P/3PN2P/7B/1P1N1P2/2B2RK1
+= Du bist Weiß und setzt in zwei Zügen matt.
+tippe f6 | Wohin geht dein erster Zug? | Fang mit einem Schach an. Nimm den Springer.
+= Schach. Schwarz hat kaum Auswahl.
+zug e4 f6
+= So weicht er aus.
+zug e8 d8
+tippe d7 | Und jetzt matt. | Welche Figur kommt dem König am nächsten, ohne geschlagen zu werden?
+= Schachmatt.
+zug d5 d7
+mark d7 gruen
+
+@tag-239 | raetsel | Mühle | muehle
+brett muehle
+stand orange a7 g4 a1 d2 e4 blau g7 g1 b6 b2 e5
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark d2 gelb
+tippe f2 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug d2 f2
+= Blau zieht und kann nichts dagegen tun.
+zug g7 d7
+tippe f4 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug f2 f4
+weg d7
+mark g4 f4 e4 gruen
+
+@tag-240 | raetsel | Dame | dame
+brett dame
+stand orange b6 b4 d4 f4 a3 c3 g3 b2 d2 f2 h2 blau d8 h8 c7 g7 d6 f6 h6 a5 e5 h4
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark b4 gelb
+tippe c5 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug b4 c5
+= Blau muss schlagen.
+zug d6 b4
+weg c5
+tippe b8 | Wo landest du am Ende deiner Sprünge? | Es sind zwei Sprünge in einem Zug.
+= Zwei auf einmal. Das hat sich gelohnt.
+zug f4 b8 dame
+weg e5
+weg c7
+
+@tag-241 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange c1 d1 e2 c3 d3 c4 d4 c5 blau b1 e1 f1 b2 c2 d2 d5 c6
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe e3 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt drohen zwei Stellen auf einmal.
+setz e3 orange
+= Eine macht Blau zu.
+setz b3 blau
+tippe f2 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz f2 orange
+mark c5 d4 e3 f2 gelb
+
+@tag-242 | raetsel | Schach | schach
+brett schach
+stand 5kn1/1rp3pr/2p5/3pP2B/p4PQN/N1P5/P2B1P2/R4KR1
+= Du bist Weiß und setzt in zwei Zügen matt.
+tippe c8 | Wohin geht dein erster Zug? | Fang mit einem Schach an. Nimm die Dame.
+= Schach. Schwarz hat nur einen Zug.
+zug g4 c8
+= So weicht er aus.
+zug f8 e7
+tippe e8 f5 | Und jetzt matt. | Welche Figur kommt dem König am nächsten, ohne geschlagen zu werden?
+= Schachmatt.
+zug c8 e8
+mark e8 gruen
+
+@tag-243 | raetsel | Mühle | muehle
+brett muehle
+stand orange d7 g7 g4 d6 blau d1 a1 b4 d5 d3 c3
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark d7 gelb
+tippe a7 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug d7 a7
+= Blau zieht und kann nichts dagegen tun.
+zug a1 a4
+tippe d7 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug d6 d7
+weg d1
+mark a7 d7 g7 gruen
+
+@tag-244 | raetsel | Dame | dame
+brett dame
+stand orange b4 h4 c3 g3 b2 f2 h2 a1 c1 blau b8 h8 a7 c7 d6 f6 h6 e5 f4 a3
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark c3 gelb
+tippe d4 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug c3 d4
+= Blau muss schlagen.
+zug e5 c3
+weg d4
+tippe g7 | Wo landest du am Ende deiner Sprünge? | Es sind zwei Sprünge in einem Zug.
+= Zwei auf einmal. Das hat sich gelohnt.
+zug g3 g7
+weg f4
+weg f6
+
+@tag-245 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange d1 f1 g1 e2 f2 c4 blau c1 e1 c2 c3 e3 f3
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe g2 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt muss Blau etwas tun.
+setz g2 orange
+= Eine macht Blau zu.
+setz d2 blau
+tippe d3 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz d3 orange
+mark c4 d3 e2 f1 gelb
+
+@tag-246 | raetsel | Schach | schach
+brett schach
+stand Nnbq1b1r/3k1p2/1p1p2p1/5P1p/Pp1pQP2/8/2P3P1/R1B1KBNR
+= Du bist Weiß und setzt in zwei Zügen matt.
+tippe b5 | Wohin geht dein erster Zug? | Fang mit einem Schach an. Nimm den Läufer.
+= Schach. Schwarz hat nur einen Zug.
+zug f1 b5
+= So weicht er aus.
+zug b8 c6
+tippe c6 | Und jetzt matt. | Welche Figur kommt dem König am nächsten, ohne geschlagen zu werden?
+= Schachmatt.
+zug b5 c6
+mark c6 gruen
+
+@tag-247 | raetsel | Mühle | muehle
+brett muehle
+stand orange g7 f6 f2 d5 blau a7 d7 b2 c3
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark g7 gelb
+tippe g4 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug g7 g4
+= Blau zieht und kann nichts dagegen tun.
+zug c3 c4
+tippe f4 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug g4 f4
+weg a7
+mark f6 f4 f2 gruen
+
+@tag-248 | raetsel | Dame | dame
+brett dame
+stand orange f4 h4 a3 e3 g3 b2 f2 a1 blau d8 f8 a7 e7 g7 f6 h6 a5 c5 g5 blau:koenigin b4
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark f4 gelb
+tippe e5 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug f4 e5
+= Blau muss schlagen.
+zug f6 d4
+weg e5
+tippe h8 | Wo landest du am Ende deiner Sprünge? | Es sind zwei Sprünge in einem Zug.
+= Zwei auf einmal. Das hat sich gelohnt.
+zug h4 h8 dame
+weg g5
+weg g7
+
+@tag-249 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange c1 f1 c2 d2 e2 d3 f4 g4 blau d1 e1 g1 f2 g2 e3 f3 g3
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe d4 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt drohen zwei Stellen auf einmal.
+setz d4 orange
+= Eine macht Blau zu.
+setz e4 blau
+tippe d5 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz d5 orange
+mark d2 d3 d4 d5 gelb
+
+@tag-250 | raetsel | Schach | schach
+brett schach
+stand 8/k5Bp/3pP1p1/pQ6/3NBP2/2N5/PPP4P/R3K2R
+= Du bist Weiß und setzt in einem Zug matt.
+tippe b7 | Tippe auf das Feld, auf dem deine Figur mattsetzt. | Deine Dame macht es.
+= Schachmatt. Der König hat kein Feld mehr.
+zug b5 b7
+mark b7 gruen
+
+@tag-251 | raetsel | Mühle | muehle
+brett muehle
+stand orange a7 g4 g1 a1 e3 blau d1 d6 b2 c5
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark a7 gelb
+tippe d7 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug a7 d7
+= Blau zieht und kann nichts dagegen tun.
+zug b2 d2
+tippe g7 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug d7 g7
+weg d1
+mark g7 g4 g1 gruen
+
+@tag-252 | raetsel | Dame | dame
+brett dame
+stand orange d4 f4 h4 a3 e3 g3 b2 f2 h2 a1 g1 blau f8 h8 c7 e7 g7 b6 d6 f6 h6 c5 e5 c3
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark h4 gelb
+tippe g5 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug h4 g5
+= Blau muss schlagen.
+zug f6 h4
+weg g5
+tippe d8 | Wo landest du am Ende deiner Sprünge? | Es sind zwei Sprünge in einem Zug.
+= Zwei auf einmal. Das hat sich gelohnt.
+zug d4 d8 dame
+weg e5
+weg e7
+
+@tag-253 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange a1 d1 e1 e2 c3 d3 e3 blau b1 c1 f1 a2 c2 d2 e4
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe b2 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt drohen zwei Stellen auf einmal.
+setz b2 orange
+= Eine macht Blau zu.
+setz d4 blau
+tippe b3 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz b3 orange
+mark b3 c3 d3 e3 gelb
+
+@tag-254 | raetsel | Schach | schach
+brett schach
+stand q7/8/4Q3/1pkpP3/2p4p/P1P4P/1P1BNPP1/2K3RR
+= Du bist Weiß und setzt in einem Zug matt.
+tippe d6 | Tippe auf das Feld, auf dem deine Figur mattsetzt. | Deine Dame macht es.
+= Schachmatt. Der König hat kein Feld mehr.
+zug e6 d6
+mark d6 gruen
+
+@tag-255 | raetsel | Mühle | muehle
+brett muehle
+stand orange a7 g1 a4 c5 e5 c3 blau d7 g7 a1 f4 b2 d3
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark a4 gelb
+tippe b4 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug a4 b4
+= Blau zieht und kann nichts dagegen tun.
+zug g7 g4
+tippe c4 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug b4 c4
+weg d7
+mark c3 c4 c5 gruen
+
+@tag-256 | raetsel | Dame | dame
+brett dame
+stand orange a5 h4 c3 b2 d2 a1 c1 orange:koenigin e1 blau a7 c7 e7 b6 d6 b4 a3 blau:koenigin e5
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark d2 gelb
+tippe e3 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug d2 e3
+= Blau muss schlagen.
+zug b4 d2
+weg c3
+tippe d8 | Wo landest du am Ende deiner Sprünge? | Es sind drei Sprünge in einem Zug.
+= Drei auf einmal. Das hat sich gelohnt.
+zug e1 d8
+weg d2
+weg e5
+weg e7
+
+@tag-257 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange c1 f1 e2 b3 c3 b4 c4 d4 c5 blau b1 d1 e1 b2 c2 d2 d3 d5 c6
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe f2 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt muss Blau etwas tun.
+setz f2 orange
+= Eine macht Blau zu.
+setz e3 blau
+tippe e4 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz e4 orange
+mark b4 c4 d4 e4 gelb
+
+@tag-258 | raetsel | Schach | schach
+brett schach
+stand rn3k1r/6p1/p1P2p1p/4p3/2B5/2N2N2/PPP2PPP/R2Q1RK1
+= Du bist Weiß und setzt in einem Zug matt.
+tippe d8 | Tippe auf das Feld, auf dem deine Figur mattsetzt. | Deine Dame macht es.
+= Schachmatt. Der König hat kein Feld mehr.
+zug d1 d8
+mark d8 gruen
+
+@tag-259 | raetsel | Mühle | muehle
+brett muehle
+stand orange g1 d6 f6 c3 c4 blau d7 g7 a1 b6 b4 e3
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark d6 gelb
+tippe d5 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug d6 d5
+= Blau zieht und kann nichts dagegen tun.
+zug a1 d1
+tippe c5 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug d5 c5
+weg d7
+mark c3 c4 c5 gruen
+
+@tag-260 | raetsel | Dame | dame
+brett dame
+stand orange f6 a5 b4 d4 a3 g3 f2 h2 a1 g1 orange:koenigin d8 blau c7 b6 d6 h6 c5 h4 e3 d2
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark d4 gelb
+tippe e5 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug d4 e5
+= Blau muss schlagen.
+zug d6 f4
+weg e5
+tippe b8 | Wo landest du am Ende deiner Sprünge? | Es sind zwei Sprünge in einem Zug.
+= Zwei auf einmal. Das hat sich gelohnt.
+zug b4 b8 dame
+weg c5
+weg c7
+
+@tag-261 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange c1 d1 e2 c3 d3 a4 c4 d4 c5 blau a1 e1 f1 g1 a2 c2 d2 a3 c6
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe e3 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt muss Blau etwas tun.
+setz e3 orange
+= Eine macht Blau zu.
+setz f2 blau
+tippe f3 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz f3 orange
+mark c3 d3 e3 f3 gelb
+
+@tag-262 | raetsel | Schach | schach
+brett schach
+stand rnq1kb1N/p2p4/bp1Ppp2/1B2P3/2p2BQ1/P1N5/1PP2PPP/R4RK1
+= Du bist Weiß und setzt in zwei Zügen matt.
+tippe e6 | Wohin geht dein erster Zug? | Fang mit einem Schach an. Nimm die Dame.
+= Schach. Schwarz hat kaum Auswahl.
+zug g4 e6
+= So weicht er aus.
+zug f8 e7
+tippe e7 | Und jetzt matt. | Welche Figur kommt dem König am nächsten, ohne geschlagen zu werden?
+= Schachmatt.
+zug e6 e7
+mark e7 gruen
+
+@tag-263 | raetsel | Mühle | muehle
+brett muehle
+stand orange b6 d6 f2 d2 b4 c3 blau a1 b2 d3 c4
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark f2 gelb
+tippe f4 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug f2 f4
+= Blau zieht und kann nichts dagegen tun.
+zug a1 a4
+tippe f6 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug f4 f6
+weg a4
+mark b6 d6 f6 gruen
+
+@tag-264 | raetsel | Dame | dame
+brett dame
+stand orange h4 a3 c3 g3 b2 h2 a1 orange:koenigin d6 blau a7 b6 f6 h6 a5 e5 f4 blau:koenigin c1
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark c3 gelb
+tippe d4 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug c3 d4
+= Blau muss schlagen.
+zug e5 c3
+weg d4
+tippe g7 | Wo landest du am Ende deiner Sprünge? | Es sind zwei Sprünge in einem Zug.
+= Zwei auf einmal. Das hat sich gelohnt.
+zug g3 g7
+weg f4
+weg f6
+
+@tag-265 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange c1 d1 g1 c2 d2 d3 blau a1 b1 e1 g2 d4 d5
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe b2 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt drohen zwei Stellen auf einmal.
+setz b2 orange
+= Eine macht Blau zu.
+setz e2 blau
+tippe a2 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz a2 orange
+mark a2 b2 c2 d2 gelb
+
+@tag-266 | raetsel | Schach | schach
+brett schach
+stand 7r/RQ1pk2p/1p6/6P1/1PP3p1/4P3/4N2P/2B1K2R
+= Du bist Weiß und setzt in zwei Zügen matt.
+tippe d7 | Wohin geht dein erster Zug? | Fang mit einem Schach an. Nimm die Dame.
+= Schach. Schwarz hat nur einen Zug.
+zug b7 d7
+= So weicht er aus.
+zug e7 f8
+tippe a8 c8 d8 f7 | Und jetzt matt. | Welche Figur kommt dem König am nächsten, ohne geschlagen zu werden?
+= Schachmatt.
+zug a7 a8
+mark a8 gruen
+
+@tag-267 | raetsel | Mühle | muehle
+brett muehle
+stand orange g4 a4 d2 e5 d3 c4 blau d7 d1 d6 f6
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark d2 gelb
+tippe b2 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug d2 b2
+= Blau zieht und kann nichts dagegen tun.
+zug d1 d2
+tippe b4 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug b2 b4
+weg d7
+mark a4 b4 c4 gruen
+
+@tag-268 | raetsel | Dame | dame
+brett dame
+stand orange b4 d4 c3 e3 b2 d2 f2 h2 a1 c1 orange:koenigin h8 g7 blau b8 a7 b6 d6 f6 a5 e5
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark d4 gelb
+tippe c5 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug d4 c5
+= Blau muss schlagen.
+zug b6 d4
+weg c5
+tippe e7 | Wo landest du am Ende deiner Sprünge? | Es sind zwei Sprünge in einem Zug.
+= Zwei auf einmal. Das hat sich gelohnt.
+zug e3 e7
+weg d4
+weg d6
+
+@tag-269 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange d1 f1 g1 c2 d2 blau b1 c1 e1 c3 d3
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe e2 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt drohen zwei Stellen auf einmal.
+setz e2 orange
+= Eine macht Blau zu.
+setz b2 blau
+tippe f2 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz f2 orange
+mark c2 d2 e2 f2 gelb
+
+@tag-270 | raetsel | Schach | schach
+brett schach
+stand 1n5r/k7/3PP2p/5pp1/3P1P2/3P1Q1P/6B1/1N3KNR
+= Du bist Weiß und setzt in einem Zug matt.
+tippe b7 | Tippe auf das Feld, auf dem deine Figur mattsetzt. | Deine Dame macht es.
+= Schachmatt. Der König hat kein Feld mehr.
+zug f3 b7
+mark b7 gruen
+
+@tag-271 | raetsel | Mühle | muehle
+brett muehle
+stand orange a4 d2 b4 d3 blau a1 f2 d5 e5
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark d3 gelb
+tippe c3 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug d3 c3
+= Blau zieht und kann nichts dagegen tun.
+zug f2 f4
+tippe c4 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug c3 c4
+weg a1
+mark a4 b4 c4 gruen
+
+@tag-272 | raetsel | Dame | dame
+brett dame
+stand orange c5 b4 d4 a3 c3 e3 g3 f2 h2 a1 g1 blau f8 a7 c7 e7 b6 f6 h6 a5 e5 g5 h4
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark c5 gelb
+tippe d6 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug c5 d6
+= Blau muss schlagen.
+zug e7 c5
+weg d6
+tippe b8 | Wo landest du am Ende deiner Sprünge? | Es sind zwei Sprünge in einem Zug.
+= Zwei auf einmal. Das hat sich gelohnt.
+zug b4 b8 dame
+weg c5
+weg c7
+
+@tag-273 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange c1 f1 d2 e2 f2 e3 b4 c4 blau b1 d1 e1 b2 c2 b3 c3 d3
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe e4 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt drohen zwei Stellen auf einmal.
+setz e4 orange
+= Eine macht Blau zu.
+setz e5 blau
+tippe d4 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz d4 orange
+mark b4 c4 d4 e4 gelb
+
+@tag-274 | raetsel | Schach | schach
+brett schach
+stand 8/3NbP2/3p4/2p1p1kB/1p2P3/3P3P/PP2QP2/2KR2NR
+= Du bist Weiß und setzt in zwei Zügen matt.
+tippe g4 | Wohin geht dein erster Zug? | Fang mit einem Schach an. Nimm die Dame.
+= Schach. Schwarz hat nur einen Zug.
+zug e2 g4
+= So weicht er aus.
+zug g5 h6
+tippe g6 | Und jetzt matt. | Welche Figur kommt dem König am nächsten, ohne geschlagen zu werden?
+= Schachmatt.
+zug g4 g6
+mark g6 gruen
+
+@tag-275 | raetsel | Mühle | muehle
+brett muehle
+stand orange g7 g4 c5 e3 d3 blau a7 d7 a4 d6 d2
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark c5 gelb
+tippe c4 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug c5 c4
+= Blau zieht und kann nichts dagegen tun.
+zug a4 b4
+tippe c3 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug c4 c3
+weg a7
+mark e3 d3 c3 gruen
+
+@tag-276 | raetsel | Dame | dame
+brett dame
+stand orange h4 a3 b2 h2 a1 e1 orange:koenigin c3 c1 blau e7 g7 f6 h6 c5 blau:koenigin g5
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark c3 gelb
+tippe e5 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug c3 e5
+= Blau muss schlagen.
+zug f6 d4
+weg e5
+tippe d8 h8 | Wo landest du am Ende deiner Sprünge? | Es sind zwei Sprünge in einem Zug.
+= Zwei auf einmal. Das hat sich gelohnt.
+zug h4 h8 dame
+weg g5
+weg g7
+
+@tag-277 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange a1 b1 d1 b2 e2 d3 e3 d5 blau c1 e1 g1 a2 c2 d2 d4 e4
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe b3 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt drohen zwei Stellen auf einmal.
+setz b3 orange
+= Eine macht Blau zu.
+setz c3 blau
+tippe b4 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz b4 orange
+mark b1 b2 b3 b4 gelb
+
+@tag-278 | raetsel | Schach | schach
+brett schach
+stand r7/p7/1p4p1/2p1k1N1/2bpP1Rp/5Q2/PPP1PP1P/2K2B2
+= Du bist Weiß und setzt in einem Zug matt.
+tippe f4 | Tippe auf das Feld, auf dem deine Figur mattsetzt. | Deine Dame macht es.
+= Schachmatt. Der König hat kein Feld mehr.
+zug f3 f4
+mark f4 gruen
+
+@tag-279 | raetsel | Mühle | muehle
+brett muehle
+stand orange d7 g4 d2 b4 d3 c3 blau a1 f4 d5 c4
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark d3 gelb
+tippe e3 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug d3 e3
+= Blau zieht und kann nichts dagegen tun.
+zug d5 d6
+tippe d3 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug d2 d3
+weg a1
+mark e3 d3 c3 gruen
+
+@tag-280 | raetsel | Dame | dame
+brett dame
+stand orange e7 d4 f4 c3 e3 g3 b2 d2 f2 h2 c1 blau h8 a7 g7 b6 d6 f6 h6 g5 h4
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark d4 gelb
+tippe e5 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug d4 e5
+= Blau muss schlagen.
+zug f6 d4
+weg e5
+tippe c7 | Wo landest du am Ende deiner Sprünge? | Es sind zwei Sprünge in einem Zug.
+= Zwei auf einmal. Das hat sich gelohnt.
+zug c3 c7
+weg d4
+weg d6
+
+@tag-281 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange d1 e1 f1 d2 e2 blau b1 c1 g1 b2 e3
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe f2 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt drohen zwei Stellen auf einmal.
+setz f2 orange
+= Eine macht Blau zu.
+setz g2 blau
+tippe c2 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz c2 orange
+mark c2 d2 e2 f2 gelb
+
+@tag-282 | raetsel | Schach | schach
+brett schach
+stand 2R3nr/p1nk1p2/1r5p/4P1p1/3NP3/P6P/1PQP1KB1/RNB5
+= Du bist Weiß und setzt in einem Zug matt.
+tippe c7 | Tippe auf das Feld, auf dem deine Figur mattsetzt. | Deine Dame macht es.
+= Schachmatt. Der König hat kein Feld mehr.
+zug c2 c7
+mark c7 gruen
+
+@tag-283 | raetsel | Mühle | muehle
+brett muehle
+stand orange f2 b2 b4 e4 blau d1 e5 d3 c3
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark b2 gelb
+tippe d2 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug b2 d2
+= Blau zieht und kann nichts dagegen tun.
+zug e5 d5
+tippe b2 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug b4 b2
+weg d1
+mark f2 d2 b2 gruen
+
+@tag-284 | raetsel | Dame | dame
+brett dame
+stand orange b4 d4 h4 a3 c3 g3 b2 d2 f2 h2 e1 blau d8 f8 c7 e7 g7 b6 d6 f6 a5 e5 f4
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark h4 gelb
+tippe g5 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug h4 g5
+= Blau muss schlagen.
+zug f6 h4
+weg g5
+tippe h8 | Wo landest du am Ende deiner Sprünge? | Es sind zwei Sprünge in einem Zug.
+= Zwei auf einmal. Das hat sich gelohnt.
+zug d4 h8 dame
+weg e5
+weg g7
+
+@tag-285 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange c1 f1 g1 e2 g2 c3 e3 f3 b4 g4 blau b1 d1 e1 b2 c2 f2 b3 g3 c4 e4
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe f4 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt muss Blau etwas tun.
+setz f4 orange
+= Eine macht Blau zu.
+setz d2 blau
+tippe d3 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz d3 orange
+mark c3 d3 e3 f3 gelb
+
+@tag-286 | raetsel | Schach | schach
+brett schach
+stand rn4qr/pb2p1kp/1p6/3P1Q2/P1PN4/2N4P/1P2BP2/R4K1R
+= Du bist Weiß und setzt in zwei Zügen matt.
+tippe g1 | Wohin geht dein erster Zug? | Fang mit einem Schach an. Nimm den Turm.
+= Schach. Schwarz hat nur einen Zug.
+zug h1 g1
+= So weicht er aus.
+zug g7 h6
+tippe h5 | Und jetzt matt. | Welche Figur kommt dem König am nächsten, ohne geschlagen zu werden?
+= Schachmatt.
+zug f5 h5
+mark h5 gruen
+
+@tag-287 | raetsel | Mühle | muehle
+brett muehle
+stand orange d1 f6 f4 e3 blau a1 d6 e4 d3
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark d1 gelb
+tippe d2 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug d1 d2
+= Blau zieht und kann nichts dagegen tun.
+zug a1 d1
+tippe f2 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug d2 f2
+weg d1
+mark f6 f4 f2 gruen
+
+@tag-288 | raetsel | Dame | dame
+brett dame
+stand orange h6 g5 b4 f4 h4 b2 orange:koenigin b8 blau d8 f8 c7 e7 g7 d6 blau:koenigin f2
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark f4 gelb
+tippe e5 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug f4 e5
+= Blau muss schlagen.
+zug d6 f4
+weg e5
+tippe e1 | Wo landest du am Ende deiner Sprünge? | Es sind drei Sprünge in einem Zug.
+= Drei auf einmal. Das hat sich gelohnt.
+zug b8 e1
+weg c7
+weg f4
+weg f2
+
+@tag-289 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange c1 g1 d2 f2 blau d1 e1 f1 d3
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe e2 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt drohen zwei Stellen auf einmal.
+setz e2 orange
+= Eine macht Blau zu.
+setz g2 blau
+tippe c2 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz c2 orange
+mark c2 d2 e2 f2 gelb
+
+@tag-290 | raetsel | Schach | schach
+brett schach
+stand 8/2Q2pk1/p3p3/P1pbN2p/3P2PP/P2R1P2/4P3/1K3B1R
+= Du bist Weiß und setzt in zwei Zügen matt.
+tippe f7 | Wohin geht dein erster Zug? | Fang mit einem Schach an. Nimm die Dame.
+= Schach. Schwarz hat kaum Auswahl.
+zug c7 f7
+= So weicht er aus.
+zug g7 h6
+tippe g6 g5 | Und jetzt matt. | Welche Figur kommt dem König am nächsten, ohne geschlagen zu werden?
+= Schachmatt.
+zug f7 g6
+mark g6 gruen
+
+@tag-291 | raetsel | Mühle | muehle
+brett muehle
+stand orange a4 f4 d3 c3 blau d7 d1 a1 f2 c4
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark f4 gelb
+tippe e4 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug f4 e4
+= Blau zieht und kann nichts dagegen tun.
+zug d7 d6
+tippe e3 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug e4 e3
+weg d1
+mark e3 d3 c3 gruen
+
+@tag-292 | raetsel | Dame | dame
+brett dame
+stand orange c5 e5 b4 d4 a3 c3 b2 a1 blau h8 a7 c7 e7 g7 b6 h6 a5 h4 d2 blau:koenigin f2
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark e5 gelb
+tippe d6 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug e5 d6
+= Blau muss schlagen.
+zug c7 e5
+weg d6
+tippe d8 | Wo landest du am Ende deiner Sprünge? | Es sind zwei Sprünge in einem Zug.
+= Zwei auf einmal. Das hat sich gelohnt.
+zug d4 d8 dame
+weg e5
+weg e7
+
+@tag-293 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange a1 b1 e1 c2 d2 e2 f3 d4 e4 f4 f5 blau c1 d1 f1 g1 b2 f2 g2 b3 d3 e3 f6
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe c3 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt drohen zwei Stellen auf einmal.
+setz c3 orange
+= Eine macht Blau zu.
+setz c4 blau
+tippe b4 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz b4 orange
+mark b4 c3 d2 e1 gelb
+
+@tag-294 | raetsel | Schach | schach
+brett schach
+stand 3Qr1k1/p7/P3P2P/6N1/2P2B2/2PB4/R6P/4K2R
+= Du bist Weiß und setzt in einem Zug matt.
+tippe e8 | Tippe auf das Feld, auf dem deine Figur mattsetzt. | Deine Dame macht es.
+= Schachmatt. Der König hat kein Feld mehr.
+zug d8 e8
+mark e8 gruen
+
+@tag-295 | raetsel | Mühle | muehle
+brett muehle
+stand orange a7 d1 a1 b6 e4 d3 blau g1 b4 d5 c4
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark a1 gelb
+tippe a4 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug a1 a4
+= Blau zieht und kann nichts dagegen tun.
+zug d5 e5
+tippe a1 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug d1 a1
+weg g1
+mark a1 a4 a7 gruen
+
+@tag-296 | raetsel | Dame | dame
+brett dame
+stand orange b4 h4 a3 c3 g3 b2 d2 h2 c1 orange:koenigin c5 blau f8 h8 c7 e7 g7 f6 h6 a5 e5 blau:koenigin e1
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark c5 gelb
+tippe d6 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug c5 d6
+= Blau muss schlagen.
+zug e7 c5
+weg d6
+tippe b8 | Wo landest du am Ende deiner Sprünge? | Es sind zwei Sprünge in einem Zug.
+= Zwei auf einmal. Das hat sich gelohnt.
+zug b4 b8 dame
+weg c5
+weg c7
+
+@tag-297 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange d1 e1 f1 b2 c2 d2 d3 e3 e4 g4 g5 blau b1 c1 g1 e2 f2 g2 c3 g3 d4 e5 e6
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe f3 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt muss Blau etwas tun.
+setz f3 orange
+= Eine macht Blau zu.
+setz f4 blau
+tippe f5 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz f5 orange
+mark c2 d3 e4 f5 gelb
+
+@tag-298 | raetsel | Schach | schach
+brett schach
+stand rnb1q1nr/2pp1pp1/1p2k3/p2NP2p/4PP2/P7/P1P1N1PP/R1BQKB1R
+= Du bist Weiß und setzt in einem Zug matt.
+tippe d4 | Tippe auf das Feld, auf dem deine Figur mattsetzt. | Dein Springer macht es.
+= Schachmatt. Der König hat kein Feld mehr.
+zug e2 d4
+mark d4 gruen
+
+@tag-299 | raetsel | Mühle | muehle
+brett muehle
+stand orange g7 d1 a1 a4 f6 f2 blau a7 d7 e3 c4
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark g7 gelb
+tippe g4 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug g7 g4
+= Blau zieht und kann nichts dagegen tun.
+zug c4 c3
+tippe g1 f4 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug g4 g1
+weg a7
+mark g1 d1 a1 gruen
+
+@tag-300 | raetsel | Dame | dame
+brett dame
+stand orange b4 a3 c3 b2 g1 orange:koenigin d8 blau a7 e7 f6 h6 a5 h4 e3 blau:koenigin d2
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark d8 gelb
+tippe b6 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug d8 b6
+= Blau muss schlagen.
+zug a7 c5
+weg b6
+tippe f8 | Wo landest du am Ende deiner Sprünge? | Es sind zwei Sprünge in einem Zug.
+= Zwei auf einmal. Das hat sich gelohnt.
+zug b4 f8 dame
+weg c5
+weg e7
+
+@tag-301 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange d1 e1 g1 e2 f2 g2 c4 f4 f5 blau c1 f1 c2 d2 c3 d3 f3 g3 f6
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe e3 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt drohen zwei Stellen auf einmal.
+setz e3 orange
+= Eine macht Blau zu.
+setz d4 blau
+tippe e4 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz e4 orange
+mark e1 e2 e3 e4 gelb
+
+@tag-302 | raetsel | Schach | schach
+brett schach
+stand 4k1nr/2pp4/2N2p2/4p1pp/1pB5/2P1PP1P/1B1P2P1/1Q2K2R
+= Du bist Weiß und setzt in zwei Zügen matt.
+tippe g6 | Wohin geht dein erster Zug? | Fang mit einem Schach an. Nimm die Dame.
+= Schach. Schwarz hat nur einen Zug.
+zug b1 g6
+= So weicht er aus.
+zug e8 f8
+tippe f7 | Und jetzt matt. | Welche Figur kommt dem König am nächsten, ohne geschlagen zu werden?
+= Schachmatt.
+zug g6 f7
+mark f7 gruen
+
+@tag-303 | raetsel | Mühle | muehle
+brett muehle
+stand orange a7 a4 f2 c5 c4 blau a1 f6 d5 e4
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark c4 gelb
+tippe b4 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug c4 b4
+= Blau zieht und kann nichts dagegen tun.
+zug f6 f4
+tippe c4 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug c5 c4
+weg a1
+mark a4 b4 c4 gruen
+
+@tag-304 | raetsel | Dame | dame
+brett dame
+stand orange b4 d4 f4 a3 c3 e3 g3 b2 d2 f2 h2 e1 blau d8 h8 a7 c7 g7 b6 d6 f6 h6 a5 e5 h4
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark b4 gelb
+tippe c5 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug b4 c5
+= Blau muss schlagen.
+zug d6 b4
+weg c5
+tippe b8 | Wo landest du am Ende deiner Sprünge? | Es sind zwei Sprünge in einem Zug.
+= Zwei auf einmal. Das hat sich gelohnt.
+zug f4 b8 dame
+weg e5
+weg c7
+
+@tag-305 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange c1 d1 f1 c2 d2 g4 blau e1 g1 g2 c3 d3 g3
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe e2 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt muss Blau etwas tun.
+setz e2 orange
+= Eine macht Blau zu.
+setz f2 blau
+tippe f3 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz f3 orange
+mark d1 e2 f3 g4 gelb
+
+@tag-306 | raetsel | Schach | schach
+brett schach
+stand r1b5/p3k1B1/2Bp3Q/8/2P5/P7/3P1PPP/RN2K2R
+= Du bist Weiß und setzt in einem Zug matt.
+tippe f6 | Tippe auf das Feld, auf dem deine Figur mattsetzt. | Deine Dame macht es.
+= Schachmatt. Der König hat kein Feld mehr.
+zug h6 f6
+mark f6 gruen
+
+@tag-307 | raetsel | Mühle | muehle
+brett muehle
+stand orange g4 f6 f4 b2 c5 c4 blau g7 g1 d5 e4 d3
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark b2 gelb
+tippe d2 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug b2 d2
+= Blau zieht und kann nichts dagegen tun.
+zug g7 d7
+tippe f2 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug d2 f2
+weg d7
+mark f6 f4 f2 gruen
+
+@tag-308 | raetsel | Dame | dame
+brett dame
+stand orange e5 f4 g3 b2 d2 blau d8 f8 a7 c7 g7 h6 a5 b4 blau:koenigin c5 g1
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark e5 gelb
+tippe f6 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug e5 f6
+= Blau muss schlagen.
+zug g7 e5
+weg f6
+tippe b8 | Wo landest du am Ende deiner Sprünge? | Es sind zwei Sprünge in einem Zug.
+= Zwei auf einmal. Das hat sich gelohnt.
+zug f4 b8 dame
+weg e5
+weg c7
+
+@tag-309 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange b1 e1 g1 d2 f2 d4 f4 g4 g5 d6 blau c1 d1 f1 g2 d3 f3 g3 d5 f5 g6
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe c2 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt muss Blau etwas tun.
+setz c2 orange
+= Eine macht Blau zu.
+setz e2 blau
+tippe e3 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz e3 orange
+mark d2 e3 f4 g5 gelb
+
+@tag-310 | raetsel | Schach | schach
+brett schach
+stand 5k1N/1p5p/2p1p2P/2n3B1/Q1Pp2PP/3P4/1P2P3/4KBR1
+= Du bist Weiß und setzt in einem Zug matt.
+tippe a8 | Tippe auf das Feld, auf dem deine Figur mattsetzt. | Deine Dame macht es.
+= Schachmatt. Der König hat kein Feld mehr.
+zug a4 a8
+mark a8 gruen
+
+@tag-311 | raetsel | Mühle | muehle
+brett muehle
+stand orange d7 a1 d6 b2 e4 c4 blau g1 d1 b6 f4 c5
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark b2 gelb
+tippe b4 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug b2 b4
+= Blau zieht und kann nichts dagegen tun.
+zug d1 d2
+tippe a4 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug a1 a4
+weg g1
+mark a4 b4 c4 gruen
+
+@tag-312 | raetsel | Dame | dame
+brett dame
+stand orange b4 h4 a3 c3 g3 b2 h2 a1 orange:koenigin d8 blau h8 e7 g7 d6 f6 a5 e5 g5 e3 blau:koenigin e1
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark g3 gelb
+tippe f4 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug g3 f4
+= Blau muss schlagen.
+zug e5 g3
+weg f4
+tippe f8 | Wo landest du am Ende deiner Sprünge? | Es sind drei Sprünge in einem Zug.
+= Drei auf einmal. Das hat sich gelohnt.
+zug h2 f8 dame
+weg g3
+weg g5
+weg g7
+
+@tag-313 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange b1 d1 b2 c2 b3 c3 d3 d4 blau a1 c1 d2 b4 c4 c5 d5 c6
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe a2 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt muss Blau etwas tun.
+setz a2 orange
+= Eine macht Blau zu.
+setz a3 blau
+tippe a4 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz a4 orange
+mark a4 b3 c2 d1 gelb
+
+@tag-314 | raetsel | Schach | schach
+brett schach
+stand 5bkr/3Np2p/1p4p1/Q2p1p2/P2B4/1P3NP1/R1P1PPP1/4KB2
+= Du bist Weiß und setzt in zwei Zügen matt.
+tippe d5 | Wohin geht dein erster Zug? | Fang mit einem Schach an. Nimm die Dame.
+= Schach. Schwarz hat nur einen Zug.
+zug a5 d5
+= So weicht er aus.
+zug e7 e6
+tippe e6 | Und jetzt matt. | Welche Figur kommt dem König am nächsten, ohne geschlagen zu werden?
+= Schachmatt.
+zug d5 e6
+mark e6 gruen
+
+@tag-315 | raetsel | Mühle | muehle
+brett muehle
+stand orange a1 f6 f2 d2 c3 blau a7 d7 g1 d1 d3 c4
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark f2 gelb
+tippe f4 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug f2 f4
+= Blau zieht und kann nichts dagegen tun.
+zug g1 g4
+tippe f2 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug d2 f2
+weg a7
+mark f6 f4 f2 gruen
+
+@tag-316 | raetsel | Dame | dame
+brett dame
+stand orange c5 b4 d4 h4 a3 c3 g3 b2 h2 a1 e1 g1 blau b8 d8 h8 a7 c7 e7 g7 f6 a5 e5 f4 e3
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark c5 gelb
+tippe b6 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug c5 b6
+= Blau muss schlagen.
+zug a7 c5
+weg b6
+tippe f8 | Wo landest du am Ende deiner Sprünge? | Es sind zwei Sprünge in einem Zug.
+= Zwei auf einmal. Das hat sich gelohnt.
+zug b4 f8 dame
+weg c5
+weg e7
+
+@tag-317 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange b1 e1 g1 b2 c2 e2 f3 e4 blau c1 f1 f2 g2 b3 c3 e3 c4
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe d1 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt muss Blau etwas tun.
+setz d1 orange
+= Eine macht Blau zu.
+setz d2 blau
+tippe d3 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz d3 orange
+mark b1 c2 d3 e4 gelb
+
+@tag-318 | raetsel | Schach | schach
+brett schach
+stand rn4r1/pR6/6kp/2pN1pPR/2P5/B3P1P1/P7/3QK3
+= Du bist Weiß und setzt in einem Zug matt.
+tippe f4 | Tippe auf das Feld, auf dem deine Figur mattsetzt. | Dein Springer macht es.
+= Schachmatt. Der König hat kein Feld mehr.
+zug d5 f4
+mark f4 gruen
+
+@tag-319 | raetsel | Mühle | muehle
+brett muehle
+stand orange a1 c5 d5 e3 d3 c4 blau g1 a4 b6 f4 d2 c3
+= Du bist Orange. Zieh so, dass Blau deine Mühle nicht mehr verhindern kann.
+mark e3 gelb
+tippe e4 | Wohin geht der markierte Stein? | Danach sollte es zwei Wege zur Mühle geben oder einen, an den Blau nicht herankommt.
+= So steht er richtig.
+zug e3 e4
+= Blau zieht und kann nichts dagegen tun.
+zug a4 b4
+tippe e5 | Wo schließt du die Mühle? | Zwei stehen schon in einer Linie.
+= Mühle. Und ein Stein von Blau ist weg.
+zug e4 e5
+weg g1
+mark c5 d5 e5 gruen
+
+@tag-320 | raetsel | Dame | dame
+brett dame
+stand orange c5 b4 d4 f4 h4 c3 b2 d2 f2 c1 e1 blau f8 h8 a7 c7 e7 g7 d6 f6 a5 e5 g3
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark h4 gelb
+tippe g5 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug h4 g5
+= Blau muss schlagen.
+zug f6 h4
+weg g5
+tippe d8 | Wo landest du am Ende deiner Sprünge? | Es sind zwei Sprünge in einem Zug.
+= Zwei auf einmal. Das hat sich gelohnt.
+zug d4 d8 dame
+weg e5
+weg e7
+
+@tag-321 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange b1 d1 e1 b2 d2 e2 d4 f4 f5 blau c1 f1 c2 f2 d3 e3 f3 e4 f6
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe c3 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt drohen zwei Stellen auf einmal.
+setz c3 orange
+= Eine macht Blau zu.
+setz a1 blau
+tippe e5 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz e5 orange
+mark b2 c3 d4 e5 gelb
+
+@tag-322 | raetsel | Schach | schach
+brett schach
+stand 7Q/3kp3/Bp1p4/2p5/4P2P/8/PPP2PP1/RNB2RK1
+= Du bist Weiß und setzt in einem Zug matt.
+tippe c8 | Tippe auf das Feld, auf dem deine Figur mattsetzt. | Deine Dame macht es.
+= Schachmatt. Der König hat kein Feld mehr.
+zug h8 c8
+mark c8 gruen
+
+@tag-323 | raetsel | Dame | dame
+brett dame
+stand orange a5 e5 c3 d2 orange:koenigin b4 blau b8 c7 b6 h6 blau:koenigin g3 g1
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark b4 gelb
+tippe f8 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug b4 f8
+= Blau muss schlagen.
+zug g3 d6
+weg e5
+tippe a7 | Wo landest du am Ende deiner Sprünge? | Es sind zwei Sprünge in einem Zug.
+= Zwei auf einmal. Das hat sich gelohnt.
+zug f8 a7
+weg d6
+weg b6
+
+@tag-324 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange d1 e1 g1 a2 d2 e2 f2 a3 b3 a5 g5 blau a1 b1 f1 b2 g2 d3 f3 g3 a4 f4 g4
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe e3 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt drohen zwei Stellen auf einmal.
+setz e3 orange
+= Eine macht Blau zu.
+setz e4 blau
+tippe d4 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz d4 orange
+mark d4 e3 f2 g1 gelb
+
+@tag-325 | raetsel | Schach | schach
+brett schach
+stand 5k2/2R3r1/1pN2p2/8/P4QPp/3P3B/3N1P2/2b1K1NR
+= Du bist Weiß und setzt in zwei Zügen matt.
+tippe f6 | Wohin geht dein erster Zug? | Fang mit einem Schach an. Nimm die Dame.
+= Schach. Schwarz hat kaum Auswahl.
+zug f4 f6
+= So weicht er aus.
+zug g7 f7
+tippe c8 h8 f7 | Und jetzt matt. | Welche Figur kommt dem König am nächsten, ohne geschlagen zu werden?
+= Schachmatt.
+zug c7 c8
+mark c8 gruen
+
+@tag-326 | raetsel | Dame | dame
+brett dame
+stand orange b4 f4 e3 g3 d2 f2 h2 g1 orange:koenigin d8 blau b8 f8 a7 e7 f6 h6 g5 h4 blau:koenigin b2
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark f4 gelb
+tippe e5 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug f4 e5
+= Blau muss schlagen.
+zug f6 d4
+weg e5
+tippe a1 | Wo landest du am Ende deiner Sprünge? | Es sind drei Sprünge in einem Zug.
+= Drei auf einmal. Das hat sich gelohnt.
+zug d8 a1
+weg e7
+weg d4
+weg b2
+
+@tag-327 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange c1 f1 c2 d2 f2 b4 f4 blau b1 d1 b2 b3 c3 d3 f3
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe e1 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt muss Blau etwas tun.
+setz e1 orange
+= Eine macht Blau zu.
+setz e2 blau
+tippe e3 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz e3 orange
+mark c1 d2 e3 f4 gelb
+
+@tag-328 | raetsel | Schach | schach
+brett schach
+stand 7k/4p1br/5pQ1/p2P1P1p/P1PBPP1P/1P6/8/R4RK1
+= Du bist Weiß und setzt in zwei Zügen matt.
+tippe e8 | Wohin geht dein erster Zug? | Fang mit einem Schach an. Nimm die Dame.
+= Schach. Schwarz hat nur einen Zug.
+zug g6 e8
+= So weicht er aus.
+zug g7 f8
+tippe f8 | Und jetzt matt. | Welche Figur kommt dem König am nächsten, ohne geschlagen zu werden?
+= Schachmatt.
+zug e8 f8
+mark f8 gruen
+
+@tag-329 | raetsel | Dame | dame
+brett dame
+stand orange h6 b4 d4 a3 c3 e3 b2 d2 f2 h2 blau f8 a7 c7 g7 b6 d6 a5 g5 h4
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark d4 gelb
+tippe c5 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug d4 c5
+= Blau muss schlagen.
+zug b6 d4
+weg c5
+tippe e7 | Wo landest du am Ende deiner Sprünge? | Es sind zwei Sprünge in einem Zug.
+= Zwei auf einmal. Das hat sich gelohnt.
+zug e3 e7
+weg d4
+weg d6
+
+@tag-330 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange b1 d1 e1 g1 d2 f2 c3 e3 blau c1 f1 c2 e2 g2 g3 c4 e4
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe d3 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt drohen zwei Stellen auf einmal.
+setz d3 orange
+= Eine macht Blau zu.
+setz f3 blau
+tippe d4 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz d4 orange
+mark d1 d2 d3 d4 gelb
+
+@tag-331 | raetsel | Schach | schach
+brett schach
+stand r1b2r1k/pp1p1p1p/2nQ1q2/4N1P1/P7/P3P3/2P3PP/R1B1KB1R
+= Du bist Weiß und setzt in einem Zug matt.
+tippe f8 | Tippe auf das Feld, auf dem deine Figur mattsetzt. | Deine Dame macht es.
+= Schachmatt. Der König hat kein Feld mehr.
+zug d6 f8
+mark f8 gruen
+
+@tag-332 | raetsel | Dame | dame
+brett dame
+stand orange a5 b4 d4 f4 a3 e3 b2 d2 blau a7 c7 g7 b6 d6 f6 h6 c5 h4
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark f4 gelb
+tippe e5 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug f4 e5
+= Blau muss schlagen.
+zug d6 f4
+weg e5
+tippe b8 e7 | Wo landest du am Ende deiner Sprünge? | Es sind zwei Sprünge in einem Zug.
+= Zwei auf einmal. Das hat sich gelohnt.
+zug b4 b8 dame
+weg c5
+weg c7
+
+@tag-333 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange a1 b1 e1 a2 c2 f2 a3 c3 d3 e3 blau c1 d1 f1 g1 d2 e2 g2 f3 a4 e4
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe b2 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt drohen zwei Stellen auf einmal.
+setz b2 orange
+= Eine macht Blau zu.
+setz b3 blau
+tippe d4 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz d4 orange
+mark a1 b2 c3 d4 gelb
+
+@tag-334 | raetsel | Schach | schach
+brett schach
+stand 7k/2n2Q1p/7b/6pP/4B1R1/1P2P3/P1PN1P1P/R1B1K3
+= Du bist Weiß und setzt in einem Zug matt.
+tippe h7 | Tippe auf das Feld, auf dem deine Figur mattsetzt. | Deine Dame macht es.
+= Schachmatt. Der König hat kein Feld mehr.
+zug f7 h7
+mark h7 gruen
+
+@tag-335 | raetsel | Dame | dame
+brett dame
+stand orange d4 f4 h4 e3 g3 d2 f2 a1 c1 orange:koenigin b8 blau e7 g7 b6 f6 h6 c5 g5
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark d4 gelb
+tippe e5 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug d4 e5
+= Blau muss schlagen.
+zug f6 d4
+weg e5
+tippe d8 h8 | Wo landest du am Ende deiner Sprünge? | Es sind zwei Sprünge in einem Zug.
+= Zwei auf einmal. Das hat sich gelohnt.
+zug h4 h8 dame
+weg g5
+weg g7
+
+@tag-336 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange a1 b1 d1 d2 e2 f3 e4 f4 f5 blau c1 e1 f1 g1 a2 f2 g2 e3 f6
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe c2 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt drohen zwei Stellen auf einmal.
+setz c2 orange
+= Eine macht Blau zu.
+setz b2 blau
+tippe d3 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz d3 orange
+mark b1 c2 d3 e4 gelb
+
+@tag-337 | raetsel | Schach | schach
+brett schach
+stand 2b5/2Q3p1/3p1k1r/3QNP2/P3P2p/R1P5/1P1NP2P/2B1KB1R
+= Du bist Weiß und setzt in einem Zug matt.
+tippe d8 | Tippe auf das Feld, auf dem deine Figur mattsetzt. | Deine Dame macht es.
+= Schachmatt. Der König hat kein Feld mehr.
+zug c7 d8
+mark d8 gruen
+
+@tag-338 | raetsel | Dame | dame
+brett dame
+stand orange a5 b4 f4 a3 c3 e3 g3 b2 f2 h2 e1 g1 blau b8 h8 a7 c7 e7 g7 d6 h6 c5 e5 g5 h4
+= Du bist Orange. Gib einen Stein her und hol dir mehr zurück.
+mark e3 gelb
+tippe d4 | Wohin geht der markierte Stein? | Blau muss schlagen, wenn er kann. Wo steht er danach?
+= Ein Opfer.
+zug e3 d4
+= Blau muss schlagen.
+zug g5 e3
+weg f4
+tippe d8 | Wo landest du am Ende deiner Sprünge? | Es sind zwei Sprünge in einem Zug.
+= Zwei auf einmal. Das hat sich gelohnt.
+zug d4 d8 dame
+weg c5
+weg c7
+
+@tag-339 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange b1 d1 e1 c2 c3 d3 a4 d4 blau a1 c1 a2 b2 d2 a3 b3 d5
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe c4 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt drohen zwei Stellen auf einmal.
+setz c4 orange
+= Eine macht Blau zu.
+setz c5 blau
+tippe b4 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz b4 orange
+mark a4 b4 c4 d4 gelb
+
+@tag-340 | raetsel | Schach | schach
+brett schach
+stand b4knr/5ppp/3p4/8/1PP2P1Q/3PP3/3NN1PP/2B1KB1R
+= Du bist Weiß und setzt in einem Zug matt.
+tippe d8 | Tippe auf das Feld, auf dem deine Figur mattsetzt. | Deine Dame macht es.
+= Schachmatt. Der König hat kein Feld mehr.
+zug h4 d8
+mark d8 gruen
+
+@tag-341 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange c1 d1 e1 d2 e2 f2 blau b1 f1 g1 c2 g2 f3
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe e3 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt drohen zwei Stellen auf einmal.
+setz e3 orange
+= Eine macht Blau zu.
+setz e4 blau
+tippe f4 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz f4 orange
+mark c1 d2 e3 f4 gelb
+
+@tag-342 | raetsel | Schach | schach
+brett schach
+stand 4k3/8/B7/P1pQP1BR/1p6/5NP1/2P3P1/RN2K3
+= Du bist Weiß und setzt in einem Zug matt.
+tippe h8 | Tippe auf das Feld, auf dem deine Figur mattsetzt. | Dein Turm macht es.
+= Schachmatt. Der König hat kein Feld mehr.
+zug h5 h8
+mark h8 gruen
+
+@tag-343 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange a1 c1 d1 g1 b2 c2 d2 f2 blau b1 e1 f1 a2 e2 d3 f3 f4
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe d4 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt drohen zwei Stellen auf einmal.
+setz d4 orange
+= Eine macht Blau zu.
+setz e3 blau
+tippe c3 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz c3 orange
+mark a1 b2 c3 d4 gelb
+
+@tag-344 | raetsel | Schach | schach
+brett schach
+stand 2r1kbB1/1p2p1p1/p7/4P2P/8/3p4/1PQP1PP1/1NB1K2R
+= Du bist Weiß und setzt in einem Zug matt.
+tippe c8 | Tippe auf das Feld, auf dem deine Figur mattsetzt. | Deine Dame macht es.
+= Schachmatt. Der König hat kein Feld mehr.
+zug c2 c8
+mark c8 gruen
+
+@tag-345 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange b1 e1 b2 c2 c3 f3 blau c1 d1 f1 d2 e2 f2
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe d3 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt muss Blau etwas tun.
+setz d3 orange
+= Eine macht Blau zu.
+setz e3 blau
+tippe e4 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz e4 orange
+mark b1 c2 d3 e4 gelb
+
+@tag-346 | raetsel | Schach | schach
+brett schach
+stand 1n2kb2/2r2Rp1/1Np3P1/p2pp3/1B6/1P1PP2N/P1P3BP/R2Q2K1
+= Du bist Weiß und setzt in einem Zug matt.
+tippe f8 | Tippe auf das Feld, auf dem deine Figur mattsetzt. | Dein Turm macht es.
+= Schachmatt. Der König hat kein Feld mehr.
+zug f7 f8
+mark f8 gruen
+
+@tag-347 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange c1 d1 e1 a2 d2 b3 c3 blau a1 b1 f1 b2 c2 e2 b4
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe d3 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt drohen zwei Stellen auf einmal.
+setz d3 orange
+= Eine macht Blau zu.
+setz a3 blau
+tippe d4 e3 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz d4 orange
+mark d1 d2 d3 d4 gelb
+
+@tag-348 | raetsel | Schach | schach
+brett schach
+stand 1nk1r3/8/bQ6/6BQ/P1pR1P1P/2N5/4P1P1/2K2BNR
+= Du bist Weiß und setzt in einem Zug matt.
+tippe e8 | Tippe auf das Feld, auf dem deine Figur mattsetzt. | Deine Dame macht es.
+= Schachmatt. Der König hat kein Feld mehr.
+zug h5 e8
+mark e8 gruen
+
+@tag-349 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange b1 e1 f1 c2 e2 b3 f3 g3 b4 c4 e4 f5 blau a1 c1 d1 g1 b2 f2 g2 c3 e3 f4 c5 e5
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe d2 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt muss Blau etwas tun.
+setz d2 orange
+= Eine macht Blau zu.
+setz d3 blau
+tippe d4 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz d4 orange
+mark b4 c4 d4 e4 gelb
+
+@tag-350 | raetsel | Schach | schach
+brett schach
+stand R4n2/1p1kp3/1P3p2/2P2P2/2P1P1np/2PB4/2QB2PP/4K1R1
+= Du bist Weiß und setzt in einem Zug matt.
+tippe a4 | Tippe auf das Feld, auf dem deine Figur mattsetzt. | Deine Dame macht es.
+= Schachmatt. Der König hat kein Feld mehr.
+zug c2 a4
+mark a4 gruen
+
+@tag-351 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange c1 e1 c2 f2 c3 e3 e4 f4 blau d1 f1 g1 d2 e2 g2 f3 c4
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe d3 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt drohen zwei Stellen auf einmal.
+setz d3 orange
+= Eine macht Blau zu.
+setz b1 blau
+tippe f5 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz f5 orange
+mark c2 d3 e4 f5 gelb
+
+@tag-352 | raetsel | Schach | schach
+brett schach
+stand N7/6k1/8/pP1Q4/6P1/1P3N2/1P1QPP2/2R1KB1R
+= Du bist Weiß und setzt in einem Zug matt.
+tippe h6 | Tippe auf das Feld, auf dem deine Figur mattsetzt. | Deine Dame macht es.
+= Schachmatt. Der König hat kein Feld mehr.
+zug d2 h6
+mark h6 gruen
+
+@tag-353 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange c1 d1 e1 e2 f2 blau b1 f1 g1 e3 e4
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe d2 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt drohen zwei Stellen auf einmal.
+setz d2 orange
+= Eine macht Blau zu.
+setz c2 blau
+tippe g2 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz g2 orange
+mark d2 e2 f2 g2 gelb
+
+@tag-354 | raetsel | Schach | schach
+brett schach
+stand 6rk/3R2p1/2r5/2ppPQ2/5P1N/2PBP1PP/1BP5/5RK1
+= Du bist Weiß und setzt in einem Zug matt.
+tippe h7 | Tippe auf das Feld, auf dem deine Figur mattsetzt. | Deine Dame macht es.
+= Schachmatt. Der König hat kein Feld mehr.
+zug f5 h7
+mark h7 gruen
+
+@tag-355 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange b1 c1 e1 b2 e2 c3 e3 blau a1 d1 a2 c2 d2 c4 e4
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe b3 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt drohen zwei Stellen auf einmal.
+setz b3 orange
+= Eine macht Blau zu.
+setz d3 blau
+tippe b4 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz b4 orange
+mark b1 b2 b3 b4 gelb
+
+@tag-356 | raetsel | Schach | schach
+brett schach
+stand 5Q2/5ppr/1P2k3/N1P1p3/3pP3/B4PP1/P2P4/RN1Q1K2
+= Du bist Weiß und setzt in einem Zug matt.
+tippe d6 | Tippe auf das Feld, auf dem deine Figur mattsetzt. | Deine Dame macht es.
+= Schachmatt. Der König hat kein Feld mehr.
+zug f8 d6
+mark d6 gruen
+
+@tag-357 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange b1 f1 g1 b2 e2 b3 c3 g3 c4 e4 f4 blau c1 d1 e1 c2 f2 g2 e3 f3 b4 c5 e5
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe d2 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt muss Blau etwas tun.
+setz d2 orange
+= Eine macht Blau zu.
+setz d3 blau
+tippe d4 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz d4 orange
+mark c4 d4 e4 f4 gelb
+
+@tag-358 | raetsel | Schach | schach
+brett schach
+stand 6kr/1qpp3p/rp3QpP/p7/P3P3/4BP2/1PP4P/R3K1NR
+= Du bist Weiß und setzt in einem Zug matt.
+tippe g7 | Tippe auf das Feld, auf dem deine Figur mattsetzt. | Deine Dame macht es.
+= Schachmatt. Der König hat kein Feld mehr.
+zug f6 g7
+mark g7 gruen
+
+@tag-359 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange b1 c1 b2 c2 b3 c3 d3 blau a1 d1 e1 d2 b4 c4 d4
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe e2 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt muss Blau etwas tun.
+setz e2 orange
+= Eine macht Blau zu.
+setz e3 blau
+tippe e4 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz e4 orange
+mark b1 c2 d3 e4 gelb
+
+@tag-360 | raetsel | Schach | schach
+brett schach
+stand rnbqk2r/1p1pn3/1bp4p/p5P1/P1NPp3/2N5/1PP1B1PP/R1BQKR2
+= Du bist Weiß und setzt in einem Zug matt.
+tippe d6 | Tippe auf das Feld, auf dem deine Figur mattsetzt. | Dein Springer macht es.
+= Schachmatt. Der König hat kein Feld mehr.
+zug c4 d6
+mark d6 gruen
+
+@tag-361 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange d1 e1 f1 e2 c3 d3 e3 g3 d4 blau c1 g1 c2 d2 g2 c4 e4 g4 d5
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe c5 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt muss Blau etwas tun.
+setz c5 orange
+= Eine macht Blau zu.
+setz f2 blau
+tippe f3 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz f3 orange
+mark c3 d3 e3 f3 gelb
+
+@tag-362 | raetsel | Schach | schach
+brett schach
+stand 3kb3/Q1p5/p4p1p/3N4/P3P2p/1P3P2/2P1B1P1/2R1K1NR
+= Du bist Weiß und setzt in einem Zug matt.
+tippe c7 | Tippe auf das Feld, auf dem deine Figur mattsetzt. | Deine Dame macht es.
+= Schachmatt. Der König hat kein Feld mehr.
+zug a7 c7
+mark c7 gruen
+
+@tag-363 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange b1 f1 g1 d2 g2 c3 d3 f3 g3 d4 e4 blau c1 d1 e1 c2 e2 f2 e3 c4 g4 c5 d5
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe b2 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt drohen zwei Stellen auf einmal.
+setz b2 orange
+= Eine macht Blau zu.
+setz e5 blau
+tippe a1 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz a1 orange
+mark a1 b2 c3 d4 gelb
+
+@tag-364 | raetsel | Schach | schach
+brett schach
+stand 2Q2b1r/1pp2kpp/3p4/1P1P1pB1/Pn2p3/8/3NPPPP/R3KBNR
+= Du bist Weiß und setzt in einem Zug matt.
+tippe e6 | Tippe auf das Feld, auf dem deine Figur mattsetzt. | Deine Dame macht es.
+= Schachmatt. Der König hat kein Feld mehr.
+zug c8 e6
+mark e6 gruen
+
+@tag-365 | raetsel | Vier gewinnt | vier
+brett vier
+stand orange d1 e1 c2 e2 c4 e4 e6 blau c1 g1 d2 c3 e3 c5 e5
+= Du bist Orange und gewinnst in zwei Zügen.
+tippe d3 | In welche Spalte wirfst du? | Nach deinem Zug darf Blau nicht alles zumachen können.
+= Jetzt drohen zwei Stellen auf einmal.
+setz d3 orange
+= Eine macht Blau zu.
+setz b1 blau
+tippe f1 | Und jetzt? | Dir fehlt nur noch einer.
+= Vier in einer Reihe. Gelöst!
+setz f1 orange
+mark c4 d3 e2 f1 gelb
+
+@tag-366 | raetsel | Schach | schach
+brett schach
+stand r2q4/3k1r2/1p2p1Q1/pP3p2/P1BN1Bn1/8/2P2PPP/R3R1K1
+= Du bist Weiß und setzt in einem Zug matt.
+tippe e6 | Tippe auf das Feld, auf dem deine Figur mattsetzt. | Deine Dame macht es.
+= Schachmatt. Der König hat kein Feld mehr.
+zug g6 e6
+mark e6 gruen

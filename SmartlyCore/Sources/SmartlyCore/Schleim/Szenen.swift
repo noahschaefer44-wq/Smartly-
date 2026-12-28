@@ -85,6 +85,9 @@ public struct SlimeSzene: Sendable {
                                 "schule": "technik", "polizei": "krimi", "taucher": "natur", "aegypten": "geschichte", "wikinger": "geschichte", "bauen": "technik", "ki": "technik", "zug": "katastrophen", "motorrad": "autos",
                                 "rennwagen": "autos", "handy": "netz", "schach": "spiele"]
 
+    /// Trägt er in der Szene nichts Eigenes, passen Hut und Schal aus dem Schrank dazu.
+    public var koerperfrei: Bool { !teile.contains { $0.ebene == .k } }
+
     // MARK: Bühne
 
     public struct Moment: Sendable {
@@ -99,6 +102,8 @@ public struct SlimeSzene: Sendable {
         public var traurig = false
         /// Mütze oder Brille aus dem Schrank, nur wenn er keine Szene mit eigenem Hut spielt
         public var sache = SlimeGear.none
+        /// Zeichnungen aus `Kleidung`, die er anhat
+        public var tragt: [String] = []
         public init(farbe: UInt32, alt: UInt32? = nil) { self.farbe = farbe; self.alt = alt ?? farbe }
     }
 
@@ -153,6 +158,7 @@ public struct SlimeSzene: Sendable {
             }
         }
         if f.count > 1 { aus.append(.init(formen: Array(f[1...]), lage: koerper, deckung: 1)) }
+        if schmelze < 0.02 { for t in m.tragt { aus.append(.init(formen: Lager.fein(t, m.farbe), lage: koerper, deckung: 1)) } }
         lege(.k)
         lege(.v)
         return aus

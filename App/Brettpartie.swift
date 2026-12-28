@@ -5,11 +5,12 @@ import SwiftUI
 struct Brettpartie: View {
     enum Regeln { case dame, muehle, vier }
     let regeln: Regeln
+    @Environment(Stationspartie.self) private var station: Stationspartie?
     var body: some View {
         switch regeln {
-        case .dame: Partie<Dame, Damebrett>(name: "dame", titel: "Dame", szene: "kultur", neu: { Dame() }) { Damebrett(partie: $0, ich: $1, gewaehlt: $2, tipp: $3, darf: $4, zieh: $5) }
-        case .muehle: Partie<Muehle, Muehlebrett>(name: "muehle", titel: "Mühle", szene: "natur", neu: { Muehle() }) { Muehlebrett(partie: $0, ich: $1, gewaehlt: $2, tipp: $3, darf: $4, zieh: $5) }
-        case .vier: Partie<VierGewinnt, Vierbrett>(name: "vier", titel: "Vier gewinnt", szene: "videospiele", neu: { VierGewinnt() }) { Vierbrett(partie: $0, ich: $1, gewaehlt: $2, tipp: $3, darf: $4, zieh: $5) }
+        case .dame: Partie<Dame, Damebrett>(name: "dame", titel: "Dame", szene: "kultur", neu: { if case let .dame(s)? = station?.spiel.start { s } else { Dame() } }) { Damebrett(partie: $0, ich: $1, gewaehlt: $2, tipp: $3, darf: $4, zieh: $5) }
+        case .muehle: Partie<Muehle, Muehlebrett>(name: "muehle", titel: "Mühle", szene: "natur", neu: { if case let .muehle(s)? = station?.spiel.start { s } else { Muehle() } }) { Muehlebrett(partie: $0, ich: $1, gewaehlt: $2, tipp: $3, darf: $4, zieh: $5) }
+        case .vier: Partie<VierGewinnt, Vierbrett>(name: "vier", titel: "Vier gewinnt", szene: "videospiele", neu: { if case let .vier(s)? = station?.spiel.start { s } else { VierGewinnt() } }) { Vierbrett(partie: $0, ich: $1, gewaehlt: $2, tipp: $3, darf: $4, zieh: $5) }
         }
     }
 }
@@ -20,6 +21,7 @@ private struct Partie<S: Zugspiel, Brett: View>: View {
     let brett: (S, Int, Binding<Int?>, S.Zug?, Bool, @escaping (S.Zug) -> Void) -> Brett
 
     @Environment(AppModell.self) private var modell
+    @Environment(Stationspartie.self) private var station: Stationspartie?
     @AppStorage("brettStufe") private var stufe = 2
     @State private var spiel: S?
     @State private var vorher: [S] = []
@@ -42,10 +44,10 @@ private struct Partie<S: Zugspiel, Brett: View>: View {
                 HStack(spacing: 10) {
                     Spielknopf(titel: "Zurück", bild: "arrow.uturn.backward", aus: denkt || !vorher.contains { $0.dran == ich }) { zurueck() }
                     Spielknopf(titel: "Tipp", bild: "lightbulb", aus: denkt || s.dran != ich || s.ergebnis != nil) { hilfe() }
-                    Spielknopf(titel: ich == 1 ? "Als Zweiter" : "Als Erster", bild: "arrow.up.arrow.down", aus: denkt) { ich = -ich; anfang() }
+                    if station == nil { Spielknopf(titel: ich == 1 ? "Als Zweiter" : "Als Erster", bild: "arrow.up.arrow.down", aus: denkt) { ich = -ich; anfang() } }
                 }
-                if s.ergebnis != nil { Button("Neue Partie") { anfang() }.buttonStyle(HauptKnopf()) }
-                Staerkewahl(stufe: $stufe)
+                if s.ergebnis != nil, station == nil { Button("Neue Partie") { anfang() }.buttonStyle(HauptKnopf()) }
+                if station == nil { Staerkewahl(stufe: $stufe) }
             }
             .padding(20)
         }
@@ -53,7 +55,7 @@ private struct Partie<S: Zugspiel, Brett: View>: View {
         .navigationTitle(titel).navigationBarTitleDisplayMode(.inline)
         .onAppear {
             guard spiel == nil else { return }
-            if let a = Spielstand.lies(Stand.self, name) { spiel = a.spiel; vorher = a.vorher; ich = a.ich } else { spiel = neu() }
+            if station == nil, let a = Spielstand.lies(Stand.self, name) { spiel = a.spiel; vorher = a.vorher; ich = a.ich } else { spiel = neu() }
             if UserDefaults.standard.bool(forKey: "spielprobe") { probe() }
             gegner()
         }
@@ -61,7 +63,7 @@ private struct Partie<S: Zugspiel, Brett: View>: View {
     }
 
     private func satz(_ s: S) -> String {
-        if let e = s.ergebnis { return e == 0 ? "Unentschieden. Keiner hat einen Fehler gemacht." : e == ich ? "Du hast gewonnen. Noch eine?" : "Diesmal gewinne ich. Gleich noch mal?" }
+        if let e = s.ergebnis { return e == 0 ? "Unentschieden. Keiner hat einen Fehler gemacht." : e == ich ? "Du hast gewonnen." : "Diesmal gewinne ich." }
         if denkt { return "Ich überlege kurz." }
         if tipp != nil { return "Das Markierte würde ich spielen." }
         if let m = s as? Muehle {
@@ -84,7 +86,7 @@ private struct Partie<S: Zugspiel, Brett: View>: View {
     private func gegner() {
         guard let s = spiel, s.dran != ich, s.ergebnis == nil else { return }
         denkt = true
-        let n = stufe, l = lauf
+        let n = station?.spiel.staerke ?? stufe, l = lauf
         Task {
             async let zug = Self.rechne(s, n)
             try? await Task.sleep(for: .milliseconds(600))
@@ -101,6 +103,7 @@ private struct Partie<S: Zugspiel, Brett: View>: View {
     }
 
     private func fertig(_ s: S) {
+        if let station { if let e = s.ergebnis { station.ende(e == ich) }; return }
         if s.ergebnis != nil {
             Spielstand.sichere(Optional<Stand>.none, name)
             if s.ergebnis == ich { modell.stand.spielGewonnen() }

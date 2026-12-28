@@ -4,6 +4,7 @@ import SwiftUI
 /// Immobilienspiel gegen Slimely und seine Leute. Das Brett ist klein, deshalb steht alles Wichtige in der Mitte.
 struct SchleimhausenAnsicht: View {
     @Environment(AppModell.self) private var modell
+    @Environment(Stationspartie.self) private var station: Stationspartie?
     @Environment(\.accessibilityReduceMotion) private var ruhig
     @AppStorage("schleimhausenStufe") private var stufe = 2
     @AppStorage("schleimhausenGegner") private var gegner = 2
@@ -32,8 +33,9 @@ struct SchleimhausenAnsicht: View {
         }
         .background(Farbe.grund)
         .navigationTitle("Schleimhausen").navigationBarTitleDisplayMode(.inline)
-        .toolbar { if spiel != nil { Button("Neu", systemImage: "arrow.counterclockwise") { lauf += 1; laeuft = false; gemerkt = spiel?.ende == nil ? spiel : nil; spiel = nil } } }
+        .toolbar { if spiel != nil, station == nil { Button("Neu", systemImage: "arrow.counterclockwise") { lauf += 1; laeuft = false; gemerkt = spiel?.ende == nil ? spiel : nil; spiel = nil } } }
         .onAppear {
+            if case let .schleimhausen(g)? = station?.spiel.start { if spiel == nil { setze(g) } else { setze(spiel!) }; return }
             gemerkt = Spielstand.lies(Immobilien.self, "schleimhausen")
             if UserDefaults.standard.bool(forKey: "spielprobe") { probe() }
             else if let g = spiel { setze(g) }
@@ -156,7 +158,7 @@ struct SchleimhausenAnsicht: View {
     // MARK: Knöpfe
 
     @ViewBuilder private func knoepfe(_ g: Immobilien) -> some View {
-        if g.ende != nil { Button("Neue Partie") { gemerkt = nil; spiel = nil }.buttonStyle(HauptKnopf()) }
+        if g.ende != nil { Button("Neue Partie") { gemerkt = nil; spiel = nil }.buttonStyle(HauptKnopf()).opacity(station == nil ? 1 : 0).disabled(station != nil) }
         else if g.amZug != 0 || laeuft { Text(laeuft ? " " : "\(g.spieler[g.amZug].name) ist dran").foregroundStyle(Farbe.leise).frame(maxWidth: .infinity, minHeight: 56) }
         else {
             VStack(spacing: 10) {
@@ -236,7 +238,7 @@ struct SchleimhausenAnsicht: View {
         let vorher = g
         g.tu(t)
         withAnimation(.snappy) { spiel = g }
-        Spielstand.sichere(g.ende == nil ? g : nil, "schleimhausen")
+        if station == nil { Spielstand.sichere(g.ende == nil ? g : nil, "schleimhausen") }
         for p in g.spieler.indices where orte.indices.contains(p) && orte[p] != g.spieler[p].ort && !g.spieler[p].pleite {
             let ziel = g.spieler[p].ort, weit = (ziel - orte[p] + 40) % 40
             if ruhig || g.spieler[p].imGlas > 0 && vorher.spieler[p].imGlas == 0 && weit != g.wurf.reduce(0, +) || weit > 34 {
@@ -252,6 +254,7 @@ struct SchleimhausenAnsicht: View {
         }
         guard l == lauf else { return }
         laeuft = false
+        if let e = g.ende, let station { station.ende(e == 0); return }
         if g.ende == 0, !gezaehlt { gezaehlt = true; modell.stand.spielGewonnen() }
     }
 
@@ -259,7 +262,7 @@ struct SchleimhausenAnsicht: View {
         let l = lauf
         Task {
             while l == lauf, let g = spiel, g.ende == nil, g.amZug != 0 {
-                let n = stufe
+                let n = station?.spiel.staerke ?? stufe
                 async let t = Self.denke(g, n)
                 try? await Task.sleep(for: .milliseconds(750))
                 let tat = await t

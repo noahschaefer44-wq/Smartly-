@@ -9,10 +9,31 @@ enum Lehrbuch {
         return d.filter { $0.pathExtension == "txt" }.sorted { $0.path < $1.path }.flatMap { (try? Lehrstunde.lies(String(contentsOf: $0, encoding: .utf8))) ?? [] }
     }()
     static func im(_ kasten: String) -> [Lehrstunde] { alle.filter { $0.kasten == kasten } }
-    static func lektion(_ id: String) -> Lehrstunde? { alle.first { $0.id == id } }
+    static func lektion(_ id: String) -> Lehrstunde? { id.hasPrefix("tag-") ? raetsel.first { $0.id == id } : alle.first { $0.id == id } }
+
+    /// Für jeden Tag des Jahres eine Stellung mit genau einer Lösung, erzeugt mit tools/raetsel
+    static let raetsel: [Lehrstunde] = (Bundle.main.url(forResource: "Content", withExtension: nil)?.appending(path: "raetsel/raetsel.txt"))
+        .flatMap { try? Lehrstunde.lies(String(contentsOf: $0, encoding: .utf8)) } ?? []
+    static func heute(_ d: Date = .now) -> Lehrstunde? {
+        let tag = Calendar.current.dateComponents([.day], from: Date(timeIntervalSinceReferenceDate: 0), to: d).day ?? 0
+        return raetsel.isEmpty ? nil : raetsel[abs(tag) % raetsel.count]
+    }
+    static func raetselkennung(_ d: Date = .now) -> String { { let c = Calendar.current.dateComponents([.year, .month, .day], from: d); return "raetsel:\(c.year ?? 0)-\(c.month ?? 0)-\(c.day ?? 0)" }() }
+    /// So viele Tage hintereinander gelöst. Heute zählt mit, sobald es geschafft ist.
+    static func raetselserie(_ fertig: Set<String>) -> Int {
+        var d = Date.now, n = 0
+        if !fertig.contains(raetselkennung(d)) { d = d.addingTimeInterval(-86_400) }
+        while fertig.contains(raetselkennung(d)) { n += 1; d = d.addingTimeInterval(-86_400) }
+        return n
+    }
+    static func farbe(_ l: Lehrstunde) -> UInt32 {
+        let k = l.kasten == "raetsel" ? l.unten : l.kasten
+        return Spielkasten.alle.first { $0.id == k }?.farbe ?? 0x3A4252
+    }
 }
 
-/// Slimely erklärt am Brett: Jeder Satz bewegt etwas, zwischendurch bist du dran.
+/// Slimely erklärt am Brett, und du machst fast alles selbst: den Zug, der gleich kommt, und den Fehler samt Folgen.
+/// Fälle aus „Strategien“ laufen genauso, sehen aber anders aus: oben die Geschichte in der Farbe der Lage, am Ende der Name der Idee.
 struct LehrAnsicht: View {
     let id: String
     @Environment(\.inhalte) private var inhalte
@@ -25,54 +46,101 @@ struct LehrAnsicht: View {
     @State private var falsch = 0
     @State private var daneben: CGPoint?
     @State private var ordnung: [Int] = []
-    @State private var gewaehlt: Int?
+    @State private var probiert: Set<Int> = []
+    @State private var folge: Lehrstunde.Folge?
+    @State private var bild = 0
+    @State private var aufgeloest = false
 
     var body: some View {
-        if let l = Lehrbuch.lektion(id), let k = Spielkasten.alle.first(where: { $0.id == l.kasten }) {
-            let s = l.schritte[min(nr, l.schritte.count - 1)]
-            VStack(spacing: 0) {
-                ProgressView(value: Double(nr + 1), total: Double(l.schritte.count)).tint(Color(ink: k.farbe)).padding(.horizontal, 24).padding(.top, 8)
-                    .accessibilityLabel("Schritt \(nr + 1) von \(l.schritte.count)")
-                ScrollView {
-                    VStack(alignment: .leading, spacing: 18) {
-                        Lehrbild(lektion: l, schritt: s, ziele: geloest ? ziele(s) : [], daneben: daneben) { tippe($0, l, s) }
-                            .animation(ruhig ? nil : .spring(duration: 0.75, bounce: 0.18), value: nr)
-                            .padding(.top, 16)
-                        HStack(alignment: .top, spacing: 10) {
-                            Spielschleim(farbe: SlimeTint.blue.color, stimmung: geloest ? .happy : .calm).frame(width: 60)
-                            Text(sagt(s)).font(.saira(.title3, fett: true)).frame(maxWidth: .infinity, alignment: .leading)
-                                .id(nr).transition(.opacity).fixedSize(horizontal: false, vertical: true)
-                        }
-                        aufgabe(s)
-                    }
-                    .padding(.horizontal, 20).padding(.bottom, 20)
-                }
-                .scrollBounceBehavior(.basedOnSize)
+        if let l = Lehrbuch.lektion(id) {
+            let s = l.schritte[min(nr, l.schritte.count - 1)], lage = Lebenslage.zu(l.id), farbe = Color(ink: lage?.farbe ?? Lehrbuch.farbe(l))
+            Group {
+                if aufgeloest, let lage { Fallende(lektion: l, lage: lage) { modell.stand.lektionFertig(l.id); zurueck() } }
+                else if lage != nil { fall(l, s, farbe) } else { stunde(l, s, farbe) }
             }
             .background(Farbe.grund)
-            .safeAreaInset(edge: .bottom) { if zeigtKnoepfe(s) { knoepfe(l, k, s) } }
-            .navigationTitle(l.titel).navigationBarTitleDisplayMode(.inline)
+            .safeAreaInset(edge: .bottom) { if !aufgeloest, zeigtKnoepfe(s) { knoepfe(l, s) } }
+            .navigationTitle(lage == nil ? l.titel : "").navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 Button { vorlesen.toggle(); vorlesen ? lies(s, l) : Hoerer.gemeinsam.stopp() } label: { Image(systemName: vorlesen ? "speaker.wave.2.fill" : "speaker.slash") }
                     .accessibilityLabel(vorlesen ? "Slimely liest vor" : "Vorlesen einschalten")
             }
-            .environment(\.akzent, Color(ink: k.farbe))
+            .environment(\.akzent, farbe)
             .sensoryFeedback(.success, trigger: geloest) { _, n in n }
-            .sensoryFeedback(.warning, trigger: falsch)
+            .sensoryFeedback(.warning, trigger: falsch) { a, b in b > a }
+            .sensoryFeedback(.impact(weight: .light), trigger: nr)
             .onAppear {
-                modell.stand.besucht("l:" + l.id, l.titel)
+                if l.kasten != "raetsel" { modell.stand.besucht("l:" + l.id, l.titel) }
                 if let n = UserDefaults.standard.string(forKey: "lehrschritt").flatMap(Int.init) { nr = min(n, l.schritte.count - 1) }
+                if let n = UserDefaults.standard.string(forKey: "folge").flatMap(Int.init), let f = l.schritte[nr].folgen[n] { zeige(f) }
+                if UserDefaults.standard.bool(forKey: "fallende") { aufgeloest = true }
                 if vorlesen { lies(l.schritte[nr], l) }
             }
             .onDisappear { if vorlesen { Hoerer.gemeinsam.stopp() } }
         } else { ContentUnavailableView("Diese Lektion gibt es nicht", systemImage: "book") }
     }
 
-    private func sagt(_ s: Lehrstunde.Schritt) -> String { s.satz }
+    private func fortschritt(_ l: Lehrstunde, _ farbe: Color) -> some View {
+        ProgressView(value: Double(nr + 1), total: Double(l.schritte.count)).tint(farbe).accessibilityLabel("Schritt \(nr + 1) von \(l.schritte.count)")
+    }
+
+    private func brett(_ l: Lehrstunde, _ s: Lehrstunde.Schritt) -> some View {
+        var gezeigt = s
+        if let f = folge {
+            gezeigt.steine = f.bilder[min(bild, f.bilder.count - 1)]
+            (gezeigt.marken, gezeigt.pfeile) = (f.marken, f.pfeile)
+        }
+        return Lehrbild(lektion: l, schritt: gezeigt, ziele: geloest ? ziele(s) : [], daneben: daneben, griff: folge == nil ? l.griff(nr) : nil, zug: { gehe(nr + 1, l) }) { tippe($0, l, s) }
+            .animation(ruhig ? nil : .spring(duration: 0.75, bounce: 0.18), value: nr)
+            .animation(ruhig ? nil : .spring(duration: 0.6, bounce: 0.15), value: bild)
+            .animation(ruhig ? nil : .spring(duration: 0.6, bounce: 0.15), value: folge)
+    }
+
+    /// Lektion zu einem Spiel: Das Brett steht oben, Slimely redet darunter.
+    private func stunde(_ l: Lehrstunde, _ s: Lehrstunde.Schritt, _ farbe: Color) -> some View {
+        VStack(spacing: 0) {
+            fortschritt(l, farbe).padding(.horizontal, 24).padding(.top, 8)
+            ScrollView {
+                VStack(alignment: .leading, spacing: 18) {
+                    brett(l, s).padding(.top, 16)
+                    HStack(alignment: .top, spacing: 10) {
+                        Spielschleim(farbe: SlimeTint.blue.color, stimmung: folge != nil ? .sulky : geloest ? .happy : .calm).frame(width: 60)
+                        Text(folge?.satz ?? s.satz).font(.saira(.title3, fett: true)).frame(maxWidth: .infinity, alignment: .leading)
+                            .id("\(nr)\(folge?.satz ?? "")").transition(.opacity).fixedSize(horizontal: false, vertical: true)
+                    }
+                    if folge == nil { aufgabe(s, l) }
+                }
+                .padding(.horizontal, 20).padding(.bottom, 20)
+            }
+            .scrollBounceBehavior(.basedOnSize)
+        }
+    }
+
+    /// Fall aus dem Leben: zuerst die Lage, dann das Bild, dann deine Entscheidung.
+    private func fall(_ l: Lehrstunde, _ s: Lehrstunde.Schritt, _ farbe: Color) -> some View {
+        ScrollView {
+            VStack(alignment: .leading, spacing: 0) {
+                VStack(alignment: .leading, spacing: 14) {
+                    HStack(spacing: 5) { ForEach(l.schritte.indices, id: \.self) { i in Capsule().fill(.white.opacity(i <= nr ? 1 : 0.35)).frame(height: 4) } }
+                        .accessibilityElement(children: .ignore).accessibilityLabel("Schritt \(nr + 1) von \(l.schritte.count)")
+                    if folge != nil { Label("Das passiert dann", systemImage: "arrow.turn.down.right").font(.saira(.subheadline, fett: true)) }
+                    Text(folge?.satz ?? s.satz).font(.saira(.title2, fett: true)).fixedSize(horizontal: false, vertical: true)
+                        .id("\(nr)\(folge?.satz ?? "")").transition(.opacity)
+                }
+                .foregroundStyle(.white).frame(maxWidth: .infinity, alignment: .leading)
+                .padding(.horizontal, 24).padding(.top, 8).padding(.bottom, 44)
+                .background(farbe.padding(.top, -600))
+                brett(l, s).padding(.horizontal, 20).padding(.top, -28)
+                if folge == nil { aufgabe(s, l).padding(.horizontal, 20).padding(.top, 18) }
+            }
+            .padding(.bottom, 20)
+        }
+        .toolbarBackground(farbe, for: .navigationBar).toolbarBackground(.visible, for: .navigationBar).toolbarColorScheme(.dark, for: .navigationBar)
+    }
 
     private func ziele(_ s: Lehrstunde.Schritt) -> [Lehrstunde.Marke] { if case let .tippe(z, _, _) = s.aufgabe { z } else { [] } }
 
-    @ViewBuilder private func aufgabe(_ s: Lehrstunde.Schritt) -> some View {
+    @ViewBuilder private func aufgabe(_ s: Lehrstunde.Schritt, _ l: Lehrstunde) -> some View {
         switch s.aufgabe {
         case let .tippe(_, text, tipp):
             VStack(alignment: .leading, spacing: 6) {
@@ -81,55 +149,53 @@ struct LehrAnsicht: View {
             }
             .padding(14).frame(maxWidth: .infinity, alignment: .leading).background(Farbe.flaeche, in: .rect(cornerRadius: 14))
         case let .wahl(frage, antworten):
-            VStack(alignment: .leading, spacing: 10) {
-                Text(frage)
-                ForEach(ordnung.isEmpty ? Array(antworten.indices) : ordnung, id: \.self) { i in
-                    Button { waehle(i) } label: {
-                        HStack {
-                            Text(antworten[i]).multilineTextAlignment(.leading)
-                            Spacer(minLength: 8)
-                            if geloest, i == 0 { Image(systemName: "checkmark").foregroundStyle(Farbe.richtig).accessibilityLabel("richtig") }
-                            if gewaehlt == i, i != 0 { Image(systemName: "xmark").foregroundStyle(Farbe.falsch).accessibilityLabel("falsch") }
-                        }
-                        .padding(.horizontal, 14).padding(.vertical, 10).frame(minHeight: 50).background(Farbe.flaeche, in: .rect(cornerRadius: 14))
-                    }
-                    .disabled(geloest)
-                }
-            }
-            .onAppear { mische(antworten.count) }.onChange(of: nr) { mische(antworten.count) }
+            Antworten(frage: frage, antworten: antworten, ordnung: ordnung, falsch: probiert, geloest: geloest) { waehle($0, s) }
+                .onAppear { mische(antworten.count) }.onChange(of: nr) { mische(antworten.count) }
         case nil: EmptyView()
         }
     }
 
     /// Solange eine Frage offen ist, gehört der Platz unten den Antworten.
-    private func zeigtKnoepfe(_ s: Lehrstunde.Schritt) -> Bool { if case .wahl = s.aufgabe { geloest || falsch > 1 } else { true } }
+    private func zeigtKnoepfe(_ s: Lehrstunde.Schritt) -> Bool { if folge != nil { return true }; if case .wahl = s.aufgabe { return geloest || falsch > 1 }; return true }
 
     private func mische(_ n: Int) { ordnung = Array(0..<n).shuffled() }
 
-    private func knoepfe(_ l: Lehrstunde, _ k: Spielkasten, _ s: Lehrstunde.Schritt) -> some View {
+    private func knoepfe(_ l: Lehrstunde, _ s: Lehrstunde.Schritt) -> some View {
         let letzter = nr + 1 >= l.schritte.count
         return HStack(spacing: 12) {
             Button { gehe(nr - 1, l) } label: { Image(systemName: "chevron.left").font(.system(size: 18, weight: .semibold)).frame(width: 56, height: 56).background(Farbe.flaeche, in: .circle) }
                 .disabled(nr == 0).opacity(nr == 0 ? 0.35 : 1).accessibilityLabel("Einen Schritt zurück")
-            if letzter {
-                Button("Fertig") { modell.stand.lektionFertig(l.id); zurueck() }.buttonStyle(HauptKnopf())
-            } else {
-                if s.aufgabe != nil, !geloest, falsch < 2 {
-                    Text("Du bist dran").font(.saira(.body, fett: true)).foregroundStyle(Farbe.leise).frame(maxWidth: .infinity, minHeight: 56).background(Farbe.flaeche, in: .capsule)
-                } else {
-                    Button(s.aufgabe != nil && !geloest ? "Zeig es mir" : "Weiter") {
-                        if s.aufgabe != nil, !geloest { withAnimation { geloest = true } } else { gehe(nr + 1, l) }
-                    }
-                    .buttonStyle(HauptKnopf())
+            if folge != nil {
+                Button("Noch mal anders") { withAnimation(.snappy) { folge = nil; bild = 0; daneben = nil } }.buttonStyle(HauptKnopf())
+            } else if letzter {
+                Button(Lebenslage.zu(l.id) == nil ? "Fertig" : "Wie heißt das?") { fertig(l) }.buttonStyle(HauptKnopf())
+            } else if let g = l.griff(nr) {
+                Button { gehe(nr + 1, l) } label: {
+                    Label(g.text, systemImage: g.von == nil ? "hand.tap.fill" : "hand.draw.fill").font(.saira(.body, fett: true)).lineLimit(1).minimumScaleFactor(0.75)
+                        .padding(.horizontal, 14).frame(maxWidth: .infinity, minHeight: 56).background(Farbe.flaeche, in: .capsule)
                 }
+                .accessibilityHint("Macht den Zug für dich")
+            } else if s.aufgabe != nil, !geloest, falsch < 2 {
+                Text("Du bist dran").font(.saira(.body, fett: true)).foregroundStyle(Farbe.leise).frame(maxWidth: .infinity, minHeight: 56).background(Farbe.flaeche, in: .capsule)
+            } else {
+                Button(s.aufgabe != nil && !geloest ? "Zeig es mir" : "Weiter") {
+                    if s.aufgabe != nil, !geloest { withAnimation { geloest = true } } else { gehe(nr + 1, l) }
+                }
+                .buttonStyle(HauptKnopf())
             }
         }
         .padding(.horizontal, 20).padding(.vertical, 8).background(Farbe.grund)
     }
 
+    private func fertig(_ l: Lehrstunde) {
+        if Lebenslage.zu(l.id) != nil { withAnimation(.smooth(duration: 0.4)) { aufgeloest = true }; return }
+        modell.stand.lektionFertig(l.kasten == "raetsel" ? Lehrbuch.raetselkennung() : l.id)
+        zurueck()
+    }
+
     private func gehe(_ n: Int, _ l: Lehrstunde) {
         guard l.schritte.indices.contains(n) else { return }
-        withAnimation(.easeOut(duration: 0.25)) { nr = n; geloest = false; falsch = 0; gewaehlt = nil; daneben = nil }
+        withAnimation(.easeOut(duration: 0.25)) { nr = n; geloest = false; falsch = 0; probiert = []; daneben = nil; folge = nil; bild = 0 }
         if vorlesen { lies(l.schritte[n], l) }
     }
 
@@ -139,21 +205,84 @@ struct LehrAnsicht: View {
         Hoerer.gemeinsam.spiele(l.titel, t, aussprache: inhalte.aussprache, leiste: false)
     }
 
-    private func waehle(_ i: Int) {
-        guard !geloest else { return }
-        withAnimation(.snappy) { gewaehlt = i; if i == 0 { geschafft() } else { falsch += 1 } }
+    /// Lässt den Fehler wirklich geschehen: erst dein Zug, dann die Antwort darauf.
+    private func zeige(_ f: Lehrstunde.Folge) {
+        withAnimation(.snappy) { folge = f; bild = 0 }
+        if f.bilder.count > 1 {
+            Task {
+                try? await Task.sleep(for: .milliseconds(850))
+                if folge == f { bild = 1 }
+            }
+        }
+        if vorlesen { Hoerer.gemeinsam.spiele("", [f.satz], aussprache: inhalte.aussprache, leiste: false) }
+    }
+
+    private func waehle(_ i: Int, _ s: Lehrstunde.Schritt) {
+        guard !geloest, folge == nil else { return }
+        if i == 0 { withAnimation(.snappy) { geschafft() }; return }
+        withAnimation(.snappy) { probiert.insert(i); falsch += 1 }
+        if let f = s.folgen[i] { zeige(f) }
     }
 
     private func tippe(_ p: CGPoint, _ l: Lehrstunde, _ s: Lehrstunde.Schritt) {
-        guard !geloest, case let .tippe(z, _, _) = s.aufgabe else { return }
-        withAnimation(.snappy) {
-            if l.trifft(p.x, p.y, z) { daneben = nil; geschafft() } else { daneben = p; falsch += 1 }
-        }
+        guard !geloest, folge == nil, case let .tippe(z, _, _) = s.aufgabe else { return }
+        if l.trifft(p.x, p.y, z) { withAnimation(.snappy) { daneben = nil; geschafft() }; return }
+        withAnimation(.snappy) { daneben = p; falsch += 1 }
+        if let f = l.folge(nr, x: p.x, y: p.y) { zeige(f) }
     }
 
     private func geschafft() {
         geloest = true
         if falsch == 0 { modell.stand.verdient(3) }
+    }
+}
+
+/// Antworten zum Antippen. Was schon falsch war, bleibt durchgestrichen stehen.
+struct Antworten: View {
+    let frage: String, antworten: [String], ordnung: [Int]
+    var falsch: Set<Int> = []
+    var geloest = false
+    let waehle: (Int) -> Void
+    var body: some View {
+        VStack(alignment: .leading, spacing: 10) {
+            Text(frage).font(.saira(.body, fett: true)).fixedSize(horizontal: false, vertical: true)
+            ForEach(ordnung.count == antworten.count ? ordnung : Array(antworten.indices), id: \.self) { i in
+                Button { waehle(i) } label: {
+                    HStack {
+                        Text(antworten[i]).multilineTextAlignment(.leading).strikethrough(falsch.contains(i)).foregroundStyle(falsch.contains(i) ? Farbe.leise : Farbe.text)
+                        Spacer(minLength: 8)
+                        if geloest, i == 0 { Image(systemName: "checkmark").foregroundStyle(Farbe.richtig).accessibilityLabel("richtig") }
+                        if falsch.contains(i) { Image(systemName: "xmark").foregroundStyle(Farbe.falsch).accessibilityLabel("falsch") }
+                    }
+                    .padding(.horizontal, 14).padding(.vertical, 10).frame(minHeight: 50).background(Farbe.flaeche, in: .rect(cornerRadius: 14))
+                }
+                .disabled(geloest || falsch.contains(i))
+            }
+        }
+    }
+}
+
+/// Am Ende eines Falls bekommt das, was du getan hast, seinen Namen.
+private struct Fallende: View {
+    let lektion: Lehrstunde, lage: Lebenslage
+    let weiter: () -> Void
+    @Environment(\.accessibilityReduceMotion) private var ruhig
+    @State private var da = false
+    var body: some View {
+        VStack(alignment: .leading, spacing: 12) {
+            Spacer(minLength: 0)
+            Slimely(name: lage.szene).frame(maxWidth: .infinity).frame(height: 200)
+            Text("Was du da gemacht hast, heißt").font(.saira(.title3)).padding(.top, 16)
+            Text(lektion.titel).font(.saira(.largeTitle, fett: true)).minimumScaleFactor(0.7).scaleEffect(da || ruhig ? 1 : 0.7, anchor: .leading).opacity(da || ruhig ? 1 : 0)
+            Text("Du findest es ab jetzt unter „\(lage.titel)“ wieder.").opacity(0.9)
+            Spacer(minLength: 0)
+            Button(action: weiter) { Text("Zurück").font(.saira(.body, fett: true)).foregroundStyle(Color(ink: lage.farbe)).frame(maxWidth: .infinity, minHeight: 56).background(.white, in: .capsule) }
+        }
+        .foregroundStyle(.white).padding(24).frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .leading)
+        .background(Color(ink: lage.farbe).ignoresSafeArea())
+        .toolbarBackground(.hidden, for: .navigationBar).toolbarColorScheme(.dark, for: .navigationBar)
+        .onAppear { withAnimation(.spring(duration: 0.6, bounce: 0.35).delay(0.25)) { da = true } }
+        .sensoryFeedback(.success, trigger: da)
     }
 }
 
@@ -163,7 +292,12 @@ struct Lehrbild: View {
     let schritt: Lehrstunde.Schritt
     var ziele: [Lehrstunde.Marke] = []
     var daneben: CGPoint?
+    /// Was man als Nächstes selbst bewegt oder antippt
+    var griff: Lehrstunde.Griff?
+    var zug: () -> Void = {}
     var tippe: (CGPoint) -> Void = { _ in }
+    @GestureState private var gezogen = CGSize.zero
+    @Environment(\.accessibilityReduceMotion) private var ruhig
 
     var body: some View {
         GeometryReader { r in
@@ -172,7 +306,9 @@ struct Lehrbild: View {
                 grund
                 ForEach(schritt.marken.filter { $0.b == 0 }, id: \.self) { m in feldmarke(m, k).transition(.opacity) }
                 ForEach(schritt.steine) { s in
-                    Steinbild(stein: s, k: k).position(x: s.x * k, y: s.y * k).zIndex(ebene(s))
+                    let faehrt = griff?.von?.feld == s.id
+                    Steinbild(stein: s, k: k).scaleEffect(faehrt && gezogen != .zero ? 1.12 : 1).offset(faehrt ? gezogen : .zero)
+                        .position(x: s.x * k, y: s.y * k).zIndex(faehrt && gezogen != .zero ? 20 : ebene(s))
                         .transition(.scale(scale: 0.4).combined(with: .opacity))
                 }
                 ForEach(schritt.marken.filter { $0.b > 0 }, id: \.self) { m in
@@ -185,18 +321,29 @@ struct Lehrbild: View {
                 ForEach(ziele, id: \.self) { m in
                     Circle().stroke(Farbe.richtig, lineWidth: 1.1 * k).frame(width: 13 * k, height: 13 * k).position(x: m.x * k, y: m.y * k).zIndex(10).transition(.scale.combined(with: .opacity))
                 }
+                if let g = griff { Griffring(griff: g, k: k, ruhig: ruhig).zIndex(12).allowsHitTesting(false) }
                 if let d = daneben {
                     Image(systemName: "xmark").font(.system(size: 6 * k, weight: .bold)).foregroundStyle(Farbe.falsch).position(x: d.x * k, y: d.y * k).zIndex(11)
                 }
             }
             .contentShape(.rect)
-            .onTapGesture { p in tippe(CGPoint(x: p.x / k, y: p.y / k)) }
+            .onTapGesture { p in
+                let q = CGPoint(x: p.x / k, y: p.y / k)
+                if let g = griff { if nah(q, g.nach) || g.von.map({ nah(q, $0) }) ?? false { zug() } } else { tippe(q) }
+            }
+            .gesture(DragGesture(minimumDistance: 6).updating($gezogen) { w, z, _ in if let v = griff?.von, nah(CGPoint(x: w.startLocation.x / k, y: w.startLocation.y / k), v) { z = w.translation } }
+                .onEnded { w in
+                    guard let g = griff, let v = g.von, nah(CGPoint(x: w.startLocation.x / k, y: w.startLocation.y / k), v), nah(CGPoint(x: w.location.x / k, y: w.location.y / k), g.nach) else { return }
+                    zug()
+                }, isEnabled: griff?.von != nil)
         }
         .aspectRatio(100 / lektion.brett.hoehe, contentMode: .fit)
         .clipShape(.rect(cornerRadius: 14))
         .accessibilityElement(children: .ignore).accessibilityLabel(beschreibung)
         .accessibilityActions { ForEach(ziele.isEmpty ? tippziele : [], id: \.self) { z in Button("Auf \(z.feld) tippen") { tippe(CGPoint(x: z.x, y: z.y)) } } }
     }
+
+    private func nah(_ p: CGPoint, _ m: Lehrstunde.Marke) -> Bool { abs(p.x - m.x) < max(9, m.b / 2 + 3) && abs(p.y - m.y) < max(9, m.h / 2 + 3) }
 
     private var tippziele: [Lehrstunde.Marke] { if case let .tippe(z, _, _) = schritt.aufgabe { z } else { [] } }
     private var beschreibung: String {
@@ -237,6 +384,25 @@ struct Lehrbild: View {
             Sechseck().stroke(c, lineWidth: 1.5 * k).frame(width: Siedler.kante * 1.55 * k, height: Siedler.kante * 1.8 * k).position(x: m.x * k, y: m.y * k)
         default: Circle().fill(c.opacity(0.7)).frame(width: 13 * k, height: 13 * k).position(x: m.x * k, y: m.y * k)
         }
+    }
+}
+
+/// Pulsierender Rahmen dort, wo der nächste Handgriff hingeht. Bei Zügen führt eine gepunktete Linie vom Stein aus hin.
+private struct Griffring: View {
+    let griff: Lehrstunde.Griff, k: Double, ruhig: Bool
+    var body: some View {
+        let m = griff.nach, b = max(12, m.b + 4) * k, h = max(12, m.h + 4) * k
+        ZStack(alignment: .topLeading) {
+            if let v = griff.von {
+                Path { p in p.move(to: CGPoint(x: v.x * k, y: v.y * k)); p.addLine(to: CGPoint(x: m.x * k, y: m.y * k)) }
+                    .stroke(Farbe.slimely, style: .init(lineWidth: 1.2 * k, lineCap: .round, dash: [0.1, 3 * k]))
+            }
+            RoundedRectangle(cornerRadius: min(b, h) * 0.45).strokeBorder(Farbe.slimely, lineWidth: 1.3 * k).background(Farbe.slimely.opacity(0.16), in: .rect(cornerRadius: min(b, h) * 0.45))
+                .frame(width: b, height: h)
+                .phaseAnimator(ruhig ? [false] : [false, true]) { v, an in v.scaleEffect(an ? 1.09 : 0.97) } animation: { _ in .easeInOut(duration: 0.8) }
+                .position(x: m.x * k, y: m.y * k)
+        }
+        .accessibilityHidden(true)
     }
 }
 

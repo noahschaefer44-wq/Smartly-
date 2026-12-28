@@ -4,6 +4,7 @@ import SwiftUI
 /// Siedlerspiel gegen Slimely und seine Leute
 struct NeulandAnsicht: View {
     @Environment(AppModell.self) private var modell
+    @Environment(Stationspartie.self) private var station: Stationspartie?
     @AppStorage("neulandStufe") private var stufe = 2
     @AppStorage("neulandGegner") private var gegner = 2
     @AppStorage("neulandLaenge") private var laenge = 1
@@ -29,8 +30,9 @@ struct NeulandAnsicht: View {
         }
         .background(Farbe.grund)
         .navigationTitle("Neuland").navigationBarTitleDisplayMode(.inline)
-        .toolbar { if spiel != nil { Button("Neu", systemImage: "arrow.counterclockwise") { lauf += 1; denkt = false; gemerkt = spiel?.ende == nil ? spiel : nil; spiel = nil } } }
+        .toolbar { if spiel != nil, station == nil { Button("Neu", systemImage: "arrow.counterclockwise") { lauf += 1; denkt = false; gemerkt = spiel?.ende == nil ? spiel : nil; spiel = nil } } }
         .onAppear {
+            if case let .neuland(g)? = station?.spiel.start { if spiel == nil { setze(g) } else { setze(spiel!) }; return }
             gemerkt = Spielstand.lies(Siedler.self, "neuland")
             if UserDefaults.standard.bool(forKey: "spielprobe") { probe() } else if let g = spiel { setze(g) }
         }
@@ -187,7 +189,7 @@ struct NeulandAnsicht: View {
     }
 
     @ViewBuilder private func knoepfe(_ g: Siedler) -> some View {
-        if g.ende != nil { Button("Neue Partie") { gemerkt = nil; spiel = nil }.buttonStyle(HauptKnopf()) }
+        if g.ende != nil { Button("Neue Partie") { gemerkt = nil; spiel = nil }.buttonStyle(HauptKnopf()).opacity(station == nil ? 1 : 0).disabled(station != nil) }
         else if g.amZug != 0 || denkt { Text("\(g.spieler[g.amZug].name) ist dran").foregroundStyle(Farbe.leise).frame(maxWidth: .infinity, minHeight: 56) }
         else {
             switch g.phase {
@@ -250,7 +252,8 @@ struct NeulandAnsicht: View {
     private func uebernimm(_ g: Siedler) {
         let vorher = spiel?.ende
         withAnimation(.snappy) { spiel = g }
-        Spielstand.sichere(g.ende == nil ? g : nil, "neuland")
+        if station == nil { Spielstand.sichere(g.ende == nil ? g : nil, "neuland") }
+        if let e = g.ende, let station { station.ende(e == 0); return }
         if vorher == nil, g.ende == 0 { modell.stand.spielGewonnen() }
     }
 
@@ -260,7 +263,7 @@ struct NeulandAnsicht: View {
         denkt = true
         Task {
             while l == lauf, let g = spiel, g.ende == nil, g.amZug != 0 {
-                let n = stufe
+                let n = station?.spiel.staerke ?? stufe
                 async let t = Self.denke(g, n)
                 try? await Task.sleep(for: .milliseconds(700))
                 let tat = await t

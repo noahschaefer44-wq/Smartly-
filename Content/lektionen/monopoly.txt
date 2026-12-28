@@ -24,6 +24,9 @@ geh er 0
 mark 0 gruen
 = Wer nicht zahlen kann, reißt Häuser ab oder beleiht Straßen. Reicht das nicht, ist er pleite.
 wahl Was brauchst du, um Häuser zu bauen? | Alle Straßen einer Farbe | Irgendeine eigene Straße | Eine Runde ohne Miete
+tor |
+folge 1 | Mit einer einzelnen Straße kassierst du nur die kleine Miete. Bauen geht so noch nicht.
+folge 2 | Die Miete spielt keine Rolle. Es kommt darauf an, was dir gehört.
 = Genau. Deshalb dreht sich fast alles um vollständige Farben. Wie du an die kommst, zeige ich dir gleich.
 
 @wuerfel | monopoly | Was die Würfel wollen | Warum die Sieben regiert
@@ -64,6 +67,9 @@ wort w12 91,75 4 | 12
 = Von jedem Feld aus landest du also am ehesten sechs, sieben oder acht Felder weiter. Fast jeder zweite Wurf fällt dorthin.
 mark s6 s7 s8
 wahl Ein Gegner steht sieben Felder vor deinem Hotel. Wie oft trifft er es mit dem nächsten Wurf? | Etwa jedes sechste Mal | Etwa jedes zwölfte Mal | Jedes zweite Mal
+tor |
+folge 1 | Das wäre so bei der Vier oder der Zehn. Die Sieben hat doppelt so viele Möglichkeiten.
+folge 2 | So gut stehen die Chancen für keine einzelne Zahl. Bei sieben sind es 6 von 36.
 = Sechs von 36, das ist ein Sechstel. Schau also vor dem Bauen, wer gerade sechs bis acht Felder vor dir steht.
 
 @orange-zuerst | monopoly | Orange zuerst | Die Straßen hinter dem Gefängnis
@@ -84,11 +90,15 @@ setz 16 orange 3
 setz 18 orange 3
 setz 19 orange 3
 tippe 21 22 24 | Welche Farbe ist aus demselben Grund die zweitbeste? Tippe auf eine ihrer Straßen. | Sie liegt direkt hinter Orange.
+tor | Orange ist die beste Farbe, weil viele kurz nach dem Gefängnis dort landen.
 = Rot. Auch dort kommen die Leute aus dem Glas mit ein oder zwei Würfen vorbei.
 mark 21 22 24 gruen
 = Die teuren blauen Straßen sehen am besten aus, aber es sind nur zwei, und man landet selten darauf.
 mark 37 39 rot
 wahl Du darfst tauschen. Was nimmst du? | Die letzte orange Straße | Die teuerste blaue Straße | Das Wasserwerk
+tor |
+folge 1 | Sie kostet viel, und bis du dort bauen kannst, fehlen dir noch eine Straße und ein Haufen Geld.
+folge 2 | Das bringt ein bisschen Kleingeld. Gewonnen hat damit noch niemand.
 = So machen es Turnierspieler auch.
 
 @drei-haeuser | monopoly | Drei Häuser | Der beste Sprung
@@ -113,6 +123,9 @@ wort l5 87,74 4 | 880
 = Jedes Haus kostet gleich viel. Das dritte bringt aber mehr als doppelt so viel zusätzlich wie das zweite.
 pfeil 42,56 57,38 gruen
 wahl Du hast Geld für sechs Häuser und zwei volle Dreierfarben. Was ist besser? | Eine Farbe auf zwei Häuser bringen und bald auf drei | Beide Farben auf ein Haus bringen | Nichts bauen und sparen
+tor |
+folge 1 | Mit einem Haus tut die Miete kaum jemandem weh, und zwar auf beiden Farben.
+folge 2 | Dein Geld liegt herum, und die anderen laufen für wenig Miete an dir vorbei.
 = Erst eine Farbe richtig stark machen, dann die nächste. Bei drei Häusern machst du kurz Pause und füllst deine Kasse.
 
 @hausknappheit | monopoly | Die Häuser gehen aus | 32 Häuser für alle
@@ -132,6 +145,8 @@ text n | noch 8
 = Baust du jetzt Hotels, gehen alle Häuser in den Vorrat zurück. Deine Gegner freuen sich.
 mark 16 18 19 rot
 wahl Dein Gegner hat gerade eine Farbe vollgemacht und will bauen. Was tust du? | Bei vier Häusern bleiben | Schnell Hotels bauen | Häuser verkaufen
+folge 1 | Für die Hotels gibst du Häuser an die Bank zurück. Genau die kauft er jetzt.
+folge 2 | Damit schenkst du ihm die Häuser, die er zum Bauen braucht.
 = Genau, du lässt sie stehen. Er steht mit vollen Taschen da und findet keine Häuser.
 setz 26 blau 0
 setz 28 blau 0
@@ -158,6 +173,8 @@ setz 22 blau 4
 setz 24 blau 4
 mark 16 18 19 21 22 24 rot
 wahl Zahlst du jetzt die 50, um herauszukommen? | Nein, ich bleibe so lange wie möglich sitzen | Ja, so schnell es geht | Egal, es kostet beides gleich viel
+folge 1 | Draußen stehen jetzt überall Hotels. Du hast 50 bezahlt, um hineinzulaufen.
+folge 2 | Die 50 sind klein. Eine Miete dort draußen kostet das Zehnfache.
 = Im Glas bist du sicher. Und deine eigenen Mieten kassierst du trotzdem.
 setz 5 orange 3
 pfeil 5 10 gruen
@@ -181,6 +198,9 @@ mark 4 15 25 35 gruen
 = Die beiden Werke hängen vom Würfel ab. Mit beiden sind es im Schnitt rund 70, ausbauen kannst du sie nie.
 mark 13 27 rot
 wahl Die ersten Runden laufen. Was kaufst du? | Fast alles, worauf ich lande | Nur die teuersten Straßen | Erst einmal nichts
+tor |
+folge 1 | Bis du auf den teuren landest, haben die anderen den Rest unter sich aufgeteilt.
+folge 2 | Dann hast du später viel Geld und nichts, was dir Miete bringt oder was du tauschen kannst.
 = Am Anfang ist jede Karte Tauschware. Selbst was du nicht brauchst, braucht vielleicht ein anderer.
 
 @verhandeln | monopoly | Verhandeln | Hier wird das Spiel gewonnen
@@ -203,6 +223,9 @@ geh er 82,56
 mark o1 o2 o3 r1 r2 r3 gruen
 = Frag dich vor jedem Angebot: Was will der andere wirklich? Und wie viel Geld hat er danach noch zum Bauen?
 wahl Ich habe nach dem Tausch kein Geld mehr, du hast 600. Wer hat den besseren Tausch gemacht? | Du, weil du sofort bauen kannst | Ich, weil Rot teurer ist | Beide gleich
+tor | Wir haben getauscht: Du hast jetzt alle orangen Straßen, ich alle roten.
+folge 1 | Rot ist mehr wert, aber ohne Geld kann ich darauf nichts bauen. Du schon.
+folge 2 | Schau, was in der nächsten Runde passiert: Nur einer von uns kann Häuser kaufen.
 = Eine volle Farbe ohne Geld ist nur Deko. Darum tauschen gute Spieler gern gegen jemanden, der gerade pleite ist.
 kasten h1 18,72 22,7 gruen | baut 6 Häuser
 kasten h2 82,72 22,7 grau | wartet
@@ -221,6 +244,8 @@ mark 16 18 19 rot
 pfeil 11 18 rot
 = Landest du dort ohne Geld, musst du deine eigenen Häuser zum halben Preis abreißen. Das ist der teuerste Fehler im Spiel.
 wahl Wie groß ist die Gefahr, mit dem nächsten Wurf eine der drei zu treffen? | Etwa vier von zehn | Etwa eine von zehn | Fast sicher
+folge 1 | Das wäre ein einziges, seltenes Feld. Hier sind es drei, und zwei davon liegen auf häufigen Würfen.
+folge 2 | Ganz so schlimm ist es nicht. Mehr als die Hälfte aller Würfe geht daran vorbei.
 = Fünf, sieben und acht kommen zusammen auf 15 von 36 Würfen. Das ist zu viel, um ohne Geld loszuziehen.
 = Bist du an der gefährlichen Seite vorbei, dann bau. Von hier aus droht dir eine Weile nichts.
 geh a 20

@@ -4,6 +4,7 @@ import SwiftUI
 /// Texas Hold’em um Spielchips. Es gibt nichts zu kaufen und nichts zu gewinnen.
 struct PokerAnsicht: View {
     @Environment(AppModell.self) private var modell
+    @Environment(Stationspartie.self) private var station: Stationspartie?
     @AppStorage("pokerStufe") private var stufe = 2
     @AppStorage("pokerGegner") private var gegner = 3
     @AppStorage("pokerLaenge") private var laenge = 1
@@ -29,8 +30,9 @@ struct PokerAnsicht: View {
         }
         .background(Farbe.grund)
         .navigationTitle("Poker").navigationBarTitleDisplayMode(.inline)
-        .toolbar { if spiel != nil { Button("Neu", systemImage: "arrow.counterclockwise") { lauf += 1; denkt = false; gemerkt = spiel?.ende == nil ? spiel : nil; spiel = nil } } }
+        .toolbar { if spiel != nil, station == nil { Button("Neu", systemImage: "arrow.counterclockwise") { lauf += 1; denkt = false; gemerkt = spiel?.ende == nil ? spiel : nil; spiel = nil } } }
         .onAppear {
+            if case let .poker(g)? = station?.spiel.start { if spiel == nil { setze(g) } else { setze(spiel!) }; return }
             gemerkt = Spielstand.lies(Poker.self, "poker")
             if UserDefaults.standard.bool(forKey: "spielprobe") { probe() } else if let g = spiel { setze(g) }
         }
@@ -119,7 +121,7 @@ struct PokerAnsicht: View {
 
     @ViewBuilder private func knoepfe(_ g: Poker) -> some View {
         switch g.phase {
-        case .ende: Button("Neue Partie") { gemerkt = nil; spiel = nil }.buttonStyle(HauptKnopf())
+        case .ende: Button("Neue Partie") { gemerkt = nil; spiel = nil }.buttonStyle(HauptKnopf()).opacity(station == nil ? 1 : 0).disabled(station != nil)
         case .aufgedeckt: Button(g.spieler[0].chips == 0 ? "Bis zum Ende zuschauen" : "Nächste Hand") { mache(.weiter) }.buttonStyle(HauptKnopf())
         case .bieten:
             if g.dran != 0 || denkt { Color.clear.frame(height: 56) } else if erhoeht, let s = g.spanne {
@@ -162,7 +164,8 @@ struct PokerAnsicht: View {
 
     private func uebernimm(_ g: Poker) {
         withAnimation(.spring(duration: 0.4, bounce: 0.15)) { spiel = g }
-        Spielstand.sichere(g.ende == nil ? g : nil, "poker")
+        if station == nil { Spielstand.sichere(g.ende == nil ? g : nil, "poker") }
+        if let e = g.ende, let station { station.ende(e == 0); return }
         if g.ende == 0 { modell.stand.spielGewonnen() }
     }
 
@@ -172,7 +175,7 @@ struct PokerAnsicht: View {
         denkt = true
         Task {
             while l == lauf, let g = spiel, g.phase == .bieten, g.dran != 0 {
-                let n = stufe
+                let n = station?.spiel.staerke ?? stufe
                 async let t = Self.denke(g, n)
                 try? await Task.sleep(for: .milliseconds(g.spieler[0].raus ? 350 : 800))
                 let tat = await t

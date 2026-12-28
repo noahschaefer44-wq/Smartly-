@@ -12,12 +12,16 @@ setz k47 orange
 setz k46 orange
 = Straße: Holz und Lehm. Siedlung: Holz, Lehm, Wolle und Korn.
 tippe e36 | Wo ist hier Platz für die nächste Siedlung? | Am Ende deiner zweiten Straße.
+tor | Du bist Orange. Siedlungen brauchen einen Weg und zwei Kreuzungen Abstand.
 = Eine Siedlung zählt einen Punkt. Baust du sie mit zwei Korn und drei Erz zur Stadt aus, zählt sie zwei und erntet doppelt.
 setz e36 orange
 weg e33
 setz e33 orange stadt
 = Wer zuerst genug Punkte hat, gewinnt. Im Original sind es zehn.
 wahl Wofür bekommst du die meisten Punkte auf einmal? | Den Titel für die längste Straße | Eine Siedlung | Eine einzelne Straße
+tor |
+folge 1 | Eine Siedlung bringt einen Punkt. Es gibt etwas, das gleich zwei bringt.
+folge 2 | Eine einzelne Straße bringt gar keinen Punkt. Erst die längste zählt.
 = Zwei Punkte, genau wie für die größte Rittermacht. Beide kann dir aber jeder wieder wegnehmen.
 
 @zahlen | catan | Was die Zahlen wert sind | Sechs und Acht sind Gold
@@ -35,6 +39,9 @@ setz e33 orange
 tippe e31 e34 | Welche Kreuzung daneben kommt auch auf elf oder mehr? | Sie muss an der Sechs liegen.
 = Stimmt. Bauen dürftest du dort jetzt aber nicht mehr, sie ist zu nah an der ersten Siedlung.
 wahl Welche Zahlen sind gleich gut? | 5 und 9 | 5 und 10 | 3 und 12
+tor |
+folge 1 | Die 5 kommt auf 4 von 36 Würfen, die 10 nur auf 3.
+folge 2 | Die 12 kommt nur bei zwei Sechsen. Die 3 ist doppelt so häufig.
 = Fünf und Neun kommen beide viermal in 36 Würfen. Auf beiden Seiten der Sieben ist alles gespiegelt.
 
 @startplatz | catan | Der Startplatz | Hier entscheidet sich viel
@@ -54,6 +61,9 @@ setz e41 orange
 mark h13 h14 h17 gruen
 = Verteil auch die Zahlen. Liegt alles auf der Acht und sie kommt nicht, stehst du still.
 wahl Beide Plätze haben gleich viele Punkte. Welchen nimmst du? | Den mit drei verschiedenen Rohstoffen | Den mit dreimal Holz | Den direkt neben einem Gegner
+tor | Einer deiner beiden ersten Siedlungsplätze fehlt noch.
+folge 1 | Du hast viel Holz und kannst damit allein nichts bauen. Nicht einmal eine Straße.
+folge 2 | Dann habt ihr beide keinen Platz mehr zum Bauen.
 = Und noch etwas: Schau, wohin deine Straßen später führen können. Wer eingebaut ist, bleibt bei drei Punkten hängen.
 setz k57 orange
 pfeil e41 e44 gruen
@@ -78,6 +88,9 @@ setz e41 orange
 zeig e41 stadt
 mark e41 gruen
 wahl Dir fehlt Lehm, aber du hast viel Erz und Korn. Was tust du? | Auf Städte und Karten setzen | Trotzdem auf die längste Straße spielen | Abwarten, bis Lehm kommt
+tor |
+folge 1 | Ohne Lehm gibt es keine Straße. Du würdest jede einzelne teuer ertauschen.
+folge 2 | Bis er kommt, haben die anderen schon Städte gebaut.
 = Spiel, was dein Platz hergibt, und nicht den Plan vom letzten Mal.
 = Mischen geht auch: früh Straßen, ab der Mitte Städte. Wichtig ist, dass du weißt, in welcher Phase du gerade bist.
 
@@ -95,6 +108,9 @@ mark k15
 setz e18 orange
 mark h5 h4 gruen
 wahl Du erntest fast jede Runde Wolle und kaum etwas anderes. Was hilft dir? | Der Hafen für Wolle | Der allgemeine Hafen | Noch ein Wollfeld
+tor |
+folge 1 | Der hilft auch, kostet dich aber drei Karten für eine. Es gibt etwas Besseres für dich.
+folge 2 | Dann hast du noch mehr Wolle und immer noch nichts anderes.
 = Zwei Wolle für alles, was du brauchst. Jetzt ist dein Überfluss ein Vorteil.
 setz e23 orange
 mark k27 gruen
@@ -118,6 +134,8 @@ mark h10 rot
 = Mit einer Ritterkarte versetzt du den Räuber, ohne eine Sieben zu würfeln. Du kannst sie schon vor dem Würfeln spielen.
 pfeil h10 h12
 wahl Der Räuber sitzt auf deinem besten Feld und du hast einen Ritter. Wann spielst du ihn? | Vor dem Würfeln | Nach dem Würfeln | Erst am Ende des Spiels
+folge 1 | Dann ist die Ernte dieser Runde schon weg. Einmal zu spät ist einmal zu viel.
+folge 2 | Bis dahin bringt dir dein bestes Feld gar nichts.
 = Dann erntest du bei diesem Wurf schon wieder mit. Drei ausgespielte Ritter bringen außerdem zwei Punkte.
 geh h10 h12
 
@@ -136,6 +154,9 @@ mark q gruen
 = Du nimmst das bessere Angebot, und alle sehen, dass du fair bist.
 weg f p
 wahl Slimely hat acht von zehn Punkten und fragt nach Erz. Was tust du? | Nichts geben, egal was er bietet | Erz gegen zwei Karten tauschen | Ihm das Erz schenken
+tor |
+folge 1 | Zwei Karten für dich, eine Stadt für ihn. In der nächsten Runde hat er gewonnen.
+folge 2 | Danke! Damit baue ich eine Stadt und bin bei neun.
 = Kurz vor dem Ziel hilft jede Karte mehr dem Führenden als dir.
 farbe a grau
 text a | gesperrt
@@ -158,6 +179,8 @@ kreis i 82,44 24,24 gelb | Gold
 = Das letzte offene Schiff einer Reihe darfst du versetzen. Eine Straße kann das nicht.
 geh s3 58,56 50
 wahl Was macht Seefahrer für dich am Anfang wertvoller als im Grundspiel? | Wolle | Erz | Lehm
+folge 1 | Erz brauchst du für Städte, das kommt später. Für Schiffe wird es nicht gebraucht.
+folge 2 | Lehm ist für Straßen. Schiffe baut man aus Holz und etwas anderem.
 = Die andere heißt Entdecker und Piraten. Dort ist das Brett am Anfang verdeckt, du deckst es beim Fahren auf.
 text t | Entdecker und Piraten
 farbe i grau
@@ -187,6 +210,8 @@ truppe b 88,20 16,8 rot | Barbaren
 geh b 34,68
 truppe k 20,62 12,6 orange | Ritter
 wahl Die Ritter reichen nicht. Wer verliert eine Stadt? | Wer am wenigsten beigetragen hat | Wer am meisten Punkte hat | Alle eine
+folge 1 | Punkte zählen hier nicht. Es zählt, wer beim Verteidigen geholfen hat.
+folge 2 | Es trifft nur einen. Schau, wer die wenigsten Ritter bereit hatte.
 = Ritter sind deshalb keine Kür. Einer, der aktiv ist, genügt am Anfang oft.
 mark k gruen
 = Händler und Barbaren ist dagegen eine Kiste voller kleiner Varianten, zum Beispiel mit Fischfang, Flüssen oder Karawanen.
