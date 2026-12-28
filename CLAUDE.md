@@ -22,6 +22,11 @@
 - Keine Dosierungen, Kuren oder Selbstbehandlung, keine Bauanleitungen für Waffen, keine Bezugsquellen für Drogen.
 - Umstrittenes offen von beiden Seiten zeigen. Was klar belegt ist, als belegt nennen, Einwände trotzdem.
 
+- Spieleregal (`App/Spieleregal.swift`): je Spiel eine Schachtel (`Spielkasten`) mit Lektionen (`Content/lektionen`, Schreibweise in `INHALTE.md`) und Partie. Regeln und Gegner liegen in `SmartlyCore/Spiele`, alle Spiele sind `Codable` und merken sich die Partie. „Schleimhausen“ und „Neuland“ haben eigene Bretter, Namen, Preise und Karten. Nie das Brett oder die Karten von Monopoly oder Catan nachzeichnen. Poker nur mit Spielchips.
+- Meldungen der Spiele nennen den Menschen „Du“, `Anrede.du` macht daraus richtige Sätze. Neues Verb dort eintragen, der Test meldet fehlende.
+- Quizfragen stehen allein: `pruefe` meldet Fragen, die man ohne die Seite nicht versteht.
+- Tests mit `swift test -c release -Xswiftc -enable-testing`, ohne `-c release` dauern die Partien viel zu lang.
+
 ## Offen
 
 1. Auf dem echten iPhone prüfen: Nachladen bei geschlossener App, wie flüssig Slimely läuft, Ladezeit des Archivs, Stimme, lokale KI, Gespräch per Mikrofon (`App/Reden.swift`: Pausen, ins Wort fallen, Kopfhörer)

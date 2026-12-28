@@ -53,3 +53,22 @@ Titel|zweite Zeile|Text|Profi-Text|Wikipedia-Titel
 ```
 
 `tools/archiv/zahlencheck.py` vergleicht die Zahlen in den Texten mit dem Wikipedia-Artikel.
+
+## Lektionen im Spieleregal
+
+Quelle: `Content/lektionen/<schachtel>.txt`, gelesen von `Lehrstunde.lies`. Die Fläche ist 100 breit, Karten und Tafeln sind 80 hoch.
+
+    @kennung | schachtel | Titel | Unterzeile
+    brett schach            (schach, dame, muehle, vier, immo, siedler, karte, tafel)
+    stand 6k1/5ppp/8/8/8/8/5PPP/3R2K1      (Schach als FEN, sonst: stand orange a1 b2 blau c3)
+    = Ein Satz von Slimely, höchstens 230 Zeichen. Damit beginnt ein Schritt.
+    zug d1 d8               Stein bewegen, schlagen inklusive
+    setz e4 N / weg e4      Figur, Stein, Haus, Siedlung hinstellen oder wegnehmen
+    mark a1 b2 gruen        nur in diesem Schritt
+    pfeil a1 h8 rot         nur in diesem Schritt
+    tippe d8 | Aufgabe | Hinweis
+    wahl Frage | richtig | falsch | falsch
+
+Auf Tafeln und Karten: `kasten id x,y b,h farbe | Text`, `kreis`, `truppe`, `slime id x,y größe farbe | Name`, `wort id x,y höhe farbe | Text`, `karte id x,y Ah`, `wuerfel id x,y 5`. Ändern mit `geh`, `gross`, `farbe`, `text`, `zeig`. Gelände: `fluss`, `meer`, `wald`, `berg`, `hang`, `stadt`.
+
+Die ersten Schritte zeigen, danach macht man mit. Jede Lektion braucht mindestens fünf Schritte und eine Aufgabe. Du bist Orange, Slimely ist Blau.
