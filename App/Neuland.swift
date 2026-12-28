@@ -288,7 +288,7 @@ private struct Rohstoffkarte: View {
     var body: some View {
         let c = Spielfarbe.rohstoffe[rohstoff]
         VStack(spacing: 1) {
-            Image(systemName: Spielfarbe.rohbilder[rohstoff]).font(.system(size: 17)).frame(height: 20)
+            Image(systemName: Spielfarbe.rohbilder[rohstoff]).font(.system(size: 16)).frame(height: 20).padding(.top, 3)
             Text("\(zahl)").font(.saira(.body, fett: true)).monospacedDigit().contentTransition(.numericText())
         }
         .foregroundStyle(Spielfarbe.schrift(auf: c)).frame(maxWidth: .infinity, minHeight: 54).background(Color(ink: c), in: .rect(cornerRadius: 10)).opacity(zahl == 0 ? 0.5 : 1)

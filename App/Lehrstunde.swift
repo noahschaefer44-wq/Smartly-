@@ -50,7 +50,7 @@ struct LehrAnsicht: View {
                 .scrollBounceBehavior(.basedOnSize)
             }
             .background(Farbe.grund)
-            .safeAreaInset(edge: .bottom) { knoepfe(l, k, s) }
+            .safeAreaInset(edge: .bottom) { if zeigtKnoepfe(s) { knoepfe(l, k, s) } }
             .navigationTitle(l.titel).navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 Button { vorlesen.toggle(); vorlesen ? lies(s, l) : Hoerer.gemeinsam.stopp() } label: { Image(systemName: vorlesen ? "speaker.wave.2.fill" : "speaker.slash") }
@@ -100,6 +100,9 @@ struct LehrAnsicht: View {
         case nil: EmptyView()
         }
     }
+
+    /// Solange eine Frage offen ist, gehört der Platz unten den Antworten.
+    private func zeigtKnoepfe(_ s: Lehrstunde.Schritt) -> Bool { if case .wahl = s.aufgabe { geloest || falsch > 1 } else { true } }
 
     private func mische(_ n: Int) { ordnung = Array(0..<n).shuffled() }
 
