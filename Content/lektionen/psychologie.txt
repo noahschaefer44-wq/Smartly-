@@ -1,0 +1,605 @@
+@reciprocity | denken | Reciprocity | Wer etwas bekommt, will etwas zurückgeben
+brett tafel
+slime d 16,56 13 orange | Du
+slime e 84,56 13 blau | Kellner
+kasten r 70,20 34,12 hell | Die Rechnung
+= Der Kellner bringt die Rechnung und legt ein Bonbon dazu. Dann dreht er sich noch mal um: „Für euch extra noch eins.“
+kreis b1 52,34 8,8 rot
+kreis b2 62,34 8,8 rot
+wahl Was passiert mit deinem Trinkgeld? | Es wird höher | Es bleibt gleich | Es wird niedriger
+folge 1 | Das glaubt fast jeder von sich. Am Ende liegt trotzdem mehr auf dem Tisch.
+kasten t 30,34 24,11 gruen | Trinkgeld
+folge 2 | Dafür müsste er dich ärgern. Ein Geschenk macht das Gegenteil.
+= In einer amerikanischen Studie stieg es bei einem Bonbon um rund 3 Prozent, bei dieser kleinen Extrarunde um über 20.
+weg b1 b2 r
+kasten t1 30,60 14,8 grau | +3 %
+kasten t2 56,52 14,24 gruen | +23 %
+weg d e
+= Zwei Tage später drückt dir jemand in der Fußgängerzone eine Rose in die Hand. „Geschenkt! Hast du kurz Zeit für eine Spende?“
+alles weg
+slime d 16,56 13 orange | Du
+slime e 84,56 13 rot | Fremder
+kreis b1 50,40 12,12 rot | Rose
+wahl Was machst du? | Rose zurückgeben und weitergehen | Zwei Euro geben, sonst wäre es unhöflich | Rose behalten und wegschauen
+folge 1 | Genau darauf ist die Rose ausgelegt. Sie hat ihn 30 Cent gekostet.
+kasten t 50,60 14,9 gruen | 2 €
+folge 2 | Geht auch. Nur fühlst du dich dann noch an der nächsten Ampel schuldig.
+= Ein echtes Geschenk will nichts. Kommt die Bitte gleich hinterher, war es ein Werkzeug.
+geh b1 74,44
+= Du kannst es auch ehrlich nutzen: Hilf zuerst, und zwar ohne Rechnung im Kopf.
+
+@social-proof | denken | Social Proof | Wenn alle es machen, wird es schon stimmen
+brett tafel
+kasten a 26,36 32,30 orange | Restaurant A
+kasten b 74,36 32,30 blau | Restaurant B
+slime s1 62,64 8 gruen
+slime s2 71,64 8 gelb
+slime s3 80,64 8 lila
+slime s4 89,64 8 rot
+= Fremde Stadt, zwei Restaurants, gleiche Karte. Vor B stehen Leute, bei A ist niemand.
+wahl Warum gehst du zu B? | Weil da schon andere sind | Weil die Karte besser ist | Weil es billiger ist
+folge 1 | Die Karte ist dieselbe. Du hast trotzdem schon in Richtung B geschaut.
+folge 2 | Nein, gleicher Preis. Die Schlange hat für dich entschieden.
+= Wenn wir unsicher sind, schauen wir, was andere tun. Meistens spart das Zeit.
+slime d 53,64 9 orange | Du
+= In einem Hotel hing im Bad: „Bitte Handtücher noch mal benutzen, der Umwelt zuliebe.“ Das wirkte ein bisschen.
+alles weg
+kasten a 28,34 40,16 blau | Der Umwelt zuliebe
+kasten a1 28,56 12,12 grau | 35 %
+wahl Welcher Satz wirkte besser? | „Die meisten Gäste machen das.“ | „Wasser ist kostbar!“ | „Sonst wird es teurer.“
+folge 1 | Das ist noch einmal dasselbe Argument, nur lauter.
+folge 2 | Drohen macht eher trotzig.
+= Damit machten 44 von 100 Gästen mit. Bei „die meisten Gäste in diesem Zimmer“ waren es sogar 49.
+kasten b 72,34 40,16 gruen | Die meisten Gäste …
+kasten b1 72,52 12,20 gruen | 44 %
+= Deshalb werden Bewertungen und Follower auch gefälscht. Frag dich: Wissen die anderen mehr als ich, oder laufen sie genauso hinterher?
+
+@scarcity | denken | Scarcity | Was knapp ist, wollen wir mehr
+brett tafel
+kasten h 50,22 60,14 hell | Hotel am See
+kasten r 50,42 60,12 rot | Nur noch 1 Zimmer!
+kasten u 50,58 60,12 orange | 14 Leute schauen gerade
+slime d 14,72 10 orange
+= Du wolltest nur mal gucken. Jetzt klopft dein Herz.
+wahl Was tust du? | Kurz auf einer anderen Seite nachsehen | Schnell buchen, bevor es weg ist | Noch eine Stunde überlegen
+folge 1 | Gebucht. Später siehst du: Auf der Seite des Hotels gibt es noch neun Zimmer, 20 Euro billiger.
+kasten x 50,42 60,12 grau | Noch 9 Zimmer frei
+weg r
+folge 2 | Kann man machen. Den Druck bist du damit aber nicht los, er sitzt die ganze Stunde daneben.
+= „Nur noch 1 Zimmer“ hieß: nur noch eins auf dieser Seite.
+farbe r grau
+farbe u grau
+= Forscher ließen Leute Kekse probieren, einmal aus einem vollen Glas, einmal aus einem fast leeren.
+alles weg
+kasten g1 28,44 26,40 hell
+kreis k1 22,34 8,8 braun
+kreis k2 34,34 8,8 braun
+kreis k3 22,45 8,8 braun
+kreis k4 34,45 8,8 braun
+kreis k5 22,56 8,8 braun
+kreis k6 34,56 8,8 braun
+kasten g2 72,44 26,40 hell
+kreis k7 66,56 8,8 braun
+kreis k8 78,56 8,8 braun
+tippe g2 | Welche Kekse fanden sie begehrenswerter? | Sie kamen aus demselben Karton.
+folge 0 | Dieselben Kekse, nur gab es davon viele. Also waren sie nichts Besonderes.
+= Es waren dieselben Kekse. Knapp macht wertvoll, auch wenn sich sonst nichts ändert.
+mark g2 gruen
+= Dreh die Frage um: Würde ich es auch wollen, wenn es tausend davon gäbe?
+
+@foot-in-the-door | denken | Foot in the Door | Erst eine kleine Bitte, dann die große
+brett tafel
+slime d 16,56 13 orange | Du
+slime e 84,56 13 blau | Nachbar
+kasten m 70,18 48,14 blau | Klebst du diesen Sticker ans Fenster?
+= Dein Nachbar klingelt. Auf dem kleinen Sticker steht: Fahr vorsichtig.
+= Klar, warum nicht. Zwei Zentimeter Papier stören niemanden.
+geh m 26,28
+gross m 24,10
+text m | Sticker
+= Zwei Wochen später: „Dürfen wir ein riesiges Schild in deinen Vorgarten stellen?“
+kasten s 72,22 44,24 rot | FAHR VORSICHTIG
+wahl Wie viele sagen dazu Ja, wenn sie vorher den Sticker hatten? | Etwa drei von vier | Fast keiner | Jeder Zweite
+folge 1 | So war es bei Leuten, die man nur nach dem Schild gefragt hat: 17 von 100.
+folge 2 | Noch mehr. Der kleine Sticker hat etwas verändert.
+= 76 von 100, ohne Sticker waren es 17. Das Experiment ist von 1966 aus Kalifornien.
+kasten p1 40,64 16,8 grau | 17 %
+kasten p2 60,56 16,24 gruen | 76 %
+weg e
+= Wer einmal Ja gesagt hat, sieht sich als jemand, dem das wichtig ist. Das Große passt dann dazu.
+wahl Jemand fragt dich: „Hast du kurz zwei Minuten?“ Was behältst du im Kopf? | Das nächste Ja kostet vielleicht mehr | Ich muss jetzt alles mitmachen | Nie wieder Ja sagen
+folge 1 | Nein. Jede Bitte ist eine neue Entscheidung, egal was du vorher gesagt hast.
+folge 2 | Dann verpasst du auch die netten Sachen.
+= Bei dir selbst ist es ein guter Trick: Fang mit zwei Minuten Lernen an. Der Rest geht leichter.
+
+@door-in-the-face | denken | Door in the Face | Erst viel zu viel verlangen, dann das Echte
+brett tafel
+slime d 16,56 13 orange | Du
+slime e 84,56 13 blau | Kumpel
+kasten m 70,20 46,14 blau | Leihst du mir 200 Euro?
+= Nein. Natürlich nicht.
+wahl Er sagt: „Okay, dann wenigstens 20?“ Was fühlst du? | Erleichterung, 20 klingt jetzt wenig | Gar nichts, 20 sind 20 | Ich will jetzt 200 geben
+folge 1 | Schön wäre es. Hätte er gleich nach 20 gefragt, hättest du länger überlegt.
+folge 2 | So weit geht es dann doch nicht.
+= Er ist dir entgegengekommen, also willst du es auch. Und neben 200 sehen 20 winzig aus.
+gross m 46,24
+farbe m grau
+kasten k 70,42 16,8 gruen | 20 €
+= 1975 fragte man Studenten, ob sie mit schwierigen Jugendlichen in den Zoo gehen. 17 von 100 sagten Ja.
+alles weg
+kasten p1 28,56 18,10 grau | 17 %
+wort t1 28,68 4 | gleich gefragt
+wahl Andere fragte man vorher, ob sie es zwei Jahre lang jede Woche machen. Alle lehnten ab. Und der Zoo? | Jeder Zweite sagte Ja | Noch weniger sagten Ja | Es blieb bei 17
+folge 1 | Man könnte denken, sie sind genervt. Sie hatten aber das Gefühl, etwas gutmachen zu müssen.
+folge 2 | Die Bitte war dieselbe, der Vergleich davor nicht.
+= 50 von 100, nur weil davor etwas viel Größeres stand.
+kasten p2 72,48 18,26 gruen | 50 %
+wort t2 72,68 4 | nach der Riesenbitte
+= Wenn jemand schnell nachgibt, frag dich: Wollte er das von Anfang an?
+
+@authority | denken | Authority | Titel, Anzug und feste Stimme
+brett tafel
+slime d 16,56 13 orange | Du
+slime e 84,56 13 rot | Anrufer
+kasten m 66,20 56,16 rot | Hier ist die Sicherheitsabteilung Ihrer Bank
+= Eine ruhige, tiefe Stimme. Jemand greife gerade auf dein Konto zu, du müsstest sofort eine Zahl durchgeben.
+wahl Was machst du? | Auflegen und selbst bei der Bank anrufen | Die Zahl durchgeben, es eilt ja | Nach seinem Namen fragen
+folge 1 | Damit hat er gerade selbst überwiesen. Keine Bank fragt am Telefon nach so einer Zahl.
+kasten x 50,42 30,12 grau | Konto leer
+folge 2 | „Oberinspektor Berger.“ Namen kosten nichts, und jetzt klingt er noch echter.
+text e | „Berger“
+= Du rufst die Nummer auf deiner Karte an. Dort weiß niemand etwas von einem Problem.
+farbe e grau
+farbe m grau
+= 1963 sagte ein Mann im grauen Kittel Versuchspersonen, sie sollen einem anderen immer stärkere Stromstöße geben. Der andere war ein Schauspieler, das wussten sie nicht.
+alles weg
+slime k 50,20 12 grau | Kittel
+slime v 24,56 12 orange | Person
+kasten s 72,56 28,14 gelb | 450 Volt
+wahl Wie viele gingen bis zum Ende? | Zwei von drei | Einer von hundert | Jeder Zehnte
+folge 1 | Noch weniger hatten Psychiater vorher geschätzt. Es kam ganz anders.
+folge 2 | Es waren viel mehr, und viele haben dabei gezittert.
+= 26 von 40. Der Versuch von Stanley Milgram ist bis heute umstritten, aber die Richtung hat sich in Wiederholungen gezeigt.
+mark s rot
+= Frag bei Autorität immer zwei Dinge: Ist er wirklich vom Fach? Und was hat er davon?
+
+@liking | denken | Liking | Zu netten Leuten sagt man schwer Nein
+brett tafel
+slime d 16,56 13 orange | Du
+slime e 84,56 13 blau | Verkäufer
+kasten m 70,20 46,14 blau | Cooler Hoodie! Spielst du auch?
+= Ihr redet zehn Minuten über Games. Dann zeigt er dir einen Laptop für 300 Euro mehr, als du wolltest.
+kasten l 50,42 24,12 grau | +300 €
+wahl Was tust du? | „Du bist nett. Den Laptop nehme ich trotzdem nicht.“ | Kaufen, er ist ja einer von uns | Unfreundlich werden
+folge 1 | Er war nett, der Laptop ist zu teuer. Beides stimmt gleichzeitig.
+farbe l rot
+folge 2 | Musst du nicht. Er macht seine Arbeit, und du sagst einfach Nein.
+= Trenn die Person von der Sache. Stell dir vor, ein Langweiler bietet dir dasselbe an.
+weg l
+farbe e grau
+wahl Was macht uns Leute besonders schnell sympathisch? | Dass sie uns ähnlich sind | Dass sie leise reden | Dass sie viel wissen
+folge 1 | Das ist angenehm, reicht aber nicht.
+folge 2 | Kann beeindrucken. Sympathisch macht etwas Einfacheres.
+= Gleiches Hobby, gleiche Stadt, ein ehrliches Lob. Mehr braucht es oft nicht.
+weg m
+kasten a 34,28 26,12 gruen | ähnlich
+kasten b 66,28 26,12 gruen | Lob
+= Der Psychologe Robert Cialdini hat dafür selbst bei Verkäufern mitgelernt. Von ihm stammen viele Karten in diesem Deck.
+
+@anchoring | denken | Anchoring | Die erste Zahl zieht alle anderen zu sich
+brett tafel
+slime d 16,58 13 orange | Du
+slime e 84,58 13 blau | Verkäufer
+= Du verkaufst dein altes Rad und hoffst auf 200. Der Interessent fragt: „Was willst du dafür?“
+wahl Was sagst du? | „260.“ | „Sag du mal.“ | „So um die 200?“
+folge 1 | „80.“ Jetzt redet ihr beide über 80, und du kämpfst dich mühsam nach oben.
+kreis a 30,42 14,14 rot | 80
+folge 2 | „150?“ Ihr trefft euch bei 175. Von deiner Zahl geht es immer nur nach unten.
+kreis a 50,42 14,14 orange | 175
+= Er schluckt und bietet 180. Ihr trefft euch bei 220.
+kreis a 80,34 14,14 orange | 260
+kreis b 62,42 16,16 gruen | 220
+text e | Käufer
+= Die Zahl muss gar nichts mit der Sache zu tun haben. Forscher drehten ein Glücksrad und fragten dann, wie viel Prozent der UN-Staaten in Afrika liegen.
+alles weg
+kreis r1 28,28 22,22 blau | 10
+kreis r2 72,28 22,22 rot | 65
+wahl Was schätzten die Leute, bei denen das Rad 65 zeigte? | Deutlich mehr als die anderen | Genauso viel | Weniger
+folge 1 | Das Rad war offensichtlich Zufall, und trotzdem hat es gezogen.
+folge 2 | Anker ziehen immer in ihre Richtung.
+= Bei 10 schätzten sie im Schnitt 25 Prozent, bei 65 waren es 45.
+kasten s1 28,58 18,12 blau | 25 %
+kasten s2 72,54 18,20 rot | 45 %
+= Nenn als Erster eine Zahl, wenn du dich auskennst. Und wenn der andere eine unverschämte nennt, sag sie nicht noch einmal laut, sondern fang bei deiner neu an.
+
+@mirroring | denken | Mirroring | Die letzten Worte wiederholen und warten
+brett tafel
+slime d 16,56 13 orange | Du
+slime e 84,56 13 blau | Chefin
+kasten m 70,18 48,14 blau | Das geht diese Woche leider nicht
+= Du brauchst am Freitag frei. Du hättest viele Argumente.
+wahl Was sagst du? | „Diese Woche nicht?“ | „Aber alle anderen dürfen auch!“ | „Okay, schade.“
+folge 1 | Jetzt geht es um die anderen, und sie muss sich verteidigen.
+farbe m rot
+folge 2 | Du erfährst nie, woran es lag.
+= Dann bist du still. Sie redet weiter: „Na ja, am Freitag kommt die Lieferung, und Tom ist krank.“
+kasten a 28,34 34,11 orange | Diese Woche nicht?
+text m | Freitag kommt die Lieferung
+= Jetzt weißt du, worum es wirklich geht.
+wahl Und nun? | „Wenn ich die Lieferung am Donnerstag vorbereite?“ | „Das ist nicht mein Problem.“ | „Die Lieferung?“
+folge 1 | Stimmt vielleicht. Frei bekommst du damit nicht.
+farbe m rot
+folge 2 | Einmal zu viel. Beim dritten Echo merkt es jeder.
+= Abgemacht. Zwei Wörter und eine Pause haben mehr gebracht als fünf Argumente.
+farbe m gruen
+text m | Dann passt es
+= Bekannt gemacht hat das Chris Voss, der für das FBI mit Geiselnehmern verhandelt hat. Wichtig ist die Pause danach.
+
+@labeling | denken | Labeling | Das Gefühl des anderen aussprechen
+brett tafel
+slime d 16,56 13 orange | Du
+slime e 84,56 13 rot | Freund
+kasten m 70,18 46,14 rot | Du kommst IMMER zu spät!
+= Er ist richtig sauer. Heute waren es zehn Minuten.
+wahl Was sagst du? | „Klingt, als wärst du richtig enttäuscht.“ | „Immer stimmt ja wohl nicht.“ | „Beruhig dich mal.“
+folge 1 | Du hast recht, und er zählt dir jetzt jedes einzelne Mal auf.
+kasten x 72,36 40,10 rot | Und letzten Dienstag?
+folge 2 | Hat noch nie jemanden beruhigt.
+gross e 17,17
+= Er atmet aus. „Ja. Ich dachte, es ist dir egal.“
+kasten a 24,37 38,13 orange | Klingt, als wärst du enttäuscht
+farbe e blau
+farbe m blau
+text m | Ich dachte, es ist dir egal
+= Jetzt redet ihr über das, was ihn wirklich stört. Und dazu kannst du etwas sagen.
+wahl Welcher Satz ist auch ein Label? | „Du wirkst gestresst.“ | „Ich weiß genau, wie du dich fühlst.“ | „Warum bist du so?“
+folge 1 | Weißt du nicht. Und er denkt sofort: Nein, weißt du nicht.
+folge 2 | Bei „Warum“ muss er sich rechtfertigen.
+= „Klingt so, als …“, „Du wirkst …“: Liegst du daneben, verbessert er dich einfach. Auch dann weißt du mehr als vorher.
+= Danach kurz still sein. Das Label wirkt in der Pause.
+
+@batna | denken | BATNA | Wer gehen kann, verhandelt besser
+brett tafel
+slime d 16,56 13 orange | Du
+slime e 84,56 13 blau | Händler
+kasten m 70,20 40,12 blau | 900 Euro, letzter Preis
+= Ein gebrauchtes Handy, das du gern hättest. Morgen willst du es haben.
+wahl Was hilft dir jetzt am meisten? | Ein zweites Angebot in der Tasche | Ein besonders böser Blick | Sagen, dass du es unbedingt brauchst
+folge 1 | Er verkauft seit zwanzig Jahren Handys. Er hat schon bösere gesehen.
+folge 2 | Danke für den Hinweis. Jetzt sind es wirklich 900.
+farbe m rot
+= Um die Ecke kostet dasselbe 780. Das ist dein Plan B, und mit dem gehst du zurück.
+kasten b 28,28 34,12 gruen | Plan B: 780
+= Du sagst freundlich: „Woanders bekomme ich es für 780.“
+wahl Er bietet 800. Und jetzt? | 800 ist schlechter als Plan B, also gehen | Nehmen, er ist ja 100 runter | Plan B vergessen und weiter feilschen
+folge 1 | Fühlt sich nach Sieg an und kostet dich 20 Euro mehr als nötig.
+folge 2 | Dann feilschst du ohne Grenze. Genau die hast du dir gerade besorgt.
+= An der Tür ruft er: „770!“ Manchmal kommt das, manchmal nicht. Du gewinnst in beiden Fällen.
+text m | 770!
+farbe m gruen
+geh d 34,60
+= BATNA heißt „beste Alternative, wenn es nicht klappt“. Der Begriff kommt aus Harvard. Such sie dir immer, bevor du redest.
+
+@silence | denken | Power of Silence | Wer die Pause aushält, erfährt mehr
+brett tafel
+slime d 16,56 13 orange | Du
+slime e 84,56 13 blau | Vermieter
+kasten m 70,20 40,12 blau | 750 im Monat
+= Du hast gefragt, was die Wohnung kostet. Jetzt ist es still. Zwei Sekunden, drei, vier.
+kreis s 44,36 14,12 hell | …
+wahl Was machst du? | Nicken und weiter still sein | „Okay, das passt!“ | „Das ist aber viel, ich weiß nicht, na ja …“
+folge 1 | Fertig. Vielleicht waren es wirklich 750, vielleicht nicht.
+folge 2 | Du verhandelst gerade mit dir selbst, und er hört zu.
+kasten x 30,36 34,12 orange | na ja …
+= Er räuspert sich. „Also, der Keller wäre da schon dabei.“
+weg s
+kasten k 70,36 40,12 gruen | Keller ist dabei
+= Stille ist unangenehm, und meistens redet der weiter, der sie weniger aushält.
+wahl Wann solltest du besonders still sein? | Direkt nachdem du deine Zahl genannt hast | Wenn dich jemand begrüßt | Wenn du etwas nicht verstanden hast
+folge 1 | Das wäre nur komisch.
+folge 2 | Da fragst du besser nach.
+= Wer nach der eigenen Zahl weiterredet, macht sie meistens kleiner. Also: Zahl sagen, Mund zu, bis fünf zählen.
+
+@false-dilemma | debattieren | False Dilemma | So tun, als gäbe es nur zwei Möglichkeiten
+brett tafel
+slime d 16,58 13 orange | Du
+slime e 84,58 13 blau | Er
+kasten m 66,18 56,16 blau | Entweder du kommst mit, oder ich bin dir egal
+= Du bist müde und willst heute einfach zu Hause bleiben.
+wahl Was antwortest du? | „Es gibt noch etwas dazwischen.“ | „Na gut, dann komme ich mit.“ | „Dann bist du mir eben egal.“
+folge 1 | Du sitzt um eins in der Bar und gähnst. Nächste Woche sagt er den Satz wieder.
+farbe d grau
+folge 2 | Das stimmt gar nicht. Du hast nur eine seiner zwei Türen genommen.
+farbe e rot
+= Er hat zwei Türen hingestellt. Es sind aber viel mehr da.
+kasten t1 20,38 14,16 rot | mit
+kasten t2 40,38 14,16 rot | egal
+kasten t3 60,38 14,16 gruen | morgen
+kasten t4 80,38 14,16 gruen | anrufen
+tippe t3 t4 | Welche Tür hat er dir nicht gezeigt? | Schau auf die grünen.
+folge 0 | Die kennst du schon, die hat er selbst genannt.
+= „Du bist mir wichtig, und heute bleibe ich zu Hause. Morgen Mittag?“ Beides geht gleichzeitig.
+mark t3 gruen
+wahl Welcher Satz ist derselbe Trick? | „Wer nicht für uns ist, ist gegen uns.“ | „Tee oder Kaffee?“ | „Wir haben zwei Karten übrig.“
+folge 1 | Das ist einfach eine Frage. Wasser bekommst du bestimmt auch.
+folge 2 | Das ist eine Tatsache, da fehlt nichts.
+= Bei „entweder oder“ lohnt sich immer die Frage: Was ist die dritte Möglichkeit?
+
+@guilt-trip | debattieren | Guilt Trip | Schuldgefühle statt einer Bitte
+brett tafel
+slime d 16,58 13 orange | Du
+slime e 84,58 13 blau | Tante
+kasten m 66,18 58,16 blau | Nach allem, was ich für dich getan habe …
+= Eigentlich wollte sie fragen, ob du am Samstag beim Umzug hilfst.
+wahl Was machst du? | „Was brauchst du denn genau?“ | Sofort zusagen | „Hör auf, mir ein schlechtes Gewissen zu machen!“
+folge 1 | Dein Samstag ist weg, und du ärgerst dich den ganzen Tag. Sie merkt sich, dass es funktioniert.
+kasten x 40,40 30,12 grau | Samstag weg
+folge 2 | Du hast recht, aber jetzt streitet ihr über den Ton und nicht über den Samstag.
+farbe e rot
+= „Ich brauche jemanden für das Sofa.“ Jetzt liegt eine echte Bitte auf dem Tisch.
+text m | Jemand für das Sofa
+farbe m gruen
+= Dazu kannst du Ja oder Nein sagen, ohne dass es um deinen Charakter geht.
+wahl Du kannst nicht. Wie sagst du es? | „Samstag geht nicht. Sonntag ab zwei könnte ich.“ | Eine Ausrede erfinden | „Vielleicht“, und dann nicht melden
+folge 1 | Bis jemand nachfragt. Dann hat sie wirklich einen Grund, enttäuscht zu sein.
+folge 2 | Sie rechnet mit dir. Das ist schlimmer als ein klares Nein.
+= Ein freundliches Nein ist erlaubt, auch wenn jemand viel für dich getan hat.
+= Und umgekehrt: Wenn du etwas brauchst, frag einfach danach. Das ist für alle angenehmer.
+
+@gaslighting | debattieren | Gaslighting | Dir einreden, du könntest dir nicht trauen
+brett tafel
+slime d 16,58 13 orange | Du
+slime e 84,58 13 rot | Er
+kasten m 68,18 54,14 rot | Das habe ich nie gesagt. Du bildest dir das ein
+= Du weißt genau, dass er es gestern gesagt hat. Und es ist nicht das erste Mal.
+wahl Was tust du? | Aufschreiben, was wann war | Dich entschuldigen | Mit ihm diskutieren, bis er es zugibt
+folge 1 | Beim nächsten Mal glaubst du dir noch ein bisschen weniger.
+farbe d grau
+folge 2 | Er hat Übung darin. Am Ende bist du müde und unsicherer als vorher.
+kasten x 68,34 54,12 rot | Du bist einfach zu empfindlich
+= Jetzt steht es da, mit Datum. Deine Erinnerung war richtig.
+kasten z 22,38 34,19 hell | Mo 18 Uhr: Er hat gesagt …
+farbe m grau
+= Der Name kommt aus einem Theaterstück von 1938. Ein Mann dreht heimlich das Gaslicht herunter und sagt seiner Frau, sie bilde sich das ein.
+wahl Was davon ist kein Gaslighting? | Zwei erinnern sich verschieden und überlegen gemeinsam | „Du bist verrückt“, sobald du etwas ansprichst | Dir immer wieder sagen, dass andere dich auch komisch finden
+folge 1 | Doch. Damit geht es nicht mehr um die Sache, sondern um deinen Verstand.
+folge 2 | Doch. So traust du dich nicht einmal mehr, andere zu fragen.
+= Jeder erinnert sich mal falsch. Entscheidend ist, dass es ein Muster ist und du dich danach immer kleiner fühlst.
+= Red mit jemandem darüber, der nicht dabei ist und dem du vertraust. Von außen sieht man es viel klarer.
+slime f 40,58 12 gruen | Freundin
+
+@moving-goalposts | debattieren | Moving the Goalposts | Das Ziel rückt immer ein Stück weiter
+brett tafel
+slime d 12,56 12 orange | Du
+kasten t 50,44 6,28 weiss | Tor
+slime e 88,20 12 blau | Er
+= „Zeig mir eine Studie, dann glaube ich es dir.“ Du suchst eine Stunde und findest eine.
+geh d 38,56
+= „Eine zählt nicht. Es müssen drei sein.“
+geh t 70,44
+wahl Was machst du? | „Was genau würde dich überzeugen? Dann bleiben wir dabei.“ | Noch zwei Studien suchen | „Dir kann man ja nichts beweisen!“
+folge 1 | Du hast drei. „Aber die sind alle aus Amerika.“ Das Tor steht schon wieder woanders.
+geh d 58,56
+geh t 90,44
+folge 2 | Stimmt vielleicht. Aber jetzt hat er recht, dass du aufgegeben hast.
+geh d 12,56
+= Er überlegt. „Eine große Untersuchung aus Deutschland.“ Jetzt steht das Tor fest.
+farbe t gruen
+mark t gruen
+= Findest du sie, muss er Ja sagen. Findest du keine, musst du es auch zugeben.
+wahl Und was, wenn er sagt: „Nichts könnte mich überzeugen“? | Dann aufhören, es geht nicht um Belege | Noch mehr Belege bringen | Lauter werden
+folge 1 | Du schießt auf ein Tor, das es nicht gibt.
+folge 2 | Das Tor kommt davon auch nicht zurück.
+= Bei der Arbeit genauso: Schreib vorher auf, wann etwas fertig ist.
+
+@confirmation-bias | denken | Confirmation Bias | Wir suchen, was uns recht gibt
+brett tafel
+kasten a 26,24 14,14 blau | 2
+kasten b 50,24 14,14 blau | 4
+kasten c 74,24 14,14 blau | 6
+= Diese drei Zahlen folgen einer geheimen Regel. Du darfst andere testen, bevor du rätst. Deine Vermutung: immer plus zwei.
+wahl Was testest du? | 1, 2, 3 | 8, 10, 12 | 20, 22, 24
+folge 1 | Passt! Aber das wusstest du vorher schon. Gelernt hast du nichts.
+kasten x 50,46 40,12 grau | 8, 10, 12: passt
+folge 2 | Passt auch. Du sammelst nur Bestätigungen.
+kasten x 50,46 40,12 grau | 20, 22, 24: passt
+= Passt auch! Also kann „plus zwei“ nicht die Regel sein.
+kasten x 50,46 40,12 gruen | 1, 2, 3: passt
+= Die Regel war: Jede Zahl ist größer als die davor. Peter Wason hat das 1960 getestet, und nur etwa jeder Fünfte kam gleich darauf.
+wort r 50,64 5 gruen | immer größer
+= Im Alltag genauso: Du glaubst, ein Handy ist schlecht, und liest nur die Beschwerden.
+alles weg
+kasten a 30,30 34,14 rot | „Akku schlecht!“
+kasten b 70,30 34,14 gruen | „Läuft seit 3 Jahren“
+slime d 50,60 12 orange | Du
+tippe b | Welche Bewertung bringt dir gerade mehr? | Du glaubst schon, dass es schlecht ist.
+folge 0 | Das dachtest du ja schon. Neues steht in der anderen.
+= Such bei allem, was du glaubst, einmal absichtlich nach dem Gegenteil. Hält es das aus, darfst du sicherer sein.
+mark b gruen
+
+@sunk-cost | denken | Sunk Cost Fallacy | Weitermachen, weil man schon so viel bezahlt hat
+brett tafel
+slime d 16,56 13 orange | Du
+kasten k 40,24 26,13 blau | Kinokarte 14 €
+kasten f 74,40 36,26 schwarz | Der Film
+= Nach zwanzig Minuten ist klar: Der Film ist furchtbar. Noch fast zwei Stunden.
+wahl Bleibst du? | Nein, ich gehe | Ja, ich habe 14 Euro bezahlt | Ja, vielleicht wird er noch gut
+folge 1 | Die 14 Euro sind trotzdem weg. Jetzt hast du auch noch den Abend verloren.
+kasten x 40,40 26,12 grau | Abend weg
+folge 2 | Wird er nicht. Und das wusstest du eigentlich auch.
+= Das Geld ist weg, egal was du tust. Entscheiden kannst du nur noch über die zwei Stunden.
+farbe k grau
+geh d 30,60
+wahl Welche Frage hilft? | „Würde ich heute noch einmal damit anfangen?“ | „Wie viel habe ich schon hineingesteckt?“ | „Was sagen die anderen dazu?“
+folge 1 | Diese Zahl hält dich fest. Je größer sie ist, desto schlechter entscheidest du.
+folge 2 | Die haben die Karte nicht bezahlt, und den Abend verlierst trotzdem du.
+= Frankreich und Großbritannien bauten die Concorde weiter, obwohl längst klar war, dass sie nie Geld verdient. Es war ja schon so viel ausgegeben.
+alles weg
+kasten a 24,58 14,14 grau | 1
+kasten b 42,51 14,28 grau | 2
+kasten c 60,42 14,46 orange | 3
+kasten e 78,33 14,64 rot | 4
+= Aufhören ist keine Niederlage. Durchhalten lohnt sich, wenn noch etwas kommt, und nicht, weil schon etwas war.
+
+@survivorship-bias | denken | Survivorship Bias | Wir sehen nur, was übrig geblieben ist
+brett tafel
+kasten r 50,40 60,10 grau
+kasten f 50,40 12,56 grau
+kasten h 20,40 8,20 grau
+kreis l1 50,18 4,4 rot
+kreis l2 47,28 4,4 rot
+kreis l3 53,56 4,4 rot
+kreis l4 49,64 4,4 rot
+kreis l5 20,33 4,4 rot
+kreis l6 21,47 4,4 rot
+kasten m 74,40 8,14 schwarz | M
+= Zweiter Weltkrieg. Die Flugzeuge kommen mit vielen Löchern zurück. Rot ist, wo sie getroffen wurden.
+tippe m | Panzerung ist schwer. Wo verstärkst du sie? | Auf die Motoren (M) hat kaum ein Loch gezeigt. Warum wohl?
+folge 0 | So wollten es alle machen. Aber mit Treffern dort kommen sie ja nach Hause.
+= Bei den Motoren, dort wo keine Löcher sind.
+mark m gruen
+wahl Warum gerade da? | Wer dort getroffen wurde, kam nicht zurück | Dort schießt niemand hin | Dort ist mehr Platz
+folge 1 | Im Luftkampf zielt niemand so genau. Die Treffer verteilen sich.
+folge 2 | Schön wäre es. Der Grund ist trauriger.
+= Der Statistiker Abraham Wald hat das damals erkannt: Ihm fehlten die Flugzeuge, die er nicht sehen konnte.
+farbe r hell
+farbe f hell
+farbe h hell
+wahl „Der Milliardär hat die Schule abgebrochen, also bringt Schule nichts.“ Was fehlt? | Alle Abbrecher, die keine Milliardäre wurden | Seine Noten | Das Land, in dem er lebt
+folge 1 | Damit wüsstest du mehr über ihn. Die Frage ist aber, was mit den anderen passiert ist.
+folge 2 | Macht auch etwas aus. Der große blinde Fleck ist ein anderer.
+= Frag bei jeder Erfolgsgeschichte: Wo sind die, von denen niemand erzählt?
+
+@halo-effect | denken | Halo Effect | Ein guter Eindruck färbt auf alles ab
+brett tafel
+slime a 28,46 16 gruen | Lena
+slime b 72,46 16 blau | Mia
+kasten k 28,18 30,11 gruen | schick, lächelt
+kasten l 72,18 30,11 grau | müde, Fleck am Shirt
+= Zwei Bewerberinnen, gleicher Lebenslauf. Du hast beide zehn Sekunden gesehen.
+wahl Wen halten die meisten für schlauer? | Lena | Mia | Beide gleich
+folge 1 | Fair wäre das auch nicht. Aber es läuft andersherum.
+folge 2 | Der Lebenslauf sagt genau das. Der Bauch sagt etwas anderes.
+= Aus „sieht gut aus“ wird im Kopf „ist klug, fleißig und ehrlich“. Dabei hat niemand danach gefragt.
+kasten x 28,68 34,10 gelb | schlau? ehrlich?
+= Schon 1920 fiel Edward Thorndike auf: Offiziere, die einen Soldaten stattlich fanden, hielten ihn auch gleich für klüger und zuverlässiger.
+wahl Wie entscheidest du fairer? | Beiden dieselben Fragen stellen und einzeln bewerten | Auf den ersten Eindruck hören | Länger hinschauen
+folge 1 | Genau der hat dich gerade getäuscht.
+folge 2 | Dann schaust du länger auf dasselbe Lächeln.
+= Jede Antwort bekommt für sich Punkte. Und auf einmal liegt Mia vorn.
+weg x
+farbe l gruen
+text l | 9 von 10
+text k | 7 von 10
+farbe k grau
+= Es gibt ihn auch umgekehrt: Ein einziger Fehler, und man traut jemandem gar nichts mehr zu.
+
+@loss-aversion | denken | Loss Aversion | Verlieren tut mehr weh, als Gewinnen freut
+brett tafel
+kreis m 50,20 22,22 gelb | Münze
+kasten g 26,46 28,14 gruen | Kopf: +120
+kasten v 74,46 28,14 rot | Zahl: −100
+= Ein Angebot: Bei Kopf bekommst du 120 Euro, bei Zahl zahlst du 100.
+wahl Was machen die meisten? | Ablehnen | Sofort mitmachen | Erst nach der Münze fragen
+folge 1 | Rechnerisch wäre es klug, im Schnitt sind das 10 Euro plus. Der Bauch sagt trotzdem Nein.
+folge 2 | Die Münze ist fair. Es ist etwas anderes, das stört.
+= Die 100, die man verlieren kann, wiegen schwerer als die 120, die man gewinnen kann.
+gross v 28,26
+geh v 74,52
+gross g 28,10
+= Erst bei ungefähr doppelt so viel Gewinn sagen viele Ja. Das haben Daniel Kahneman und Amos Tversky beschrieben.
+text g | +200
+gross g 28,26
+geh g 26,52
+wahl Wo nutzt das jemand aus? | „Verlier nicht deinen Rabatt, nur noch heute!“ | „Neu im Sortiment“ | „Jetzt auch in Blau“
+folge 1 | Das klingt nach etwas dazu und nicht nach etwas weg.
+folge 2 | Das ist nur eine Farbe. Verlieren kannst du dabei nichts.
+= Du hattest den Rabatt noch gar nicht, und trotzdem fühlt es sich an, als nähme ihn dir jemand weg.
+= Frag dich: Würde ich mir das neu kaufen, wenn ich es nicht schon hätte? So merkst du, ob du nur Angst vor dem Loslassen hast.
+
+@spotlight-effect | denken | Spotlight Effect | Alle schauen auf mich. Oder?
+brett tafel
+slime d 50,34 15 orange | Du
+slime a 18,58 11 blau
+slime b 34,66 11 gruen
+slime c 66,66 11 lila
+slime e 82,58 11 gelb
+kreis f 55,37 5,5 rot
+= Du kommst in den Raum und merkst: großer Fleck auf dem Shirt.
+wahl Wie viele werden ihn bemerken? | Etwa jeder Vierte | Jeder | Mindestens die Hälfte
+folge 1 | So fühlt es sich an. Die meisten überlegen gerade, wie sie selbst aussehen.
+folge 2 | So viel haben die Leute im Versuch auch geschätzt. Es war die Hälfte davon.
+= Im Jahr 2000 mussten Studenten mit einem peinlichen T-Shirt in einen Raum. Sie schätzten, dass es jedem Zweiten auffällt.
+kasten s1 34,14 22,10 rot | gefühlt 50 %
+kasten s2 66,14 22,10 gruen | echt 25 %
+= In Wirklichkeit konnte sich nur ungefähr jeder Vierte daran erinnern.
+farbe a grau
+farbe b grau
+farbe c grau
+wahl Du hast dich im Vortrag versprochen. Was hilft? | Kurz verbessern und weiterreden | Dich lange entschuldigen | Den Vortrag abbrechen
+folge 1 | Jetzt haben es wirklich alle bemerkt.
+farbe a rot
+farbe b rot
+farbe c rot
+farbe e rot
+folge 2 | Zwei Leute hatten es überhaupt gehört.
+= Du bist in deinem Kopf die Hauptfigur. In den Köpfen der anderen sind sie das selbst.
+= Das ist eine gute Nachricht: Du kannst viel mehr ausprobieren, als du denkst.
+farbe d gelb
+
+@spaced-repetition | denken | Spaced Repetition | Kurz vor dem Vergessen wiederholen
+brett tafel
+kasten a 14,60 9,10 blau | Mo
+kasten b 28,60 9,10 blau | Di
+kasten c 42,60 9,10 blau | Mi
+kasten d 56,60 9,10 blau | Do
+kasten e 70,60 9,10 blau | Fr
+kasten p 86,54 13,22 rot | Test
+= Am Montag drauf ist Vokabeltest. Du hast insgesamt eine Stunde Zeit.
+wahl Wie teilst du sie auf? | Mehrmals zehn Minuten, mit Abstand | Eine Stunde am Abend vorher | Eine Stunde heute, dann ist es erledigt
+folge 1 | Für den Test reicht es knapp. Zwei Wochen später ist fast alles weg.
+farbe a grau
+farbe b grau
+farbe c grau
+farbe d grau
+gross e 9,34
+geh e 70,48
+folge 2 | Bis nächsten Montag hast du das meiste davon schon wieder vergessen.
+gross a 9,34
+geh a 14,48
+= Jedes Mal musst du es fast neu aus dem Kopf holen. Genau das macht es fest.
+farbe a gruen
+farbe c gruen
+farbe e gruen
+farbe b hell
+farbe d hell
+= Hermann Ebbinghaus hat das schon 1885 an sich selbst getestet, mit sinnlosen Silben, die er auswendig lernte.
+wahl Eine Karte konntest du sofort. Wann kommt sie wieder? | Später als die schwierigen | Gleich noch einmal | Nie mehr
+folge 1 | Fühlt sich gut an, bringt aber kaum etwas. Du weißt sie ja noch.
+folge 2 | In ein paar Wochen ist auch sie weg.
+= Was sitzt, bekommt eine längere Pause. Was wackelt, kommt morgen wieder.
+= So arbeiten auch das Auffrischen und die Wiederholungen in dieser App.
+
+@if-then-plan | denken | If-Then Plan | Aus „ich sollte mal“ wird ein fester Auslöser
+brett tafel
+slime d 16,56 13 orange | Du
+kasten z 66,20 54,14 blau | Ich will mehr Sport machen
+= Der Vorsatz steht seit Januar. Passiert ist bisher nichts.
+wahl Wie schreibst du ihn um? | „Wenn ich heimkomme, ziehe ich sofort die Laufschuhe an.“ | „Ich will WIRKLICH mehr Sport machen!“ | „Ab nächstem Monat aber richtig.“
+folge 1 | Mehr Ausrufezeichen, gleiches Sofa.
+farbe z rot
+folge 2 | Im nächsten Monat gibt es auch wieder ein Sofa.
+farbe z grau
+= Du kommst heim, die Schuhe stehen an der Tür. Du musst gar nicht mehr überlegen.
+weg z
+kasten w 34,24 32,14 orange | WENN ich heimkomme
+kasten h 74,24 32,14 gruen | DANN Schuhe an
+pfeil w h
+= Der Psychologe Peter Gollwitzer hat das viele Male getestet: Wer Wann und Wo festlegt, hält sich deutlich öfter daran.
+wahl Welcher Plan ist am besten? | „Nach dem Zähneputzen lese ich zwei Seiten.“ | „Ich lese abends mehr.“ | „Ich lese, wenn ich Lust habe.“
+folge 1 | Wann genau ist abends? Meistens liegt da schon das Handy in der Hand.
+folge 2 | Und wann hattest du zuletzt um elf Uhr nachts Lust?
+= Häng das Neue an etwas, das du sowieso jeden Tag machst.
+text w | WENN Zähne geputzt
+text h | DANN zwei Seiten
+= Das geht auch gegen schlechte Gewohnheiten: „Wenn ich im Bett zum Handy greife, lege ich es ins andere Zimmer.“

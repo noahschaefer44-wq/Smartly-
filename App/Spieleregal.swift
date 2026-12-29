@@ -64,8 +64,8 @@ private struct Huegel: View {
                 ZStack(alignment: .topLeading) {
                     Weltboden.farbe(kasten.id, stufe)
                     Welle(phase: Double(nr) * 1.9).fill(vorher.map { boden($0, f) } ?? Farbe.grund).frame(height: 30).offset(y: -1)
-                    ForEach(Array(welt.dinge[stufe].prefix(3).enumerated()), id: \.offset) { i, c in
-                        Ding(code: c).frame(width: [74.0, 62, 56][i]).position(x: b * [0.9, 0.7, 0.54][i], y: [82.0, 94, 74][i])
+                    ForEach(Array(welt.dinge[stufe].prefix(2).enumerated()), id: \.offset) { i, c in
+                        Ding(code: c).frame(width: [76.0, 64][i]).position(x: b * [0.89, 0.7][i], y: [80.0, 92][i])
                     }
                     Schleimspur(spur: spur, bis: anteil, farbe: modell.stand.schleim.color, breit: 16)
                     Ding(code: Kleidung.pokal(kasten.id), unten: 176).frame(width: 50).saturation(p.pokal(f) ? 1 : 0).opacity(p.pokal(f) ? 1 : 0.4).position(x: b - 36, y: 142)
@@ -74,7 +74,7 @@ private struct Huegel: View {
                         Text(kasten.titel).font(.saira(.title2, fett: true))
                         Text(unten(p, f)).font(.saira(.subheadline)).foregroundStyle(Farbe.leise)
                     }
-                    .frame(maxWidth: b * 0.62, alignment: .leading).multilineTextAlignment(.leading).padding(.leading, 24).padding(.top, 38)
+                    .frame(maxWidth: b * 0.54, alignment: .leading).multilineTextAlignment(.leading).padding(.leading, 24).padding(.top, 38)
                 }
             }
             .frame(height: 178).clipped().contentShape(.rect)
@@ -86,7 +86,7 @@ private struct Huegel: View {
     private func boden(_ k: String, _ f: Set<String>) -> Color { Weltboden.farbe(k, Lernpfad.zu(k)?.hier(f)?.stufe ?? 2) }
     private func unten(_ p: Lernpfad, _ f: Set<String>) -> String {
         guard let h = p.hier(f) else { return "Alles geschafft" }
-        return p.geschafft(f) == 0 && h.stufe == 0 ? kasten.unten : "\(Lernpfad.stufen[h.stufe]), als Nächstes: \(h.titel)"
+        return p.geschafft(f) == 0 && h.stufe == 0 ? kasten.unten : "\(Lernpfad.stufen[h.stufe]): \(h.titel)"
     }
     private func punkt(_ l: [CGPoint], _ t: Double) -> CGPoint {
         let i = min(l.count - 2, Int(t * Double(l.count - 1))), r = t * Double(l.count - 1) - Double(i)
@@ -94,7 +94,7 @@ private struct Huegel: View {
     }
 }
 
-/// Führt zum Weg durch ein Spiel, zu den Lagen oder zu den Lektionen ohne Partie.
+/// Führt zum Weg durch ein Spiel, ins Playbook oder zu den Lektionen ohne Partie.
 struct KastenAnsicht: View {
     let id: String
     @Environment(AppModell.self) private var modell
@@ -102,7 +102,7 @@ struct KastenAnsicht: View {
     var body: some View {
         if let k = Spielkasten.alle.first(where: { $0.id == id }) {
             if let p = Lernpfad.zu(k.id) { PfadAnsicht(kasten: k, pfad: p) } else if k.id == "klassiker" { liste(k) } else {
-                ScrollView { Strategiebereich().padding(.top, 12) }.background(Farbe.grund).navigationTitle("Strategien").navigationBarTitleDisplayMode(.inline)
+                ScrollView { Playbookbereich().padding(.top, 12) }.background(Farbe.grund).navigationTitle("Playbook").navigationBarTitleDisplayMode(.inline)
             }
         } else { ContentUnavailableView("Dieses Spiel gibt es nicht", systemImage: "shippingbox") }
     }
@@ -185,14 +185,14 @@ struct Kleiderschrank: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 24) {
             reihe("Hüte", .hut, modell.stand.hut)
-            reihe("Zum Umhängen", .kleid, modell.stand.kleid)
+            reihe("Extras", .kleid, modell.stand.kleid)
         }
     }
 
     private func reihe(_ titel: String, _ platz: Kleidung.Platz, _ an: String?) -> some View {
         let alle = Kleidung.alle.filter { $0.platz == platz }, meine = alle.filter { modell.stand.hat($0) }, fehlt = alle.filter { !modell.stand.hat($0) }
         return Block(titel: titel) {
-            if meine.isEmpty { Text("Hier hängt noch nichts. Endgegner tragen, was dir fehlt.").foregroundStyle(Farbe.leise) }
+            if meine.isEmpty { Text("Hier hängt noch nichts. Die Bosse tragen, was dir fehlt.").foregroundStyle(Farbe.leise) }
             LazyVGrid(columns: [.init(.adaptive(minimum: 96), spacing: 8)], spacing: 8) {
                 ForEach(meine) { k in
                     Button { zieh(k, an == k.id) } label: { kachel(k, an: an == k.id, da: true) }.accessibilityAddTraits(an == k.id ? .isSelected : [])

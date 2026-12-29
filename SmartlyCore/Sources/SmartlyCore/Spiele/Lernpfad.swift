@@ -10,7 +10,7 @@ public struct Lernpfad: Sendable {
     public let kasten: String
     public let stationen: [Station]
 
-    public static let stufen = ["Einstieg", "Fortgeschritten", "Profi"]
+    public static let stufen = ["Rookie", "Advanced", "Pro"]
 
     /// Welche Lektion in welche Stufe gehört
     static let plan: [String: [[String]]] = [
@@ -32,9 +32,9 @@ public struct Lernpfad: Sendable {
             for (i, id) in ids.enumerated() {
                 l.append(.init(id: id, art: .lektion, titel: titel(id) ?? id, stufe: n))
                 // Die kurze Partie kommt vor der letzten Lektion, wenn es mehrere gibt, sonst danach.
-                if i == max(0, ids.count - 2) { l.append(.init(id: "kurz:\(kasten):\(n)", art: .kurz, titel: Stationsspiel(kasten, n, boss: false)?.titel ?? "Kurze Partie", stufe: n)) }
+                if i == max(0, ids.count - 2) { l.append(.init(id: "kurz:\(kasten):\(n)", art: .kurz, titel: Stationsspiel(kasten, n, boss: false)?.titel ?? "Quick Match", stufe: n)) }
             }
-            l.append(.init(id: "boss:\(kasten):\(n)", art: .endgegner, titel: "Endgegner", stufe: n))
+            l.append(.init(id: "boss:\(kasten):\(n)", art: .endgegner, titel: "Boss", stufe: n))
         }
         stationen = l
     }
@@ -108,7 +108,7 @@ public struct Stationsspiel: Identifiable, Sendable {
         farbe = [0xE2574A, 0x9B7BD8, 0xF2A23F][n]
         @Sendable func leute(_ g: Int) -> [String] { Array(Self.namen.prefix(g + 1)) }
         if boss {
-            titel = "Endgegner"
+            titel = "Boss"
             switch k.spiel {
             case .schach: start = { .schach(nil) }; auftrag = "Setz mich matt."
             case .dame: start = { .dame(Dame()) }; auftrag = "Schlag alle meine Steine oder sperr sie ein."
@@ -172,22 +172,4 @@ extension Siedler {
         while k < 60, g.phase == .setzen { g.tu(g.entscheidung(stufe: 2)); k += 1 }
         return g
     }
-}
-
-// MARK: Strategien im Leben
-
-/// „Was ist gerade los?“ Jede Lage führt zu Fällen, die man selbst entscheidet.
-public struct Lebenslage: Identifiable, Hashable, Sendable {
-    public let id: String, titel: String, unten: String, szene: String, farbe: UInt32, faelle: [String]
-
-    public static let alle: [Lebenslage] = [
-        .init(id: "streit", titel: "Jemand sieht es anders", unten: "Reden, ohne dass es knallt", szene: "politik", farbe: 0x2F5FC4, faelle: ["stahlmann", "sokratische-fragen", "zugestaendnis"]),
-        .init(id: "trick", titel: "Jemand trickst im Gespräch", unten: "Erkennen und ruhig bleiben", szene: "krimi", farbe: 0x3B3F8F, faelle: ["whataboutism", "gish-galopp", "beweislast", "rahmen-setzen"]),
-        .init(id: "entscheiden", titel: "Ich muss mich entscheiden", unten: "Bevor es teuer wird", szene: "psychologie", farbe: 0x7A3FA0, faelle: ["zweite-ordnung", "umkehren", "vom-ersten-her-denken", "nebel-des-krieges"]),
-        .init(id: "stimmt", titel: "Stimmt das überhaupt?", unten: "Nachprüfen statt glauben", szene: "mythen", farbe: 0x4A3B8C, faelle: ["ockhams-rasiermesser", "bayes"]),
-        .init(id: "voran", titel: "Ich komme nicht voran", unten: "Lernen, sortieren, merken", szene: "schule", farbe: 0x0F6E82, faelle: ["eisenhower", "pareto", "feynman-methode", "gedaechtnispalast"]),
-        .init(id: "unterlegen", titel: "Der andere ist stärker", unten: "Sieben Schlachten, in denen du führst", szene: "geschichte", farbe: 0x8A5A2B, faelle: ["umfassung", "schiefe-schlachtordnung", "engpass", "austerlitz", "verbrannte-erde", "guerilla", "ooda"]),
-        .init(id: "zusammen", titel: "Wir müssen zusammenarbeiten", unten: "Führen und vertrauen", szene: "fussball", farbe: 0xB8325F, faelle: ["auftragstaktik", "gefangenendilemma"]),
-    ]
-    public static func zu(_ fall: String) -> Lebenslage? { alle.first { $0.faelle.contains(fall) } }
 }

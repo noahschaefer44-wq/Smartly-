@@ -92,7 +92,7 @@ private struct Schrank: View {
         Block(titel: "Schrank") {
             reihe("Farbe", SlimeTint.allCases, gewaehlt: m.stand.schleimfarbe, l, name: \.name, level: \.level, look: { SlimeLook(color: $0.color, gear: .none) }) { m.stand.schleimfarbe = $0 }
             reihe("Sachen", SlimeGear.allCases, gewaehlt: m.stand.schleimsache, l, name: \.name, level: \.level, look: { SlimeLook(color: m.stand.schleimfarbe.color, gear: $0) }) { m.stand.schleimsache = $0; if ![.none, .glasses, .bow].contains($0) { m.stand.hut = nil } }
-            NavigationLink(value: Ziel.schrank) { Zeile(titel: "Pokale und gewonnene Sachen", unten: "\(Kleidung.alle.count { m.stand.hat($0) }) von \(Kleidung.alle.count), von den Endgegnern in „Spielen“", slimely: "rekorde") }
+            NavigationLink(value: Ziel.schrank) { Zeile(titel: "Pokale und gewonnene Sachen", unten: "\(Kleidung.alle.count { m.stand.hat($0) }) von \(Kleidung.alle.count), von den Bossen in „Spielen“", slimely: "rekorde") }
         }
     }
 

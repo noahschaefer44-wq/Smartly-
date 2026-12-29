@@ -33,7 +33,7 @@ struct StationsAnsicht: View {
             .background(Farbe.grund)
             .environment(\.akzent, Color(ink: k.farbe))
             .navigationBarTitleDisplayMode(.inline)
-            .fullScreenCover(item: $beute, onDismiss: { zurueck() }) { Beute(stueck: $0, kasten: k, pokal: station.stufe == 2) }
+            .fullScreenCover(item: $beute, onDismiss: { zurueck() }) { Beute(stueck: $0, farbe: k.farbe, pokal: station.stufe == 2 ? k.id : nil) }
         }
     }
 
@@ -41,7 +41,7 @@ struct StationsAnsicht: View {
         VStack(alignment: .leading, spacing: 10) {
             Spacer(minLength: 0)
             Group { if s.boss { Gegnerbild(station: s.id, farbe: s.farbe) } else { Slimely(name: k.szene) } }.frame(maxWidth: .infinity).frame(height: 240)
-            Text(s.boss ? "Endgegner" : s.titel).font(.saira(.largeTitle, fett: true)).padding(.top, 20)
+            Text(s.titel).font(.saira(.largeTitle, fett: true)).padding(.top, 20)
             Text(s.auftrag).font(.saira(.title3))
             if s.boss, let b = Kleidung.alle.first(where: { $0.station == s.id }) {
                 Text((modell.stand.hat(b) ? "Geschlagen hast du ihn schon." : "Wenn du gewinnst, gehört dir: \(b.name)") + (station.stufe == 2 && !modell.stand.hat(b) ? " und der Pokal." : modell.stand.hat(b) ? "" : ".")).foregroundStyle(Farbe.leise)
@@ -99,8 +99,9 @@ struct StationsAnsicht: View {
 }
 
 /// Der große Moment: Slimely hat etwas Neues an.
-private struct Beute: View {
-    let stueck: Kleidung, kasten: Spielkasten, pokal: Bool
+struct Beute: View {
+    let stueck: Kleidung, farbe: UInt32
+    var pokal: String?
     @Environment(AppModell.self) private var modell
     @Environment(\.dismiss) private var zu
     @Environment(\.accessibilityReduceMotion) private var ruhig
@@ -119,17 +120,17 @@ private struct Beute: View {
                     }
                 }
                 .frame(height: 290)
-                if pokal { Ding(code: Kleidung.pokal(kasten.id), unten: 176).frame(width: 120).offset(x: 120, y: 8).scaleEffect(da || ruhig ? 1 : 0.2, anchor: .bottom) }
+                if let pokal { Ding(code: Kleidung.pokal(pokal), unten: 176).frame(width: 120).offset(x: 120, y: 8).scaleEffect(da || ruhig ? 1 : 0.2, anchor: .bottom) }
             }
             .frame(maxWidth: .infinity)
             Text("Das gehört jetzt dir").padding(.top, 20)
-            Text(stueck.name + (pokal ? " und der Pokal" : "")).font(.saira(.largeTitle, fett: true))
+            Text(stueck.name + (pokal != nil ? " und der Pokal" : "")).font(.saira(.largeTitle, fett: true))
             Text("Slimely hat es gleich angezogen. Wechseln kannst du im Schrank unter „Slimely“.").opacity(0.9)
             Spacer(minLength: 0)
-            Button { zu() } label: { Text("Weiter").font(.saira(.body, fett: true)).foregroundStyle(Color(ink: kasten.farbe)).frame(maxWidth: .infinity, minHeight: 56).background(.white, in: .capsule) }
+            Button { zu() } label: { Text("Weiter").font(.saira(.body, fett: true)).foregroundStyle(Color(ink: farbe)).frame(maxWidth: .infinity, minHeight: 56).background(.white, in: .capsule) }
         }
         .buttonStyle(RuhigerKnopf()).font(.saira(.body)).foregroundStyle(.white).padding(24).frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .leading)
-        .background(Color(ink: kasten.farbe).ignoresSafeArea())
+        .background(Color(ink: farbe).ignoresSafeArea())
         .onAppear { withAnimation(.spring(duration: 0.7, bounce: 0.4).delay(0.5)) { da = true } }
         .sensoryFeedback(.success, trigger: da)
     }

@@ -33,7 +33,7 @@ enum Lehrbuch {
 }
 
 /// Slimely erklärt am Brett, und du machst fast alles selbst: den Zug, der gleich kommt, und den Fehler samt Folgen.
-/// Fälle aus „Strategien“ laufen genauso, sehen aber anders aus: oben die Geschichte in der Farbe der Lage, am Ende der Name der Idee.
+/// Karten aus dem Playbook laufen genauso, sehen aber anders aus: oben die Geschichte in der Farbe des Decks, am Ende die gewonnene Karte.
 struct LehrAnsicht: View {
     let id: String
     @Environment(\.inhalte) private var inhalte
@@ -53,14 +53,14 @@ struct LehrAnsicht: View {
 
     var body: some View {
         if let l = Lehrbuch.lektion(id) {
-            let s = l.schritte[min(nr, l.schritte.count - 1)], lage = Lebenslage.zu(l.id), farbe = Color(ink: lage?.farbe ?? Lehrbuch.farbe(l))
+            let s = l.schritte[min(nr, l.schritte.count - 1)], deck = Playbook.app.deck(karte: l.id), farbe = Color(ink: deck?.farbe ?? Lehrbuch.farbe(l))
             Group {
-                if aufgeloest, let lage { Fallende(lektion: l, lage: lage) { modell.stand.lektionFertig(l.id); zurueck() } }
-                else if lage != nil { fall(l, s, farbe) } else { stunde(l, s, farbe) }
+                if aufgeloest, let deck { Fallende(lektion: l, deck: deck) { modell.stand.lektionFertig(l.id); zurueck() } }
+                else if deck != nil { fall(l, s, farbe) } else { stunde(l, s, farbe) }
             }
             .background(Farbe.grund)
             .safeAreaInset(edge: .bottom) { if !aufgeloest, zeigtKnoepfe(s) { knoepfe(l, s) } }
-            .navigationTitle(lage == nil ? l.titel : "").navigationBarTitleDisplayMode(.inline)
+            .navigationTitle(aufgeloest ? "" : l.titel).navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 Button { vorlesen.toggle(); vorlesen ? lies(s, l) : Hoerer.gemeinsam.stopp() } label: { Image(systemName: vorlesen ? "speaker.wave.2.fill" : "speaker.slash") }
                     .accessibilityLabel(vorlesen ? "Slimely liest vor" : "Vorlesen einschalten")
@@ -70,7 +70,7 @@ struct LehrAnsicht: View {
             .sensoryFeedback(.warning, trigger: falsch) { a, b in b > a }
             .sensoryFeedback(.impact(weight: .light), trigger: nr)
             .onAppear {
-                if l.kasten != "raetsel" { modell.stand.besucht("l:" + l.id, l.titel) }
+                if l.kasten != "raetsel", deck == nil { modell.stand.besucht("l:" + l.id, l.titel) }
                 if let n = UserDefaults.standard.string(forKey: "lehrschritt").flatMap(Int.init) { nr = min(n, l.schritte.count - 1) }
                 if let n = UserDefaults.standard.string(forKey: "folge").flatMap(Int.init), let f = l.schritte[nr].folgen[n] { zeige(f) }
                 if UserDefaults.standard.bool(forKey: "fallende") { aufgeloest = true }
@@ -168,7 +168,7 @@ struct LehrAnsicht: View {
             if folge != nil {
                 Button("Noch mal anders") { withAnimation(.snappy) { folge = nil; bild = 0; daneben = nil } }.buttonStyle(HauptKnopf())
             } else if letzter {
-                Button(Lebenslage.zu(l.id) == nil ? "Fertig" : "Wie heißt das?") { fertig(l) }.buttonStyle(HauptKnopf())
+                Button("Fertig") { fertig(l) }.buttonStyle(HauptKnopf())
             } else if let g = l.griff(nr) {
                 Button { gehe(nr + 1, l) } label: {
                     Label(g.text, systemImage: g.von == nil ? "hand.tap.fill" : "hand.draw.fill").font(.saira(.body, fett: true)).lineLimit(1).minimumScaleFactor(0.75)
@@ -188,7 +188,7 @@ struct LehrAnsicht: View {
     }
 
     private func fertig(_ l: Lehrstunde) {
-        if Lebenslage.zu(l.id) != nil { withAnimation(.smooth(duration: 0.4)) { aufgeloest = true }; return }
+        if Playbook.app.deck(karte: l.id) != nil { withAnimation(.smooth(duration: 0.4)) { aufgeloest = true }; return }
         modell.stand.lektionFertig(l.kasten == "raetsel" ? Lehrbuch.raetselkennung() : l.id)
         zurueck()
     }
@@ -262,26 +262,30 @@ struct Antworten: View {
     }
 }
 
-/// Am Ende eines Falls bekommt das, was du getan hast, seinen Namen.
+/// Durchgespielt: Die Karte kommt mit Farbe und ihrem ersten Stern ins Deck.
 private struct Fallende: View {
-    let lektion: Lehrstunde, lage: Lebenslage
+    let lektion: Lehrstunde, deck: Playbook.Deck
     let weiter: () -> Void
+    @Environment(AppModell.self) private var modell
     @Environment(\.accessibilityReduceMotion) private var ruhig
     @State private var da = false
     var body: some View {
-        VStack(alignment: .leading, spacing: 12) {
+        VStack(spacing: 10) {
             Spacer(minLength: 0)
-            Slimely(name: lage.szene).frame(maxWidth: .infinity).frame(height: 200)
-            Text("Was du da gemacht hast, heißt").font(.saira(.title3)).padding(.top, 16)
-            Text(lektion.titel).font(.saira(.largeTitle, fett: true)).minimumScaleFactor(0.7).scaleEffect(da || ruhig ? 1 : 0.7, anchor: .leading).opacity(da || ruhig ? 1 : 0)
-            Text("Du findest es ab jetzt unter „\(lage.titel)“ wieder.").opacity(0.9)
+            if let k = Playbook.app.karte(lektion.id) {
+                let alt = Playbook.sterne(k.id, modell.stand.lektionen), neu = Playbook.sterne(k.id, modell.stand.lektionen.union([k.id]))
+                Sammelkarte(karte: k, deck: deck, sterne: da || ruhig ? neu : alt, breit: 232)
+                    .overlay { RoundedRectangle(cornerRadius: 23).strokeBorder(.white, lineWidth: 4) }
+                    .rotation3DEffect(.degrees(da || ruhig ? 0 : 180), axis: (x: 0, y: 1, z: 0), perspective: 0.5).scaleEffect(da || ruhig ? 1 : 0.8)
+            }
+            Text(lektion.unten).font(.saira(.title3, fett: true)).multilineTextAlignment(.center).padding(.top, 18)
             Spacer(minLength: 0)
-            Button(action: weiter) { Text("Zurück").font(.saira(.body, fett: true)).foregroundStyle(Color(ink: lage.farbe)).frame(maxWidth: .infinity, minHeight: 56).background(.white, in: .capsule) }
+            Button(action: weiter) { Text("Karte einsammeln").font(.saira(.body, fett: true)).foregroundStyle(Color(ink: deck.farbe)).frame(maxWidth: .infinity, minHeight: 56).background(.white, in: .capsule) }
         }
-        .foregroundStyle(.white).padding(24).frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .leading)
-        .background(Color(ink: lage.farbe).ignoresSafeArea())
+        .foregroundStyle(.white).padding(24).frame(maxWidth: .infinity, maxHeight: .infinity)
+        .background(Color(ink: deck.farbe).ignoresSafeArea())
         .toolbarBackground(.hidden, for: .navigationBar).toolbarColorScheme(.dark, for: .navigationBar)
-        .onAppear { withAnimation(.spring(duration: 0.6, bounce: 0.35).delay(0.25)) { da = true } }
+        .onAppear { withAnimation(.spring(duration: 0.8, bounce: 0.3).delay(0.2)) { da = true } }
         .sensoryFeedback(.success, trigger: da)
     }
 }

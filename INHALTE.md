@@ -81,5 +81,6 @@ Die ersten Schritte zeigen, danach macht man mit. Jede Lektion braucht mindesten
 - Jede falsche Antwort braucht eine `folge` (Nummer der Antwort ab 0, die richtige ist 0). Befehle danach (`geh`, `farbe`, `kasten` …) bewegen nur das Bild dieser Folge, beim nächsten `=` geht es vom alten Stand weiter. Höchstens 170 Zeichen. Bei Tippaufgaben auf Schach, Vier gewinnt, Insel und Straßenbrett rechnet die App die Folge selbst aus.
 - `tor` steht unter Aufgaben, die im Quiz vor einer Stufe vorkommen dürfen. Der Satz muss ohne die Lektion verständlich sein.
 - Welche Lektion in welche Stufe gehört, steht in `Lernpfad.plan`. Ein Test meldet, was fehlt.
-- `militaer`, `denken` und `debattieren` sind Fälle: Du-Form, sofort eine Entscheidung, danach die Folge. Titel = Name der Idee (kommt erst am Ende), Unterzeile = die Lage in den Worten des Nutzers. Zuordnung in `Lebenslage`.
+- `militaer`, `denken` und `debattieren` sind die Fälle zum Playbook: Du-Form, sofort eine Entscheidung, danach die Folge. Titel = gängiger englischer Name, Unterzeile = ein deutscher Satz, der sagt, worum es geht.
+- `Content/playbook.txt`: Deck (`*`), Karten (`@` Kennung des Falls) mit `bild` (Kurzschrift, 200 × 200), zwei `szene` und einer `mission`. Szenen müssen innerhalb des Decks eindeutig sein.
 - `Content/raetsel/raetsel.txt` erzeugt `tools/raetsel`, nicht von Hand ändern.

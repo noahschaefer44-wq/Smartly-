@@ -1,4 +1,4 @@
-@stahlmann | debattieren | Stahlmann | Er hört mir einfach nicht zu
+@stahlmann | debattieren | Steelman | Die andere Meinung stark machen, dann antworten
 brett tafel
 slime d 16,56 13 orange | Du
 slime e 84,56 13 blau | Er
@@ -22,7 +22,7 @@ weg s
 kasten p 32,38 44,12 orange | Auf der Hauptstraße hilft es kaum
 = Der Strohmann macht die andere Meinung schwach, der Stahlmann macht sie stark. Und dann antwortest du auf die starke.
 
-@sokratische-fragen | debattieren | Sokratische Fragen | Er behauptet etwas viel zu Großes
+@sokratische-fragen | debattieren | Socratic Method | Fragen, bis jemand selbst merkt, wo es wackelt
 brett tafel
 slime d 16,56 13 orange | Du
 slime e 84,56 13 blau | Er
@@ -54,7 +54,7 @@ weg a b c
 kasten z 27,28 40,12 orange | Ich sehe es so …
 = Und wenn seine Antworten gut waren, ist das auch ein Ergebnis.
 
-@beweislast | debattieren | Beweislast | Jetzt soll ich beweisen, dass es nicht stimmt
+@beweislast | debattieren | Burden of Proof | Wer behauptet, muss belegen
 brett tafel
 slime d 16,58 13 orange | Du
 slime e 84,58 13 blau | Er
@@ -82,7 +82,7 @@ folge 1 | Doch. Zweifeln kostet nichts, aber das war eine eigene Behauptung.
 kasten k2 34,58 18,12 braun | Beweis
 = Bekannt ist der Satz als Hitchens’ Rasiermesser: Was ohne Beleg behauptet wird, darf man auch ohne Beleg ablehnen.
 
-@rahmen-setzen | debattieren | Rahmen setzen | Irgendetwas an der Frage ist komisch
+@rahmen-setzen | debattieren | Framing | Das Wort entscheidet mit, was wir denken
 brett tafel
 slime e 84,58 13 blau | Kollegin
 slime d 16,58 13 orange | Du
@@ -110,7 +110,7 @@ folge 1 | Es wirkt, bis der Erste nachfragt. Danach glaubt man dir auch den Rest
 folge 2 | Bis es doch jemandem auffällt. Dann reden alle über das Wort und keiner über dein Anliegen.
 = Ein gutes Bild macht etwas klarer, ein unfaires verdeckt es. Du darfst das Wort auch zum Thema machen: „Ich finde Beitrag passender, und zwar deshalb.“
 
-@zugestaendnis | debattieren | Zugeständnis | Er hat leider in einem Punkt recht
+@zugestaendnis | debattieren | Concession | Etwas zugeben, damit der eigene Punkt mehr wiegt
 brett tafel
 slime d 16,56 13 orange | Du
 slime e 84,56 13 blau | Er
@@ -135,7 +135,7 @@ folge 1 | Zu Hause erzählt er: „Die Dinger sind teuer.“
 = Hinter dem „aber“ steht, was zählt. Also nach vorn, was du zugibst, und ans Ende dein Punkt.
 = Zugeben darfst du nur, was wirklich stimmt, sonst ist es eine Floskel. In der Rhetorik heißt das Ganze Concessio.
 
-@gish-galopp | debattieren | Gish-Galopp | Er bringt zehn Punkte auf einmal
+@gish-galopp | debattieren | Gish Gallop | Zehn Behauptungen auf einmal, keine davon gut
 brett tafel
 slime e 88,40 13 blau | Er
 slime d 12,40 13 orange | Du
@@ -175,7 +175,7 @@ folge 1 | Man merkt sich den schlechtesten und redet nur noch über den.
 folge 2 | Nach dem hört schon keiner mehr richtig zu.
 = Zwei gute Gründe überzeugen mehr als neun, denn jeder schwache zieht die anderen mit herunter.
 
-@whataboutism | debattieren | Whataboutism | Plötzlich geht es um mich
+@whataboutism | debattieren | Whataboutism | Ablenken mit „Und was ist mit dir?“
 brett tafel
 slime d 14,58 12 orange | Du
 slime e 86,58 12 blau | Er

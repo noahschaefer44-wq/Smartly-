@@ -1,4 +1,4 @@
-@umfassung | militaer | Umfassung | Sie sind mehr und kommen genau auf dich zu
+@umfassung | militaer | Encirclement | Den Gegner von allen Seiten einschließen
 brett karte
 fluss 0,74 30,70 60,73 100,68
 truppe r1 50,16 34,14 rot | Rom
@@ -39,7 +39,7 @@ geh k3 69,46 -80
 gross r1 24,12
 = Bis heute lernt man diese Schlacht bei Cannae an Offiziersschulen. Der Preis: Wer umfassen will, ist irgendwo schwach und muss dort lange genug durchhalten.
 
-@schiefe-schlachtordnung | militaer | Schiefe Schlachtordnung | Du kannst nicht überall gewinnen
+@schiefe-schlachtordnung | militaer | Oblique Order | An einer Stelle stärker sein statt überall gleich
 brett karte
 hang 34,54 44,12
 stadt 72,20 10,8
@@ -83,7 +83,7 @@ geh p1 64,44 90
 farbe o2 grau
 = So war es bei Leuthen. Die Idee ist noch älter: Epaminondas aus Theben gewann 371 vor Christus bei Leuktra mit einem übertrieben starken Flügel.
 
-@engpass | militaer | Engpass | Sie sind viel mehr, und du sollst sie aufhalten
+@engpass | militaer | Chokepoint | Dort stehen, wo Überzahl nichts bringt
 brett karte
 meer 0,0 100,0 100,24 62,30 40,28 0,22
 berg 50,66 100,32
@@ -118,7 +118,7 @@ geh p2 78,42
 farbe g grau
 = Such dir einen Ort, an dem Größe nichts bringt. Und pass auf den Hintereingang auf.
 
-@austerlitz | militaer | Die Falle | Der andere soll einen Fehler machen
+@austerlitz | militaer | The Bait | Eine Schwäche zeigen, damit der andere zubeißt
 brett karte
 hang 58,34 26,34
 fluss 34,0 36,24 34,50 38,80
@@ -164,7 +164,7 @@ farbe a2 grau
 farbe a3 grau
 = Eine Schwäche, die man sieht, kann eine Einladung sein. Frag dich auch beim Spielen: Warum lässt er mir das offen?
 
-@verbrannte-erde | militaer | Verbrannte Erde | Gegen ihn verlierst du jede offene Schlacht
+@verbrannte-erde | militaer | Scorched Earth | Zurückweichen und nichts Brauchbares dalassen
 brett karte
 stadt 88,30 12,9
 wald 50,20 24,14
@@ -204,7 +204,7 @@ gross n 5,4
 text n |
 = Diese Strategie braucht viel Raum und trifft immer auch die eigenen Leute, denen man alles nimmt. Heute ist vieles davon nach dem Völkerrecht verboten.
 
-@guerilla | militaer | Guerilla | Er ist stark, und du hast fast nichts
+@guerilla | militaer | Guerrilla | Klein, schnell und wieder weg
 brett karte
 wald 24,20 40,26
 wald 78,58 38,30
@@ -247,7 +247,7 @@ folge 0 | Dort ist niemand. Schau auf die kleinen Gruppen.
 = Überall. Wer alles schützen will, ist nirgends mehr stark. Du musst nicht gewinnen, du darfst nur nicht verlieren, bis der andere genug hat.
 = Das spanische Wort heißt „kleiner Krieg“. Für die Menschen dazwischen ist er besonders schlimm, weil Kämpfer und Zivilisten schwer zu unterscheiden sind.
 
-@auftragstaktik | militaer | Auftragstaktik | Du kannst nicht überall selbst dabei sein
+@auftragstaktik | militaer | Mission Command | Das Ziel vorgeben und nicht den Weg
 brett karte
 fluss 0,36 34,40 66,36 100,40
 kasten b 50,38 8,10 braun
@@ -273,7 +273,7 @@ mark r gruen
 = Das klappt nur mit gut ausgebildeten Leuten, denen du vertraust. Die Bundeswehr führt bis heute so.
 = In der Firma genauso: Sag, was am Ende stimmen muss und warum. Den Weg finden die Leute selbst.
 
-@nebel-des-krieges | militaer | Nebel und Reibung | Du musst entscheiden und weißt nicht genug
+@nebel-des-krieges | militaer | Fog of War | Entscheiden, ohne alles zu wissen
 brett karte
 hang 50,24 40,20
 truppe d 50,68 18,8 blau | Du
@@ -305,7 +305,7 @@ geh z 60,40
 weg t
 = Clausewitz hat vor 200 Jahren beschrieben, warum im Krieg nichts läuft wie geplant: Nebel und Reibung. Im Alltag heißt die Reserve Zeitpuffer, Notgroschen oder Plan B.
 
-@ooda | militaer | OODA | Du reagierst nur noch
+@ooda | militaer | OODA Loop | Schneller im Bild sein als der andere
 brett tafel
 slime d 16,40 13 orange | Du
 slime e 84,40 13 blau | Er

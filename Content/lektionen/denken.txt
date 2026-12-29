@@ -1,4 +1,4 @@
-@vom-ersten-her-denken | denken | Vom Ersten her denken | Alle sagen, das kostet eben so viel
+@vom-ersten-her-denken | denken | First Principles | Zerlegen, bis nur Tatsachen übrig sind
 brett tafel
 kasten g 50,36 40,30 blau | Regal: 100
 = Du brauchst ein Regal. Überall kostet es 100, und alle sagen: Das ist nun mal so.
@@ -26,7 +26,7 @@ wahl Lohnt sich das auch beim Frühstück? | Nein, da mache ich es wie alle | Ja
 folge 1 | Es ist elf Uhr, du hast das Brötchen in Einzelteile zerlegt und immer noch Hunger.
 = Heb es dir für Dinge auf, bei denen alle nur voneinander abschreiben. Und frag „Warum eigentlich?“, bis eine Antwort kommt, die man messen kann.
 
-@umkehren | denken | Umkehren | Mein Plan klingt gut. Fast zu gut
+@umkehren | denken | Inversion | Erst fragen, wie es sicher schiefgeht
 brett tafel
 slime d 14,40 12 orange
 kasten z 83,40 28,12 gruen | Reise klappt
@@ -54,7 +54,7 @@ folge 1 | Sorgen ändern nichts. Du hast doch gerade eine fertige Liste bekommen
 folge 2 | Das steht auf deiner Liste ganz oben. Bei den Fehlern.
 = Zu wissen, was sicher schiefgeht, ist oft viel leichter, als zu wissen, was klappt.
 
-@ockhams-rasiermesser | denken | Ockhams Rasiermesser | Etwas ist weg. War das Absicht?
+@ockhams-rasiermesser | denken | Occam’s Razor | Mit der einfachsten Erklärung anfangen
 brett tafel
 kreis r 50,14 20,14 blau | Rad weg
 kasten a 24,40 30,11 grau | Ich stand woanders
@@ -81,7 +81,7 @@ farbe b2 orange
 farbe b3 orange
 = Einfach heißt dabei: mit wenig Zusatzannahmen. Es heißt nicht: bequem.
 
-@zweite-ordnung | denken | Zweite Ordnung | Meine Lösung klingt super. Und dann?
+@zweite-ordnung | denken | Second-Order Thinking | Nach jeder Folge noch einmal fragen: Und dann?
 brett tafel
 kasten a 16,40 24,12 blau | Zu viele Schlangen
 = Du regierst eine Stadt, in der es viel zu viele Schlangen gibt. Alle warten auf deine Idee.
@@ -107,7 +107,7 @@ pfeil c f rot
 = Belegt ist Ähnliches aus Hanoi um 1902: Es gab Geld für Rattenschwänze, und bald liefen Ratten ohne Schwanz herum.
 = Frag bei jeder Entscheidung zweimal „Und dann?“. Besonders, wenn du jemanden mit Geld belohnst.
 
-@bayes | denken | Bayes | Der Test sagt Ja. Stimmt das auch?
+@bayes | denken | Base Rate Neglect | Vergessen, wie selten etwas überhaupt ist
 brett tafel
 kasten alle 50,20 88,14 hell | 1000 Leute
 = Von 1000 Leuten haben 10 etwas Seltenes. Ein Test findet es fast immer, irrt sich aber bei 9 von 100 Gesunden. Deiner ist positiv.
@@ -134,7 +134,7 @@ text f | 8
 folge 2 | Es steht jetzt ungefähr halb und halb. Viel mehr als vorher, aber lange nicht sicher.
 = Genau das ist Bayes: Du fängst mit einer Schätzung an und schiebst sie mit jedem Hinweis ein Stück. Wichtig ist, wie selten etwas vorher schon war.
 
-@pareto | denken | Pareto | Zehn Aufgaben, und nur eine Stunde Zeit
+@pareto | denken | 80/20 Rule | Wenige Dinge bringen das meiste
 brett tafel
 kasten a1 9,60 7,10 grau
 kasten a2 18,60 7,10 grau
@@ -187,7 +187,7 @@ folge 1 | Da passt es gut: Tisch und Boden frei, und das Zimmer sieht ordentlich
 folge 2 | Da passt es gut: Mit den häufigsten Wörtern verstehst du schon das meiste.
 = Wo jeder einzelne Schritt stimmen muss, reichen 80 Prozent nicht. Sonst ziemlich oft.
 
-@eisenhower | denken | Eisenhower | Den ganzen Tag gemacht, nichts geschafft
+@eisenhower | denken | Eisenhower Matrix | Dringend und wichtig auseinanderhalten
 brett tafel
 kasten q1 30,24 40,30 rot | Sofort machen
 kasten q2 72,24 40,30 gruen | Termin geben
@@ -214,7 +214,7 @@ mark q2 gruen
 mark q3 rot
 = Mach morgens zuerst eine Sache von oben rechts, bevor du Nachrichten liest.
 
-@feynman-methode | denken | Feynman-Methode | Habe ich das wirklich verstanden?
+@feynman-methode | denken | Feynman Technique | Erklären, um die eigene Lücke zu finden
 brett tafel
 slime d 20,46 14 orange | Du
 kasten a 50,20 40,11 blau | Inflation ist …
@@ -240,7 +240,7 @@ text a | Brot kostet mehr als letztes Jahr
 weg f k
 slime s 80,46 13 blau | Slimely
 
-@gedaechtnispalast | denken | Gedächtnispalast | Ich darf keinen Zettel mitnehmen
+@gedaechtnispalast | denken | Memory Palace | Dinge an Orte in deiner Wohnung legen
 brett tafel
 kasten r1 20,24 34,34 hell | Flur
 kasten r2 58,24 36,34 hell | Küche
@@ -268,7 +268,7 @@ folge 0 | Da war etwas anderes. Geh noch einmal durch: Flur, Küche, Wohnzimmer.
 geh d 52,32
 = Für den Anfang reichen fünf feste Plätze in deinem Zimmer.
 
-@gefangenendilemma | denken | Gefangenendilemma | Kann ich ihm trauen?
+@gefangenendilemma | denken | Prisoner’s Dilemma | Wann Vertrauen klüger ist als Misstrauen
 brett tafel
 slime a 26,14 11 orange | Du
 slime b 74,14 11 blau | Der andere

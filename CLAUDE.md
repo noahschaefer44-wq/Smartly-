@@ -22,8 +22,8 @@
 - Keine Dosierungen, Kuren oder Selbstbehandlung, keine Bauanleitungen für Waffen, keine Bezugsquellen für Drogen.
 - Umstrittenes offen von beiden Seiten zeigen. Was klar belegt ist, als belegt nennen, Einwände trotzdem.
 
-- „Spielen“ hat drei Teile: Spiele, Strategien, Quiz (`App/Ueben.swift`). Je Spiel ein Weg mit Schleimspur durch eine eigene Welt (`App/Pfad.swift`, Welten in `Schleim/Welten.swift`), drei Stufen, Tore mit Quiz, kurze Partien, Endgegner (`Spiele/Lernpfad.swift`, `App/Station.swift`). Endgegner geben Hüte, Umhängesachen und Pokale her (`Schleim/Kleidung.swift`).
-- Strategien laufen über „Was ist gerade los?“ (`Lebenslage`, `App/Strategien.swift`) zu Fällen, die man selbst entscheidet. Fehler zeigen immer, was danach passiert.
+- „Spielen“ hat drei Teile: Spiele, Playbook, Quiz (`App/Ueben.swift`). Je Spiel ein Weg mit Schleimspur durch eine eigene Welt (`App/Pfad.swift`, Welten in `Schleim/Welten.swift`), drei Stufen, Tore mit Quiz, Quick Matches, Bosse (`Spiele/Lernpfad.swift`, `App/Station.swift`). Bosse geben Hüte, Extras und Pokale her (`Schleim/Kleidung.swift`).
+- Playbook (`App/Playbook.swift`, `Spiele/Playbook.swift`, `Content/playbook.txt`): 8 Decks, 50 Sammelkarten. Namen und Überschriften englisch und gängig (Anchoring, Steelman), Texte deutsch. Keine erklärenden deutschen Überschriften wie „Jemand sieht es anders“. Drei Sterne je Karte: Play (Fall), Spot it (Szenen erkennen), Real Life (Aufgabe). Je Deck ein Boss, dazu Ränge und „Daily Mind Game“. Zahlen aus Studien nur, wenn sie belegt sind.
 - Regeln und Gegner liegen in `SmartlyCore/Spiele`, alle Spiele sind `Codable` und merken sich die Partie. „Schleimhausen“ und „Neuland“ haben eigene Bretter, Namen, Preise und Karten. Nie das Brett oder die Karten von Monopoly oder Catan nachzeichnen. Poker nur mit Spielchips.
 - Meldungen der Spiele nennen den Menschen „Du“, `Anrede.du` macht daraus richtige Sätze. Neues Verb dort eintragen, der Test meldet fehlende.
 - Quizfragen stehen allein: `pruefe` meldet Fragen, die man ohne die Seite nicht versteht.

@@ -141,7 +141,7 @@ struct PfadAnsicht: View {
         HStack(spacing: 12) {
             if let h = hier {
                 NavigationLink(value: Ziel.station(h)) {
-                    Text(h.art == .endgegner ? "Gegen den Endgegner" : h.titel).font(.saira(.body, fett: true)).lineLimit(1).minimumScaleFactor(0.8)
+                    Text(h.art == .endgegner ? "Boss Fight" : h.titel).font(.saira(.body, fett: true)).lineLimit(1).minimumScaleFactor(0.8)
                     .foregroundStyle(.white).padding(.horizontal, 18).frame(maxWidth: .infinity, minHeight: 56).background(Color(ink: kasten.farbe), in: .capsule)
                 }
                 .accessibilityLabel("Weiter mit \(h.titel)")
@@ -187,6 +187,9 @@ private struct Abschnitt: View {
     }
     private func ort(_ n: Int, _ b: Double) -> CGPoint { CGPoint(x: quer(n) * b, y: kopf + 40 + Double(n) * Self.schritt) }
 
+    /// Der Name der Stufe steht gegenüber der ersten Station.
+    private var rechts: Bool { stufe > 0 && quer(0) < 0.5 }
+
     var body: some View {
         let welt = Spielwelt[kasten.id], offen = pfad.offen(stufe: stufe, fertig)
         GeometryReader { r in
@@ -206,11 +209,11 @@ private struct Abschnitt: View {
                     }
                 }
                 Schleimspur(spur: spur, bis: bis(spur), farbe: modell.stand.schleim.color, angesetzt: stufe > 0)
-                VStack(alignment: .leading, spacing: 0) {
-                    Text(Lernpfad.stufen[stufe]).font(.saira(.title, fett: true)).accessibilityAddTraits(.isHeader)
+                VStack(alignment: rechts ? .trailing : .leading, spacing: 0) {
+                    Text(Lernpfad.stufen[stufe]).font(.saira(.title2, fett: true)).accessibilityAddTraits(.isHeader)
                     Text(welt.stufen[stufe]).foregroundStyle(Farbe.leise)
                 }
-                .padding(.leading, 24).padding(.top, stufe == 0 ? 12 : 176)
+                .padding(.horizontal, 24).frame(width: b, alignment: rechts ? .trailing : .leading).padding(.top, stufe == 0 ? 12 : 190)
                 if stufe > 0 { Torbild(kasten: kasten, stufe: stufe, offen: offen).frame(width: b).padding(.top, 34) }
                 ForEach(Array(stationen.enumerated()), id: \.element.id) { i, s in
                     Stationsknopf(kasten: kasten, station: s, fertig: fertig.contains(s.id), offen: pfad.offen(s, fertig), hier: hier?.id == s.id, links: quer(i) > 0.5, breite: b)
@@ -235,7 +238,7 @@ private struct Abschnitt: View {
     private func boden(_ b: Double) -> some View {
         ZStack(alignment: .top) {
             Weltboden.farbe(kasten.id, stufe)
-            if stufe > 0 { Welle(phase: Double(stufe) * 1.3).fill(Weltboden.farbe(kasten.id, stufe - 1)).frame(height: 34).offset(y: -1) }
+            if stufe > 0 { Welle(phase: Double(stufe) * 1.3).fill(Weltboden.farbe(kasten.id, stufe - 1)).frame(height: 34) }
         }
         .frame(width: b, height: hoch)
     }
@@ -289,6 +292,9 @@ private struct Torbild: View {
 private struct OrtSchluessel: EnvironmentKey { static let defaultValue = 0.0 }
 extension EnvironmentValues { fileprivate var stationsort: Double { get { self[OrtSchluessel.self] } set { self[OrtSchluessel.self] = newValue } } }
 
+/// Ohne Abblenden, wenn die Station noch zu ist. Das macht sie schon selbst.
+private struct Stationsstil: ButtonStyle { func makeBody(configuration: Configuration) -> some View { configuration.label.scaleEffect(configuration.isPressed ? 0.97 : 1) } }
+
 /// Eine Station: ein Becken, das sich mit Schleim füllt. Der Endgegner steht selbst da, mit dem Hut, den es zu gewinnen gibt.
 private struct Stationsknopf: View {
     let kasten: Spielkasten, station: Lernpfad.Station
@@ -307,20 +313,20 @@ private struct Stationsknopf: View {
             .frame(width: breite, height: 120)
             .contentShape(Path(CGRect(x: x - 60, y: 0, width: 120, height: 120)).union(Path(schildrahmen)))
         }
-        .disabled(!offen)
+        .buttonStyle(Stationsstil()).disabled(!offen)
         .sensoryFeedback(.success, trigger: fertig) { a, b in !a && b }
         .accessibilityElement(children: .ignore).accessibilityAddTraits(.isButton)
         .accessibilityLabel("\(art): \(station.titel)\(fertig ? ", geschafft" : offen ? "" : ", noch zu")")
     }
 
-    private var art: String { switch station.art { case .lektion: "Lektion"; case .kurz: "Kurze Partie"; case .endgegner: "Endgegner"; case .tor: "Tor" } }
+    private var art: String { switch station.art { case .lektion: "Lektion"; case .kurz: "Quick Match"; case .endgegner: "Boss"; case .tor: "Tor" } }
     private var schildrahmen: CGRect { links ? CGRect(x: 12, y: 30, width: max(60, x - 66), height: 60) : CGRect(x: x + 54, y: 30, width: max(60, breite - x - 66), height: 60) }
 
     private var schild: some View {
         let r = station.art == .endgegner ? CGRect(x: 12, y: 40, width: max(60, x - 82), height: 60) : schildrahmen
         return VStack(alignment: links || station.art == .endgegner ? .trailing : .leading, spacing: 0) {
             Text(station.titel).font(.saira(.body, fett: true)).lineLimit(2).minimumScaleFactor(0.8)
-            if station.art != .lektion { Text(station.art == .kurz ? "Kurze Partie" : beute).font(.saira(.footnote)).foregroundStyle(Farbe.leise) }
+            if station.art != .lektion { Text(station.art == .kurz ? "Quick Match" : beute).font(.saira(.footnote)).foregroundStyle(Farbe.leise) }
         }
         .multilineTextAlignment(links || station.art == .endgegner ? .trailing : .leading)
         .foregroundStyle(offen ? Farbe.text : Farbe.leise)
@@ -331,9 +337,9 @@ private struct Stationsknopf: View {
     private var becken: some View {
         let schleim = modell.stand.schleim.color, rand = Color(ink: kasten.farbe)
         return ZStack {
-            Ellipse().fill(rand.opacity(offen ? 1 : 0.35)).frame(width: 78, height: 62).offset(y: 7)
+            Ellipse().fill(rand.opacity(offen ? 1 : 0.5)).frame(width: 78, height: 62).offset(y: 7)
             Ellipse().fill(Farbe.grund).frame(width: 78, height: 62)
-            Ellipse().strokeBorder(rand.opacity(offen ? 1 : 0.35), lineWidth: 4).frame(width: 78, height: 62)
+            Ellipse().strokeBorder(rand.opacity(offen ? 1 : 0.5), lineWidth: 4).frame(width: 78, height: 62)
             // Der Schleim steigt von unten auf.
             Ellipse().fill(LinearGradient(colors: [Color(ink: SlimeArt.mix(schleim, 0xFFFFFF, 0.25)), Color(ink: schleim)], startPoint: .top, endPoint: .bottom)).frame(width: 66, height: 50)
                 .overlay(alignment: .topLeading) { Ellipse().fill(.white.opacity(0.7)).frame(width: 18, height: 8).rotationEffect(.degrees(-18)).offset(x: 11, y: 9) }
@@ -345,7 +351,7 @@ private struct Stationsknopf: View {
 
     private var gegner: some View {
         let s = Stationsspiel(id: station.id)
-        return Gegnerbild(station: station.id, farbe: s?.farbe ?? 0xE2574A, besiegt: fertig).frame(width: 150).opacity(offen ? 1 : 0.5).offset(y: -14)
+        return Gegnerbild(station: station.id, farbe: s?.farbe ?? 0xE2574A, besiegt: fertig).frame(width: 150).opacity(offen ? 1 : 0.7).offset(y: -14)
     }
 }
 

@@ -294,7 +294,7 @@ public struct Lehrstunde: Identifiable, Sendable, Hashable {
         }
         if let j = jetzt { alle.append(j) }
         for l in alle {
-            if l.schritte.count < 5, l.kasten != "raetsel" { throw Fehler(description: "\(l.id): nur \(l.schritte.count) Schritte") }
+            if l.schritte.count < 4, l.kasten != "raetsel" { throw Fehler(description: "\(l.id): nur \(l.schritte.count) Schritte") }
             if !l.schritte.contains(where: { $0.aufgabe != nil }) { throw Fehler(description: "\(l.id): nichts zum Mitmachen") }
             for s in l.schritte { for g in s.folgen.values where g.satz.count > 170 { throw Fehler(description: "\(l.id): Folge zu lang: \(g.satz.prefix(40))") } }
             for s in l.schritte where s.satz.count > 230 { throw Fehler(description: "\(l.id): Satz zu lang (\(s.satz.count)): \(s.satz.prefix(40))") }

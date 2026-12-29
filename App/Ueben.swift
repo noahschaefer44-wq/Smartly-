@@ -2,9 +2,9 @@ import SmartlyCore
 import SwiftUI
 
 struct UebenAnsicht: View {
-    enum Teil: String, CaseIterable { case spiele = "Spiele", strategien = "Strategien", quiz = "Quiz" }
+    enum Teil: String, CaseIterable { case spiele = "Spiele", playbook = "Playbook", quiz = "Quiz" }
     @Environment(AppModell.self) private var modell
-    @AppStorage("spielenTeil") private var teil = Teil.spiele
+    @AppStorage("spielenReiter") private var teil = Teil.spiele
 
     var body: some View {
         NavigationStack {
@@ -13,7 +13,7 @@ struct UebenAnsicht: View {
                     Picker("Bereich", selection: $teil) { ForEach(Teil.allCases, id: \.self) { Text($0.rawValue).tag($0) } }.pickerStyle(.segmented).padding(.horizontal, 24)
                     switch teil {
                     case .spiele: Spielebereich()
-                    case .strategien: Strategiebereich()
+                    case .playbook: Playbookbereich()
                     case .quiz: quiz
                     }
                 }

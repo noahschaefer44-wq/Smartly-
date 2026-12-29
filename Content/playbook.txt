@@ -1,0 +1,268 @@
+# Das Playbook unter „Spielen“: Decks (*), Karten (@ Kennung der Lektion), je Karte Bild, zwei Szenen zum Erkennen und eine Aufgabe für draußen.
+# Die Szenen müssen innerhalb eines Decks eindeutig sein. Namen und Kurztext stehen in der Lektion.
+
+* persuasion | Persuasion | Warum Leute Ja sagen | netz | B02A78
+@ reciprocity
+bild rR3 34,84 132,96;rY3 24,62 152,28;rY3 90,62 20,118;bY3 98,60 60,54 44,24 72,16 96,44;bY3 102,60 140,54 156,24 128,16 104,44
+szene Im Supermarkt darfst du Käse probieren. Danach nimmst du eine Packung mit, obwohl du keinen wolltest.
+szene Eine Kollegin hat dir Kuchen mitgebracht. Am Nachmittag übernimmst du ihre Schicht.
+mission Tu heute jemandem einen Gefallen, ohne etwas dafür zu wollen.
+@ social-proof
+bild bB3 14,180 20,132 44,116 68,132 74,180;dP3 44,92 22,22;bG3 126,180 132,132 156,116 180,132 186,180;dP3 156,92 22,22;bO3 60,188 66,124 100,102 134,124 140,188;dP3 100,70 28,28
+szene Zwei Eisdielen nebeneinander. Du stellst dich dort an, wo die Schlange ist.
+szene Auf der Packung steht: „Schon 2 Millionen Mal verkauft.“
+mission Such heute eine Werbung, die dir zeigt, wie viele andere schon mitmachen.
+@ scarcity
+bild rD3 44,16 112,18;rD3 44,166 112,18;bL3 56,36 144,36 140,70 108,100 140,130 144,164 56,164 60,130 92,100 60,70;aH0 66,160 80,132 100,122 120,132 134,160;aH0 76,64 124,64 104,92 96,92;lH3 100,92 100,126
+szene „Limitierte Auflage, nur heute!“ Du bestellst Schuhe, die du gestern nicht wolltest.
+szene Im Regal liegt nur noch eine Packung. Du nimmst sie lieber gleich mit.
+mission Warte bei einem „Nur noch heute“-Angebot absichtlich bis morgen.
+@ foot-in-the-door
+bild pD3 60,14 172,14 172,186 60,186;pN3 74,28 158,28 158,186 74,186;dH3 92,108 6,6;bR3 14,186 16,146 40,138 60,156 96,164 104,186;rW3 12,180 96,10
+szene Erst nur eine Umfrage mit drei Fragen. Danach sollst du ein Abo abschließen.
+szene Du hast einmal beim Schulfest geholfen. Jetzt fragt man dich, ob du es nächstes Jahr leitest.
+mission Fang mit etwas, das du aufschiebst, für genau zwei Minuten an.
+@ door-in-the-face
+bild pR3 40,14 160,14 160,186 40,186;rR2 54,30 38,60;rR2 108,30 38,60;rR2 54,106 38,66;rR2 108,106 38,66;dH3 148,102 6,6;lY5 172,60 190,48;lY5 174,86 194,86;lY5 172,112 190,124
+szene „Kannst du mir beim ganzen Umzug helfen? Nein? Dann vielleicht nur beim Sofa?“
+szene Der Teppich soll 900 kosten. Du lachst, und schon ist er für 300 zu haben.
+mission Achte heute darauf, ob jemand nach einem Nein sofort mit etwas Kleinerem kommt.
+@ authority
+bild bW3 50,188 40,110 72,84 128,84 160,110 150,188;lS3 100,92 100,186;pP2 82,84 100,108 118,84;dP3 100,52 30,32;oZ5 100,132 26,30;dZ3 100,164 10,10;lU4 72,88 76,120;rR2 124,122 18,10
+szene In der Zahnpasta-Werbung trägt jemand einen weißen Kittel, ist aber Schauspieler.
+szene Du machst sofort Platz, weil jemand eine Uniform anhat.
+mission Frag heute einmal nach: Woher weiß die Person das eigentlich?
+@ liking
+bild bO3 24,150 20,82 60,50 100,82 98,150;bB3 102,150 100,82 140,50 180,82 176,150;dK0 48,96 5,6;dK0 74,96 5,6;dK0 126,96 5,6;dK0 152,96 5,6;lK4 50,116 61,124 72,116;lK4 128,116 139,124 150,116;bR3 100,54 78,34 80,18 92,16 100,26 108,16 120,18 122,34
+szene Der Verkäufer kommt aus deinem Ort und mag denselben Verein. Du kaufst mehr als geplant.
+szene Bei der Party verkauft eine gute Freundin Kerzen. Du nimmst zwei.
+mission Mach jemandem ein Kompliment, das wirklich stimmt.
+
+* negotiation | Negotiation | Besser verhandeln | geld | 17735A
+@ anchoring
+bild oZ10 100,34 18,18;lZ14 100,54 100,166;lZ12 66,76 134,76;lZ14 30,116 44,152 100,172 156,152 170,116;pZ3 18,128 30,100 48,120;pZ3 182,128 170,100 152,120
+szene Neben dem Preis steht durchgestrichen 199. Die 89 darunter wirken sofort günstig.
+szene Er sagt als Erster „tausend“. Danach redet ihr nur noch über Zahlen in der Nähe von tausend.
+mission Schreib vor dem nächsten Kauf auf, was es dir wert ist, bevor du den Preis ansiehst.
+@ mirroring
+bild oH9 100,88 56,72;dL3 100,88 50,66;aW0 72,60 96,34 104,48 80,84;bO3 76,130 78,96 100,78 122,96 124,130;dK0 91,104 4,5;dK0 109,104 4,5;rH3 90,160 20,30
+szene „Der Termin ist schwierig.“ „Schwierig?“ Und schon erzählt sie, warum.
+szene Er wiederholt deine letzten drei Wörter als Frage und wartet. Du redest einfach weiter.
+mission Wiederhole heute in einem Gespräch zweimal die letzten Wörter des anderen.
+@ labeling
+bild pY3 24,70 110,24 178,62 178,138 110,176 24,130;dW3 52,100 11,11;lZ5 84,80 154,80;lZ5 84,102 154,102;lZ5 84,124 130,124;lN5 50,100 14,84 10,56
+szene „Du wirkst, als wäre dir das gerade zu viel.“ Sie nickt und wird ruhiger.
+szene „Klingt, als hättest du dir etwas anderes erhofft.“
+mission Sag jemandem heute, wie er auf dich wirkt: „Klingt, als …“
+@ batna
+bild pN3 90,20 110,20 110,190 90,190;pG3 104,40 172,40 190,60 172,80 104,80;pO3 96,96 28,96 10,116 28,136 96,136;lW5 120,60 162,60;lW5 40,116 82,116
+szene Bevor du mit dem Chef redest, hast du schon ein Angebot von einer anderen Firma.
+szene Du suchst dir drei weitere Wohnungen heraus, bevor du über die Miete sprichst.
+mission Schreib vor deiner nächsten Verhandlung auf, was du machst, wenn sie platzt.
+@ silence
+bild dP3 100,100 72,76;dK0 74,84 7,9;dK0 126,84 7,9;pW3 58,122 142,114 146,134 62,142;lS3 80,120 82,138;lS3 102,118 104,136;lS3 124,116 126,134
+szene Nach seinem Angebot sagst du gar nichts. Nach fünf Sekunden legt er etwas drauf.
+szene Du nennst deine Zahl, machst den Mund zu und zählst innerlich bis fünf.
+mission Zähl heute nach einer Frage bis fünf, bevor du weiterredest.
+
+* tricks | Dirty Tricks | Tricks, die andere benutzen | mafia | 3B3F8F
+@ whataboutism
+bild pR3 20,150 60,100 60,126 130,126 130,60 100,60 146,14 190,60 160,60 160,156 60,156 60,186 20,150
+szene „Dein Hund bellt nachts.“ „Und dein Auto steht immer schief!“
+szene Du fragst nach deinem Geld. Er fragt, warum du neulich zu spät warst.
+mission Bleib heute einmal bei deinem Punkt: „Gern gleich, zuerst das hier.“
+@ gish-galopp
+bild bO3 14,96 40,58 86,56 82,96 52,112 22,122;bB3 70,60 96,24 142,26 142,64 110,78 86,88;bG3 104,112 126,78 178,80 184,116 150,132 126,146;bM3 34,150 58,122 106,126 104,162 72,172 50,188;lK5 34,82 66,82;lK5 94,48 124,48;lK5 128,106 164,106;lK5 56,150 86,150
+szene In einer Minute nennt er neun Gründe. Bis du den ersten widerlegt hast, ist die Zeit um.
+szene Der Kommentar hat zwanzig Behauptungen. Niemand schafft es, auf alle zu antworten.
+mission Such dir bei der nächsten Diskussion nur einen Punkt aus und bleib dabei.
+@ false-dilemma
+bild pS3 6,190 6,16 194,16 194,190;pR3 24,40 84,40 84,190 24,190;pB3 116,40 176,40 176,190 116,190;dH3 74,118 5,5;dH3 126,118 5,5
+szene „Entweder wir kaufen das jetzt, oder wir bereuen es für immer.“
+szene „Wer nicht mitmacht, ist gegen uns.“
+mission Finde heute bei einem „entweder oder“ die dritte Möglichkeit.
+@ guilt-trip
+bild bB3 100,14 146,86 140,138 100,158 60,138 54,86;aW0 78,96 90,60 96,72 88,110;lK4 80,172 100,164 120,172;dK0 84,112 5,6;dK0 116,112 5,6;lK4 88,136 100,128 112,136
+szene „Schon gut, ich sitze dann eben allein da.“
+szene „Ich habe so viel für dich aufgegeben, und du kannst nicht mal das.“
+mission Bitte heute direkt um etwas, das du brauchst, ohne Umweg.
+@ gaslighting
+bild rZ3 70,164 60,18;rZ3 92,130 16,36;bL3 60,130 50,70 72,30 128,30 150,70 140,130;bO3 100,52 122,88 116,114 84,114 78,88;aY0 100,78 110,98 104,110 94,110 90,98;rZ3 66,16 68,14
+szene „Das ist nie passiert. Du hast ein echt schlechtes Gedächtnis.“ Und das sagt er jede Woche.
+szene Immer wenn du etwas ansprichst, heißt es, du seist verrückt.
+mission Schreib heute etwas Wichtiges mit Datum auf, damit du dir selbst glauben kannst.
+@ moving-goalposts
+bild lW9 40,170 40,60;lW9 40,60 150,60;lW9 150,60 150,170;lS2 40,90 150,90;lS2 40,120 150,120;lS2 70,60 70,170;lS2 100,60 100,170;lS2 126,60 126,170;lO7 150,30 188,30;lO7 176,16 190,30;lO7 176,44 190,30;dW3 24,176 13,13
+szene „Mach eine Drei, dann darfst du.“ Du machst sie. „Ich meinte eine Zwei.“
+szene Du belegst deine Aussage. Er sagt, das zähle nicht, es müsse aus diesem Jahr sein.
+mission Frag vor einer Aufgabe: Woran merken wir, dass es fertig ist?
+
+* debate | Debate | Diskutieren, ohne dass es knallt | politik | 2F5FC4
+@ stahlmann
+bild bS3 100,12 164,34 158,110 100,186 42,110 36,34;aL0 56,44 98,30 98,160 58,106;lZ4 100,18 100,176;pB2 118,66 144,66 144,92 118,92
+szene „Wenn ich dich richtig verstehe, geht es dir um Fairness. Da ist etwas dran.“
+szene Bevor sie widerspricht, erklärt sie seine Meinung besser, als er es selbst konnte.
+mission Fass heute eine Meinung, die du nicht teilst, so zusammen, dass der andere nickt.
+@ sokratische-fragen
+bild bB3 20,30 180,30 186,130 110,136 70,178 74,136 16,130;lW12 80,66 100,50 122,66 100,88 100,98;dW0 100,116 7,7
+szene „Woran hast du das gemerkt?“ „Und was würde dich umstimmen?“
+szene Er widerspricht nicht. Er fragt drei Mal nach, bis sie selbst ins Grübeln kommt.
+mission Stell heute drei ehrliche Fragen, bevor du deine Meinung sagst.
+@ zugestaendnis
+bild pD3 92,40 108,40 112,170 88,170;rD3 60,170 80,14;lZ6 28,56 172,40;lZ2 28,56 14,96;lZ2 28,56 44,96;lZ2 172,40 156,82;lZ2 172,40 188,82;bH3 8,96 50,96 40,116 18,116;bH3 150,82 194,82 184,104 160,104;dG3 29,84 10,10;dR3 172,68 12,12
+szene „Stimmt, billig ist es nicht. Aber es hält zwanzig Jahre.“
+szene Er gibt zuerst einen Fehler zu. Danach hören ihm auf einmal alle zu.
+mission Beginne heute einen Widerspruch mit etwas, bei dem der andere recht hat.
+@ beweislast
+bild rN3 30,70 140,110;lD4 30,104 170,104;lD4 76,70 76,180;lD4 124,70 124,180;pD3 60,70 74,44 126,44 140,70;rY3 84,112 32,36;lK4 92,122 108,122;lK4 92,134 104,134
+szene „Beweis doch, dass es keine Aliens gibt!“ „Du sagst, es gibt sie. Also fang du an.“
+szene Sie fragt nur: „Hast du dafür eine Quelle? Du hast es ja behauptet.“
+mission Such heute für eine Behauptung, die du selbst machst, eine gute Quelle.
+@ rahmen-setzen
+bild rH3 14,26 172,148;rW2 34,46 132,108;aB0 34,46 166,46 166,154 34,154;pG2 34,154 80,92 108,126 130,104 166,154;dY2 134,74 13,13
+szene Auf dem Joghurt steht „90 Prozent fettfrei“ und nicht „10 Prozent Fett“.
+szene Der eine sagt „Steuerlast“, der andere „Steuerbeitrag“. Es ist dasselbe Geld.
+mission Finde heute in den Nachrichten ein Wort, das schon eine Meinung mitbringt.
+
+* biases | Cognitive Biases | Wo dein Kopf dich austrickst | psychologie | 7A3FA0
+@ confirmation-bias
+bild oH8 58,100 40,40;oH8 142,100 40,40;dG2 58,100 34,34;dG2 142,100 34,34;lW8 40,100 54,114 78,86;lW8 124,100 138,114 162,86;lH8 98,96 102,96;lH7 18,92 6,80;lH7 182,92 194,80
+szene Du glaubst, dein Sternzeichen passt genau. Die Tage, an denen es nicht passt, fallen dir nicht auf.
+szene Sie sucht im Netz „Warum Kaffee gesund ist“ und findet lauter Belege.
+mission Such heute absichtlich ein gutes Argument gegen etwas, das du glaubst.
+@ sunk-cost
+bild pB3 0,150 200,150 200,196 0,196;pH3 40,150 58,96 142,96 160,150;pY3 58,96 74,70 126,70 142,96;lD3 70,122 130,122;bL3 20,160 60,152 100,160 140,152 180,160 180,176 20,176;lB5 100,60 100,24;lB5 86,44 100,60 114,44
+szene Das Spiel macht keinen Spaß mehr, aber du hast schon 80 Stunden drin.
+szene Das alte Auto braucht die vierte Reparatur. „Jetzt habe ich schon so viel reingesteckt.“
+mission Hör heute mit einer Sache auf, die du nur aus Gewohnheit weitermachst.
+@ survivorship-bias
+bild bS3 100,10 114,40 114,80 190,112 190,130 114,116 110,160 132,176 132,188 68,188 68,176 90,160 86,116 10,130 10,112 86,80 86,40;dR0 40,116 5,5;dR0 62,108 5,5;dR0 146,106 5,5;dR0 168,116 5,5;dR0 100,140 5,5;dR0 98,60 5,5
+szene „Opa hat geraucht und wurde 95, also ist es nicht schlimm.“
+szene Alle erzählen von der Band, die es geschafft hat. Von den tausend anderen hört man nichts.
+mission Überleg bei einer Erfolgsgeschichte: Wer hat dasselbe gemacht und es nicht geschafft?
+@ halo-effect
+bild bO3 46,176 44,120 70,90 130,90 156,120 154,176;dK0 82,130 6,7;dK0 118,130 6,7;lK4 86,150 100,158 114,150;oY11 100,48 50,16
+szene Der Schauspieler ist sympathisch, also vertraut man ihm auch bei der Versicherung.
+szene Weil er gut aussieht, hält ihn die Lehrerin für fleißig.
+mission Trenn heute bei einer Person, was du weißt und was du nur annimmst.
+@ loss-aversion
+bild dH3 62,66 40,40;oO4 62,66 26,26;lO6 62,52 62,80;bR3 116,190 130,140 112,120 134,108 126,84 160,102 184,82 178,114 196,130 172,140 176,190;lK5 140,132 152,142;lK5 170,132 158,142
+szene Du behältst die Jacke, die du nie trägst, denn weggeben fühlt sich schlimm an.
+szene Fünf Euro zu verlieren ärgert dich länger, als fünf gefundene dich freuen.
+mission Gib heute etwas weg, das du seit einem Jahr nicht benutzt hast.
+@ spotlight-effect
+bild pY3 60,42 100,28 170,186 40,186;pZ3 36,12 92,8 104,34 52,48;dZ3 40,30 10,10;bO3 76,180 78,144 104,128 130,144 134,180;dK0 94,152 4,5;dK0 114,152 4,5
+szene Du hast zwei verschiedene Socken an und denkst den ganzen Tag, alle sehen es.
+szene Nach dem Versprecher liegt sie nachts wach. Am nächsten Tag weiß es keiner mehr.
+mission Mach heute etwas, das dir ein kleines bisschen peinlich ist.
+@ bayes
+bild rW3 30,24 140,152;dS2 56,54 10,10;dS2 86,54 10,10;dS2 116,54 10,10;dS2 146,54 10,10;dS2 56,86 10,10;dS2 86,86 10,10;dR2 116,86 11,11;dS2 146,86 10,10;dS2 56,118 10,10;dS2 86,118 10,10;dS2 116,118 10,10;dS2 146,118 10,10;dS2 56,150 10,10;dS2 86,150 10,10;dS2 116,150 10,10;dS2 146,150 10,10
+szene Kopfschmerzen, gegoogelt, sofort an etwas ganz Seltenes gedacht.
+szene Der Warnton im Laden geht los. Alle denken an einen Dieb, dabei war es fast immer ein vergessenes Etikett.
+mission Frag dich heute bei einem Verdacht: Wie oft kommt das überhaupt vor?
+
+* models | Mental Models | Werkzeuge zum Nachdenken | ki | 0F6E82
+@ vom-ersten-her-denken
+bild pB3 20,122 60,104 100,122 60,140;pU3 20,122 60,140 60,184 20,166;pB3 100,122 60,140 60,184 100,166;pO3 100,122 140,104 180,122 140,140;pD3 100,122 140,140 140,184 100,166;pO3 180,122 140,140 140,184 180,166;pG3 60,54 100,36 140,54 100,72;pE3 60,54 100,72 100,116 60,98;pG3 140,54 100,72 100,116 140,98
+szene „Woraus besteht das eigentlich, und was kostet jedes Teil einzeln?“
+szene Statt ein Fertigregal zu kaufen, rechnet sie aus, was Holz und Schrauben kosten.
+mission Zerleg heute einen Preis oder ein Problem in seine Einzelteile.
+@ umkehren
+bild pR3 30,70 62,24 94,70 74,70 74,176 50,176 50,70;pB3 106,130 126,130 126,24 150,24 150,130 170,130 138,176
+szene „Wie würden wir das Projekt garantiert an die Wand fahren?“
+szene Er schreibt auf, wie man sicher durch die Prüfung fällt, und lässt genau das bleiben.
+mission Schreib auf, wie dein Tag morgen sicher schiefgeht. Und dann mach es nicht.
+@ ockhams-rasiermesser
+bild pS3 60,20 180,70 164,112 44,62;pW2 60,20 180,70 176,80 56,30;pD3 44,62 78,76 44,180 14,168;dH3 52,82 6,6
+szene Der Schlüssel ist weg. Du schaust erst in der Jacke nach, bevor du an Einbrecher denkst.
+szene Das WLAN geht nicht. Zuerst steckst du den Router neu ein.
+mission Prüf heute bei einem Problem zuerst die langweiligste Erklärung.
+@ zweite-ordnung
+bild pR3 14,60 40,52 52,172 26,180;pO3 62,64 90,60 96,178 68,180;pY3 112,66 140,66 140,182 112,182;pG3 160,66 188,66 188,182 160,182;lZ5 20,34 60,18 100,30;lZ5 86,16 102,32 80,40
+szene Die Straße wird breiter gebaut. Bald fahren mehr Leute, und der Stau ist zurück.
+szene „Okay, wir senken den Preis. Und was machen dann die anderen? Und danach?“
+mission Frag heute bei einer Entscheidung zweimal: Und dann?
+@ gefangenendilemma
+bild bO3 20,150 18,90 50,62 82,90 80,150;bB3 120,150 118,90 150,62 182,90 180,150;dK0 40,100 4,5;dK0 60,100 4,5;dK0 140,100 4,5;dK0 160,100 4,5;lZ7 28,40 28,176;lZ7 52,40 52,176;lZ7 76,40 76,176;lZ7 124,40 124,176;lZ7 148,40 148,176;lZ7 172,40 172,176;rZ3 10,30 180,12;rZ3 10,172 180,12
+szene In der WG spült keiner, weil jeder denkt, die anderen tun es auch nicht.
+szene Zwei Läden senken dauernd die Preise, bis beide nichts mehr verdienen.
+mission Mach heute in einer Gruppe freundlich den ersten Schritt.
+@ pareto
+bild rO3 24,20 36,166;rO3 68,56 30,130;rS3 106,142 20,44;rS3 134,156 18,30;rS3 158,166 16,20;rS3 180,172 14,14
+szene Drei Lieder machen fast alles aus, was er auf Partys braucht.
+szene Von zwanzig Kunden bringen vier fast das ganze Geld.
+mission Such heute die eine Aufgabe, die am meisten bringt, und mach sie zuerst.
+
+* hacks | Brain Hacks | Schneller lernen, mehr schaffen | schule | 97580A
+@ feynman-methode
+bild rE3 14,20 172,112;lW5 34,50 90,50;lW5 34,72 76,72;oW5 132,68 24,24;lW5 132,68 144,56;rN3 8,130 184,12;lN7 50,142 34,190;lN7 150,142 166,190
+szene Sie erklärt es ihrem kleinen Bruder und merkt, wo sie selbst hängt.
+szene Er tut so, als würde er eine Stunde halten, ganz ohne Fachwörter.
+mission Erklär heute jemandem etwas Neues in drei Sätzen.
+@ gedaechtnispalast
+bild pH3 10,72 100,16 190,72;rW3 22,72 156,16;rC3 32,88 18,82;rC3 70,88 18,82;rC3 112,88 18,82;rC3 150,88 18,82;rW3 14,170 172,18;dB2 100,50 11,11
+szene Die Milch steht in Gedanken im Flur, das Brot liegt auf dem Sofa.
+szene Für die Rede geht er im Kopf durch sein Haus, in jedem Zimmer wartet ein Punkt.
+mission Merk dir deine nächste Einkaufsliste mit fünf Orten in deinem Zimmer.
+@ spaced-repetition
+bild rW3 24,34 152,148;rR3 24,34 152,34;lZ6 60,20 60,46;lZ6 140,20 140,46;dG3 54,96 12,12;dG3 100,96 12,12;dG3 146,134 12,12;dS2 146,96 9,9;dS2 54,134 9,9;dS2 100,134 9,9
+szene Vokabeln am Montag, am Mittwoch und noch mal am Samstag, jedes Mal nur kurz.
+szene Die App zeigt ihm die schwere Karte morgen wieder und die leichte erst in zwei Wochen.
+mission Wiederhole heute etwas, das du vor drei Tagen gelernt hast.
+@ if-then-plan
+bild rO3 8,64 76,60;pZ3 90,84 124,84 124,68 152,94 124,120 124,104 90,104;dG3 172,94 22,30;lW7 162,94 170,104 184,82;lW5 24,84 66,84;lW5 24,104 52,104
+szene „Sobald ich den Kaffee anmache, schreibe ich die erste Zeile.“
+szene „Wenn die Pause vorbei ist, lege ich das Handy in die Tasche.“
+mission Schreib heute einen Satz auf: Wenn …, dann …
+@ eisenhower
+bild rR3 18,18 78,78;rG3 104,18 78,78;rO3 18,104 78,78;rS3 104,104 78,78;lW8 40,56 52,70 76,44;lW6 143,40 143,60;lW6 143,60 158,66;oW5 143,57 24,24
+szene Sie sortiert ihre Liste: sofort, mit Termin, abgeben, streichen.
+szene Er merkt, dass seine Mails zwar eilig sind, aber gar nicht wichtig.
+mission Sortier deine Aufgaben für morgen in vier Felder.
+
+* war | War Strategy | Neun Ideen aus echten Schlachten | geschichte | 55692F
+@ umfassung
+bild oB12 100,104 66,62;rR3 72,80 56,46;pB3 30,46 60,44 46,72;pB3 170,46 140,44 154,72;pB3 100,182 86,154 114,154
+szene Beim Fußball lassen sie die Mitte offen und machen dann von beiden Seiten zu.
+szene Die Mitte weicht zurück, während links und rechts jemand vorbeiläuft.
+mission Achte beim nächsten Spiel darauf, wer außen herum läuft.
+@ schiefe-schlachtordnung
+bild rR3 150,20 26,46;rR3 150,78 26,46;rR3 150,136 26,46;rB3 88,124 30,18;rB3 88,146 30,18;rB3 88,168 30,18;rB3 24,30 26,16;lO8 122,154 142,154
+szene Statt überall ein bisschen Werbung zu machen, steckt die Firma alles in eine einzige Stadt.
+szene Für die Prüfung lernst du nur ein Kapitel, aber das richtig.
+mission Steck heute deine Kraft in eine Sache statt in fünf.
+@ engpass
+bild bZ3 0,30 60,24 84,70 78,130 56,184 0,190;bZ3 200,30 140,24 116,70 122,130 144,184 200,190;rB3 88,88 24,30;dR3 100,30 9,9;dR3 82,14 9,9;dR3 118,14 9,9
+szene Die Türsteherin lässt alle durch einen schmalen Eingang. So reicht eine Person.
+szene Einer hält zehn auf, weil auf der Treppe nur einer Platz hat.
+mission Such in deinem Tag die Stelle, an der sich immer alles staut.
+@ austerlitz
+bild lZ5 100,6 100,96;lZ9 100,96 104,150 78,172 54,150 60,132;pZ3 48,140 62,118 72,140;bY3 116,112 160,100 176,128 160,154 118,148;dK0 156,122 4,4;pY3 116,130 96,114 98,146
+szene Er lässt seine Dame scheinbar ungeschützt stehen. Wer sie nimmt, verliert die Partie.
+szene Sie tut so, als wäre links frei. Alle laufen dorthin, der Ball geht nach rechts.
+mission Frag dich heute einmal: Warum macht er es mir gerade so leicht?
+@ verbrannte-erde
+bild pD3 0,160 200,160 200,190 0,190;bO3 100,20 150,94 140,146 100,160 60,146 50,94;aY0 100,70 126,118 114,148 86,148 74,118;bO3 30,96 50,130 44,160 18,160 12,130;bO3 170,96 188,130 182,160 156,160 150,130
+szene Die Firma soll übernommen werden und verkauft vorher selbst alles Wertvolle.
+szene Sie zieht sich zurück und nimmt jeden Vorrat mit, damit dem Verfolger nichts bleibt.
+mission Überleg bei einem Streit: Was macht am Ende auch mir selbst alles kaputt?
+@ guerilla
+bild bE3 6,186 14,120 50,96 80,120 100,86 130,116 164,96 192,130 194,186;bG3 30,186 40,150 74,132 110,150 150,134 172,186;dW3 78,126 11,8;dW3 116,122 11,8;dK0 80,127 4,5;dK0 118,123 4,5
+szene Der kleine Laden macht jede Woche eine verrückte Aktion, auf die die große Kette nie schnell genug reagiert.
+szene Zuschlagen, verschwinden, woanders wieder auftauchen.
+mission Mach heute etwas Großes in einem sehr kleinen, schnellen Schritt.
+@ auftragstaktik
+bild rN3 48,30 10,160;bR3 58,34 110,26 166,40 154,66 166,94 110,82 58,94;pW0 98,46 106,56 120,56 109,65 113,78 98,70 85,78 88,65 77,56 91,56
+szene „Um acht muss der Saal fertig sein. Wie ihr das macht, wisst ihr am besten.“
+szene Die Chefin sagt, was erreicht werden soll und warum. Den Rest entscheidet das Team.
+mission Gib heute jemandem ein Ziel und erklär nicht, wie er es machen soll.
+@ nebel-des-krieges
+bild pE3 20,176 100,70 180,176;bW3 8,150 20,120 56,112 84,124 120,108 160,118 192,146 176,164 100,158 30,166;bS3 24,96 40,72 76,66 106,78 140,68 172,86 164,106 100,102 40,110;lZ10 92,46 100,32 112,46 100,58;dZ0 100,72 5,5
+szene Der General weiß nicht, was hinter dem Hügel ist, und behält deshalb einen Teil der Leute zurück.
+szene Die Meldungen widersprechen sich und sind von gestern. Entscheiden muss er trotzdem.
+mission Plan heute irgendwo zehn Minuten Puffer ein.
+@ ooda
+bild lB12 60,44 100,26 144,46;pB3 134,20 168,58 122,64;lO12 168,82 174,124 150,158;pO3 184,146 136,176 140,128;lG12 122,174 76,176 40,152;pG3 58,182 14,150 60,130;lM12 28,126 26,90 40,62;pM3 14,72 52,30 60,80
+szene Kaum hat der Gegner sich eingestellt, wechselt sie schon wieder das Tempo.
+szene Sehen, einordnen, entscheiden, handeln, und wieder von vorn, schneller als der andere.
+mission Mach heute in einem Spiel einen Zug, mit dem niemand rechnet.

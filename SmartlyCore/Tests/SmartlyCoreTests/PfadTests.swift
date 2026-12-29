@@ -13,9 +13,40 @@ final class PfadTests: XCTestCase {
         for k in Spielkasten.alle where k.spiel != nil {
             XCTAssertEqual(Lernpfad.plan[k.id]!.flatMap { $0 }.sorted(), alle.filter { $0.kasten == k.id }.map(\.id).sorted(), k.id)
         }
-        XCTAssertEqual(Lebenslage.alle.flatMap(\.faelle).sorted(), alle.filter { ["militaer", "denken", "debattieren"].contains($0.kasten) }.map(\.id).sorted())
-        XCTAssertEqual(Set(Kleidung.alle.map(\.id)).count, 21)
-        for k in Kleidung.alle { XCTAssertNotNil(Stationsspiel(id: k.station), k.id) }
+        let buch = try Self.playbook()
+        XCTAssertEqual(buch.alleKarten.map(\.id).sorted(), alle.filter { ["militaer", "denken", "debattieren"].contains($0.kasten) }.map(\.id).sorted())
+        XCTAssertEqual(Set(Kleidung.alle.map(\.id)).count, Kleidung.alle.count)
+        for k in Kleidung.alle { XCTAssertTrue(Stationsspiel(id: k.station) != nil || buch.deck(String(k.station.dropFirst(5))) != nil, k.id) }
+        XCTAssertTrue(buch.decks.allSatisfy { d in Kleidung.alle.contains { $0.station == "deck:" + d.id } })
+    }
+
+    static func playbook() throws -> Playbook { try Playbook(String(contentsOf: ordner.appending(path: "playbook.txt"), encoding: .utf8)) }
+
+    func testPlaybook() throws {
+        let b = try Self.playbook()
+        XCTAssertEqual(b.decks.count, 8)
+        XCTAssertEqual(b.alleKarten.count * 3, Playbook.raenge.last!.ab)
+        var z = Zufall(4), szenen = Set<String>()
+        for d in b.decks {
+            XCTAssertNotNil(SlimeSzene[d.szene], d.szene)
+            let boss = b.boss(d.id, zufall: &z)
+            XCTAssertEqual(boss.count, d.karten.count * 2)
+            XCTAssertGreaterThanOrEqual(boss.count, Playbook.treffer + Playbook.herzen - 1)
+            for k in d.karten {
+                XCTAssertEqual(k.szenen.count, 2, k.id)
+                XCTAssertFalse(k.mission.isEmpty || InkEngine.fein(k.bild, eigen: 0).count < 2, k.id)
+                k.szenen.forEach { XCTAssertTrue(szenen.insert($0).inserted) }
+                let f = b.spot(k.id, zufall: &z)
+                XCTAssertEqual(f.count, 4)
+                for q in f { XCTAssertEqual(Set(q.auswahl).count, 4); XCTAssertTrue(q.auswahl.contains(q.richtig)) }
+            }
+        }
+        for t in 0..<120 { XCTAssertNotNil(b.heute(t)) }
+        XCTAssertNotEqual(b.heute(1)?.szene, b.heute(2)?.szene)
+        XCTAssertEqual(Playbook.rang(0).name, "Rookie")
+        XCTAssertNil(Playbook.rang(150).bis)
+        XCTAssertEqual(Playbook.naechster("batna", ["batna"]), .spot)
+        XCTAssertEqual(Playbook.sterne("batna", ["batna", "real:batna"]), 2)
     }
 
     /// In den Fällen hat jede Entscheidung eine Folge, bei den Spielen jede falsche Antwort.

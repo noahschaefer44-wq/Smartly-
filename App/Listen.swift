@@ -184,6 +184,7 @@ struct VerlaufAnsicht: View {
         case "w:": return archiv?.kopf(titel: r).map { .artikel($0.nr) }
         case "m:": return .schnellkurs(r)
         case "l:": return Lehrbuch.lektion(r) == nil ? nil : .lektion(r)
+        case "p:": return Playbook.app.karte(r) == nil ? nil : .karte(r)
         case "k:":
             let z = r.split(separator: "/").map(String.init)
             return z.count == 2 ? .eintrag(z[0], z[1]) : nil
