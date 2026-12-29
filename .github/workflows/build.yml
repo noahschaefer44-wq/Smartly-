@@ -19,14 +19,14 @@ concurrency:
 jobs:
   build:
     runs-on: ${{ inputs.runner || 'macos-26' }}
-    timeout-minutes: 30
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v5
 
       - name: Kern testen und Inhalte prüfen
         run: |
-          swift test --package-path SmartlyCore
-          swift run --package-path SmartlyCore pruefe Content Assets/Bilder
+          swift test -c release -Xswiftc -enable-testing --package-path SmartlyCore
+          swift run -c release --package-path SmartlyCore pruefe Content Assets/Bilder
 
       - name: Xcode-Projekt erzeugen
         run: |
