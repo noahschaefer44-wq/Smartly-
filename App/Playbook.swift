@@ -14,9 +14,10 @@ struct Sternreihe: View {
     let zahl: Int
     var gross = 14.0
     var farbe: Color = Color(ink: 0xE0A020)
+    var leer: Color = Farbe.leise.opacity(0.7)
     var body: some View {
         HStack(spacing: gross * 0.16) {
-            ForEach(0..<3, id: \.self) { i in Image(systemName: i < zahl ? "star.fill" : "star").font(.system(size: gross, weight: .semibold)).foregroundStyle(i < zahl ? farbe : Farbe.leise.opacity(0.55)) }
+            ForEach(0..<3, id: \.self) { i in Image(systemName: i < zahl ? "star.fill" : "star").font(.system(size: gross, weight: .semibold)).foregroundStyle(i < zahl ? farbe : leer) }
         }
         .accessibilityElement(children: .ignore).accessibilityLabel("\(zahl) von 3 Sternen")
     }
@@ -35,7 +36,7 @@ struct Sammelkarte: View {
             VStack(spacing: 6 * k) {
                 Text(Playbook.name(karte.id)).font(.custom("Saira-SemiBold", size: 16 * k, relativeTo: .body)).foregroundStyle(da ? .white : Farbe.text).multilineTextAlignment(.center).lineLimit(2).minimumScaleFactor(0.75)
                     .frame(height: 40 * k)
-                Sternreihe(zahl: sterne, gross: 14 * k, farbe: Color(ink: 0xFFD766))
+                Sternreihe(zahl: sterne, gross: 14 * k, farbe: Color(ink: 0xFFD766), leer: da ? .white.opacity(0.75) : Farbe.leise.opacity(0.7))
             }
             .padding(.horizontal, 8 * k).padding(.top, 8 * k).padding(.bottom, 12 * k).frame(maxWidth: .infinity)
         }
@@ -304,7 +305,8 @@ struct SpotAnsicht: View {
 
     var body: some View {
         let d = Playbook.app.deck(karte: id), gut = richtig.count { $0 }
-        Group {
+        ZStack {
+            Farbe.grund
             if nr < fragen.count {
                 Szenenbild(frage: fragen[nr], gewaehlt: gewaehlt) { waehle($0) } kopf: {
                     HStack(spacing: 8) {
@@ -384,7 +386,8 @@ struct BosskampfAnsicht: View {
 
     var body: some View {
         if let d = Playbook.app.deck(id) {
-            Group {
+            ZStack {
+                Farbe.grund
                 if vorbei { ende(d) } else if nr < fragen.count {
                     Szenenbild(frage: fragen[nr], gewaehlt: gewaehlt) { waehle($0) } kopf: { kopf(d) } weiter: { weiter() }.id(nr)
                 }

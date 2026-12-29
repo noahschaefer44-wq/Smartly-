@@ -189,7 +189,8 @@ kasten b 66,28 26,12 gruen | Lob
 @anchoring | denken | Anchoring | Die erste Zahl zieht alle anderen zu sich
 brett tafel
 slime d 16,58 13 orange | Du
-slime e 84,58 13 blau | Verkäufer
+slime e 84,58 13 blau | Käufer
+kasten rad 50,18 28,12 grau | Dein Rad
 = Du verkaufst dein altes Rad und hoffst auf 200. Der Interessent fragt: „Was willst du dafür?“
 wahl Was sagst du? | „260.“ | „Sag du mal.“ | „So um die 200?“
 folge 1 | „80.“ Jetzt redet ihr beide über 80, und du kämpfst dich mühsam nach oben.
@@ -199,7 +200,6 @@ kreis a 50,42 14,14 orange | 175
 = Er schluckt und bietet 180. Ihr trefft euch bei 220.
 kreis a 80,34 14,14 orange | 260
 kreis b 62,42 16,16 gruen | 220
-text e | Käufer
 = Die Zahl muss gar nichts mit der Sache zu tun haben. Forscher drehten ein Glücksrad und fragten dann, wie viel Prozent der UN-Staaten in Afrika liegen.
 alles weg
 kreis r1 28,28 22,22 blau | 10
@@ -420,7 +420,7 @@ mark b gruen
 @sunk-cost | denken | Sunk Cost Fallacy | Weitermachen, weil man schon so viel bezahlt hat
 brett tafel
 slime d 16,56 13 orange | Du
-kasten k 40,24 26,13 blau | Kinokarte 14 €
+kasten k 40,24 26,13 blau | Karte 14 €
 kasten f 74,40 36,26 schwarz | Der Film
 = Nach zwanzig Minuten ist klar: Der Film ist furchtbar. Noch fast zwei Stunden.
 wahl Bleibst du? | Nein, ich gehe | Ja, ich habe 14 Euro bezahlt | Ja, vielleicht wird er noch gut
